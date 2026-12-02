@@ -1,6 +1,6 @@
-# DentalCare Pro — Manuale utente
+# Oravelys — Manuale utente
 
-> Versione 26 novembre 2026. Generato dalle lezioni dell'**Academy**, il manuale ufficiale dentro il programma (`tools/genera_manuale.py`): per correggerlo si corregge la lezione e si rigenera. Le schermate vengono dall'ambiente dimostrativo: nomi e dati dei pazienti sono fittizi.
+> Versione 2 dicembre 2026. Generato dalle lezioni dell'**Academy**, il manuale ufficiale dentro il programma (`tools/genera_manuale.py`): per correggerlo si corregge la lezione e si rigenera. Le schermate vengono dall'ambiente dimostrativo: nomi e dati dei pazienti sono fittizi.
 
 ## Indice
 
@@ -77,7 +77,7 @@
 
 *Cosa trovi nel tuo ambiente e come usare l'Academy.*
 
-Questo è il **tuo** ambiente di prova di DentalCare Pro. È uno studio completo, già avviato: pazienti con la loro storia clinica, un'agenda piena, piani di cura, preventivi, fatture, visite di controllo e magazzino. Il medico principale dello studio sei tu: appuntamenti, visite e piani a nome della dottoressa Ferretti sono i tuoi.
+Questo è il **tuo** ambiente di prova di Oravelys. È uno studio completo, già avviato: pazienti con la loro storia clinica, un'agenda piena, piani di cura, preventivi, fatture, visite di controllo e magazzino. Il medico principale dello studio sei tu: appuntamenti, visite e piani a nome della dottoressa Ferretti sono i tuoi.
 
 L'Academy è il **manuale del corso**: ogni lezione spiega una funzione o un caso, e i **percorsi di lavoro** mettono in fila le lezioni per ruolo, dal primo giorno ai casi particolari.
 
@@ -107,13 +107,13 @@ Apri la dashboard e guarda cosa c'è in programma oggi. Poi torna qui: la prossi
 
 ### 1.2 L'interfaccia in un minuto
 
-*Menu, contenuto, pannello laterale, spazio sul tablet e striscia degli errori.*
+*Menu, contenuto, pannello laterale, spazio sul tablet, tema chiaro o scuro e striscia degli errori.*
 
-![La segnalazione di un errore: cosa, perché e cosa fare.](img/academy/20-pannello-errori.png)
+![La segnalazione di un errore: cosa non è riuscito e perché.](img/academy/20-pannello-errori.png)
 
-*La segnalazione di un errore: cosa, perché e cosa fare.*
+*La segnalazione di un errore: cosa non è riuscito e perché.*
 
-Ogni schermata di DentalCare Pro ha la stessa struttura: dopo cinque minuti sai sempre dove guardare.
+Ogni schermata di Oravelys ha la stessa struttura: dopo cinque minuti sai sempre dove guardare.
 
 **Per:** tutti.
 
@@ -123,7 +123,7 @@ Ogni schermata di DentalCare Pro ha la stessa struttura: dopo cinque minuti sai 
 - **Contenuto al centro**: la sezione in cui stai lavorando.
 - **Pannello a destra**, sugli schermi larghi: indicatori e scorciatoie della sezione (per esempio le visite di controllo urgenti o le scorte in esaurimento).
 
-In alto trovi il nome dello studio, la data di oggi, il menu del punto di vista (nell'ambiente di prova) e, a destra, il tuo nome: cliccandolo puoi uscire.
+In alto trovi il nome della sezione in cui sei, il nome dello studio, la data di oggi, il menu del punto di vista (nell'ambiente di prova) e, a destra, il tuo nome con la tua foto: cliccandolo puoi uscire o scegliere il tema.
 
 #### Più spazio sul tablet
 
@@ -131,6 +131,18 @@ In alto trovi il nome dello studio, la data di oggi, il menu del punto di vista 
 - Il pulsante in alto nel pannello destro lo **nasconde**; una striscia sottile sul bordo lo riapre.
 
 Le due scelte restano memorizzate sul dispositivo: sul tablet puoi lavorare con menu ridotto e pannello nascosto, sul computer con tutto aperto.
+
+#### Chiaro o scuro
+
+Il colore del menu e il tema di tutto lo studio li sceglie il titolare dell'account, in **Impostazioni → Clinica**, riquadro **Aspetto** ([Clinica e professionisti](#lezione-impostazioni-studio)).
+
+Ognuno può cambiare il tema solo per sé: clicca il tuo nome in alto a destra e, sotto **Tema**, scegli:
+
+- **Come lo studio** — il tema deciso dal titolare; è la scelta di partenza;
+- **Automatico** — chiaro o scuro come il dispositivo;
+- **Chiaro** o **Scuro**.
+
+La scelta resta sul dispositivo, anche dopo l'uscita: chi accede dopo di te dallo stesso computer la ritrova, e può cambiarla allo stesso modo.
 
 #### Quando qualcosa non va
 
@@ -144,7 +156,7 @@ La striscia resta finché non la chiudi con la ✕. Se l'amministratore ha attiv
 
 #### Prova nel programma
 
-Riduci il menu, passa da una sezione all'altra e osserva come cambia il pannello a destra. Poi riallarga il menu.
+Riduci il menu, passa da una sezione all'altra e osserva come cambia il pannello a destra. Poi riallarga il menu. Infine clicca il tuo nome in alto a destra, scegli il tema **Scuro** e torna a **Come lo studio**.
 
 <a id="lezione-dashboard"></a>
 
@@ -152,9 +164,9 @@ Riduci il menu, passa da una sezione all'altra e osserva come cambia il pannello
 
 *Indicatori, prossimi appuntamenti, allerte e scadenze.*
 
-![La dashboard: indicatori, prossimi appuntamenti e scheda dell'appuntamento scelto.](img/academy/02-segreteria-dashboard.png)
+![La dashboard: «Da avvisare», indicatori, prossimi appuntamenti e scheda dell'appuntamento scelto.](img/academy/02-segreteria-dashboard.png)
 
-*La dashboard: indicatori, prossimi appuntamenti e scheda dell'appuntamento scelto.*
+*La dashboard: «Da avvisare», indicatori, prossimi appuntamenti e scheda dell'appuntamento scelto.*
 
 La dashboard è la prima schermata dopo l'accesso: in un colpo d'occhio dice com'è la giornata e cosa aspetta una decisione.
 
@@ -256,7 +268,7 @@ Se la stessa e-mail appartiene a più studi o sedi, dopo la password scegli **do
 #### Da sapere
 
 - Per motivi di sicurezza la pagina risponde allo stesso modo anche quando l'e-mail non è registrata: non rivela chi ha un account.
-- Le e-mail del programma arrivano dal mittente dello studio, con il logo DentalCare Pro: diffida di messaggi che chiedono la password in altro modo.
+- Le e-mail del programma arrivano dal mittente dello studio, con il logo Oravelys: diffida di messaggi che chiedono la password in altro modo.
 
 #### Prova nel programma
 
@@ -392,7 +404,7 @@ L'**assistente alla poltrona** ha ancora meno: vede solo la seduta in corso, con
 
 #### 6. Il Copilot come aiuto
 
-Per te il Copilot è **amministrativo**: trova orari liberi, sposta appuntamenti (con conferma), dice chi richiamare. Non dà indicazioni cliniche. [Chiedere al Copilot](#lezione-copilot).
+Per te il Copilot è **amministrativo**: trova orari liberi, sposta appuntamenti (con conferma), dice chi contattare. Non dà indicazioni cliniche. [Chiedere al Copilot](#lezione-copilot).
 
 #### Prova nel programma
 
@@ -701,7 +713,7 @@ Apri la scheda di *Marco Rossi* e passa da una scheda all'altra. Quante visite h
 
 *Compilare l'anamnesi e far comparire le allerte dove servono.*
 
-L'anamnesi è la storia medica del paziente. In DentalCare Pro è organizzata per categorie (cardiovascolare, allergie, farmaci…) con voci da spuntare.
+L'anamnesi è la storia medica del paziente. In Oravelys è organizzata per categorie (cardiovascolare, allergie, farmaci…) con voci da spuntare.
 
 **Per:** medici e igienisti. La segreteria non vede la scheda Anamnesi, ma le **allerte** le compaiono dove servono (dashboard, agenda).
 
@@ -1533,7 +1545,7 @@ Apri i documenti di *Luca Romano*, carica un'ortopanoramica di esempio come **Ra
 
 *L'avanzamento delle prestazioni di un preventivo.*
 
-Il preventivo è l'offerta economica al paziente. In DentalCare Pro nasce di solito dal piano di cura, e ne segue l'avanzamento.
+Il preventivo è l'offerta economica al paziente. In Oravelys nasce di solito dal piano di cura, e ne segue l'avanzamento.
 
 **Per:** segreteria e amministratore; il medico li consulta e li verifica.
 
@@ -1734,7 +1746,9 @@ Le prestazioni sono raggruppate per **categoria** (Conservativa, Endodonzia, Igi
 
 #### Ruoli abilitati delle categorie
 
-Ogni categoria ha i suoi **Ruoli abilitati** (Odontoiatra, Igienista…): solo quei ruoli trovano le sue prestazioni quando ne scelgono una. Senza ruoli selezionati la categoria vale per tutti; segreteria e amministrazione vedono sempre tutto. I ruoli abilitati li stabiliscono solo il **titolare** e l'**amministratore**: gli altri li vedono in sola lettura, così nessuno si abilita da sé le prestazioni di un altro ruolo.
+Ogni categoria ha i suoi **Ruoli abilitati** (Odontoiatra, Igienista…): solo quei ruoli trovano le sue prestazioni quando ne scelgono una. Senza ruoli selezionati la categoria vale per tutti. Gli elenchi di scelta mostrano le prestazioni che il professionista indicato può eseguire; finché non c'è un professionista, segreteria e amministrazione vedono tutto il listino. I ruoli abilitati li stabiliscono solo il **titolare** e l'**amministratore**: gli altri li vedono in sola lettura, così nessuno si abilita da sé le prestazioni di un altro ruolo.
+
+I ruoli decidono anche **chi può eseguire** la prestazione: il programma rifiuta un professionista non abilitato in una voce del piano di cura, in un appuntamento nato dal piano e in una seduta. Anche **spostare una prestazione in un'altra categoria** e **creare una categoria** spettano al titolare e all'amministratore; le altre modifiche al listino restano ai ruoli clinici.
 
 #### Default per condizione
 
@@ -1799,7 +1813,7 @@ Apri **Impostazioni → Le mie tariffe**, metti un prezzo tuo a una prestazione 
 
 *Modalità amministrativa e clinica, domande, anteprime e suggerimenti.*
 
-Il **Copilot AI** è l'assistente dello studio: legge i dati di DentalCare Pro e risponde in linguaggio naturale. Prepara anche le modifiche, ma le salva solo dopo la tua conferma.
+Il **Copilot AI** è l'assistente dello studio: legge i dati di Oravelys e risponde in linguaggio naturale. Prepara anche le modifiche, ma le salva solo dopo la tua conferma.
 
 **Per:** segreteria, medici, igienisti (menu **Copilot AI**).
 
@@ -1930,7 +1944,7 @@ Chiedi al Copilot di segnare come eseguita una prestazione di un paziente: guard
 
 ### 9.1 Clinica e professionisti
 
-*Dati della clinica, modalità di fatturazione, professionisti, poltrone e catalogo dell'anamnesi.*
+*Dati della clinica, modalità di fatturazione, aspetto, professionisti, poltrone e catalogo dell'anamnesi.*
 
 ![Un professionista: profilo, ruolo, dati di fatturazione e azioni.](img/academy/32-impostazioni-professionisti.png)
 
@@ -1948,6 +1962,15 @@ Nella stessa scheda c'è la **modalità di fatturazione**:
 
 - **Clinica (predefinito)** — le fatture sono intestate alla clinica;
 - **Medico** — le fatture sono intestate al medico del preventivo (parcella), con i dati di fatturazione del medico e le sue [tariffe](#lezione-tariffe-medico).
+
+#### Aspetto
+
+In fondo alla scheda **Clinica**, il riquadro **Aspetto** decide come appare Oravelys a tutti. Lo vede solo il titolare dell'account; nello studio di prova, chi sceglie **Amministratore**.
+
+- **Menu** — *Chiaro* o *Scuro*: il colore del menu a sinistra;
+- **Tema predefinito** — *Automatico* (chiaro o scuro come il dispositivo), *Chiaro* o *Scuro*.
+
+Con **Salva** le scelte valgono per tutte le sedi e per tutte le persone dell'account. Ognuno può poi cambiare il tema solo per sé, dal proprio nome in alto a destra ([L'interfaccia in un minuto](#lezione-interfaccia)).
 
 #### Professionisti
 
@@ -1982,7 +2005,7 @@ Come **Amministratore**, apri **Impostazioni → Professionisti**, seleziona *Ge
 
 #### Codice della segreteria vocale
 
-Giulia, la segreteria vocale, risponde da un **numero unico** per tutti gli studi DentalCare. Chi chiama arriva al vostro studio così:
+Giulia, la segreteria vocale, risponde da un **numero unico** per tutti gli studi Oravelys. Chi chiama arriva al vostro studio così:
 
 1. dice nome e cognome: se il numero da cui chiama e il cognome sono di un vostro paziente, Giulia propone il vostro studio e chiede conferma;
 2. altrimenti indica il **codice a 5 cifre** dello studio, a voce o con la tastiera del telefono;
@@ -2191,7 +2214,7 @@ Come **Amministratore**, apri **Impostazioni → AI**, passa a **Amministrativo*
 
 *Esercitarsi senza toccare i dati veri; sedi, esportazione, chiusura.*
 
-Per chi usa DentalCare Pro con i propri pazienti: provare senza rischi, gestire le sedi, esportare i dati e, se serve, chiudere l'account.
+Per chi usa Oravelys con i propri pazienti: provare senza rischi, gestire le sedi, esportare i dati e, se serve, chiudere l'account.
 
 **Per:** titolare dello studio.
 
@@ -2239,7 +2262,7 @@ Le parole del programma, con il loro significato preciso. Il resto del manuale l
 
 | Termine | Significato |
 |---|---|
-| **Account** | l'abbonamento a DentalCare Pro, con una o più cliniche; lo crea e lo gestisce il **titolare** |
+| **Account** | l'abbonamento a Oravelys, con una o più cliniche; lo crea e lo gestisce il **titolare** |
 | **Allerta** | voce dell'anamnesi da ricordare prima di trattare il paziente (allergia, anticoagulanti, cardiopatia…); compare in dashboard, agenda, scheda di seduta |
 | **Ambiente di prova** | copia dello studio con dati di esempio, per esercitarsi senza toccare i dati veri |
 | **Amministratore** | chi configura la clinica (Impostazioni); il **titolare** gestisce in più, dalla pagina *Amministrazione account*, cliniche, utenti, esportazione e chiusura dell'account |

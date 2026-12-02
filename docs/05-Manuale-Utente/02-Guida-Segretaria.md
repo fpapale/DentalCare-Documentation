@@ -1,6 +1,6 @@
-# DentalCare Pro — Guida per la segreteria
+# Oravelys — Guida per la segreteria
 
-> Versione 26 novembre 2026. Generato dalle lezioni dell'**Academy**, il manuale ufficiale dentro il programma (`tools/genera_manuale.py`): per correggerlo si corregge la lezione e si rigenera. Le schermate vengono dall'ambiente dimostrativo: nomi e dati dei pazienti sono fittizi.
+> Versione 2 dicembre 2026. Generato dalle lezioni dell'**Academy**, il manuale ufficiale dentro il programma (`tools/genera_manuale.py`): per correggerlo si corregge la lezione e si rigenera. Le schermate vengono dall'ambiente dimostrativo: nomi e dati dei pazienti sono fittizi.
 
 Il percorso dice cosa fare e in che ordine; le lezioni che richiama seguono, nell'ordine in cui compaiono. Il resto è nel [manuale integrale](MANUALE_UTENTE.md).
 
@@ -86,7 +86,7 @@ L'**assistente alla poltrona** ha ancora meno: vede solo la seduta in corso, con
 
 #### 6. Il Copilot come aiuto
 
-Per te il Copilot è **amministrativo**: trova orari liberi, sposta appuntamenti (con conferma), dice chi richiamare. Non dà indicazioni cliniche. [Chiedere al Copilot](#lezione-copilot).
+Per te il Copilot è **amministrativo**: trova orari liberi, sposta appuntamenti (con conferma), dice chi contattare. Non dà indicazioni cliniche. [Chiedere al Copilot](#lezione-copilot).
 
 #### Prova nel programma
 
@@ -96,13 +96,13 @@ Scegli **Segreteria** nel menu in alto, apri la dashboard e segui la tabella del
 
 ## 1.2 L'interfaccia in un minuto
 
-*Menu, contenuto, pannello laterale, spazio sul tablet e striscia degli errori.*
+*Menu, contenuto, pannello laterale, spazio sul tablet, tema chiaro o scuro e striscia degli errori.*
 
-![La segnalazione di un errore: cosa, perché e cosa fare.](img/academy/20-pannello-errori.png)
+![La segnalazione di un errore: cosa non è riuscito e perché.](img/academy/20-pannello-errori.png)
 
-*La segnalazione di un errore: cosa, perché e cosa fare.*
+*La segnalazione di un errore: cosa non è riuscito e perché.*
 
-Ogni schermata di DentalCare Pro ha la stessa struttura: dopo cinque minuti sai sempre dove guardare.
+Ogni schermata di Oravelys ha la stessa struttura: dopo cinque minuti sai sempre dove guardare.
 
 **Per:** tutti.
 
@@ -112,7 +112,7 @@ Ogni schermata di DentalCare Pro ha la stessa struttura: dopo cinque minuti sai 
 - **Contenuto al centro**: la sezione in cui stai lavorando.
 - **Pannello a destra**, sugli schermi larghi: indicatori e scorciatoie della sezione (per esempio le visite di controllo urgenti o le scorte in esaurimento).
 
-In alto trovi il nome dello studio, la data di oggi, il menu del punto di vista (nell'ambiente di prova) e, a destra, il tuo nome: cliccandolo puoi uscire.
+In alto trovi il nome della sezione in cui sei, il nome dello studio, la data di oggi, il menu del punto di vista (nell'ambiente di prova) e, a destra, il tuo nome con la tua foto: cliccandolo puoi uscire o scegliere il tema.
 
 #### Più spazio sul tablet
 
@@ -120,6 +120,18 @@ In alto trovi il nome dello studio, la data di oggi, il menu del punto di vista 
 - Il pulsante in alto nel pannello destro lo **nasconde**; una striscia sottile sul bordo lo riapre.
 
 Le due scelte restano memorizzate sul dispositivo: sul tablet puoi lavorare con menu ridotto e pannello nascosto, sul computer con tutto aperto.
+
+#### Chiaro o scuro
+
+Il colore del menu e il tema di tutto lo studio li sceglie il titolare dell'account, in **Impostazioni → Clinica**, riquadro **Aspetto** ([Clinica e professionisti](MANUALE_UTENTE.md#lezione-impostazioni-studio)).
+
+Ognuno può cambiare il tema solo per sé: clicca il tuo nome in alto a destra e, sotto **Tema**, scegli:
+
+- **Come lo studio** — il tema deciso dal titolare; è la scelta di partenza;
+- **Automatico** — chiaro o scuro come il dispositivo;
+- **Chiaro** o **Scuro**.
+
+La scelta resta sul dispositivo, anche dopo l'uscita: chi accede dopo di te dallo stesso computer la ritrova, e può cambiarla allo stesso modo.
 
 #### Quando qualcosa non va
 
@@ -133,7 +145,7 @@ La striscia resta finché non la chiudi con la ✕. Se l'amministratore ha attiv
 
 #### Prova nel programma
 
-Riduci il menu, passa da una sezione all'altra e osserva come cambia il pannello a destra. Poi riallarga il menu.
+Riduci il menu, passa da una sezione all'altra e osserva come cambia il pannello a destra. Poi riallarga il menu. Infine clicca il tuo nome in alto a destra, scegli il tema **Scuro** e torna a **Come lo studio**.
 
 <a id="lezione-dashboard"></a>
 
@@ -141,9 +153,9 @@ Riduci il menu, passa da una sezione all'altra e osserva come cambia il pannello
 
 *Indicatori, prossimi appuntamenti, allerte e scadenze.*
 
-![La dashboard: indicatori, prossimi appuntamenti e scheda dell'appuntamento scelto.](img/academy/02-segreteria-dashboard.png)
+![La dashboard: «Da avvisare», indicatori, prossimi appuntamenti e scheda dell'appuntamento scelto.](img/academy/02-segreteria-dashboard.png)
 
-*La dashboard: indicatori, prossimi appuntamenti e scheda dell'appuntamento scelto.*
+*La dashboard: «Da avvisare», indicatori, prossimi appuntamenti e scheda dell'appuntamento scelto.*
 
 La dashboard è la prima schermata dopo l'accesso: in un colpo d'occhio dice com'è la giornata e cosa aspetta una decisione.
 
@@ -463,7 +475,7 @@ Apri l'agenda sulla giornata di oggi e trova il primo appuntamento a tuo nome: s
 
 *L'avanzamento delle prestazioni di un preventivo.*
 
-Il preventivo è l'offerta economica al paziente. In DentalCare Pro nasce di solito dal piano di cura, e ne segue l'avanzamento.
+Il preventivo è l'offerta economica al paziente. In Oravelys nasce di solito dal piano di cura, e ne segue l'avanzamento.
 
 **Per:** segreteria e amministratore; il medico li consulta e li verifica.
 
@@ -801,7 +813,7 @@ Apri l'agenda, scegli **Segreteria** e guarda come cambiano gli appuntamenti mos
 
 *Modalità amministrativa e clinica, domande, anteprime e suggerimenti.*
 
-Il **Copilot AI** è l'assistente dello studio: legge i dati di DentalCare Pro e risponde in linguaggio naturale. Prepara anche le modifiche, ma le salva solo dopo la tua conferma.
+Il **Copilot AI** è l'assistente dello studio: legge i dati di Oravelys e risponde in linguaggio naturale. Prepara anche le modifiche, ma le salva solo dopo la tua conferma.
 
 **Per:** segreteria, medici, igienisti (menu **Copilot AI**).
 

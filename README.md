@@ -72,7 +72,7 @@ Questo repo ha anche un proprio `graphify-out/`: il grafo dei documenti di quest
 ### 5. Manuale Utente (`docs/05-Manuale-Utente/`) — generato dall'Academy
 - 📖 [**Manuale integrale**](docs/05-Manuale-Utente/MANUALE_UTENTE.md) — tutti i moduli e le lezioni dell'Academy, con le schermate.
 - [Guida per il medico e l'igienista](docs/05-Manuale-Utente/01-Guida-Dottoressa.md) · [Guida per la segreteria](docs/05-Manuale-Utente/02-Guida-Segretaria.md) · [Guida per il titolare e l'amministratore](docs/05-Manuale-Utente/03-Guida-Amministratore.md) — percorsi per ruolo con le lezioni che richiamano.
-- [Sintesi con le schermate](docs/05-Manuale-Utente/Manuale-Completo.md) · [Versione Word](docs/05-Manuale-Utente/Manuale_Utente_DentalCare_Pro.docx) · [Indice, matrice per ruolo e glossario](docs/05-Manuale-Utente/README.md).
+- [Sintesi con le schermate](docs/05-Manuale-Utente/Manuale-Completo.md) · [Versione Word](docs/05-Manuale-Utente/Manuale_Utente_Oravelys.docx) · [Indice, matrice per ruolo e glossario](docs/05-Manuale-Utente/README.md).
 
 ### 6. Compliance, Privacy & EU AI Act (`docs/06-Compliance/`) — fonte ufficiale
 - 📄 [**Registro delle dichiarazioni DPIA**](docs/06-Compliance/dichiarazioni-dpia.md) — scelte di progetto e rischi residui (D-xx) da portare nella DPIA.

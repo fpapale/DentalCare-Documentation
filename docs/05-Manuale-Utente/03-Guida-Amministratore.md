@@ -1,6 +1,6 @@
-# DentalCare Pro — Guida per il titolare e l'amministratore
+# Oravelys — Guida per il titolare e l'amministratore
 
-> Versione 26 novembre 2026. Generato dalle lezioni dell'**Academy**, il manuale ufficiale dentro il programma (`tools/genera_manuale.py`): per correggerlo si corregge la lezione e si rigenera. Le schermate vengono dall'ambiente dimostrativo: nomi e dati dei pazienti sono fittizi.
+> Versione 2 dicembre 2026. Generato dalle lezioni dell'**Academy**, il manuale ufficiale dentro il programma (`tools/genera_manuale.py`): per correggerlo si corregge la lezione e si rigenera. Le schermate vengono dall'ambiente dimostrativo: nomi e dati dei pazienti sono fittizi.
 
 Il percorso dice cosa fare e in che ordine; le lezioni che richiama seguono, nell'ordine in cui compaiono. Il resto è nel [manuale integrale](MANUALE_UTENTE.md).
 
@@ -75,7 +75,7 @@ Scegli **Amministratore** nel menu in alto, apri **Impostazioni → Agenda** e c
 
 ## 9.1 Clinica e professionisti
 
-*Dati della clinica, modalità di fatturazione, professionisti, poltrone e catalogo dell'anamnesi.*
+*Dati della clinica, modalità di fatturazione, aspetto, professionisti, poltrone e catalogo dell'anamnesi.*
 
 ![Un professionista: profilo, ruolo, dati di fatturazione e azioni.](img/academy/32-impostazioni-professionisti.png)
 
@@ -93,6 +93,15 @@ Nella stessa scheda c'è la **modalità di fatturazione**:
 
 - **Clinica (predefinito)** — le fatture sono intestate alla clinica;
 - **Medico** — le fatture sono intestate al medico del preventivo (parcella), con i dati di fatturazione del medico e le sue [tariffe](MANUALE_UTENTE.md#lezione-tariffe-medico).
+
+#### Aspetto
+
+In fondo alla scheda **Clinica**, il riquadro **Aspetto** decide come appare Oravelys a tutti. Lo vede solo il titolare dell'account; nello studio di prova, chi sceglie **Amministratore**.
+
+- **Menu** — *Chiaro* o *Scuro*: il colore del menu a sinistra;
+- **Tema predefinito** — *Automatico* (chiaro o scuro come il dispositivo), *Chiaro* o *Scuro*.
+
+Con **Salva** le scelte valgono per tutte le sedi e per tutte le persone dell'account. Ognuno può poi cambiare il tema solo per sé, dal proprio nome in alto a destra ([L'interfaccia in un minuto](MANUALE_UTENTE.md#lezione-interfaccia)).
 
 #### Professionisti
 
@@ -127,7 +136,7 @@ Come **Amministratore**, apri **Impostazioni → Professionisti**, seleziona *Ge
 
 #### Codice della segreteria vocale
 
-Giulia, la segreteria vocale, risponde da un **numero unico** per tutti gli studi DentalCare. Chi chiama arriva al vostro studio così:
+Giulia, la segreteria vocale, risponde da un **numero unico** per tutti gli studi Oravelys. Chi chiama arriva al vostro studio così:
 
 1. dice nome e cognome: se il numero da cui chiama e il cognome sono di un vostro paziente, Giulia propone il vostro studio e chiede conferma;
 2. altrimenti indica il **codice a 5 cifre** dello studio, a voce o con la tastiera del telefono;
@@ -216,7 +225,9 @@ Le prestazioni sono raggruppate per **categoria** (Conservativa, Endodonzia, Igi
 
 #### Ruoli abilitati delle categorie
 
-Ogni categoria ha i suoi **Ruoli abilitati** (Odontoiatra, Igienista…): solo quei ruoli trovano le sue prestazioni quando ne scelgono una. Senza ruoli selezionati la categoria vale per tutti; segreteria e amministrazione vedono sempre tutto. I ruoli abilitati li stabiliscono solo il **titolare** e l'**amministratore**: gli altri li vedono in sola lettura, così nessuno si abilita da sé le prestazioni di un altro ruolo.
+Ogni categoria ha i suoi **Ruoli abilitati** (Odontoiatra, Igienista…): solo quei ruoli trovano le sue prestazioni quando ne scelgono una. Senza ruoli selezionati la categoria vale per tutti. Gli elenchi di scelta mostrano le prestazioni che il professionista indicato può eseguire; finché non c'è un professionista, segreteria e amministrazione vedono tutto il listino. I ruoli abilitati li stabiliscono solo il **titolare** e l'**amministratore**: gli altri li vedono in sola lettura, così nessuno si abilita da sé le prestazioni di un altro ruolo.
+
+I ruoli decidono anche **chi può eseguire** la prestazione: il programma rifiuta un professionista non abilitato in una voce del piano di cura, in un appuntamento nato dal piano e in una seduta. Anche **spostare una prestazione in un'altra categoria** e **creare una categoria** spettano al titolare e all'amministratore; le altre modifiche al listino restano ai ruoli clinici.
 
 #### Default per condizione
 
@@ -346,9 +357,9 @@ Come **Amministratore**, apri **Impostazioni → AI**, passa a **Amministrativo*
 
 *Indicatori, prossimi appuntamenti, allerte e scadenze.*
 
-![La dashboard: indicatori, prossimi appuntamenti e scheda dell'appuntamento scelto.](img/academy/02-segreteria-dashboard.png)
+![La dashboard: «Da avvisare», indicatori, prossimi appuntamenti e scheda dell'appuntamento scelto.](img/academy/02-segreteria-dashboard.png)
 
-*La dashboard: indicatori, prossimi appuntamenti e scheda dell'appuntamento scelto.*
+*La dashboard: «Da avvisare», indicatori, prossimi appuntamenti e scheda dell'appuntamento scelto.*
 
 La dashboard è la prima schermata dopo l'accesso: in un colpo d'occhio dice com'è la giornata e cosa aspetta una decisione.
 
@@ -390,7 +401,7 @@ Apri la dashboard, clicca il primo appuntamento della giornata e controlla se il
 
 *L'avanzamento delle prestazioni di un preventivo.*
 
-Il preventivo è l'offerta economica al paziente. In DentalCare Pro nasce di solito dal piano di cura, e ne segue l'avanzamento.
+Il preventivo è l'offerta economica al paziente. In Oravelys nasce di solito dal piano di cura, e ne segue l'avanzamento.
 
 **Per:** segreteria e amministratore; il medico li consulta e li verifica.
 
@@ -693,7 +704,7 @@ Chiedi al Copilot di segnare come eseguita una prestazione di un paziente: guard
 
 *Esercitarsi senza toccare i dati veri; sedi, esportazione, chiusura.*
 
-Per chi usa DentalCare Pro con i propri pazienti: provare senza rischi, gestire le sedi, esportare i dati e, se serve, chiudere l'account.
+Per chi usa Oravelys con i propri pazienti: provare senza rischi, gestire le sedi, esportare i dati e, se serve, chiudere l'account.
 
 **Per:** titolare dello studio.
 
@@ -780,7 +791,7 @@ L'**assistente alla poltrona** ha ancora meno: vede solo la seduta in corso, con
 
 #### 6. Il Copilot come aiuto
 
-Per te il Copilot è **amministrativo**: trova orari liberi, sposta appuntamenti (con conferma), dice chi richiamare. Non dà indicazioni cliniche. [Chiedere al Copilot](MANUALE_UTENTE.md#lezione-copilot).
+Per te il Copilot è **amministrativo**: trova orari liberi, sposta appuntamenti (con conferma), dice chi contattare. Non dà indicazioni cliniche. [Chiedere al Copilot](MANUALE_UTENTE.md#lezione-copilot).
 
 #### Prova nel programma
 

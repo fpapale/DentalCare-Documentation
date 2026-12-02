@@ -1,12 +1,12 @@
 # 05 — Manuale Utente
 
-Guida all'uso di **DentalCare Pro** per i ruoli di una clinica: **medico e igienista**, **segreteria**,
+Guida all'uso di **Oravelys** per i ruoli di una clinica: **medico e igienista**, **segreteria**,
 **titolare e amministratore**. Gli esempi usano l'ambiente dimostrativo e sono riproducibili.
 
 > **Fonte unica: l'Academy.** Dal 22/10/2026 il manuale ufficiale è l'Academy dentro il programma (48 lezioni in
 > 10 moduli). I documenti di questa cartella si **generano** dalle lezioni con
 > `python tools/genera_manuale.py <repo dentalcare>`: per correggerli si corregge la lezione e si rigenera.
-> Ultima generazione: 26 novembre 2026 (versione 0.4.6 del programma).
+> Ultima generazione: 2 dicembre 2026 (versione 0.6.2 del programma).
 
 ## Indice
 
@@ -17,7 +17,7 @@ Guida all'uso di **DentalCare Pro** per i ruoli di una clinica: **medico e igien
 | 3 | [Guida per il titolare e l'amministratore](03-Guida-Amministratore.md) | Titolare dell'account, amministratore della clinica | Percorso del titolare: cliniche dell'account, impostazioni della clinica (dati, poltrone, orari, presenze, documenti, WhatsApp, AI), professionisti, listino, esportazione e chiusura dell'account |
 | 4 | [**Manuale integrale**](MANUALE_UTENTE.md) | Tutti | Tutti i moduli e le lezioni dell'Academy, con le schermate |
 | 5 | [Sintesi del manuale](Manuale-Completo.md) | Tutti | Una riga per lezione e le schermate principali: per una presentazione |
-| 6 | [Versione Word](Manuale_Utente_DentalCare_Pro.docx) | Tutti | Il manuale integrale in .docx, da stampare o inviare |
+| 6 | [Versione Word](Manuale_Utente_Oravelys.docx) | Tutti | Il manuale integrale in .docx, da stampare o inviare |
 
 Le schermate (`img/academy/`) vengono dall'ambiente dimostrativo: nomi e dati dei pazienti sono fittizi. Le cartelle
 `img/` e `screenshots/` contengono le schermate delle versioni precedenti del manuale, non più aggiornate.

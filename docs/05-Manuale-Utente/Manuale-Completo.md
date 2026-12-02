@@ -1,6 +1,6 @@
-# DentalCare Pro — Sintesi del manuale
+# Oravelys — Sintesi del manuale
 
-> Versione 26 novembre 2026. Generato dalle lezioni dell'**Academy**, il manuale ufficiale dentro il programma (`tools/genera_manuale.py`): per correggerlo si corregge la lezione e si rigenera. Le schermate vengono dall'ambiente dimostrativo: nomi e dati dei pazienti sono fittizi.
+> Versione 2 dicembre 2026. Generato dalle lezioni dell'**Academy**, il manuale ufficiale dentro il programma (`tools/genera_manuale.py`): per correggerlo si corregge la lezione e si rigenera. Le schermate vengono dall'ambiente dimostrativo: nomi e dati dei pazienti sono fittizi.
 
 Ogni modulo con le sue lezioni in una riga e le schermate principali. Il testo completo è nel [manuale integrale](MANUALE_UTENTE.md).
 
@@ -9,19 +9,19 @@ Ogni modulo con le sue lezioni in una riga e le schermate principali. Il testo c
 *Com'è fatto l'ambiente di prova, come ci si muove, chi sei e come si entra.*
 
 - **[Benvenuto nella prova](MANUALE_UTENTE.md#lezione-benvenuto)** — Cosa trovi nel tuo ambiente e come usare l'Academy.
-- **[L'interfaccia in un minuto](MANUALE_UTENTE.md#lezione-interfaccia)** — Menu, contenuto, pannello laterale, spazio sul tablet e striscia degli errori.
+- **[L'interfaccia in un minuto](MANUALE_UTENTE.md#lezione-interfaccia)** — Menu, contenuto, pannello laterale, spazio sul tablet, tema chiaro o scuro e striscia degli errori.
 - **[La dashboard](MANUALE_UTENTE.md#lezione-dashboard)** — Indicatori, prossimi appuntamenti, allerte e scadenze.
 - **[Medico, segreteria o amministratore](MANUALE_UTENTE.md#lezione-punto-di-vista)** — Guardare la clinica con gli occhi degli altri ruoli; il Copilot segue la persona.
 - **[Accesso e password](MANUALE_UTENTE.md#lezione-accesso-e-password)** — Primo accesso, password temporanea, password dimenticata.
 - **[Blocco dello schermo e PIN](MANUALE_UTENTE.md#lezione-blocco-schermo-pin)** — Perché lo schermo si blocca, il PIN di 4 cifre, «Blocca ora», sessione di una giornata e impostazioni per ruolo.
 
-![La segnalazione di un errore: cosa, perché e cosa fare.](img/academy/20-pannello-errori.png)
+![La segnalazione di un errore: cosa non è riuscito e perché.](img/academy/20-pannello-errori.png)
 
-*La segnalazione di un errore: cosa, perché e cosa fare.*
+*La segnalazione di un errore: cosa non è riuscito e perché.*
 
-![La dashboard: indicatori, prossimi appuntamenti e scheda dell'appuntamento scelto.](img/academy/02-segreteria-dashboard.png)
+![La dashboard: «Da avvisare», indicatori, prossimi appuntamenti e scheda dell'appuntamento scelto.](img/academy/02-segreteria-dashboard.png)
 
-*La dashboard: indicatori, prossimi appuntamenti e scheda dell'appuntamento scelto.*
+*La dashboard: «Da avvisare», indicatori, prossimi appuntamenti e scheda dell'appuntamento scelto.*
 
 ## 2. Percorsi di lavoro
 
@@ -165,7 +165,7 @@ Ogni modulo con le sue lezioni in una riga e le schermate principali. Il testo c
 
 *Per il titolare e l'amministratore: dati, persone, agenda, documenti, Copilot.*
 
-- **[Clinica e professionisti](MANUALE_UTENTE.md#lezione-impostazioni-studio)** — Dati della clinica, modalità di fatturazione, professionisti, poltrone e catalogo dell'anamnesi.
+- **[Clinica e professionisti](MANUALE_UTENTE.md#lezione-impostazioni-studio)** — Dati della clinica, modalità di fatturazione, aspetto, professionisti, poltrone e catalogo dell'anamnesi.
 - **[Agenda e visibilità](MANUALE_UTENTE.md#lezione-impostazioni-agenda)** — Slot, orario e giorni di lavoro, chi vede quali pazienti.
 - **[Calendario delle presenze](MANUALE_UTENTE.md#lezione-calendario-presenze)** — Orario di ogni professionista, assenze e appuntamenti da spostare.
 - **[Preventivi, fatture, visite di controllo e sistema](MANUALE_UTENTE.md#lezione-impostazioni-documenti)** — Valori predefiniti dei documenti, intervalli delle visite di controllo, preferenze, scheda Sicurezza.

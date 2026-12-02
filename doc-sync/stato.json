@@ -23,5 +23,11 @@
     "versione": "0.1.0",
     "documentato_il": "2026-12-02",
     "nota": "punto di partenza"
+  },
+  "llm-ner-gateway": {
+    "commit": "6e551afb2b63563bf0cd4231db282ac64bf5b8ac",
+    "versione": "0.1.0-SNAPSHOT",
+    "documentato_il": "2026-12-02",
+    "nota": "punto di partenza"
   }
 }

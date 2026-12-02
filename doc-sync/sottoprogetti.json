@@ -70,6 +70,24 @@
         "docs/04-Architecture-Handbook/04-AI.md",
         "docs/06-Compliance/inventario-flussi-ai-per-dpo.md"
       ]
+    },
+    "llm-ner-gateway": {
+      "repo": "fpapale/llm-ner-gateway",
+      "ramo": "main",
+      "nome": "LLM NER Gateway, confine di privacy verso i modelli linguistici",
+      "rilascio": "push su main (aggiornamento del server con scripts/update-llm-gateway.sh; nessun workflow di rilascio)",
+      "fonti_di_verita": [
+        "README.md",
+        "PROGETTAZIONE_ESECUTIVA.md",
+        "RELAZIONE_MODELLO_DENTALCARE.md",
+        "direttiva-llm-ner-gateway-e-demo.md"
+      ],
+      "manuale_generato": false,
+      "sezioni_consolidate": [
+        "docs/04-Architecture-Handbook/14-LLM-NER-Gateway.md",
+        "docs/04-Architecture-Handbook/04-AI.md",
+        "docs/06-Compliance/inventario-flussi-ai-per-dpo.md"
+      ]
     }
   },
   "grafo_codice": {

@@ -1,6 +1,6 @@
 ---
 name: doc-sync
-description: Riallinea la documentazione di DentalCare/Oravelys alle modifiche architetturali, funzionali e applicative rilasciate in collaudo dai sottoprogetti dentalcare-*, aggiorna lo storico mensile (per sottoprogetto e consolidato) e lo stato documentato. Usala dopo un rilascio in collaudo, per la chiusura del mese, o quando chiedono di "allineare la documentazione".
+description: Riallinea la documentazione di DentalCare/Oravelys alle modifiche architetturali, funzionali e applicative rilasciate in collaudo dai sottoprogetti (repo dentalcare-* e llm-ner-gateway), aggiorna lo storico mensile (per sottoprogetto e consolidato) e lo stato documentato. Usala dopo un rilascio in collaudo, per la chiusura del mese, o quando chiedono di "allineare la documentazione".
 ---
 
 # doc-sync: allineamento automatico della documentazione

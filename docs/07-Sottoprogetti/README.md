@@ -6,4 +6,5 @@ Ogni sottoprogetto `dentalcare-*` ha una **scheda** (lo stato dell'arte: version
 |---|---|---|---|---|
 | dentalcare-core | `fpapale/dentalcare` (privato) | Oravelys (DentalCare Pro): gestionale e cartella clinica | [scheda](dentalcare-core/README.md) | [mesi](dentalcare-core/README.md#storico) |
 | dentalcare-clinical-knowledge | `fpapale/dentalcare-clinical-knowledge` (privato) | DentalCare Clinical Knowledge (DCK/CKM), il componente Clinical Knowledge di CLIPS | [scheda](dentalcare-clinical-knowledge/README.md) | [mesi](dentalcare-clinical-knowledge/README.md#storico) |
+| dentalcare-gaia-chairside | `fpapale/dentalcare-gaia-chairside` (privato) | Gaia, assistente vocale alla poltrona (prototipo) | [scheda](dentalcare-gaia-chairside/README.md) | [mesi](dentalcare-gaia-chairside/README.md#storico) |
 | dentalcare-theme | `fpapale/dentalcare-theme` (privato) | Tema grafico Oravelys condiviso | [scheda](dentalcare-theme/README.md) | [mesi](dentalcare-theme/README.md#storico) |

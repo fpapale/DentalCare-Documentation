@@ -43,7 +43,7 @@ I grafi del codice non entrano mai in questo repo: è pubblico, il codice no.
 
 Un *fine-grained personal access token* di `fpapale` ([crealo qui](https://github.com/settings/personal-access-tokens/new)), scadenza a scelta (va rinnovato alla scadenza):
 
-- **Repository access:** `DentalCare-Documentation`, `dentalcare`, `dentalcare-clinical-knowledge`, `dentalcare-theme` (e ogni nuovo `dentalcare-*`).
+- **Repository access:** `DentalCare-Documentation`, `dentalcare`, `dentalcare-clinical-knowledge`, `dentalcare-gaia-chairside`, `dentalcare-theme` (e ogni nuovo `dentalcare-*`).
 - **Permissions → Contents: Read and write.** Serve la scrittura su `DentalCare-Documentation` (per ricevere il segnale `repository_dispatch`) e su `dentalcare` (ramo `graphify`); sugli altri basterebbe la lettura, ma un token fine-grained ha un solo livello per tutti i repo scelti. Per evitare che il token possa scrivere direttamente su `main` di questo repo, proteggi `main` (punto 4).
 
 Salvalo come secret **`DOCS_SYNC_TOKEN`** (Settings → Secrets and variables → Actions) in **tutti** questi repo: qui lo usa doc-sync per leggere i sorgenti e scrivere i grafi, nei sottoprogetti lo usa il passo di notifica.
@@ -70,6 +70,7 @@ Nel workflow di rilascio in collaudo di ogni sottoprogetto c'è un job **«Notif
 |---|---|---|
 | `fpapale/dentalcare` (dentalcare-core) | `deploy-coll.yml` | dopo «Deploy Collaudo (COLL)» riuscito, solo dal ramo `staging` |
 | `fpapale/dentalcare-clinical-knowledge` | `deploy-coll.yml` | dopo «Deploy Collaudo CKM (COLL)» riuscito, solo da `staging` |
+| `fpapale/dentalcare-gaia-chairside` | `notifica-documentazione.yml` (nuovo) | a ogni push su `main` |
 | `fpapale/dentalcare-theme` | `notifica-documentazione.yml` (nuovo) | a ogni push su `main` |
 
 Senza il secret il job scrive un avviso e non fa fallire il rilascio.

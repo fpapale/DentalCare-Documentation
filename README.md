@@ -86,7 +86,7 @@ Dal 02/12/2026 la documentazione si riallinea da sola: a ogni rilascio in collau
 - 📁 [**Fascicolo di Giulia (Retell)**](docs/06-Compliance/retell/) — REL 1.0 del 28/07/2026, **superata dalla #100** (Giulia centralizzata); il nuovo fascicolo si redige al go-live.
 
 ### 7. Sottoprogetti (`docs/07-Sottoprogetti/`) — aggiornati da doc-sync
-- [Indice dei sottoprogetti](docs/07-Sottoprogetti/README.md) — scheda (stato dell'arte) e storico mensile di dentalcare-core, dentalcare-clinical-knowledge e dentalcare-theme.
+- [Indice dei sottoprogetti](docs/07-Sottoprogetti/README.md) — scheda (stato dell'arte) e storico mensile di dentalcare-core, dentalcare-clinical-knowledge, dentalcare-gaia-chairside e dentalcare-theme.
 
 ### 8. Storico consolidato (`docs/08-Storico/`) — aggiornato da doc-sync
 - [Storico dei rilasci per mese](docs/08-Storico/README.md) — una voce per rilascio in collaudo, sintesi esecutiva a fine mese.

@@ -51,6 +51,25 @@
       "sezioni_consolidate": [
         "docs/04-Architecture-Handbook/03-Frontend.md"
       ]
+    },
+    "dentalcare-gaia-chairside": {
+      "repo": "fpapale/dentalcare-gaia-chairside",
+      "ramo": "main",
+      "nome": "Gaia, assistente vocale alla poltrona (Chairside Voice Agent)",
+      "rilascio": "push su main: Build Gaia LAN image, .github/workflows/images.yaml (non ha un collaudo separato)",
+      "fonti_di_verita": [
+        "README.md",
+        "docs/IMPLEMENTAZIONE_STATO.md",
+        "docs/PIANO_IMPLEMENTAZIONE.md",
+        "docs/ASO_E_GAIA_IN_DENTALCARE.md",
+        "docs/spec"
+      ],
+      "manuale_generato": false,
+      "sezioni_consolidate": [
+        "docs/03-Product-Roadmap/Chairside-Voice-Agent-Spec.md",
+        "docs/04-Architecture-Handbook/04-AI.md",
+        "docs/06-Compliance/inventario-flussi-ai-per-dpo.md"
+      ]
     }
   },
   "grafo_codice": {

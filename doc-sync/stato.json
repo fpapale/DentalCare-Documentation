@@ -17,5 +17,11 @@
     "versione": "1.0.0",
     "documentato_il": "2026-12-02",
     "nota": "punto di partenza"
+  },
+  "dentalcare-gaia-chairside": {
+    "commit": "9ffc18d5efa8b0ef50009921cae5b1f1b4923644",
+    "versione": "0.1.0",
+    "documentato_il": "2026-12-02",
+    "nota": "punto di partenza"
   }
 }

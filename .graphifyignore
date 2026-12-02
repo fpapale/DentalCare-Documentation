@@ -1,0 +1,6 @@
+# Graphify: fuori dal grafo della documentazione
+_src/
+.doc-sync-run/
+.claude/
+.github/
+doc-sync/

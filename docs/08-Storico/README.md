@@ -1,0 +1,7 @@
+# Storico consolidato
+
+Un file per mese con i rilasci in collaudo di tutti i sottoprogetti e, a mese chiuso, una sintesi esecutiva. Lo scrive la skill `doc-sync`: una voce a ogni rilascio, la sintesi il primo giorno del mese successivo ([come funziona](../../doc-sync/README.md)). Il dettaglio di ogni sottoprogetto è nel suo storico, in [07-Sottoprogetti](../07-Sottoprogetti/README.md).
+
+| Mese | Rilasci documentati | Sottoprogetti |
+|---|---|---|
+| [Dicembre 2026](2026-12.md) | avvio di doc-sync | dentalcare-core, dentalcare-clinical-knowledge, dentalcare-theme |

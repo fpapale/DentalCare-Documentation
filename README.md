@@ -13,7 +13,7 @@ DentalCare Pro ha **due wiki ufficiali** (decisione del committente, 28/10/2026)
 | **Documentazione** | questo repo (`fpapale/DentalCare-Documentation`, locale `D:\DentalCare-Pro-Documentation`) | tutto ciò che si legge: fattibilità, business plan, roadmap e analisi funzionale, architettura, manuale utente, compliance |
 | **Codice** | `graphify-out/` del repo applicativo (`fpapale/dentalcare`, privato) | grafo della conoscenza del codice e delle directive di lavoro (`GRAPH_REPORT.md`, `graph.json`), per domande su «come funziona» e «chi chiama cosa» |
 
-Questo repo ha anche un proprio `graphify-out/`: il grafo dei documenti di questo wiki, da rigenerare dopo ogni aggiornamento importante.
+Questo repo ha anche un proprio `graphify-out/`: il grafo dei documenti di questo wiki, rigenerato da doc-sync a ogni allineamento. I grafi del codice di ogni sottoprogetto e il grafo consolidato (codice di tutti i sottoprogetti più documentazione) stanno nel ramo privato `graphify` di `fpapale/dentalcare`, mai qui.
 
 ### Da dove viene ogni sezione
 
@@ -25,6 +25,11 @@ Questo repo ha anche un proprio `graphify-out/`: il grafo dei documenti di quest
 | `04-Architecture-Handbook` | scritta qui, verificata sul codice | quando cambiano componenti, API, sicurezza o modello dati |
 | `06-Compliance` (registro DPIA, inventario flussi AI, AI Act, fascicolo Retell) | **fonte ufficiale qui** (dal 28/10/2026; prima nel repo applicativo) | ogni decisione con effetto sulla privacy aggiunge una voce D-xx al registro, nella stessa sessione |
 | `01`, `02` (fattibilità, business plan, listino) | scritta qui | solo su decisione del committente |
+| `07-Sottoprogetti`, `08-Storico` | **generate** da doc-sync a ogni rilascio in collaudo | si rivede la PR di doc-sync; a mano solo per correzioni |
+
+### Allineamento automatico (doc-sync)
+
+Dal 02/12/2026 la documentazione si riallinea da sola: a ogni rilascio in collaudo di un sottoprogetto `dentalcare-*`, la skill `doc-sync` legge il delta dei commit, aggiorna le schede dei sottoprogetti (`07`), le sezioni consolidate toccate (`03`–`06`, manuale rigenerato), lo storico mensile (`07/<sottoprogetto>/storico`, `08-Storico`) e il grafo Graphify, e apre una **PR da rivedere**. Il primo del mese chiude lo storico con una sintesi. Funzionamento e impostazione: [doc-sync/README.md](doc-sync/README.md).
 
 ### Regole
 
@@ -80,7 +85,13 @@ Questo repo ha anche un proprio `graphify-out/`: il grafo dei documenti di quest
 - 📄 [**Conformità EU AI Act**](docs/06-Compliance/AI-Act-Compliance.md) — classificazione dei sistemi, scadenze, disclosure art. 50.
 - 📁 [**Fascicolo di Giulia (Retell)**](docs/06-Compliance/retell/) — REL 1.0 del 28/07/2026, **superata dalla #100** (Giulia centralizzata); il nuovo fascicolo si redige al go-live.
 
-### 7. Presentazioni & Materiali Clinici (`docs/`)
+### 7. Sottoprogetti (`docs/07-Sottoprogetti/`) — aggiornati da doc-sync
+- [Indice dei sottoprogetti](docs/07-Sottoprogetti/README.md) — scheda (stato dell'arte) e storico mensile di dentalcare-core, dentalcare-clinical-knowledge e dentalcare-theme.
+
+### 8. Storico consolidato (`docs/08-Storico/`) — aggiornato da doc-sync
+- [Storico dei rilasci per mese](docs/08-Storico/README.md) — una voce per rilascio in collaudo, sintesi esecutiva a fine mese.
+
+### 9. Presentazioni & Materiali Clinici (`docs/`)
 - [Presentazione Clinico-Tecnico-Legale per il Medico](docs/Presentazione-Medico-DentalCare-Pro.md) — Panoramica integrata delle funzionalità attuali e future per odontoiatri e direttori sanitari.
 
 ---

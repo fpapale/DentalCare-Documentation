@@ -1,0 +1,33 @@
+{
+  "_nota": "Ultimo commit documentato per ogni sottoprogetto. Lo aggiorna solo doc-sync, nella stessa PR che documenta il delta.",
+  "dentalcare-core": {
+    "commit": "4752755ee97e54e5be5660c976b2a6a344829649",
+    "versione": "0.6.3",
+    "documentato_il": "2026-12-02",
+    "nota": "punto di partenza: documentazione allineata a mano alla 0.6.3"
+  },
+  "dentalcare-clinical-knowledge": {
+    "commit": "a2d5b0512df18dd47eaad5c980fd453b9ff81362",
+    "versione": null,
+    "documentato_il": "2026-12-02",
+    "nota": "punto di partenza"
+  },
+  "dentalcare-theme": {
+    "commit": "6e658baa070da6c5d398396df3532acb4afd1f3a",
+    "versione": "1.0.0",
+    "documentato_il": "2026-12-02",
+    "nota": "punto di partenza"
+  },
+  "dentalcare-gaia-chairside": {
+    "commit": "9ffc18d5efa8b0ef50009921cae5b1f1b4923644",
+    "versione": "0.1.0",
+    "documentato_il": "2026-12-02",
+    "nota": "punto di partenza"
+  },
+  "llm-ner-gateway": {
+    "commit": "6e551afb2b63563bf0cd4231db282ac64bf5b8ac",
+    "versione": "0.1.0-SNAPSHOT",
+    "documentato_il": "2026-12-02",
+    "nota": "punto di partenza"
+  }
+}

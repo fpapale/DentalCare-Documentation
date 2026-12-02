@@ -1,0 +1,27 @@
+# dentalcare-core — Oravelys (DentalCare Pro)
+
+**Ultimo allineamento:** 02/12/2026 · versione **0.6.3** in collaudo · commit `4752755` (punto di partenza di doc-sync)
+
+## Cos'è
+
+Il gestionale e la cartella clinica per studi odontoiatrici, multi-tenant, con assistente AI, segreteria telefonica (Giulia) e Academy e-learning. Dalla 0.6.0 (01/12/2026) si chiama **Oravelys**; i nomi tecnici restano `dentalcare` (proposta #173).
+
+## Architettura
+
+Frontend Angular, backend Spring Boot, PostgreSQL con uno schema per tenant, MinIO per i documenti, servizio AI Python per le radiografie, n8n per Giulia. Dettagli nell'[Architecture Handbook](../../04-Architecture-Handbook/Architecture-Handbook.md), a partire dall'[Overview](../../04-Architecture-Handbook/01-Overview.md).
+
+## Funzioni
+
+Moduli clinici (pazienti, anamnesi, cartella, odontogramma, piani di cura, agenda, sedute, storico degli episodi), amministrativi (preventivi, fatturazione, listino, magazzino, richiami, avvisi) e di piattaforma (account e cliniche, utenti e ruoli, Copilot, Academy, ambienti di prova). Stato per release in [Release 1.x](../../03-Product-Roadmap/Release-1.x.md) e [Product Roadmap](../../03-Product-Roadmap/Product-Roadmap.md); uso nel [Manuale utente](../../05-Manuale-Utente/README.md), generato dalle lezioni dell'Academy.
+
+## Versione e configurazione
+
+Ogni invio in collaudo avanza la versione: sottoversione per funzioni nuove, correzione per sole correzioni. Il registro delle versioni è nel repo applicativo; qui ne arriva la sintesi, rilascio per rilascio, nello storico.
+
+## Dati e privacy
+
+Registro delle dichiarazioni DPIA e inventario dei flussi AI in [06-Compliance](../../06-Compliance/dichiarazioni-dpia.md).
+
+## Storico
+
+- [Dicembre 2026](storico/2026-12.md)

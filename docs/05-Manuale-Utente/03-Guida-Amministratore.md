@@ -385,7 +385,7 @@ Cliccando un appuntamento, a destra compare la sua scheda: motivo, trattamento, 
 #### Da sapere
 
 - Quante righe mostrare e quanti giorni considerare lo decide l'amministratore in Impostazioni → Sistema.
-- Il menu del punto di vista (lezione successiva) cambia anche la dashboard: come segreteria vedi tutto lo studio.
+- Il menu **Anteprima ruolo** (lezione successiva) cambia anche la dashboard: come segreteria vedi tutto lo studio.
 
 #### Prova nel programma
 
@@ -710,7 +710,9 @@ Per chi usa Oravelys con i propri pazienti: provare senza rischi, gestire le sed
 
 #### L'ambiente di prova dello studio
 
-Quando è attivo, in alto compare il pulsante **Ambiente di prova**. Apre una copia dello studio con **pazienti di esempio**: i dati veri non si toccano. È il posto dove il personale nuovo si esercita e dove provi una funzione prima di usarla con i pazienti. Per tornare allo studio vero usa **Torna a …** in alto.
+Quando è attivo, in alto compare il pulsante **Ambiente di prova**. Apre una copia dello studio con **pazienti di esempio**: i dati veri non si toccano. È il posto dove il personale nuovo si esercita e dove provi una funzione prima di usarla con i pazienti. Per tornare allo studio vero usa il pulsante con la freccia **Torna a …** in alto: sugli schermi più stretti resta la sola freccia.
+
+Nell'ambiente di prova in alto c'è anche il menu **Anteprima ruolo**, per vedere lo studio come lo vedono medico, segreteria o amministratore: cambiano le schermate e le risposte del Copilot, e con **Amministratore** compaiono le Impostazioni dello studio di prova. Ciò che registri resta a tuo nome, e l'avviso con il tuo nome te lo ricorda quando scegli un'altra persona. Vedi la lezione [Medico, segreteria o amministratore](MANUALE_UTENTE.md#lezione-punto-di-vista).
 
 L'Academy funziona anche lì: le lezioni con **Prova ora** ti portano nell'ambiente di prova.
 

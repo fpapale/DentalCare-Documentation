@@ -188,9 +188,7 @@ strumenti clinici del Copilot) restavano raggiungibili. La 0.6.4 estende il conf
 - **Non cambiano** la visibilità condivisa (`shared`), il titolare e l'amministratore;
   la segreteria resta fuori dai dati clinici (403, #67).
 
-Restano aperte, dalla revisione finale della 0.6.4, tre vie non ancora coperte
-(prenotazione che concede visibilità, filtro `providerId` ancora attivo sui preventivi,
-assistente non vincolato): proposte #181–#183.
+I seguiti della revisione finale della 0.6.4 sono nelle proposte #181–#183, 🔨 in lavorazione.
 
 ### Anteprima ruolo: l'autore resta l'utente vero (#25) — 0.6.4
 

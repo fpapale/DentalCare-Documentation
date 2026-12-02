@@ -74,6 +74,8 @@ Legenda: ✅ accesso pieno · 🔎 solo lettura/consultazione · — nessun acce
 | Ambiente di prova | ✅ | ✅ | ✅ |
 | Academy | ✅ | ✅ | ✅ |
 | Impostazioni della clinica (dati, poltrone, orari, presenze, documenti, WhatsApp, AI) | — | — | ✅ |
+| Aspetto: menu e tema dell'account (Impostazioni → Clinica) | — | — | solo il titolare |
+| Tema per sé (dal proprio nome, in alto a destra) | ✅ | ✅ | ✅ |
 | Impostazioni personali (Le mie tariffe, Le mie visite di controllo, La mia fatturazione, Il mio calendario) | ✅ | — | ✅ (per professionista) |
 | Amministrazione account (cliniche, utenti, esportazione, chiusura) | — | — | solo il **titolare** |
 

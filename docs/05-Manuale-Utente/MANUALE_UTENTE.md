@@ -134,7 +134,7 @@ Le due scelte restano memorizzate sul dispositivo: sul tablet puoi lavorare con 
 
 #### Chiaro o scuro
 
-Il colore del menu e il tema di tutto lo studio li sceglie il titolare dell'account, in **Impostazioni → Clinica**, riquadro **Aspetto** ([Clinica e professionisti](#lezione-impostazioni-studio)).
+Il colore del menu e il tema di tutto l'account (tutte le sedi) li sceglie il titolare, in **Impostazioni → Clinica**, riquadro **Aspetto** ([Clinica e professionisti](#lezione-impostazioni-studio)).
 
 Ognuno può cambiare il tema solo per sé: clicca il tuo nome in alto a destra e, sotto **Tema**, scegli:
 
@@ -778,15 +778,15 @@ In alto il selettore **Medico** sceglie quale agenda guardare, oppure **Tutte le
 
 #### Stati e filtri
 
-I pulsanti colorati sotto la barra (**Programmato**, **Confermato**, **Presente**) sono **filtri**: cliccandoli mostri o nascondi gli appuntamenti in quello stato. Nella griglia ogni blocco ha il colore del suo stato:
+I pulsanti colorati sotto la barra (**Programmato**, **Confermato**, **Presente**) sono **filtri**: cliccandoli mostri o nascondi gli appuntamenti in quello stato. Nella griglia, invece, ogni blocco ha il **colore della sua poltrona**, così si vede subito dove si lavora:
 
-| Colore | Stato |
+| Colore del blocco | Appuntamento |
 |---|---|
-| Giallo | programmato, da confermare |
-| Blu | confermato |
-| Verde | in corso |
+| Quello della poltrona | da fare o in corso: programmato, confermato, presente, in corso |
 | Grigio | completato |
 | Rosso | cancellato o paziente non presentato |
+
+Lo stato preciso si legge nell'etichetta di ogni appuntamento nella vista **Prossimi** e nella scheda del paziente.
 
 Un ⚠ accanto al nome segnala un'**allerta clinica** del paziente; la segreteria vede solo l'icona neutra *Allerta clinica*, senza dettagli.
 

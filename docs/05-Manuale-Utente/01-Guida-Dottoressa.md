@@ -167,7 +167,7 @@ Le due scelte restano memorizzate sul dispositivo: sul tablet puoi lavorare con 
 
 #### Chiaro o scuro
 
-Il colore del menu e il tema di tutto lo studio li sceglie il titolare dell'account, in **Impostazioni → Clinica**, riquadro **Aspetto** ([Clinica e professionisti](MANUALE_UTENTE.md#lezione-impostazioni-studio)).
+Il colore del menu e il tema di tutto l'account (tutte le sedi) li sceglie il titolare, in **Impostazioni → Clinica**, riquadro **Aspetto** ([Clinica e professionisti](MANUALE_UTENTE.md#lezione-impostazioni-studio)).
 
 Ognuno può cambiare il tema solo per sé: clicca il tuo nome in alto a destra e, sotto **Tema**, scegli:
 

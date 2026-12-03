@@ -1,16 +1,16 @@
 {
   "_nota": "Ultimo commit documentato per ogni sottoprogetto. Lo aggiorna solo doc-sync, nella stessa PR che documenta il delta.",
   "dentalcare-core": {
-    "commit": "17fa310559e7f2d23fefc166543db51ab0be771f",
-    "versione": "0.6.7",
+    "commit": "785e26639d549d9ca0282b33a32fdb006e5fc161",
+    "versione": "0.6.8",
     "documentato_il": "2026-12-03",
-    "nota": "0.6.7: landing «Funzioni presenti e future» allineata ai rilasci fino alla 0.6.6 e aggiornata prima di ogni invio in collaudo (regola del committente); Fase 1 e produzione a marzo 2027, #123 (prescrizioni a fine seduta) nel gate; nginx serve index.html con Cache-Control no-cache"
+    "nota": "0.6.8: corretta la lezione Academy «Diagnosi, prescrizioni e documenti» (gli alert della scheda di seduta vengono dall'anamnesi, non dalle prescrizioni; le prescrizioni attive e non scadute entrano nella fotografia dell'episodio); manuale rigenerato; sincronizzazione del CKM per la lezione cambiata; nessuna funzione nuova"
   },
   "dentalcare-clinical-knowledge": {
-    "commit": "042cb54e5a6408411e9e08feba17c52678726259",
+    "commit": "b1d3c89fdf3f826623eff5650bd0925b43fcb0aa",
     "versione": null,
-    "documentato_il": "2026-12-02",
-    "nota": "base Guida_DentalCare_Pro allineata alle lezioni di Oravelys 0.6.4 e 0.6.5 (#25)"
+    "documentato_il": "2026-12-03",
+    "nota": "base Guida_DentalCare_Pro allineata alla lezione «Diagnosi, prescrizioni e documenti» corretta in Oravelys 0.6.8 (alert dall'anamnesi, non dalle prescrizioni)"
   },
   "dentalcare-theme": {
     "commit": "5aee39b042a4fe0f714c69b348864dce749035bb",

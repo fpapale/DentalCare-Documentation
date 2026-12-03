@@ -1,7 +1,7 @@
 <!-- converted from Manuale_Utente_Oravelys.docx -->
 
 Oravelys — Manuale utente
-Versione 2 dicembre 2026. Generato dalle lezioni dell'Academy, il manuale ufficiale dentro il programma (tools/genera_manuale.py): per correggerlo si corregge la lezione e si rigenera. Le schermate vengono dall'ambiente dimostrativo: nomi e dati dei pazienti sono fittizi.
+Versione 3 dicembre 2026. Generato dalle lezioni dell'Academy, il manuale ufficiale dentro il programma (tools/genera_manuale.py): per correggerlo si corregge la lezione e si rigenera. Le schermate vengono dall'ambiente dimostrativo: nomi e dati dei pazienti sono fittizi.
 ## Indice
 - Primi passi — Com'è fatto l'ambiente di prova, come ci si muove, chi sei e come si entra.
 - 1.1 Benvenuto nella prova
@@ -832,7 +832,8 @@ Su una nota firmata puoi fare due cose:
 Sulla propria bozza l'autore può modificarla, firmarla o eliminarla con Elimina bozza: la bozza sparisce dal diario. Una bozza lasciata ferma a lungo, o scritta da un collega non più in servizio, è detta abbandonata: la può annullare un altro clinico o il titolare, con un motivo. Una nota precedente alla firma non si annulla: si corregge con un'integrazione.
 Le tue note ancora da firmare le trovi in Note da firmare: un riquadro della dashboard (con il conteggio) e una pagina che si apre da Vedi l'elenco. Apri la nota, rivedila e firmala.
 Diagnosi e prescrizioni
-Le diagnosi registrano cosa hai riscontrato, con il dente quando serve; quelle attive entrano nella fotografia di ogni episodio. Le prescrizioni raccolgono farmaci, dosaggi e durata: sono le terapie in corso che la scheda di seduta ti mostra fra gli alert.
+Le diagnosi registrano cosa hai riscontrato, con il dente quando serve; quelle attive entrano nella fotografia di ogni episodio. Le prescrizioni raccolgono farmaco, dosaggio, frequenza e durata: sono le terapie in corso, e quelle attive e non scadute entrano anch'esse nella fotografia dell'episodio.
+Gli alert della scheda di seduta non vengono dalle prescrizioni, ma dall'anamnesi: allergie, terapia anticoagulante o con bisfosfonati, cardiopatia e le voci segnate come gravi. Una terapia che deve comparire fra gli alert va quindi registrata anche nell'anamnesi.
 I documenti
 Nella scheda Documenti carichi radiografie, foto, consensi, referti (JPEG, PNG, WebP o PDF, fino a 50 MB) con Aggiungi documento. Ogni documento ha un tipo, un titolo, una data dell'esame e, se riguarda un dente, il suo numero. Un documento caricato mentre è aperto un episodio vi resta collegato. Le immagini si aprono in anteprima; gli altri file con Scarica.
 Su una Radiografia panoramica c'è anche Analisi AI: lo spiega Analisi AI delle radiografie.

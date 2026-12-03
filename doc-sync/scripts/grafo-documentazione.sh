@@ -9,13 +9,16 @@ prima=$(find graphify-out -mindepth 1 -maxdepth 1 -type d -name '20??-??-??' | s
 modello=()
 [ -n "${GRAPHIFY_MODEL:-}" ] && modello=(--model "$GRAPHIFY_MODEL")
 
-if graphify extract . --backend claude "${modello[@]}" >.doc-sync-run/graphify-documentazione.log 2>&1; then
+# --allow-partial: un documento riscritto può avere meno nodi di prima (è normale in un wiki che cambia). Graphify
+# non segna come fatti i file sospetti, quindi li rilegge al giro successivo.
+if graphify extract . --backend claude --allow-partial "${modello[@]}" >.doc-sync-run/graphify-documentazione.log 2>&1; then
   tail -n 5 .doc-sync-run/graphify-documentazione.log
 else
   echo "Grafo della documentazione non aggiornato: resta quello precedente. Ultime righe del log:"
   tail -n 15 .doc-sync-run/graphify-documentazione.log
-  git checkout -- graphify-out 2>/dev/null || true
-  git clean -fdq graphify-out 2>/dev/null || true
+  # Si torna al grafo precedente ma si tiene la cache semantica appena pagata: il prossimo giro non rilegge tutto.
+  git checkout -- graphify-out ':(exclude)graphify-out/cache' 2>/dev/null || true
+  git clean -fdq graphify-out -e cache 2>/dev/null || true
   exit 0
 fi
 

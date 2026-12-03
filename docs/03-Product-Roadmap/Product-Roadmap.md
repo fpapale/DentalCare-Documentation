@@ -108,7 +108,7 @@ non conforme dal primo giorno.
 |---|---|---|
 | **Core Platform** — anagrafica, agenda, cartella, fatturazione, magazzino, richiami | ✅ implementato, da completare sul valore probatorio | 1 |
 | **AI Platform (amministrativa)** — Copilot e assistente vocale telefonico | ✅ implementato, da mettere a norma | 1 |
-| **Chairside Agent “Ehi Giulia”** — canale vocale hands-free del Copilot in poltrona | 📋 pianificato, attivabile dopo pilota | 1 |
+| **Chairside Agent “Ehi Gaia”** (Gaia) — canale vocale hands-free del Copilot in poltrona | 📋 pianificato, attivabile dopo pilota | 1 |
 | **Clinical Platform** — encounter, consensi, audit, finalizzazione | 🔨 in costruzione | 1 |
 | **AI Platform (clinica)** — radiologia | 🔒 congelata fuori dall'uso clinico | 2 |
 | **Interoperability Platform** — FHIR, DICOMweb, FSE | ⏸️ rimandata | post-1 |

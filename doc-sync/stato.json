@@ -1,10 +1,10 @@
 {
   "_nota": "Ultimo commit documentato per ogni sottoprogetto. Lo aggiorna solo doc-sync, nella stessa PR che documenta il delta.",
   "dentalcare-core": {
-    "commit": "b979fcfc130ac9509b1f82924cea23d44d453562",
-    "versione": "0.6.5",
-    "documentato_il": "2026-12-02",
-    "nota": "0.6.4 (confine per medico #24, Anteprima ruolo #25) e 0.6.5 (intestazione responsive, manuale rigenerato)"
+    "commit": "8a048c214e15ab3a2fa6eda3ba82e0bb72228b0a",
+    "versione": "0.6.6",
+    "documentato_il": "2026-12-03",
+    "nota": "0.6.6: marchio Oravelys nella foto della landing (#172), assistente alla poltrona rinominato Gaia/«Ehi Gaia» (#39), titolo degli errori corretto (K21)"
   },
   "dentalcare-clinical-knowledge": {
     "commit": "042cb54e5a6408411e9e08feba17c52678726259",

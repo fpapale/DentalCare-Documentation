@@ -161,7 +161,10 @@ DentalCare non può. Al termine di Release 1.x, sì.
 - **Kill switch** per modulo e **gate no-clinical** sul modulo radiologico.
 - Logging AI esteso (paziente, esito, correlation ID).
 
-### Chairside Agent “Ehi Giulia”
+### Chairside Agent “Ehi Gaia” (Gaia)
+
+Dal 03/12/2026 l'assistente alla poltrona si chiama **Gaia** e la hotword è «Ehi Gaia»
+(#39, decisione del committente); **Giulia** resta la segretaria al telefono e online.
 
 Canale vocale hands-free del **Copilot esistente**, disponibile dalla postazione di
 poltrona. La richiesta pronunciata viene trascritta nella stessa chat e sessione del
@@ -272,7 +275,7 @@ non sulle funzioni.
 |---|---|
 | **Copilot conversazionale** | ✅ modalità amministrativa, con conferma umana obbligatoria per ogni scrittura; modalità clinica spenta in Fase 1 (#114) |
 | **Giulia, segreteria telefonica** (prenotazioni, spostamenti, cancellazioni) | ✅ inclusa, con disclosure e fallback umano — un agente e un numero per tutte le cliniche (#100); limite nelle prove (#109) |
-| **Chairside Agent “Ehi Giulia”** (Copilot hands-free in poltrona) | 📋 incluso nello scope; attivazione subordinata a doppio gate, DPIA e pilota |
+| **Chairside Agent “Ehi Gaia”** (Gaia, Copilot hands-free in poltrona) | 📋 incluso nello scope; attivazione subordinata a doppio gate, DPIA e pilota |
 | **Analisi radiologica** | 🔒 **disattivato** in produzione clinica → Release 2.x |
 
 Vedi [AI-Roadmap](AI-Roadmap.md) per la classificazione regolatoria di ciascuno.

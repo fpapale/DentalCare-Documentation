@@ -11,7 +11,7 @@ Ogni modulo con le sue lezioni in una riga e le schermate principali. Il testo c
 - **[Benvenuto nella prova](MANUALE_UTENTE.md#lezione-benvenuto)** — Cosa trovi nel tuo ambiente e come usare l'Academy.
 - **[L'interfaccia in un minuto](MANUALE_UTENTE.md#lezione-interfaccia)** — Menu, contenuto, pannello laterale, spazio sul tablet, tema chiaro o scuro e striscia degli errori.
 - **[La dashboard](MANUALE_UTENTE.md#lezione-dashboard)** — Indicatori, prossimi appuntamenti, allerte e scadenze.
-- **[Medico, segreteria o amministratore](MANUALE_UTENTE.md#lezione-punto-di-vista)** — Guardare la clinica con gli occhi degli altri ruoli; il Copilot segue la persona.
+- **[Medico, segreteria o amministratore](MANUALE_UTENTE.md#lezione-punto-di-vista)** — Anteprima ruolo: guardare la clinica con gli occhi degli altri ruoli; il Copilot segue la persona, le registrazioni restano a tuo nome.
 - **[Accesso e password](MANUALE_UTENTE.md#lezione-accesso-e-password)** — Primo accesso, password temporanea, password dimenticata.
 - **[Blocco dello schermo e PIN](MANUALE_UTENTE.md#lezione-blocco-schermo-pin)** — Perché lo schermo si blocca, il PIN di 4 cifre, «Blocca ora», sessione di una giornata e impostazioni per ruolo.
 

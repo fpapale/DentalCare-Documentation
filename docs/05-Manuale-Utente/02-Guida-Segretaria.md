@@ -112,7 +112,7 @@ Ogni schermata di Oravelys ha la stessa struttura: dopo cinque minuti sai sempre
 - **Contenuto al centro**: la sezione in cui stai lavorando.
 - **Pannello a destra**, sugli schermi larghi: indicatori e scorciatoie della sezione (per esempio le visite di controllo urgenti o le scorte in esaurimento).
 
-In alto trovi il nome della sezione in cui sei, il nome dello studio, la data di oggi, il menu del punto di vista (nell'ambiente di prova) e, a destra, il tuo nome con la tua foto: cliccandolo puoi uscire o scegliere il tema.
+In alto trovi il nome della sezione in cui sei, il nome dello studio, la data di oggi, il menu **Anteprima ruolo** (nell'ambiente di prova) e, a destra, il tuo nome con la tua foto: cliccandolo puoi uscire o scegliere il tema. Sugli schermi più stretti alcune di queste voci si nascondono per fare spazio.
 
 #### Più spazio sul tablet
 
@@ -181,7 +181,7 @@ Cliccando un appuntamento, a destra compare la sua scheda: motivo, trattamento, 
 #### Da sapere
 
 - Quante righe mostrare e quanti giorni considerare lo decide l'amministratore in Impostazioni → Sistema.
-- Il menu del punto di vista (lezione successiva) cambia anche la dashboard: come segreteria vedi tutto lo studio.
+- Il menu **Anteprima ruolo** (lezione successiva) cambia anche la dashboard: come segreteria vedi tutto lo studio.
 
 #### Prova nel programma
 
@@ -774,7 +774,7 @@ Apri **+ Appuntamento**, scegli un sabato: il programma lo segnala. Poi scegli u
 
 ## 1.4 Medico, segreteria o amministratore
 
-*Guardare la clinica con gli occhi degli altri ruoli; il Copilot segue la persona.*
+*Anteprima ruolo: guardare la clinica con gli occhi degli altri ruoli; il Copilot segue la persona, le registrazioni restano a tuo nome.*
 
 In uno studio vero medico, igienista, segreteria e amministratore usano lo stesso programma in modo diverso. Nell'ambiente di prova li provi tutti senza cambiare utente.
 
@@ -782,7 +782,7 @@ In uno studio vero medico, igienista, segreteria e amministratore usano lo stess
 
 #### Il menu in alto
 
-In alto, accanto alla campanella, c'è un menu a tendina con il ruolo di ognuno tra parentesi:
+In alto, accanto alla campanella, c'è il menu **Anteprima ruolo**: una tendina con il ruolo di ognuno tra parentesi. Sugli schermi più stretti la scritta «Anteprima ruolo» si nasconde e resta la tendina. È un'anteprima: ti fa vedere lo studio come lo vede un altro ruolo, non ti trasforma in un'altra persona.
 
 - **Il tuo nome — Dentista**: la vista del medico, con agenda, pazienti e cartella clinica.
 - **Gli altri professionisti** (ortodontista, chirurgo, igienista): lo studio dal loro punto di vista.
@@ -790,6 +790,8 @@ In alto, accanto alla campanella, c'è un menu a tendina con il ruolo di ognuno 
 - **Il tuo nome — Amministratore**: le **Impostazioni** dello studio (orari, slot, professionisti, fatturazione, Copilot). Solo nel tuo studio di prova.
 
 Il cambio è immediato e non richiede di uscire.
+
+Quando scegli una persona diversa da te, sotto la tendina compare un avviso con il tuo nome: **Le registrazioni vanno a nome di …**, che sugli schermi più stretti diventa **A nome di …** e sul telefono una matita accanto al nome. Ricorda che l'anteprima non cambia l'autore.
 
 #### Cosa cambia davvero
 
@@ -801,11 +803,11 @@ Il cambio è immediato e non richiede di uscire.
 
 La persona cambia l'interfaccia, **non i permessi**: fuori dalla chat del Copilot l'account di prova vede tutti i dati come il titolare, anche scegliendo *Segreteria*. In uno studio vero i limiti del ruolo (per esempio niente cartella clinica per la segreteria e l'assistente) li applica il server.
 
-Il menu cambia **cosa vedi e come risponde il Copilot**, non **chi firma**: ciò che registri (una seduta, una nota) resta a tuo nome. In uno studio vero ognuno entra con le proprie credenziali.
+L'anteprima cambia **cosa vedi e come risponde il Copilot**, non **chi firma**: ciò che registri (una seduta, una nota) resta a tuo nome, come ricorda l'avviso **Le registrazioni vanno a nome di …**. In uno studio vero ognuno entra con le proprie credenziali.
 
 #### Prova nel programma
 
-Apri l'agenda, scegli **Segreteria** e guarda come cambiano gli appuntamenti mostrati. Poi passa a **Amministratore** e apri le Impostazioni dal menu. Torna infine al tuo nome.
+Apri l'agenda, apri **Anteprima ruolo**, scegli **Segreteria** e guarda come cambiano gli appuntamenti mostrati e che compare l'avviso sull'autore. Poi passa a **Amministratore** e apri le Impostazioni dal menu. Torna infine al tuo nome.
 
 <a id="lezione-copilot"></a>
 

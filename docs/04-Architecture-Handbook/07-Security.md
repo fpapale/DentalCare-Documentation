@@ -164,6 +164,42 @@ il gap per cui `?providerId=` era un filtro deciso dal client**: ora è un confi
 deciso dal server dal ruolo del JWT, non un parametro fidato. La costante dei ruoli
 clinici è unica (`RoleConstants.MEDICAL_ROLES`), non più duplicata tra servizi.
 
+### Confine «per medico» esteso alle risorse cliniche (#24) — 0.6.4
+
+Fino alla 0.6.3 il confine `per_provider` copriva l'**elenco** e la **scheda** del
+paziente; le sotto-risorse cliniche aperte per identificativo (diario, odontogramma,
+anamnesi, episodi, diagnosi, prescrizioni, documenti e analisi, piani di cura, seduta,
+strumenti clinici del Copilot) restavano raggiungibili. La 0.6.4 estende il confine a
+**tutte** queste risorse:
+
+- `AccessScopeService.requirePatientVisible` è il controllo unico di visibilità del
+  singolo paziente; `PatientScopeInterceptor` lo applica alle rotte elencate in
+  `ClinicalPathCatalog`. A un medico che non è di riferimento e non ha un appuntamento
+  con quel paziente la risposta è **404** (non 403: non si rivela l'esistenza del
+  paziente). L'**igienista** vede la cartella dei pazienti che tratta.
+- **Fuori dal catalogo clinico**, lo stesso confine (decisione del committente del
+  02/12/2026) vale anche per: le voci del piano usate da prenotazione e preventivo
+  (`schedulable-items`, `estimable-items` in `TreatmentPlanService`); modifica, foto,
+  archivio, ripristino e cancellazione dell'anagrafica (`PatientService`,
+  `PatientDeletionService`), con archivio e ripristino in blocco che saltano i pazienti
+  non visibili; gli strumenti clinici del Copilot, che con la persona demo usano
+  l'identità della persona per decidere la visibilità (le registrazioni restano a nome
+  dell'utente vero, #25).
+- **Non cambiano** la visibilità condivisa (`shared`), il titolare e l'amministratore;
+  la segreteria resta fuori dai dati clinici (403, #67).
+
+I seguiti della revisione finale della 0.6.4 sono nelle proposte #181–#183, 🔨 in lavorazione.
+
+### Anteprima ruolo: l'autore resta l'utente vero (#25) — 0.6.4
+
+Il selettore delle persone demo diventa **«Anteprima ruolo»**: cambia la vista e la
+risposta del Copilot, non il token. Quando la persona scelta non è l'utente collegato,
+un avviso ricorda che le registrazioni vanno a nome dell'utente vero. Lato server la
+questione era già chiusa — l'autore di un atto si ricava sempre dal token (vedi
+*Autorizzazione atti clinici server-side* sopra) — e la persona vale solo per il Copilot
+e per l'Amministratore degli ambienti di prova. L'intestazione dell'avviso su telefoni e
+tablet è stata sistemata nella 0.6.5.
+
 ### Intestazione fattura decisa dal server (#44)
 
 Analogamente, `InvoiceService.createFromEstimate` non accetta più `issuerType`/`providerId`

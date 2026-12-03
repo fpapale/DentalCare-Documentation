@@ -1,6 +1,6 @@
 # dentalcare-core — Oravelys (DentalCare Pro)
 
-**Ultimo allineamento:** 02/12/2026 · versione **0.6.3** in collaudo · commit `4752755` (punto di partenza di doc-sync)
+**Ultimo allineamento:** 02/12/2026 · versione **0.6.5** in collaudo · commit `b979fcf`
 
 ## Cos'è
 
@@ -20,7 +20,7 @@ Ogni invio in collaudo avanza la versione: sottoversione per funzioni nuove, cor
 
 ## Dati e privacy
 
-Registro delle dichiarazioni DPIA e inventario dei flussi AI in [06-Compliance](../../06-Compliance/dichiarazioni-dpia.md).
+Registro delle dichiarazioni DPIA e inventario dei flussi AI in [06-Compliance](../../06-Compliance/dichiarazioni-dpia.md). Con la visibilità «per medico» (modalità `per_provider`) il confine sui dati clinici è deciso dal server: un medico apre la cartella solo dei propri pazienti e di chi ha un appuntamento con lui, agli altri risponde 404 (#24, 0.6.4); dettaglio in [07-Security](../../04-Architecture-Handbook/07-Security.md).
 
 ## Storico
 

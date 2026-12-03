@@ -1,10 +1,10 @@
 {
   "_nota": "Ultimo commit documentato per ogni sottoprogetto. Lo aggiorna solo doc-sync, nella stessa PR che documenta il delta.",
   "dentalcare-core": {
-    "commit": "785e26639d549d9ca0282b33a32fdb006e5fc161",
-    "versione": "0.6.8",
+    "commit": "9d3558c0e8b1237765ec8714cd576e324ef6d60d",
+    "versione": "0.6.9",
     "documentato_il": "2026-12-03",
-    "nota": "0.6.8: corretta la lezione Academy «Diagnosi, prescrizioni e documenti» (gli alert della scheda di seduta vengono dall'anamnesi, non dalle prescrizioni; le prescrizioni attive e non scadute entrano nella fotografia dell'episodio); manuale rigenerato; sincronizzazione del CKM per la lezione cambiata; nessuna funzione nuova"
+    "nota": "0.6.9: seguiti del confine «per medico». #182 registro degli accessi coerente (un solo DENIED con la regola scope:per_provider, controllo prima della lettura su download e stream) e autore con l'utente vero per preventivi e richiami del Copilot; #183 regola di visibilità in un punto solo e bozze orfane visibili e firmabili dall'autore in «Note da firmare». #24 e #25 collaudate con le utenze demo; nuova proposta #186; contrasto AA di tre testi della landing; una frase nella lezione Academy «Diagnosi, prescrizioni e documenti», manuale rigenerato; sincronizzazione del CKM per la lezione cambiata; nessuna funzione nuova, nessuna patch del database"
   },
   "dentalcare-clinical-knowledge": {
     "commit": "b1d3c89fdf3f826623eff5650bd0925b43fcb0aa",

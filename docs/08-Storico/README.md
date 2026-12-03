@@ -4,4 +4,4 @@ Un file per mese con i rilasci in collaudo di tutti i sottoprogetti e, a mese ch
 
 | Mese | Rilasci documentati | Sottoprogetti |
 |---|---|---|
-| [Dicembre 2026](2026-12.md) | avvio di doc-sync; Oravelys 0.6.4, 0.6.5, 0.6.6, 0.6.7 e 0.6.8 | dentalcare-core, dentalcare-clinical-knowledge, dentalcare-gaia-chairside, dentalcare-theme, llm-ner-gateway |
+| [Dicembre 2026](2026-12.md) | avvio di doc-sync; Oravelys 0.6.4, 0.6.5, 0.6.6, 0.6.7, 0.6.8 e 0.6.9 | dentalcare-core, dentalcare-clinical-knowledge, dentalcare-gaia-chairside, dentalcare-theme, llm-ner-gateway |

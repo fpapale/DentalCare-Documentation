@@ -7,10 +7,10 @@
     "nota": "0.6.9: seguiti del confine «per medico». #182 registro degli accessi coerente (un solo DENIED con la regola scope:per_provider, controllo prima della lettura su download e stream) e autore con l'utente vero per preventivi e richiami del Copilot; #183 regola di visibilità in un punto solo e bozze orfane visibili e firmabili dall'autore in «Note da firmare». #24 e #25 collaudate con le utenze demo; nuova proposta #186; contrasto AA di tre testi della landing; una frase nella lezione Academy «Diagnosi, prescrizioni e documenti», manuale rigenerato; sincronizzazione del CKM per la lezione cambiata; nessuna funzione nuova, nessuna patch del database"
   },
   "dentalcare-clinical-knowledge": {
-    "commit": "b1d3c89fdf3f826623eff5650bd0925b43fcb0aa",
+    "commit": "b0cee356511441e1d18339fc2f69b6fe40dec518",
     "versione": null,
     "documentato_il": "2026-12-03",
-    "nota": "base Guida_DentalCare_Pro allineata alla lezione «Diagnosi, prescrizioni e documenti» corretta in Oravelys 0.6.8 (alert dall'anamnesi, non dalle prescrizioni)"
+    "nota": "base Guida_DentalCare_Pro allineata alla lezione «Diagnosi, prescrizioni e documenti» aggiornata in Oravelys 0.6.9 (#183): bozza su paziente non più visibile, resta in «Note da firmare» con etichetta «paziente non più visibile», solo leggibile/firmabile/annullabile dall'autore; nessuna modifica del servizio"
   },
   "dentalcare-theme": {
     "commit": "5aee39b042a4fe0f714c69b348864dce749035bb",

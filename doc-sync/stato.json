@@ -7,10 +7,10 @@
     "nota": "0.7.0: odontogramma con vista anatomica (#139, parte A), accanto alla schematica, scelta e ricordata sul dispositivo; disegni SVG di Advanced Odontogram (MIT), dati/API/database invariati; fuori da master finché non arrivano conferma dell'autore e parere legale (#194). #189 il paziente si apre sulla Cartella Clinica; #191 via il contatore «Sani»; etichette rinominate (trattamento endodontico, ponte pilastro/elemento, dentatura, incluso in «assente o non erotto»); pannello del dente a pulsanti per superficie e ancorato; reperti AI con segno «AI» non applicato; ricarica dopo il salvataggio e blocco del tab dopo un caricamento non riuscito; colori più contrastati. Sei lezioni Academy aggiornate, manuale rigenerato; nuove proposte #187, #188, #190, #192, #193, #194; nessuna patch del database. Da risincronizzare il CKM per le sei lezioni."
   },
   "dentalcare-clinical-knowledge": {
-    "commit": "b0cee356511441e1d18339fc2f69b6fe40dec518",
+    "commit": "4b48eab57968f82f62a9edc842b9113f8b75750c",
     "versione": null,
     "documentato_il": "2026-12-03",
-    "nota": "base Guida_DentalCare_Pro allineata alla lezione «Diagnosi, prescrizioni e documenti» aggiornata in Oravelys 0.6.9 (#183): bozza su paziente non più visibile, resta in «Note da firmare» con etichetta «paziente non più visibile», solo leggibile/firmabile/annullabile dall'autore; nessuna modifica del servizio"
+    "nota": "base Guida_DentalCare_Pro allineata alle lezioni di Oravelys 0.7.0 (#139, #189): nuova vista anatomica dell'odontogramma accanto alla schematica (scelta ricordata sul dispositivo, dati invariati), modalità Stato/Piano di cura, segno AI sui reperti non ancora confermati (per ora proposti anche da «Genera piano di cura»), etichette rinominate (trattamento endodontico, ponte pilastro/elemento, incluso fra gli assenti o non erotti), paziente aperto sulla Cartella Clinica per medici/igienisti/titolare; copia delle lezioni rigenerate nel manuale di dentalcare-core, nessuna modifica del servizio"
   },
   "dentalcare-theme": {
     "commit": "5aee39b042a4fe0f714c69b348864dce749035bb",

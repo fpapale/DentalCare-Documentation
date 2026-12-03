@@ -73,7 +73,7 @@ TreatmentPlanItem (piano di cura del paziente)
 
 «Genera piano di cura» serve a non dimenticare nulla, non a decidere al posto del medico:
 
-- propone solo ciò che l'odontogramma indica **da fare**: `cavity` sulle superfici, `to_extract`, `missing`, `impacted` sul dente intero. Corona, impianto, ponte e devitalizzato sono cure presenti e non si ripropongono;
+- propone solo ciò che l'odontogramma indica **da fare**: `cavity` sulle superfici, `to_extract`, `missing`, `impacted` sul dente intero. Corona, impianto, ponte e trattamento endodontico (già «devitalizzato») sono cure presenti e non si ripropongono;
 - una voce per condizione: le carie di un dente diventano un'unica otturazione con le sue superfici, e la prestazione dipende dal numero di superfici (`condition_service_defaults.surface_count`);
 - ciò che si scarta resta **visibile con il motivo**: carie su un dente assente o da estrarre («Non proposte»), stessa prestazione già aperta sullo stesso dente (esclusa, recuperabile con «Aggiungi comunque»);
 - il server applica le **stesse regole** (`PlanItemApplicabilityService`) alla creazione da odontogramma, all'aggiunta e al singolo `addItem`: FDI valido, prestazione attiva, posizione, stato del dente (`service_catalog.requires_natural_tooth`), superfici valide. Tutti i problemi in un'unica risposta `422 SERVICE_NOT_APPLICABLE`;
@@ -100,7 +100,9 @@ DentalFinding
   supersedes_id · void_reason   ← storia, non sovrascrittura
 ```
 
-Il rendering grafico si genera dai dati. Un'immagine dell'odontogramma può essere prodotta
+Il rendering grafico si genera dai dati. Dalla 0.7.0 ci sono due rendering, **schematico** e
+**anatomico** (#139, parte A): stessi reperti, superfici e origine, solo disegnati in modo diverso
+(vedi [03-Frontend](03-Frontend.md)). Un'immagine dell'odontogramma può essere prodotta
 come snapshot leggibile, ma non è mai la fonte.
 
 Questo abilita il **confronto tra date** — cioè la ricostruzione dell'evoluzione clinica

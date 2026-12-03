@@ -29,6 +29,15 @@ Componenti condivisi introdotti di recente:
 - `shared/components/odontogram-chart/` (#67): odontogramma in **sola lettura** per il
   confronto prima/dopo. Geometria, colori ed etichette stanno in
   `shared/odontogram/odontogram-render.ts`, usato anche dal tab Odontogramma editabile;
+- `shared/components/odontogram-anatomic/` + `shared/odontogram/anatomy/` (#139, parte A): la **vista
+  anatomica** dell'odontogramma, affiancata alla vista schematica nel tab editabile e nelle viste in sola
+  lettura (storico episodi, scheda paziente della seduta). Ogni dente è disegnato dal lato vestibolare (con le
+  radici) e dall'alto (occlusale), adulti e bambini. Il modulo `anatomy/` tiene geometria e dati generati; i
+  disegni sono SVG di **Advanced Odontogram** (Zoltán Dul, licenza MIT), alleggeriti da uno strumento del repo
+  applicativo (`frontend/tools/odontogram-anatomy/`), con licenza e `THIRD-PARTY-NOTICES` nel repo. La vista
+  cambia solo il **disegno**, non i dati: condizioni, superfici, API e modello restano quelli della vista
+  schematica. Un service ricorda la vista scelta sul dispositivo. I disegni restano fuori dal ramo `master`
+  (vetrina e produzione) finché non arrivano la conferma dell'autore e il parere legale (#194);
 - `shared/components/episode-prompt/` + `core/services/episode-guard.service.ts` (#67): la
   richiesta di apertura dell'episodio, montata una volta nella shell. I componenti che salvano
   dati clinici chiamano `ensureEpisode(patientId)` **prima** del salvataggio; per i ruoli non

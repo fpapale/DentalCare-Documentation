@@ -1,10 +1,10 @@
 {
   "_nota": "Ultimo commit documentato per ogni sottoprogetto. Lo aggiorna solo doc-sync, nella stessa PR che documenta il delta.",
   "dentalcare-core": {
-    "commit": "9d3558c0e8b1237765ec8714cd576e324ef6d60d",
-    "versione": "0.6.9",
+    "commit": "8c5daa5194a5456226f60617927136e204631031",
+    "versione": "0.7.0",
     "documentato_il": "2026-12-03",
-    "nota": "0.6.9: seguiti del confine «per medico». #182 registro degli accessi coerente (un solo DENIED con la regola scope:per_provider, controllo prima della lettura su download e stream) e autore con l'utente vero per preventivi e richiami del Copilot; #183 regola di visibilità in un punto solo e bozze orfane visibili e firmabili dall'autore in «Note da firmare». #24 e #25 collaudate con le utenze demo; nuova proposta #186; contrasto AA di tre testi della landing; una frase nella lezione Academy «Diagnosi, prescrizioni e documenti», manuale rigenerato; sincronizzazione del CKM per la lezione cambiata; nessuna funzione nuova, nessuna patch del database"
+    "nota": "0.7.0: odontogramma con vista anatomica (#139, parte A), accanto alla schematica, scelta e ricordata sul dispositivo; disegni SVG di Advanced Odontogram (MIT), dati/API/database invariati; fuori da master finché non arrivano conferma dell'autore e parere legale (#194). #189 il paziente si apre sulla Cartella Clinica; #191 via il contatore «Sani»; etichette rinominate (trattamento endodontico, ponte pilastro/elemento, dentatura, incluso in «assente o non erotto»); pannello del dente a pulsanti per superficie e ancorato; reperti AI con segno «AI» non applicato; ricarica dopo il salvataggio e blocco del tab dopo un caricamento non riuscito; colori più contrastati. Sei lezioni Academy aggiornate, manuale rigenerato; nuove proposte #187, #188, #190, #192, #193, #194; nessuna patch del database. Da risincronizzare il CKM per le sei lezioni."
   },
   "dentalcare-clinical-knowledge": {
     "commit": "b0cee356511441e1d18339fc2f69b6fe40dec518",

@@ -820,7 +820,7 @@ Il percorso del medico (dentista, chirurgo, ortodontista): dalla prima visita al
 
 | Tappa | Cosa fai | Lezione |
 |---|---|---|
-| Prima visita | anamnesi, odontogramma, radiografie | [L'odontogramma](MANUALE_UTENTE.md#lezione-odontogramma), [Analisi AI delle radiografie](MANUALE_UTENTE.md#lezione-analisi-ai-radiografie) |
+| Prima visita | anamnesi, odontogramma (vista anatomica o schematica), radiografie | [L'odontogramma](MANUALE_UTENTE.md#lezione-odontogramma), [Analisi AI delle radiografie](MANUALE_UTENTE.md#lezione-analisi-ai-radiografie) |
 | Diagnosi | diagnosi e prescrizioni | [Diagnosi, prescrizioni e documenti](#lezione-diagnosi-prescrizioni-documenti) |
 | Piano | dal dente al piano di cura | [Genera piano di cura](MANUALE_UTENTE.md#lezione-genera-piano), [Il piano di cura](MANUALE_UTENTE.md#lezione-piano-di-cura) |
 | Preventivo | la segreteria lo prepara dal piano; tu lo verifichi | [Preventivi e avanzamento](#lezione-preventivi) |

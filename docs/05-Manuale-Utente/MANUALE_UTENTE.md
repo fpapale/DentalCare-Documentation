@@ -431,7 +431,7 @@ Il percorso del medico (dentista, chirurgo, ortodontista): dalla prima visita al
 
 | Tappa | Cosa fai | Lezione |
 |---|---|---|
-| Prima visita | anamnesi, odontogramma, radiografie | [L'odontogramma](#lezione-odontogramma), [Analisi AI delle radiografie](#lezione-analisi-ai-radiografie) |
+| Prima visita | anamnesi, odontogramma (vista anatomica o schematica), radiografie | [L'odontogramma](#lezione-odontogramma), [Analisi AI delle radiografie](#lezione-analisi-ai-radiografie) |
 | Diagnosi | diagnosi e prescrizioni | [Diagnosi, prescrizioni e documenti](#lezione-diagnosi-prescrizioni-documenti) |
 | Piano | dal dente al piano di cura | [Genera piano di cura](#lezione-genera-piano), [Il piano di cura](#lezione-piano-di-cura) |
 | Preventivo | la segreteria lo prepara dal piano; tu lo verifichi | [Preventivi e avanzamento](#lezione-preventivi) |
@@ -692,6 +692,8 @@ La scheda paziente raccoglie tutto ciò che riguarda una persona, diviso in sche
 | **Odontogramma** | la mappa dei denti |
 | **Piani di Cura** | le terapie previste e il loro avanzamento |
 | **Visite di controllo**, **Preventivi**, **Documenti** | ciò che il nome dice |
+
+Quando apri un paziente, medici, igienisti e il titolare partono dalla **Cartella Clinica**; chi non vede le schede cliniche, come la segreteria, dalla **Panoramica**. Se arrivi da un appuntamento si apre la Panoramica, con l'appuntamento evidenziato.
 
 In testa, accanto al nome, compaiono le **allerte** (per esempio un'allergia) e, quando c'è, l'episodio aperto: *Visita in corso* o *Contatto aperto*.
 
@@ -972,7 +974,7 @@ La scheda di seduta è la schermata del medico con il paziente in poltrona: dice
 
 #### Cosa mostra
 
-In alto paziente, data, orario, poltrona e medico e, in evidenza, gli **alert clinici**. Il pulsante **Scheda paziente** apre una sintesi sopra la seduta, senza uscire: allerte e anamnesi, odontogramma attuale (con i denti di oggi evidenziati), piani di cura aperti, ultime visite. Si chiude con la ✕ o con Esc.
+In alto paziente, data, orario, poltrona e medico e, in evidenza, gli **alert clinici**. Il pulsante **Scheda paziente** apre una sintesi sopra la seduta, senza uscire: allerte e anamnesi, odontogramma attuale (nella vista che hai scelto, anatomica o schematica, con i denti di oggi evidenziati da un **contorno verde petrolio**, i denti decidui, quando ci sono, e il segno **AI** sui reperti dell'analisi AI non ancora confermati), piani di cura aperti, ultime visite. Si chiude con la ✕ o con Esc.
 
 Sotto, la seduta si legge in **tre passi numerati**. Il passo a cui sei arrivato è evidenziato; gli altri restano usabili.
 
@@ -1298,20 +1300,40 @@ L'odontogramma è la mappa dei denti del paziente, in notazione **FDI** (11-18, 
 
 #### Due gesti
 
-- **Clic su una superficie** (occlusale, vestibolare, linguale, mesiale, distale) per segnare **carie**, **otturazione** o **sano** su quella superficie.
-- **Clic sul pallino** in alto a destra del dente per le condizioni del **dente intero**: corona, mancante, estratto, impianto, ponte (pilastro o elemento), devitalizzato, da estrarre, incluso.
+- **Clic su una superficie** (occlusale, mesiale, distale, vestibolare, linguale o palatale) per segnare **carie**, **otturazione** o **sano** su quella superficie. Su incisivi e canini la superficie occlusale si chiama **incisale**.
+- **Clic sul pallino** in alto a destra del dente per le condizioni del **dente intero**: corona, mancante, estratto, impianto, **ponte (pilastro)**, **ponte (elemento intermedio)**, **trattamento endodontico**, da estrarre. **Incluso** sta nel gruppo *Assente o non erotto*.
 
-Le modifiche si vedono subito ma diventano definitive solo con **Salva**.
+Nella vista anatomica i gesti sono gli stessi: tocchi la superficie nel disegno, oppure il dente fuori dalle superfici, per esempio sulla radice, per il **dente intero**.
+
+Il pannello che si apre scrive dente e superficie per esteso, per esempio *Dente 36 — Distale*. In alto trovi la riga **Superficie**, con un pulsante per ogni superficie e per il dente intero: sul tablet è il modo più sicuro per scegliere quella giusta, e su un dente assente c'è solo **Dente intero**. Le modifiche si vedono subito ma diventano definitive solo con **Salva**.
+
+#### Due viste
+
+Sopra l'odontogramma l'interruttore **Vista: Anatomica | Schematica** cambia il disegno, non i dati. La scelta resta su quel dispositivo; all'inizio vale *Schematica*.
+
+- **Schematica** — il disegno a quadratini di sempre.
+- **Anatomica** — per ogni dente la riga **Vestibolare** (il dente visto dal lato vestibolare, con le radici) e la riga **Occlusale**. Gli anteriori, nella riga occlusale, hanno una forma semplice.
+
+Solo nella vista anatomica trovi anche **Mostra: Stato | Piano di cura**:
+
+- **Stato** è la vista normale, quella in cui si modifica.
+- **Piano di cura** contorna a **trattini blu** i denti con voci aperte nei piani; sotto il disegno c'è l'elenco delle voci (prestazione, piano e stato), con **Nell'altra dentatura** e **Senza dente** per le voci che non trovano il dente. In questa modalità il tocco su un dente mostra le sue voci e **non modifica nulla**: per cambiare lo stato torna su *Stato*.
 
 #### La legenda
 
-I colori sono divisi in tre famiglie, che contano per il resto del programma:
+La legenda sta sopra il disegno. I colori sono divisi in tre famiglie, che contano per il resto del programma:
 
-- **da curare** — carie, da estrarre, incluso;
-- **già curato** — otturazione, corona, impianto, ponte, devitalizzato;
-- **assente** — mancante, estratto.
+- **da curare** — carie, da estrarre (nella vista anatomica in rosso: la carie piena sulla superficie, il dente da estrarre con una croce);
+- **già curato** — otturazione o restauro, corona, impianto, ponte, trattamento endodontico (nella vista anatomica in azzurro, tranne l'impianto, che è grigio);
+- **assente o non erotto** — mancante, estratto (in grigio, con righe oblique e la scritta *assente* o *estratto*), più **incluso**, disegnato spostato dentro l'osso.
 
-Il pulsante **Genera piano di cura** parte proprio da qui: propone cure solo per ciò che è *da curare*.
+Nella vista anatomica l'**impianto** è una vite grigia con la sigla *I*; la **corona** ha il contorno azzurro; il **ponte** ha una barra fra il pilastro e l'elemento intermedio; nel **trattamento endodontico** i canali sono azzurri. Le superfici registrate restano visibili anche su un dente con corona o trattamento endodontico.
+
+Il segno **AI** (puntini ambra e sigla *AI*, in entrambe le viste) indica un reperto dell'analisi AI **da confermare**: non ha un colore clinico e non cambia il disegno del dente. Se il reperto è sbagliato, modificalo o toglilo e salva: il segno sparisce. Se è giusto, per ora resta segnato come da confermare: il pulsante «Conferma» non c'è ancora. Attenzione: **Genera piano di cura** oggi propone anche i reperti AI, senza la sigla.
+
+In calce leggi due note: *Dente senza segni: nessun reperto registrato* e *Disegni illustrativi: radici, canali, gengiva e osso non sono quelli del paziente*. Se non c'è nessuna riga compare *Odontogramma non ancora compilato*.
+
+Il pulsante **Genera piano di cura** parte proprio da qui: propone cure per ciò che è *da curare*, carie e da estrarre, e per due assenze, *mancante* e *incluso*: decidi tu cosa tenere.
 
 #### Da sapere
 
@@ -1320,7 +1342,7 @@ Il pulsante **Genera piano di cura** parte proprio da qui: propone cure solo per
 
 #### Prova nel programma
 
-Apri l'odontogramma di *Elena Mancini*, segna una carie sulla superficie occlusale del 36 e salva. Leggi con attenzione la finestra che compare.
+Apri l'odontogramma di *Elena Mancini*, passa alla vista **Anatomica**, segna una carie sulla superficie occlusale del 36 e salva. Leggi con attenzione la finestra che compare.
 
 <a id="lezione-genera-piano"></a>
 
@@ -1334,9 +1356,9 @@ Dall'odontogramma salvato il programma può **proporre** un piano di cura: tu sc
 
 #### Come ragiona
 
-1. Solo le condizioni **da curare** generano una proposta: carie, da estrarre, mancante, incluso. Corone, impianti e devitalizzazioni sono cure già fatte e non vengono riproposte.
+1. Generano una proposta le condizioni **da curare**, carie e da estrarre, e due assenze, mancante e incluso (che nell'odontogramma stanno fra gli *assenti o non erotti*, ma si possono ancora proporre). Corone, ponti, impianti e trattamenti endodontici sono cure già fatte e non vengono riproposte.
 2. Le carie di uno stesso dente si raggruppano con le loro superfici: la prestazione proposta (otturazione mono, bi o trifacciale) dipende da quante sono. Le superfici arrivano nel piano e da lì nella scheda di seduta.
-3. Una carie su un dente mancante, estratto o da estrarre **non** viene proposta: compare fra le **Non proposte**, con il motivo.
+3. Una carie su un dente mancante, estratto, da estrarre o sostituito da un impianto o da un elemento di ponte **non** viene proposta: compare fra le **Non proposte**, con il motivo.
 4. Se la stessa prestazione è già aperta sullo stesso dente in un altro piano, la riga è **esclusa** e dice in quale piano si trova. Puoi comunque riprenderla con **Aggiungi comunque**.
 5. Per ogni dente le tendine offrono solo le prestazioni ammesse: niente otturazioni su un impianto.
 
@@ -1344,7 +1366,9 @@ Alla fine scegli **Nuovo piano** o **Aggiungi a piano esistente** e confermi.
 
 #### Da sapere
 
-Il pulsante è disattivato se ci sono modifiche non salvate: il piano parte sempre da ciò che è registrato, non da ciò che stai ancora disegnando. Le proposte seguono i **Default per condizione** del listino, che trovi in **Prestazioni**.
+Il funzionamento è lo stesso in entrambe le viste dell'odontogramma, anatomica e schematica: decidi sempre tu cosa tenere. Il pulsante è disattivato se ci sono modifiche non salvate: il piano parte sempre da ciò che è registrato, non da ciò che stai ancora disegnando. Le proposte seguono i **Default per condizione** del listino, che trovi in **Prestazioni**.
+
+Oggi anche i reperti dell'analisi AI non ancora confermati generano proposte, e nel riquadro non hanno la sigla AI: prima di confermare controlla il dente nell'odontogramma.
 
 #### Prova nel programma
 
@@ -1417,7 +1441,7 @@ All'apertura il programma salva la **situazione d'ingresso** (anamnesi e allerte
 #### Cosa vedi
 
 - l'elenco degli episodi, filtrabile per visite o contatti, con il numero di cambiamenti;
-- per l'episodio scelto, **cosa è cambiato** area per area e l'**odontogramma prima e dopo** affiancati;
+- per l'episodio scelto, **cosa è cambiato** area per area e l'**odontogramma prima e dopo** nella vista (anatomica o schematica) che hai scelto, affiancati nella schematica e uno sotto l'altro nell'anatomica, che è più larga: compaiono anche i denti decidui, quando ci sono, i denti cambiati hanno un **contorno verde petrolio** e i reperti dell'analisi AI non ancora confermati il segno **AI**;
 - il **riepilogo**, una riga per cambiamento (per esempio *36 O, M, D: carie → otturazione*), composto dal programma a partire dai dati;
 - **Confronta**, quando gli episodi sono almeno due, per metterne a confronto due qualsiasi.
 

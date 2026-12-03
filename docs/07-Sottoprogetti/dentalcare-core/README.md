@@ -1,6 +1,6 @@
 # dentalcare-core — Oravelys (DentalCare Pro)
 
-**Ultimo allineamento:** 03/12/2026 · versione **0.6.9** in collaudo · commit `9d3558c`
+**Ultimo allineamento:** 03/12/2026 · versione **0.7.0** in collaudo · commit `8c5daa5`
 
 ## Cos'è
 
@@ -12,7 +12,7 @@ Frontend Angular, backend Spring Boot, PostgreSQL con uno schema per tenant, Min
 
 ## Funzioni
 
-Moduli clinici (pazienti, anamnesi, cartella, odontogramma, piani di cura, agenda, sedute, storico degli episodi), amministrativi (preventivi, fatturazione, listino, magazzino, richiami, avvisi) e di piattaforma (account e cliniche, utenti e ruoli, Copilot, Academy, ambienti di prova). Stato per release in [Release 1.x](../../03-Product-Roadmap/Release-1.x.md) e [Product Roadmap](../../03-Product-Roadmap/Product-Roadmap.md); uso nel [Manuale utente](../../05-Manuale-Utente/README.md), generato dalle lezioni dell'Academy.
+Moduli clinici (pazienti, anamnesi, cartella, odontogramma, piani di cura, agenda, sedute, storico degli episodi), amministrativi (preventivi, fatturazione, listino, magazzino, richiami, avvisi) e di piattaforma (account e cliniche, utenti e ruoli, Copilot, Academy, ambienti di prova). Dalla 0.7.0 l'odontogramma ha due viste, **schematica** e **anatomica** (disegni per dente con radici e viste occlusali), scelte dal medico e ricordate sul dispositivo; stessi dati, API e database (#139, parte A in collaudo). Stato per release in [Release 1.x](../../03-Product-Roadmap/Release-1.x.md) e [Product Roadmap](../../03-Product-Roadmap/Product-Roadmap.md); uso nel [Manuale utente](../../05-Manuale-Utente/README.md), generato dalle lezioni dell'Academy.
 
 ## Versione e configurazione
 

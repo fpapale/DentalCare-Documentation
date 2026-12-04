@@ -73,7 +73,7 @@ TreatmentPlanItem (piano di cura del paziente)
 
 «Genera piano di cura» serve a non dimenticare nulla, non a decidere al posto del medico:
 
-- propone solo ciò che l'odontogramma indica **da fare**: `cavity` sulle superfici, `to_extract`, `missing`, `impacted` sul dente intero. Corona, impianto, ponte e trattamento endodontico (già «devitalizzato») sono cure presenti e non si ripropongono;
+- propone solo ciò che l'odontogramma indica **da fare**: `cavity` sulle superfici, `to_extract`, `missing`, `impacted` sul dente intero. Corona, impianto, ponte e trattamento endodontico (già «devitalizzato») sono cure presenti e non si ripropongono. Un reperto di origine `ai` ancora da confermare **non è stato clinico** (0.7.1, #188): non si propone e compare fra le «Non proposte» con il motivo, finché il medico non lo registra a suo nome;
 - una voce per condizione: le carie di un dente diventano un'unica otturazione con le sue superfici, e la prestazione dipende dal numero di superfici (`condition_service_defaults.surface_count`);
 - ciò che si scarta resta **visibile con il motivo**: carie su un dente assente o da estrarre («Non proposte»), stessa prestazione già aperta sullo stesso dente (esclusa, recuperabile con «Aggiungi comunque»);
 - il server applica le **stesse regole** (`PlanItemApplicabilityService`) alla creazione da odontogramma, all'aggiunta e al singolo `addItem`: FDI valido, prestazione attiva, posizione, stato del dente (`service_catalog.requires_natural_tooth`), superfici valide. Tutti i problemi in un'unica risposta `422 SERVICE_NOT_APPLICABLE`;

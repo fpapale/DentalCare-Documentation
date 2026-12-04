@@ -1,6 +1,6 @@
 # Oravelys — Guida per il medico e l'igienista
 
-> Versione 3 dicembre 2026. Generato dalle lezioni dell'**Academy**, il manuale ufficiale dentro il programma (`tools/genera_manuale.py`): per correggerlo si corregge la lezione e si rigenera. Le schermate vengono dall'ambiente dimostrativo: nomi e dati dei pazienti sono fittizi.
+> Versione 4 dicembre 2026. Generato dalle lezioni dell'**Academy**, il manuale ufficiale dentro il programma (`tools/genera_manuale.py`): per correggerlo si corregge la lezione e si rigenera. Le schermate vengono dall'ambiente dimostrativo: nomi e dati dei pazienti sono fittizi.
 
 Il percorso dice cosa fare e in che ordine; le lezioni che richiama seguono, nell'ordine in cui compaiono. Il resto è nel [manuale integrale](MANUALE_UTENTE.md).
 
@@ -385,7 +385,7 @@ La legenda sta sopra il disegno. I colori sono divisi in tre famiglie, che conta
 
 Nella vista anatomica l'**impianto** è una vite grigia con la sigla *I*; la **corona** ha il contorno azzurro; il **ponte** ha una barra fra il pilastro e l'elemento intermedio; nel **trattamento endodontico** i canali sono azzurri. Le superfici registrate restano visibili anche su un dente con corona o trattamento endodontico.
 
-Il segno **AI** (puntini ambra e sigla *AI*, in entrambe le viste) indica un reperto dell'analisi AI **da confermare**: non ha un colore clinico e non cambia il disegno del dente. Se il reperto è sbagliato, modificalo o toglilo e salva: il segno sparisce. Se è giusto, per ora resta segnato come da confermare: il pulsante «Conferma» non c'è ancora. Attenzione: **Genera piano di cura** oggi propone anche i reperti AI, senza la sigla.
+Il segno **AI** (puntini ambra e sigla *AI*, in entrambe le viste) indica un reperto proposto dall'intelligenza artificiale che nessun medico ha confermato: **non è una diagnosi**, non ha un colore clinico e non cambia il disegno del dente. Controlla il dente sulla radiografia e alla visita. Se il reperto è sbagliato, modificalo o toglilo e salva: il segno sparisce. Se è giusto, il pulsante «Conferma» non c'è ancora: toglilo e salva, poi registra tu la condizione che hai visto, sul dente e sulle superfici giuste, e salva di nuovo. Da lì è a tuo nome. Se lo togli e lo rimetti senza salvare in mezzo, resta AI. Un reperto AI non conta come stato del dente: **Genera piano di cura** non lo propone e lo elenca fra le *Non proposte*. L'analisi delle radiografie non scrive nell'odontogramma: i reperti AI che vedi sono stati scritti prima di questa versione, da analisi precedenti o nei vecchi dati d'esempio dell'ambiente di prova. Anche se cancelli la radiografia, il reperto resta AI finché non lo registri tu. In questi reperti una lesione periapicale può comparire come «trattamento endodontico» e la carie è sempre sulla superficie vestibolare: fidati della radiografia e della visita, non della condizione scritta.
 
 In calce leggi due note: *Dente senza segni: nessun reperto registrato* e *Disegni illustrativi: radici, canali, gengiva e osso non sono quelli del paziente*. Se non c'è nessuna riga compare *Odontogramma non ancora compilato*.
 
@@ -526,11 +526,11 @@ Alla fine scegli **Nuovo piano** o **Aggiungi a piano esistente** e confermi.
 
 Il funzionamento è lo stesso in entrambe le viste dell'odontogramma, anatomica e schematica: decidi sempre tu cosa tenere. Il pulsante è disattivato se ci sono modifiche non salvate: il piano parte sempre da ciò che è registrato, non da ciò che stai ancora disegnando. Le proposte seguono i **Default per condizione** del listino, che trovi in **Prestazioni**.
 
-Oggi anche i reperti dell'analisi AI non ancora confermati generano proposte, e nel riquadro non hanno la sigla AI: prima di confermare controlla il dente nell'odontogramma.
+I reperti dell'analisi AI non ancora confermati (segno *AI* nell'odontogramma) **non** generano proposte: compaiono fra le **Non proposte**, con il motivo. Se dopo la visita il reperto è giusto, registralo a tuo nome nell'odontogramma (come spiega [L'odontogramma](#lezione-odontogramma)) e genera di nuovo il piano.
 
 #### Prova nel programma
 
-Apri l'odontogramma di *Alessandro Neri*: ha carie, un dente mancante, un incluso e una corona. Premi **Genera piano di cura** e osserva cosa viene proposto, cosa no e perché.
+Apri l'odontogramma di *Alessandro Neri*: ha carie su una, due e tre superfici, alcune già in un altro piano, un dente mancante, uno da estrarre, un incluso, un devitalizzato e due corone. Premi **Genera piano di cura** e osserva cosa viene proposto, cosa no e perché.
 
 <a id="lezione-piano-di-cura"></a>
 

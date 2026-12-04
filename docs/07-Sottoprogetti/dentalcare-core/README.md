@@ -1,6 +1,6 @@
 # dentalcare-core — Oravelys (DentalCare Pro)
 
-**Ultimo allineamento:** 03/12/2026 · versione **0.7.0** in collaudo · commit `8c5daa5`
+**Ultimo allineamento:** 04/12/2026 · versione **0.7.1** in collaudo · commit `2408579`
 
 ## Cos'è
 
@@ -20,7 +20,7 @@ Ogni invio in collaudo avanza la versione: sottoversione per funzioni nuove, cor
 
 ## Dati e privacy
 
-Registro delle dichiarazioni DPIA e inventario dei flussi AI in [06-Compliance](../../06-Compliance/dichiarazioni-dpia.md). Con la visibilità «per medico» (modalità `per_provider`) il confine sui dati clinici è deciso dal server: un medico apre la cartella solo dei propri pazienti e di chi ha un appuntamento con lui, agli altri risponde 404 (#24, 0.6.4; collaudata il 03/12/2026). Dalla 0.6.9 ogni accesso respinto dal confine lascia un solo rifiuto nel registro degli accessi (#182) e una bozza su un paziente non più visibile resta leggibile e firmabile dal suo autore, senza aprire la cartella (#183); dettaglio in [07-Security](../../04-Architecture-Handbook/07-Security.md).
+Registro delle dichiarazioni DPIA e inventario dei flussi AI in [06-Compliance](../../06-Compliance/dichiarazioni-dpia.md). Un reperto dell'analisi AI radiologica **non è una diagnosi e non è stato clinico**: dalla 0.7.1 la revisione dell'analisi non scrive più nell'odontogramma, un reperto AI da confermare non è proposto in «Genera piano di cura», non conta come stato del dente e il Copilot non ne fa preventivi; lo registra il medico, a suo nome (#188 in collaudo; conferma reperto per reperto proposta nella #187). Con la visibilità «per medico» (modalità `per_provider`) il confine sui dati clinici è deciso dal server: un medico apre la cartella solo dei propri pazienti e di chi ha un appuntamento con lui, agli altri risponde 404 (#24, 0.6.4; collaudata il 03/12/2026). Dalla 0.6.9 ogni accesso respinto dal confine lascia un solo rifiuto nel registro degli accessi (#182) e una bozza su un paziente non più visibile resta leggibile e firmabile dal suo autore, senza aprire la cartella (#183); dettaglio in [07-Security](../../04-Architecture-Handbook/07-Security.md).
 
 ## Storico
 

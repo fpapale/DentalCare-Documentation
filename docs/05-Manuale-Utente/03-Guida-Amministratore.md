@@ -611,7 +611,7 @@ Apri l'elenco, cerca **Rossi** e apri la scheda di *Marco Rossi*: lo ritroverai 
 
 <a id="lezione-diagnosi-prescrizioni-documenti"></a>
 
-## 6.5 Diagnosi, prescrizioni e documenti
+## 6.6 Diagnosi, prescrizioni e documenti
 
 *Il diario clinico con firma e integrazioni, le terapie in corso e i documenti del paziente.*
 
@@ -821,6 +821,7 @@ Il percorso del medico (dentista, chirurgo, ortodontista): dalla prima visita al
 | Tappa | Cosa fai | Lezione |
 |---|---|---|
 | Prima visita | anamnesi, odontogramma (vista anatomica o schematica), radiografie | [L'odontogramma](MANUALE_UTENTE.md#lezione-odontogramma), [Analisi AI delle radiografie](MANUALE_UTENTE.md#lezione-analisi-ai-radiografie) |
+| Parodontale | rivedi e confermi gli esami parodontali preparati dall'igienista, o li fai tu; la classificazione la scegli tu | [La cartella parodontale](MANUALE_UTENTE.md#lezione-cartella-parodontale) |
 | Diagnosi | diagnosi e prescrizioni | [Diagnosi, prescrizioni e documenti](#lezione-diagnosi-prescrizioni-documenti) |
 | Piano | dal dente al piano di cura | [Genera piano di cura](MANUALE_UTENTE.md#lezione-genera-piano), [Il piano di cura](MANUALE_UTENTE.md#lezione-piano-di-cura) |
 | Preventivo | la segreteria lo prepara dal piano; tu lo verifichi | [Preventivi e avanzamento](#lezione-preventivi) |
@@ -880,6 +881,7 @@ Il percorso dell'igienista: sedute di igiene e mantenimento, visite di controllo
 1. Paziente *Presente* → apri la **scheda di seduta** → **Inizia visita**: [Dal paziente in sala alla visita in corso](MANUALE_UTENTE.md#lezione-inizia-visita).
 2. Registra l'esito delle prestazioni (igiene professionale, levigatura, fluoroprofilassi) e chiudi: [La scheda di seduta](MANUALE_UTENTE.md#lezione-scheda-seduta).
 3. Se trovi qualcosa da segnalare al medico (una carie, una lesione), aggiorna l'odontogramma o scrivi nel diario clinico: [L'odontogramma](MANUALE_UTENTE.md#lezione-odontogramma), [Diagnosi, prescrizioni e documenti](#lezione-diagnosi-prescrizioni-documenti).
+4. Se nella seduta fai il sondaggio parodontale, registralo nella linguetta **Parodontale** e invialo con **Invia al dentista**: lo conferma il dentista. [La cartella parodontale](MANUALE_UTENTE.md#lezione-cartella-parodontale).
 
 #### 3. Il mantenimento
 

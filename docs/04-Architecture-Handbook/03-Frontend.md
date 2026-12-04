@@ -36,8 +36,16 @@ Componenti condivisi introdotti di recente:
   disegni sono SVG di **Advanced Odontogram** (Zoltán Dul, licenza MIT), alleggeriti da uno strumento del repo
   applicativo (`frontend/tools/odontogram-anatomy/`), con licenza e `THIRD-PARTY-NOTICES` nel repo. La vista
   cambia solo il **disegno**, non i dati: condizioni, superfici, API e modello restano quelli della vista
-  schematica. Un service ricorda la vista scelta sul dispositivo. I disegni restano fuori dal ramo `master`
-  (vetrina e produzione) finché non arrivano la conferma dell'autore e il parere legale (#194);
+  schematica. Un service ricorda la vista scelta sul dispositivo; dalla 0.8.0 (#196) la vista predefinita è
+  **anatomica** (`odontogram-view-preference.service.ts`, `DEFAULT_VIEW`), ferma la memoria del dispositivo: chi ha
+  già scelto una vista la ritrova. I disegni restano fuori dal ramo `master` (vetrina e produzione) finché non
+  arrivano la conferma dell'autore e il parere legale (#194);
+- `features/pazienti/parodontale-tab/` + `shared/periodontal/` (#141, 0.8.0): la **linguetta Parodontale**, nascosta
+  alla segreteria. La logica di dominio sta in moduli puri e testati di `shared/periodontal/` (immissione rapida,
+  griglia, indici, perdita di attacco, disegni, classificazione), senza AI; il tab monta griglia, riquadro del dente,
+  riepilogo, dati di rischio, classificazione, confronto e il pulsante del PDF. Un segno **«P»** (`shared/odontogram/
+  perio-marker.ts`) compare nell'odontogramma anatomico sul dente con sondaggio ≥ 6 mm o mobilità ≥ 2 nell'ultimo esame
+  parodontale confermato che l'ha valutato (soglie di sistema, lette dal server); vedi [12-Clinical-Record-Model](12-Clinical-Record-Model.md);
 - `shared/components/episode-prompt/` + `core/services/episode-guard.service.ts` (#67): la
   richiesta di apertura dell'episodio, montata una volta nella shell. I componenti che salvano
   dati clinici chiamano `ensureEpisode(patientId)` **prima** del salvataggio; per i ruoli non

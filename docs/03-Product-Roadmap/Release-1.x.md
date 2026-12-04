@@ -220,7 +220,7 @@ Rimandati consapevolmente al post-Release 1.x:
 - connettore FSE 2.0;
 - portale paziente;
 - terminology service;
-- charting parodontale avanzato ed esame obiettivo strutturato;
+- esame obiettivo strutturato e **charting parodontale avanzato con proposta AI di stadio e grado** (la **cartella parodontale** di base — sei siti, indici, classificazione 2017 scritta dal medico, conferma, confronto e PDF — è in collaudo dalla 0.8.0, #141 Fase 1, senza AI; vedi [storico dentalcare-core](../07-Sottoprogetti/dentalcare-core/storico/2026-12.md));
 - **WhatsApp automatico** (API Meta: promemoria del giorno prima, stato di consegna, risposte) e **prenotazioni e
   disdette via WhatsApp** dei pazienti registrati (#111 fasi B-D, #112);
 - interfaccia nelle **lingue dell'UE** con traduzione assistita (#71);

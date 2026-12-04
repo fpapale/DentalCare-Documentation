@@ -9,8 +9,6 @@
       "concept_follwoup_status",
       "concept_procedure_status",
       "dentalcare_pro_application",
-      "docs_05_manuale_utente_manuale_completo",
-      "docs_05_manuale_utente_manuale_utente",
       "docs_05_manuale_utente_screenshots_02_seg_dashboard",
       "docs_05_manuale_utente_screenshots_03_seg_agenda",
       "docs_05_manuale_utente_screenshots_05_seg_copilot",
@@ -76,9 +74,103 @@
       "workflow_registrazione_seduta"
     ],
     "1": [
-      "aiauditservice_java",
-      "chathistoryservice_java",
-      "chatservice_java",
+      "concept_academy",
+      "concept_fattura",
+      "concept_giulia_ai",
+      "concept_oravelys_app",
+      "concept_role_amministratore",
+      "concept_role_medico",
+      "concept_role_segreteria",
+      "concept_visita_di_controllo",
+      "docs_05_manuale_utente_02_guida_segretaria",
+      "docs_05_manuale_utente_02_guida_segretaria_02_guida_segretaria_front_office",
+      "docs_05_manuale_utente_02_guida_segretaria_0_accesso",
+      "docs_05_manuale_utente_02_guida_segretaria_1_nuovo_paziente_anagrafica",
+      "docs_05_manuale_utente_02_guida_segretaria_2_agenda_e_appuntamenti",
+      "docs_05_manuale_utente_02_guida_segretaria_3_richiami_recall",
+      "docs_05_manuale_utente_02_guida_segretaria_4_preventivi",
+      "docs_05_manuale_utente_02_guida_segretaria_5_fatturazione_e_incassi_50_52_53",
+      "docs_05_manuale_utente_02_guida_segretaria_6_magazzino",
+      "docs_05_manuale_utente_02_guida_segretaria_7_copilot_ai",
+      "docs_05_manuale_utente_02_guida_segretaria_8_ambiente_di_prova_e_academy_69_70",
+      "docs_05_manuale_utente_02_guida_segretaria_creare_un_appuntamento",
+      "docs_05_manuale_utente_02_guida_segretaria_fatturazione",
+      "docs_05_manuale_utente_02_guida_segretaria_gestire_appuntamenti",
+      "docs_05_manuale_utente_02_guida_segretaria_presente_e_in_corso_67",
+      "docs_05_manuale_utente_02_guida_segretaria_riepilogo_giornata_tipo_segretaria",
+      "docs_05_manuale_utente_02_guida_segretaria_spostare_modificare_annullare",
+      "docs_05_manuale_utente_img_01_login",
+      "docs_05_manuale_utente_img_02_segreteria_dashboard",
+      "docs_05_manuale_utente_img_03_segreteria_agenda",
+      "docs_05_manuale_utente_img_06_fatturazione",
+      "docs_05_manuale_utente_img_07_richiami",
+      "docs_05_manuale_utente_manuale_utente_oravelys_docx",
+      "docs_05_manuale_utente_readme",
+      "docs_05_manuale_utente_readme_05_manuale_utente_tenant_demo",
+      "docs_05_manuale_utente_readme__ref__docs_04_architecture_handbook_11_data_encryption",
+      "docs_05_manuale_utente_readme__ref__docs_05_manuale_utente_01_guida_dottoressa",
+      "docs_05_manuale_utente_readme__ref__docs_05_manuale_utente_02_guida_segretaria",
+      "docs_05_manuale_utente_readme__ref__docs_05_manuale_utente_03_guida_amministratore",
+      "docs_05_manuale_utente_readme__ref__docs_05_manuale_utente_manuale_completo",
+      "docs_05_manuale_utente_readme__ref__docs_05_manuale_utente_manuale_utente",
+      "docs_05_manuale_utente_readme__ref__tools_genera_manuale",
+      "docs_05_manuale_utente_readme_accesso_all_applicazione",
+      "docs_05_manuale_utente_readme_account_demo_tenant_demo",
+      "docs_05_manuale_utente_readme_concetti_chiave_glossario_rapido",
+      "docs_05_manuale_utente_readme_convenzioni_del_manuale",
+      "docs_05_manuale_utente_readme_indice",
+      "docs_05_manuale_utente_readme_manuale_con_schermate_reali_per_la_presentazione",
+      "docs_05_manuale_utente_readme_matrice_funzioni_ruolo",
+      "img_academy_02_segreteria_dashboard"
+    ],
+    "2": [
+      "design_partner_program",
+      "docs_02_business_plan_02_business_model_business_model",
+      "docs_02_business_plan_02_business_model_business_model_canvas",
+      "docs_02_business_plan_02_business_model_logica_di_espansione",
+      "docs_02_business_plan_02_business_model_regola_di_monetizzazione",
+      "docs_02_business_plan_02_business_model_revenue_streams",
+      "docs_02_business_plan_02_business_model_segmenti_cliente",
+      "docs_02_business_plan_02_business_model_tesi",
+      "docs_02_business_plan_03_market_strategy_aprile_giugno_2027_vendita_controllata",
+      "docs_02_business_plan_03_market_strategy_canali",
+      "docs_02_business_plan_03_market_strategy_gennaio_marzo_2027_design_partner_program",
+      "docs_02_business_plan_03_market_strategy_go_to_market",
+      "docs_02_business_plan_03_market_strategy_ideal_customer_profile_iniziale",
+      "docs_02_business_plan_03_market_strategy_market_strategy",
+      "docs_02_business_plan_03_market_strategy_messaggio_chiave",
+      "docs_02_business_plan_03_market_strategy_obiettivo",
+      "docs_02_business_plan_03_market_strategy_posizionamento_competitivo",
+      "docs_02_business_plan_03_market_strategy_secondo_semestre_2027_espansione",
+      "docs_02_business_plan_03_market_strategy_segmentazione",
+      "docs_02_business_plan_04_piano_commerciale_customer_success",
+      "docs_02_business_plan_04_piano_commerciale_obiettivi",
+      "docs_02_business_plan_04_piano_commerciale_offerta_di_lancio",
+      "docs_02_business_plan_04_piano_commerciale_packaging_commerciale",
+      "docs_02_business_plan_04_piano_commerciale_partnership",
+      "docs_02_business_plan_04_piano_commerciale_piano_commerciale",
+      "docs_02_business_plan_04_piano_commerciale_processo_di_vendita",
+      "docs_02_business_plan_04_piano_commerciale_regola_commerciale",
+      "docs_02_business_plan_05_marketing_canali",
+      "docs_02_business_plan_05_marketing_content_strategy",
+      "docs_02_business_plan_05_marketing_funnel",
+      "docs_02_business_plan_05_marketing_kpi_marketing",
+      "docs_02_business_plan_05_marketing_marketing",
+      "docs_02_business_plan_05_marketing_messaggi_principali",
+      "docs_02_business_plan_05_marketing_personas",
+      "docs_02_business_plan_05_marketing_posizionamento",
+      "docs_02_business_plan_05_marketing_vincoli_comunicativi",
+      "docs_02_business_plan_business_plan",
+      "docs_02_business_plan_business_plan_add_on_prioritari",
+      "docs_02_business_plan_business_plan_business_plan",
+      "docs_02_business_plan_business_plan_decisione_sui_piani",
+      "docs_02_business_plan_business_plan_documenti",
+      "docs_02_business_plan_business_plan_prossimo_lavoro",
+      "docs_02_business_plan_business_plan_regola_di_prodotto",
+      "docs_02_business_plan_business_plan_roadmap_commerciale",
+      "docs_02_business_plan_business_plan_sintesi"
+    ],
+    "3": [
       "concept_application_policy_ner",
       "concept_dual_engine_ner",
       "concept_fail_closed_engine",
@@ -89,44 +181,86 @@
       "concept_ner_model_03b",
       "concept_ner_model_spacy",
       "concept_pass_through_mode",
-      "dentalcareaitools",
+      "docs_04_architecture_handbook_14_llm_ner_gateway_14_llm_ner_gateway_demo_simulator",
+      "docs_04_architecture_handbook_14_llm_ner_gateway_1_visione_architetturale_e_ruolo_nel_sistema",
+      "docs_04_architecture_handbook_14_llm_ner_gateway_2_1_autenticazione_client_tramite_jwt_es256_curva_ellittica_p_256",
+      "docs_04_architecture_handbook_14_llm_ner_gateway_2_2_policy_di_sanitizzazione_per_finalit\u00e0_applicationpolicy",
+      "docs_04_architecture_handbook_14_llm_ner_gateway_2_modello_di_sicurezza_e_controllo_accessi",
+      "docs_04_architecture_handbook_14_llm_ner_gateway_3_1_filosofia_di_progetto_e_architettura_dual_engine",
+      "docs_04_architecture_handbook_14_llm_ner_gateway_3_2_il_modello_fine_tuned_specializzato_llm_ner_dentalcare_0_3b_modernbert",
+      "docs_04_architecture_handbook_14_llm_ner_gateway_3_3_il_modello_baseline_e_fallback_spacy_it_core_news_lg",
+      "docs_04_architecture_handbook_14_llm_ner_gateway_3_4_pipeline_di_post_processing_ed_euristiche_a_doppia_lettura_dual_pass",
+      "docs_04_architecture_handbook_14_llm_ner_gateway_3_5_livello_deterministico_algoritmico_validatori_checksum_ed_entit\u00e0_estese",
+      "docs_04_architecture_handbook_14_llm_ner_gateway_3_6_tabella_comparativa_sinottica_dei_modelli_ner",
+      "docs_04_architecture_handbook_14_llm_ner_gateway_3_i_modelli_di_named_entity_recognition_ner_e_motore_dual_engine",
+      "docs_04_architecture_handbook_14_llm_ner_gateway_4_1_funzionamento_e_comportamento",
+      "docs_04_architecture_handbook_14_llm_ner_gateway_4_2_telemetria_ed_esposizione_dello_stato",
+      "docs_04_architecture_handbook_14_llm_ner_gateway_4_modalit\u00e0_pass_through_pass_through_mode",
+      "docs_04_architecture_handbook_14_llm_ner_gateway_5_1_funzionalit\u00e0_principali",
+      "docs_04_architecture_handbook_14_llm_ner_gateway_5_2_gli_11_scenari_preconfigurati_di_dentalcare",
+      "docs_04_architecture_handbook_14_llm_ner_gateway_5_llm_gateway_demo_suite_di_collaudo_e_simulatore_side_by_side",
+      "docs_04_architecture_handbook_14_llm_ner_gateway_6_1_ambiente_di_produzione_staging_docker_server_server_app",
+      "docs_04_architecture_handbook_14_llm_ner_gateway_6_2_relazioni_di_rete_e_isolamento",
+      "docs_04_architecture_handbook_14_llm_ner_gateway_6_mappatura_porte_e_topologia_di_rete",
+      "docs_04_architecture_handbook_14_llm_ner_gateway_7_1_scripts_install_llm_gateway_sh_installazione_da_zero",
+      "docs_04_architecture_handbook_14_llm_ner_gateway_7_2_scripts_update_llm_gateway_sh_aggiornamento_continuo_idempotente",
+      "docs_04_architecture_handbook_14_llm_ner_gateway_7_script_di_deploy_e_gestione_server_server_app",
+      "docs_04_architecture_handbook_14_llm_ner_gateway_8_1_risultati_della_test_suite",
+      "docs_04_architecture_handbook_14_llm_ner_gateway_8_2_rilevanza_per_la_conformit\u00e0_gdpr_e_ai_act",
+      "docs_04_architecture_handbook_14_llm_ner_gateway_8_evidenze_di_collaudo_e_conformit\u00e0_regolatoria",
       "docs_04_architecture_handbook_14_llm_ner_gateway__ref__docs_04_architecture_handbook_14_llm_ner_gateway",
-      "docs_06_compliance_dichiarazioni_dpia",
+      "docs_04_architecture_handbook_14_llm_ner_gateway_principi_di_progetto_chiave",
+      "docs_04_architecture_handbook_14_llm_ner_gateway_principio_di_continuit\u00e0_e_graceful_degradation",
       "docs_06_compliance_inventario_flussi_ai_dpo",
-      "docs_06_compliance_inventario_flussi_ai_per_dpo",
-      "docs_06_compliance_inventario_flussi_ai_per_dpo_1_bis_tabella_per_il_ropa_art_30",
-      "docs_06_compliance_inventario_flussi_ai_per_dpo_1_quadro_in_una_pagina",
-      "docs_06_compliance_inventario_flussi_ai_per_dpo_2_1_quali_dati_personali_escono_verso_il_fornitore_del_modello",
-      "docs_06_compliance_inventario_flussi_ai_per_dpo_2_2_il_fornitore_usa_i_dati_per_addestrare_i_propri_modelli",
-      "docs_06_compliance_inventario_flussi_ai_per_dpo_2_3_dove_sono_trattati_i_dati_serve_un_trasferimento_extra_ue",
-      "docs_06_compliance_inventario_flussi_ai_per_dpo_2_4_quanto_a_lungo_restano_i_dati_dentro_l_applicazione",
-      "docs_06_compliance_inventario_flussi_ai_per_dpo_2_5_che_misure_di_sicurezza_sono_gi\u00e0_implementate",
-      "docs_06_compliance_inventario_flussi_ai_per_dpo_2_6_il_trattamento_si_pu\u00f2_disattivare_con_quale_granularit\u00e0",
-      "docs_06_compliance_inventario_flussi_ai_per_dpo_2_7_i_dati_inviati_sono_minimizzati",
-      "docs_06_compliance_inventario_flussi_ai_per_dpo_2_le_domande_che_il_dpo_porr\u00e0_con_la_risposta_dal_codice",
-      "docs_06_compliance_inventario_flussi_ai_per_dpo_3_cosa_chiedere_nel_dpa_art_28_checklist_tecnica",
-      "docs_06_compliance_inventario_flussi_ai_per_dpo_4_errori_intelligenti_54_scheda_di_dettaglio",
-      "docs_06_compliance_inventario_flussi_ai_per_dpo_5_riferimenti",
-      "docs_06_compliance_inventario_flussi_ai_per_dpo_6_stato_e_prossimo_passo",
-      "docs_06_compliance_inventario_flussi_ai_per_dpo__ref__docs_04_architecture_handbook_14_llm_ner_gateway",
-      "docs_06_compliance_inventario_flussi_ai_per_dpo_inventario_dei_flussi_ai_risposte_tecniche_per_il_dpo",
-      "docs_06_compliance_inventario_flussi_ai_per_dpo_punti_aperti_tracciati_non_ancora_affrontati",
-      "docs_07_sottoprogetti_dentalcare_core_readme",
-      "docs_07_sottoprogetti_dentalcare_core_readme__ref__docs_03_product_roadmap_product_roadmap",
-      "docs_07_sottoprogetti_dentalcare_core_readme__ref__docs_03_product_roadmap_release_1x",
-      "docs_07_sottoprogetti_dentalcare_core_readme__ref__docs_04_architecture_handbook_01_overview",
-      "docs_07_sottoprogetti_dentalcare_core_readme__ref__docs_04_architecture_handbook_architecture_handbook",
-      "docs_07_sottoprogetti_dentalcare_core_storico_2026_12",
-      "docs_07_sottoprogetti_dentalcare_core_storico_2026_12__ref__docs_04_architecture_handbook_03_frontend",
-      "docs_07_sottoprogetti_dentalcare_core_storico_2026_12__ref__docs_04_architecture_handbook_04_ai",
-      "docs_07_sottoprogetti_dentalcare_core_storico_2026_12__ref__docs_04_architecture_handbook_07_security",
-      "docs_07_sottoprogetti_dentalcare_core_storico_2026_12__ref__docs_04_architecture_handbook_12_clinical_record_model",
-      "errorexplanationservice_java",
       "repo_llm_gateway_demo",
-      "repo_llm_ner_gateway",
-      "tenantencryptionservice_java"
+      "repo_llm_ner_gateway"
     ],
-    "2": [
+    "4": [
+      "concept_clips",
+      "readme",
+      "readme_1_studio_di_fattibilit\u00e0_visione_docs_01_studio_di_fattibilita",
+      "readme_2_business_plan_docs_02_business_plan",
+      "readme_3_product_roadmap_specifiche_docs_03_product_roadmap",
+      "readme_4_manuale_architetturale_docs_04_architecture_handbook",
+      "readme_5_manuale_utente_docs_05_manuale_utente",
+      "readme_6_compliance_privacy_eu_ai_act_docs_06_compliance",
+      "readme_7_presentazioni_materiali_clinici_docs",
+      "readme__ref__doc_sync_readme",
+      "readme__ref__docs_03_product_roadmap_ai_roadmap",
+      "readme__ref__docs_03_product_roadmap_chairside_voice_agent_spec",
+      "readme__ref__docs_03_product_roadmap_dentalcare_credits_and_reputation_spec",
+      "readme__ref__docs_03_product_roadmap_product_roadmap",
+      "readme__ref__docs_03_product_roadmap_progetti_2026_11_12_fase_4_clinical_intelligence",
+      "readme__ref__docs_03_product_roadmap_progetti_clips_analysis_function_llm",
+      "readme__ref__docs_03_product_roadmap_release_1x",
+      "readme__ref__docs_03_product_roadmap_release_2x",
+      "readme__ref__docs_04_architecture_handbook_01_overview",
+      "readme__ref__docs_04_architecture_handbook_02_backend",
+      "readme__ref__docs_04_architecture_handbook_03_frontend",
+      "readme__ref__docs_04_architecture_handbook_04_ai",
+      "readme__ref__docs_04_architecture_handbook_05_dicom",
+      "readme__ref__docs_04_architecture_handbook_06_multitenancy",
+      "readme__ref__docs_04_architecture_handbook_07_security",
+      "readme__ref__docs_04_architecture_handbook_08_devops",
+      "readme__ref__docs_04_architecture_handbook_09_deployment",
+      "readme__ref__docs_04_architecture_handbook_11_data_encryption",
+      "readme__ref__docs_04_architecture_handbook_12_clinical_record_model",
+      "readme__ref__docs_04_architecture_handbook_13_audit_trail",
+      "readme__ref__docs_04_architecture_handbook_14_llm_ner_gateway",
+      "readme__ref__docs_04_architecture_handbook_15_docs_service",
+      "readme__ref__docs_04_architecture_handbook_17_clinical_event_model_and_predictive_ai",
+      "readme__ref__docs_05_manuale_utente_manuale_utente",
+      "readme__ref__docs_06_compliance_ai_act_compliance",
+      "readme__ref__docs_06_compliance_dichiarazioni_dpia",
+      "readme__ref__docs_06_compliance_fase_4_clinical_intelligence_dpia_addendum",
+      "readme__ref__docs_06_compliance_inventario_flussi_ai_per_dpo",
+      "readme__ref__docs_07_sottoprogetti_readme",
+      "readme__ref__docs_08_storico_readme",
+      "readme_documentazione_ufficiale_dentalcare_pro",
+      "readme_indice_della_documentazione",
+      "readme_pilastri_del_progetto"
+    ],
+    "5": [
       "concept_aes256gcm",
       "concept_blind_index",
       "concept_configmasterkeyprovider",
@@ -170,46 +304,52 @@
       "setup_coll_sh",
       "setup_sh"
     ],
-    "3": [
-      "concept_ai_native_platform",
-      "concept_dentalcare_pro",
-      "concept_multitenancy",
-      "docs_01_studio_di_fattibilita_05_swot",
-      "docs_01_studio_di_fattibilita_05_swot_05_analisi_swot",
-      "docs_01_studio_di_fattibilita_05_swot_1_introduzione",
-      "docs_01_studio_di_fattibilita_05_swot_2_matrice_swot",
-      "docs_01_studio_di_fattibilita_05_swot_3_1_ai_first",
-      "docs_01_studio_di_fattibilita_05_swot_3_2_ecosistema_integrato",
-      "docs_01_studio_di_fattibilita_05_swot_3_3_architettura_moderna",
-      "docs_01_studio_di_fattibilita_05_swot_3_4_visione_di_lungo_periodo",
-      "docs_01_studio_di_fattibilita_05_swot_3_strengths",
-      "docs_01_studio_di_fattibilita_05_swot_4_weaknesses",
-      "docs_01_studio_di_fattibilita_05_swot_5_opportunities",
-      "docs_01_studio_di_fattibilita_05_swot_6_threats",
-      "docs_01_studio_di_fattibilita_05_swot_7_strategie_di_mitigazione",
-      "docs_01_studio_di_fattibilita_05_swot_8_swot_tows",
-      "docs_01_studio_di_fattibilita_05_swot_9_conclusioni",
-      "docs_01_studio_di_fattibilita_05_swot_assenza_di_referenze_iniziali",
-      "docs_01_studio_di_fattibilita_05_swot_cogliere_le_opportunit\u00e0",
-      "docs_01_studio_di_fattibilita_05_swot_competitor_consolidati",
-      "docs_01_studio_di_fattibilita_05_swot_compliance",
-      "docs_01_studio_di_fattibilita_05_swot_crescita_del_mercato",
-      "docs_01_studio_di_fattibilita_05_swot_dentalcare_pro",
-      "docs_01_studio_di_fattibilita_05_swot_espansione_europea",
-      "docs_01_studio_di_fattibilita_05_swot_evoluzione_normativa",
-      "docs_01_studio_di_fattibilita_05_swot_evoluzione_tecnologica",
-      "docs_01_studio_di_fattibilita_05_swot_giovani_dentisti",
-      "docs_01_studio_di_fattibilita_05_swot_mitigare_le_minacce",
-      "docs_01_studio_di_fattibilita_05_swot_partnership",
-      "docs_01_studio_di_fattibilita_05_swot_ridurre_le_debolezze",
-      "docs_01_studio_di_fattibilita_05_swot_risorse_limitate",
-      "docs_01_studio_di_fattibilita_05_swot_so_strengths_opportunities",
-      "docs_01_studio_di_fattibilita_05_swot_st_strengths_threats",
-      "docs_01_studio_di_fattibilita_05_swot_valorizzare_i_punti_di_forza",
-      "docs_01_studio_di_fattibilita_05_swot_wo_weaknesses_opportunities",
-      "docs_01_studio_di_fattibilita_05_swot_wt_weaknesses_threats"
+    "6": [
+      "docs_04_architecture_handbook_04_ai",
+      "docs_04_architecture_handbook_04_ai_04_ai",
+      "docs_04_architecture_handbook_04_ai_1_1_errori_intelligenti_via_ai_54",
+      "docs_04_architecture_handbook_04_ai_1_2_llm_gateway_trust_boundary_e_anonimizzazione_privacy_preserving",
+      "docs_04_architecture_handbook_04_ai_1_copilot",
+      "docs_04_architecture_handbook_04_ai_2_analisi_radiologica_servizio_python",
+      "docs_04_architecture_handbook_04_ai_3_automazione_conversazionale_n8n_e_assistente_vocale_giulia",
+      "docs_04_architecture_handbook_04_ai_4_storage_degli_asset_ai",
+      "docs_04_architecture_handbook_04_ai_5_governance_e_inventario_flussi_ai_per_il_dpo_55",
+      "docs_04_architecture_handbook_04_ai__ref__docs_03_product_roadmap_ai_roadmap",
+      "docs_04_architecture_handbook_04_ai__ref__docs_03_product_roadmap_progetti_clips_analysisfunctionllm",
+      "docs_04_architecture_handbook_04_ai__ref__docs_03_product_roadmap_release_2x",
+      "docs_04_architecture_handbook_04_ai__ref__docs_04_architecture_handbook_05_dicom",
+      "docs_04_architecture_handbook_04_ai__ref__docs_04_architecture_handbook_14_llm_ner_gateway",
+      "docs_04_architecture_handbook_04_ai__ref__docs_06_compliance_inventario_flussi_ai_per_dpo",
+      "docs_04_architecture_handbook_04_ai_aiinferenceclient",
+      "docs_04_architecture_handbook_04_ai_analysisFunctionLLM",
+      "docs_04_architecture_handbook_04_ai_analysisreconciler",
+      "docs_04_architecture_handbook_04_ai_audit_delle_azioni_ai",
+      "docs_04_architecture_handbook_04_ai_chatcontroller",
+      "docs_04_architecture_handbook_04_ai_chatservice",
+      "docs_04_architecture_handbook_04_ai_clips",
+      "docs_04_architecture_handbook_04_ai_copilot",
+      "docs_04_architecture_handbook_04_ai_copilotcontroller",
+      "docs_04_architecture_handbook_04_ai_copilotsuggestionservice",
+      "docs_04_architecture_handbook_04_ai_dentalcare_ai_service",
+      "docs_04_architecture_handbook_04_ai_dentalcareaaitools",
+      "docs_04_architecture_handbook_04_ai_errorexplanationservice",
+      "docs_04_architecture_handbook_04_ai_gate_di_conferma_delle_scritture_pendingactionservice",
+      "docs_04_architecture_handbook_04_ai_giulia",
+      "docs_04_architecture_handbook_04_ai_hmacverifier",
+      "docs_04_architecture_handbook_04_ai_inmemorytoken_vault",
+      "docs_04_architecture_handbook_04_ai_llmnergateway",
+      "docs_04_architecture_handbook_04_ai_patientdocumentanalysisservice",
+      "docs_04_architecture_handbook_04_ai_pendingactionservice",
+      "docs_04_architecture_handbook_04_ai_prompt_manager",
+      "docs_04_architecture_handbook_04_ai_radiology",
+      "docs_04_architecture_handbook_04_ai_ruoli_e_accesso",
+      "docs_04_architecture_handbook_04_ai_sseemitterregistry",
+      "docs_04_architecture_handbook_04_ai_stack_dell_assistente_vocale",
+      "docs_04_architecture_handbook_04_ai_tracciabilit\u00e0_e_revisione_umana"
     ],
-    "4": [
+    "7": [
+      "access_scope_service",
+      "directives_dentalcare_llm_gateway",
       "docs_03_product_roadmap_release_1_x_10_architettura",
       "docs_03_product_roadmap_release_1_x_11_moduli_core",
       "docs_03_product_roadmap_release_1_x_12_moduli_ai",
@@ -243,12 +383,129 @@
       "docs_03_product_roadmap_release_1_x_8_user_personas",
       "docs_03_product_roadmap_release_1_x_9_user_journey",
       "docs_03_product_roadmap_release_1_x__ref__docs_03_product_roadmap_ai_roadmap",
+      "docs_03_product_roadmap_release_1_x__ref__docs_03_product_roadmap_release_2x",
+      "docs_03_product_roadmap_release_1_x__ref__docs_04_architecture_handbook_13_audit_trail",
+      "docs_03_product_roadmap_release_1_x__ref__docs_07_sottoprogetti_dentalcare_core_storico_2026_12",
       "docs_03_product_roadmap_release_1_x_release_1_x_gestionale_odontoiatrico_con_ai_amministrativa",
-      "docs_03_product_roadmap_release_1x_ai_act_compliance",
-      "docs_03_product_roadmap_release_1x_free_trial",
-      "docs_03_product_roadmap_release_1x_multitenancy"
+      "gdpr_compliance"
     ],
-    "5": [
+    "8": [
+      "docs_01_studio_di_fattibilita_04_competitor",
+      "docs_01_studio_di_fattibilita_04_competitor_04_analisi_dei_competitor",
+      "docs_01_studio_di_fattibilita_04_competitor_10_conclusioni",
+      "docs_01_studio_di_fattibilita_04_competitor_1_obiettivo",
+      "docs_01_studio_di_fattibilita_04_competitor_2_executive_summary",
+      "docs_01_studio_di_fattibilita_04_competitor_3_segmentazione_competitiva",
+      "docs_01_studio_di_fattibilita_04_competitor_4_criteri_di_confronto",
+      "docs_01_studio_di_fattibilita_04_competitor_5_analisi_sintetica_dei_principali_competitor",
+      "docs_01_studio_di_fattibilita_04_competitor_6_competitive_matrix",
+      "docs_01_studio_di_fattibilita_04_competitor_7_posizionamento_strategico",
+      "docs_01_studio_di_fattibilita_04_competitor_8_vantaggi_competitivi_sostenibili",
+      "docs_01_studio_di_fattibilita_04_competitor_9_rischi_competitivi",
+      "docs_01_studio_di_fattibilita_04_competitor_byte_sesamo",
+      "docs_01_studio_di_fattibilita_04_competitor_carestream_planmeca",
+      "docs_01_studio_di_fattibilita_04_competitor_curve_dental",
+      "docs_01_studio_di_fattibilita_04_competitor_dentalcare_pro",
+      "docs_01_studio_di_fattibilita_04_competitor_dentally",
+      "docs_01_studio_di_fattibilita_04_competitor_player_europei_e_internazionali",
+      "docs_01_studio_di_fattibilita_04_competitor_player_italiani",
+      "docs_01_studio_di_fattibilita_04b_competitor_ranking_2026_07",
+      "docs_01_studio_di_fattibilita_04b_competitor_ranking_2026_07_04b_ranking_competitor_ricerca_web_luglio_2026",
+      "docs_01_studio_di_fattibilita_04b_competitor_ranking_2026_07_1_assistente_vocale_hands_free_da_poltrona_chairside_agent",
+      "docs_01_studio_di_fattibilita_04b_competitor_ranking_2026_07_1_metodo",
+      "docs_01_studio_di_fattibilita_04b_competitor_ranking_2026_07_2_lettura_esecutiva",
+      "docs_01_studio_di_fattibilita_04b_competitor_ranking_2026_07_2_peer_consensus_clinical_reputation_network_dentalcare_credits",
+      "docs_01_studio_di_fattibilita_04b_competitor_ranking_2026_07_3_scoreboard_36_ordinati_per_score",
+      "docs_01_studio_di_fattibilita_04b_competitor_ranking_2026_07_3_visualizzatore_pacs_cloud_radiologia_ai_integrata_yolo",
+      "docs_01_studio_di_fattibilita_04b_competitor_ranking_2026_07_4_giulia_voice_receptionist_telefonico_ai_24_7",
+      "docs_01_studio_di_fattibilita_04b_competitor_ranking_2026_07_4_perch\u00e9_contano_per_tier",
+      "docs_01_studio_di_fattibilita_04b_competitor_ranking_2026_07_5_deep_dive_i_4_critici_italiani_vs_dentalcare_pro",
+      "docs_01_studio_di_fattibilita_04b_competitor_ranking_2026_07_6_implicazioni_strategiche",
+      "docs_01_studio_di_fattibilita_04b_competitor_ranking_2026_07_7_caveat_qualit\u00e0_dati",
+      "docs_01_studio_di_fattibilita_04b_competitor_ranking_2026_07_8_nuove_opportunit\u00e0_di_prodotto_e_stime_di_pricing",
+      "docs_01_studio_di_fattibilita_04b_competitor_ranking_2026_07_critical_75",
+      "docs_01_studio_di_fattibilita_04b_competitor_ranking_2026_07_high_60_74",
+      "docs_01_studio_di_fattibilita_04b_competitor_ranking_2026_07_low_45_overlap_minimo_o_geografia_architettura_sbagliata",
+      "docs_01_studio_di_fattibilita_04b_competitor_ranking_2026_07_medium_45_59_benchmark_di_categoria_geografia_lontana",
+      "docs_01_studio_di_fattibilita_04b_competitor_ranking_2026_07_riferimenti"
+    ],
+    "9": [
+      "docs_01_studio_di_fattibilita_08_piano_validazione",
+      "docs_01_studio_di_fattibilita_08_piano_validazione_08_piano_di_validazione",
+      "docs_01_studio_di_fattibilita_08_piano_validazione_10_ruoli",
+      "docs_01_studio_di_fattibilita_08_piano_validazione_11_roadmap",
+      "docs_01_studio_di_fattibilita_08_piano_validazione_12_deliverable",
+      "docs_01_studio_di_fattibilita_08_piano_validazione_13_conclusioni",
+      "docs_01_studio_di_fattibilita_08_piano_validazione_1_obiettivo",
+      "docs_01_studio_di_fattibilita_08_piano_validazione_2_principi",
+      "docs_01_studio_di_fattibilita_08_piano_validazione_3_obiettivi",
+      "docs_01_studio_di_fattibilita_08_piano_validazione_4_ambiti_di_validazione",
+      "docs_01_studio_di_fattibilita_08_piano_validazione_5_processo_di_validazione",
+      "docs_01_studio_di_fattibilita_08_piano_validazione_6_piano_di_test",
+      "docs_01_studio_di_fattibilita_08_piano_validazione_7_validazione_dei_moduli_ai",
+      "docs_01_studio_di_fattibilita_08_piano_validazione_8_studi_pilota",
+      "docs_01_studio_di_fattibilita_08_piano_validazione_9_kpi",
+      "docs_01_studio_di_fattibilita_08_piano_validazione_ai",
+      "docs_01_studio_di_fattibilita_08_piano_validazione_ai_155",
+      "docs_01_studio_di_fattibilita_08_piano_validazione_ai_radiology",
+      "docs_01_studio_di_fattibilita_08_piano_validazione_anno_1",
+      "docs_01_studio_di_fattibilita_08_piano_validazione_anno_2",
+      "docs_01_studio_di_fattibilita_08_piano_validazione_anno_3",
+      "docs_01_studio_di_fattibilita_08_piano_validazione_clinica",
+      "docs_01_studio_di_fattibilita_08_piano_validazione_clinical_advisory_board",
+      "docs_01_studio_di_fattibilita_08_piano_validazione_clinici",
+      "docs_01_studio_di_fattibilita_08_piano_validazione_copilot",
+      "docs_01_studio_di_fattibilita_08_piano_validazione_dentalcare_pro",
+      "docs_01_studio_di_fattibilita_08_piano_validazione_funzionale",
+      "docs_01_studio_di_fattibilita_08_piano_validazione_operativa",
+      "docs_01_studio_di_fattibilita_08_piano_validazione_qa",
+      "docs_01_studio_di_fattibilita_08_piano_validazione_segretaria_ai",
+      "docs_01_studio_di_fattibilita_08_piano_validazione_software",
+      "docs_01_studio_di_fattibilita_08_piano_validazione_studi_pilota",
+      "docs_01_studio_di_fattibilita_08_piano_validazione_team_di_sviluppo",
+      "docs_01_studio_di_fattibilita_08_piano_validazione_tecnica",
+      "docs_01_studio_di_fattibilita_08_piano_validazione_test_ai",
+      "docs_01_studio_di_fattibilita_08_piano_validazione_test_software"
+    ],
+    "10": [
+      "docs_04_architecture_handbook_03_frontend",
+      "docs_04_architecture_handbook_03_frontend_03_frontend_angular",
+      "docs_04_architecture_handbook_03_frontend_1_panoramica",
+      "docs_04_architecture_handbook_03_frontend_2_struttura",
+      "docs_04_architecture_handbook_03_frontend_3_feature",
+      "docs_04_architecture_handbook_03_frontend_4_service_http",
+      "docs_04_architecture_handbook_03_frontend_5_layout_a_tre_colonne",
+      "docs_04_architecture_handbook_03_frontend_6_cross_cutting",
+      "docs_04_architecture_handbook_03_frontend_7_form_e_stato",
+      "docs_04_architecture_handbook_03_frontend_8_copilot_nel_frontend",
+      "docs_04_architecture_handbook_12_clinical_record_model_12_modello_della_cartella_clinica",
+      "docs_04_architecture_handbook_12_clinical_record_model_1_principio_la_cartella_non_\u00e8_un_file",
+      "docs_04_architecture_handbook_12_clinical_record_model_2_1_1_dal_reperto_al_piano_di_cura_66",
+      "docs_04_architecture_handbook_12_clinical_record_model_2_1_encounter_ciclo_della_seduta_clinica_implementato_56_62",
+      "docs_04_architecture_handbook_12_clinical_record_model_2_2_reperto_dentale_da_snapshot_a_storia",
+      "docs_04_architecture_handbook_12_clinical_record_model_2_3_episodi_clinici_e_fotografie_implementato_67_fase_1",
+      "docs_04_architecture_handbook_12_clinical_record_model_2_4_anamnesi_tre_stati_non_due",
+      "docs_04_architecture_handbook_12_clinical_record_model_2_entit\u00e0_del_modello",
+      "docs_04_architecture_handbook_12_clinical_record_model_3_1_stati_di_una_nota_clinica",
+      "docs_04_architecture_handbook_12_clinical_record_model_3_2_correzione_addendum_non_update",
+      "docs_04_architecture_handbook_12_clinical_record_model_3_3_cancellazione",
+      "docs_04_architecture_handbook_12_clinical_record_model_3_ciclo_di_vita_dell_informazione_clinica",
+      "docs_04_architecture_handbook_12_clinical_record_model_4_audit_trail",
+      "docs_04_architecture_handbook_12_clinical_record_model_5_interoperabilit\u00e0_strategia_duale",
+      "docs_04_architecture_handbook_12_clinical_record_model_6_identit\u00e0_del_paziente",
+      "docs_04_architecture_handbook_12_clinical_record_model_7_documenti_e_immagini",
+      "docs_04_architecture_handbook_12_clinical_record_model_8_riepilogo_dello_stato",
+      "docs_04_architecture_handbook_12_clinical_record_model__ref__docs_03_product_roadmap_release_1x",
+      "docs_04_architecture_handbook_12_clinical_record_model__ref__docs_04_architecture_handbook_02_backend",
+      "docs_04_architecture_handbook_12_clinical_record_model__ref__docs_04_architecture_handbook_04_ai",
+      "docs_04_architecture_handbook_12_clinical_record_model__ref__docs_04_architecture_handbook_07_security",
+      "docs_04_architecture_handbook_12_clinical_record_model__ref__docs_04_architecture_handbook_11_data_encryption",
+      "docs_04_architecture_handbook_12_clinical_record_model__ref__docs_04_architecture_handbook_13_audit_trail",
+      "docs_04_architecture_handbook_12_clinical_record_model_regole_e_vincoli_di_integrit\u00e0_clinica",
+      "docs_04_architecture_handbook_12_clinical_record_model_riferimenti",
+      "docs_04_architecture_handbook_17_clinical_event_model"
+    ],
+    "11": [
       "docs_03_product_roadmap_ai_roadmap_10_ai_knowledge",
       "docs_03_product_roadmap_ai_roadmap_11_ai_workflow",
       "docs_03_product_roadmap_ai_roadmap_12_multi_agent_system",
@@ -285,42 +542,8 @@
       "docs_03_product_roadmap_ai_roadmap_chairside_agent_canale_vocale_del_copilot",
       "docs_03_product_roadmap_ai_roadmap_riferimenti"
     ],
-    "6": [
-      "concept_clips",
-      "readme",
-      "readme__ref__doc_sync_readme",
-      "readme__ref__docs_03_product_roadmap_ai_roadmap",
-      "readme__ref__docs_03_product_roadmap_chairside_voice_agent_spec",
-      "readme__ref__docs_03_product_roadmap_dentalcare_credits_and_reputation_spec",
-      "readme__ref__docs_03_product_roadmap_product_roadmap",
-      "readme__ref__docs_03_product_roadmap_progetti_2026_11_12_fase_4_clinical_intelligence",
-      "readme__ref__docs_03_product_roadmap_progetti_clips_analysis_function_llm",
-      "readme__ref__docs_03_product_roadmap_release_1x",
-      "readme__ref__docs_03_product_roadmap_release_2x",
-      "readme__ref__docs_04_architecture_handbook_01_overview",
-      "readme__ref__docs_04_architecture_handbook_02_backend",
-      "readme__ref__docs_04_architecture_handbook_03_frontend",
-      "readme__ref__docs_04_architecture_handbook_04_ai",
-      "readme__ref__docs_04_architecture_handbook_05_dicom",
-      "readme__ref__docs_04_architecture_handbook_06_multitenancy",
-      "readme__ref__docs_04_architecture_handbook_07_security",
-      "readme__ref__docs_04_architecture_handbook_08_devops",
-      "readme__ref__docs_04_architecture_handbook_09_deployment",
-      "readme__ref__docs_04_architecture_handbook_11_data_encryption",
-      "readme__ref__docs_04_architecture_handbook_12_clinical_record_model",
-      "readme__ref__docs_04_architecture_handbook_13_audit_trail",
-      "readme__ref__docs_04_architecture_handbook_14_llm_ner_gateway",
-      "readme__ref__docs_04_architecture_handbook_15_docs_service",
-      "readme__ref__docs_04_architecture_handbook_17_clinical_event_model_and_predictive_ai",
-      "readme__ref__docs_05_manuale_utente_manuale_utente",
-      "readme__ref__docs_06_compliance_ai_act_compliance",
-      "readme__ref__docs_06_compliance_dichiarazioni_dpia",
-      "readme__ref__docs_06_compliance_fase_4_clinical_intelligence_dpia_addendum",
-      "readme__ref__docs_06_compliance_inventario_flussi_ai_per_dpo",
-      "readme__ref__docs_07_sottoprogetti_readme",
-      "readme__ref__docs_08_storico_readme"
-    ],
-    "7": [
+    "12": [
+      "docs_05_manuale_utente_manuale_completo",
       "docs_05_manuale_utente_manuale_completo_1_come_\u00e8_organizzato_il_lavoro",
       "docs_05_manuale_utente_manuale_completo_2_accesso",
       "docs_05_manuale_utente_manuale_completo_3_la_segreteria",
@@ -355,7 +578,7 @@
       "docs_05_manuale_utente_manuale_completo_stati_della_prestazione_nel_piano_di_cura",
       "docs_05_manuale_utente_manuale_completo_una_regola_che_attraversa_tutto_il_programma"
     ],
-    "8": [
+    "13": [
       "academyservicetest",
       "clientipresolvertest",
       "concept_backend_testing",
@@ -389,7 +612,7 @@
       "tenantschemaregistrydemotest",
       "treatmentplanodontogramtest"
     ],
-    "9": [
+    "14": [
       "clips_analysisfunctionllm",
       "docs_03_product_roadmap_progetti_2026_11_12_fase_4_clinical_intelligence__ref__docs_04_architecture_handbook_06_multitenancy",
       "docs_03_product_roadmap_progetti_2026_11_12_fase_4_clinical_intelligence__ref__docs_04_architecture_handbook_12_clinical_record_model",
@@ -422,70 +645,7 @@
       "docs_03_product_roadmap_progetti_2026_11_23_136_dck_ricerca_ibrida_e_percorsi_clinici_percorsi_clinici_strutturati",
       "docs_03_product_roadmap_progetti_2026_11_23_136_dck_ricerca_ibrida_e_percorsi_clinici_voyage_ai"
     ],
-    "10": [
-      "argparse",
-      "datetime",
-      "docx",
-      "docx_shared",
-      "io",
-      "json",
-      "manuale_utente_oravelys_academy",
-      "manuale_utente_oravelys_document",
-      "manuale_utente_oravelys_glossario",
-      "path",
-      "pathlib",
-      "re",
-      "shutil",
-      "sys",
-      "tools_apply_phase4_docs",
-      "tools_apply_phase4_docs_append_section",
-      "tools_apply_phase4_docs_main",
-      "tools_apply_phase4_docs_rationale_2",
-      "tools_genera_manuale",
-      "tools_genera_manuale_add_inline",
-      "tools_genera_manuale_body",
-      "tools_genera_manuale_convert",
-      "tools_genera_manuale_convert_link",
-      "tools_genera_manuale_image_name",
-      "tools_genera_manuale_lesson_block",
-      "tools_genera_manuale_links_in",
-      "tools_genera_manuale_rationale_1",
-      "tools_genera_manuale_rationale_57",
-      "tools_genera_manuale_rationale_71",
-      "tools_genera_manuale_write"
-    ],
-    "11": [
-      "docs_04_architecture_handbook_14_llm_ner_gateway_14_llm_ner_gateway_demo_simulator",
-      "docs_04_architecture_handbook_14_llm_ner_gateway_1_visione_architetturale_e_ruolo_nel_sistema",
-      "docs_04_architecture_handbook_14_llm_ner_gateway_2_1_autenticazione_client_tramite_jwt_es256_curva_ellittica_p_256",
-      "docs_04_architecture_handbook_14_llm_ner_gateway_2_2_policy_di_sanitizzazione_per_finalit\u00e0_applicationpolicy",
-      "docs_04_architecture_handbook_14_llm_ner_gateway_2_modello_di_sicurezza_e_controllo_accessi",
-      "docs_04_architecture_handbook_14_llm_ner_gateway_3_1_filosofia_di_progetto_e_architettura_dual_engine",
-      "docs_04_architecture_handbook_14_llm_ner_gateway_3_2_il_modello_fine_tuned_specializzato_llm_ner_dentalcare_0_3b_modernbert",
-      "docs_04_architecture_handbook_14_llm_ner_gateway_3_3_il_modello_baseline_e_fallback_spacy_it_core_news_lg",
-      "docs_04_architecture_handbook_14_llm_ner_gateway_3_4_pipeline_di_post_processing_ed_euristiche_a_doppia_lettura_dual_pass",
-      "docs_04_architecture_handbook_14_llm_ner_gateway_3_5_livello_deterministico_algoritmico_validatori_checksum_ed_entit\u00e0_estese",
-      "docs_04_architecture_handbook_14_llm_ner_gateway_3_6_tabella_comparativa_sinottica_dei_modelli_ner",
-      "docs_04_architecture_handbook_14_llm_ner_gateway_3_i_modelli_di_named_entity_recognition_ner_e_motore_dual_engine",
-      "docs_04_architecture_handbook_14_llm_ner_gateway_4_1_funzionamento_e_comportamento",
-      "docs_04_architecture_handbook_14_llm_ner_gateway_4_2_telemetria_ed_esposizione_dello_stato",
-      "docs_04_architecture_handbook_14_llm_ner_gateway_4_modalit\u00e0_pass_through_pass_through_mode",
-      "docs_04_architecture_handbook_14_llm_ner_gateway_5_1_funzionalit\u00e0_principali",
-      "docs_04_architecture_handbook_14_llm_ner_gateway_5_2_gli_11_scenari_preconfigurati_di_dentalcare",
-      "docs_04_architecture_handbook_14_llm_ner_gateway_5_llm_gateway_demo_suite_di_collaudo_e_simulatore_side_by_side",
-      "docs_04_architecture_handbook_14_llm_ner_gateway_6_1_ambiente_di_produzione_staging_docker_server_server_app",
-      "docs_04_architecture_handbook_14_llm_ner_gateway_6_2_relazioni_di_rete_e_isolamento",
-      "docs_04_architecture_handbook_14_llm_ner_gateway_6_mappatura_porte_e_topologia_di_rete",
-      "docs_04_architecture_handbook_14_llm_ner_gateway_7_1_scripts_install_llm_gateway_sh_installazione_da_zero",
-      "docs_04_architecture_handbook_14_llm_ner_gateway_7_2_scripts_update_llm_gateway_sh_aggiornamento_continuo_idempotente",
-      "docs_04_architecture_handbook_14_llm_ner_gateway_7_script_di_deploy_e_gestione_server_server_app",
-      "docs_04_architecture_handbook_14_llm_ner_gateway_8_1_risultati_della_test_suite",
-      "docs_04_architecture_handbook_14_llm_ner_gateway_8_2_rilevanza_per_la_conformit\u00e0_gdpr_e_ai_act",
-      "docs_04_architecture_handbook_14_llm_ner_gateway_8_evidenze_di_collaudo_e_conformit\u00e0_regolatoria",
-      "docs_04_architecture_handbook_14_llm_ner_gateway_principi_di_progetto_chiave",
-      "docs_04_architecture_handbook_14_llm_ner_gateway_principio_di_continuit\u00e0_e_graceful_degradation"
-    ],
-    "12": [
+    "15": [
       "docs_03_product_roadmap_release_2_x_10_annotation_platform",
       "docs_03_product_roadmap_release_2_x_11_ai_training_platform",
       "docs_03_product_roadmap_release_2_x_12_ai_knowledge_platform",
@@ -515,7 +675,7 @@
       "docs_03_product_roadmap_release_2_x_riferimenti",
       "docs_03_product_roadmap_release_2_x_timeline_se_aperta_a_inizio_2027"
     ],
-    "13": [
+    "16": [
       "docs_06_compliance_retell_system_prompt_rel1_0_2026_07_28",
       "docs_06_compliance_retell_system_prompt_rel1_0_2026_07_28_10_raccolta_del_nome_e_del_cognome",
       "docs_06_compliance_retell_system_prompt_rel1_0_2026_07_28_11_raccolta_del_numero_di_telefono",
@@ -545,35 +705,36 @@
       "docs_06_compliance_retell_system_prompt_rel1_0_2026_07_28_pronuncia_e_voce",
       "docs_06_compliance_retell_system_prompt_rel1_0_2026_07_28_stile_di_conversazione"
     ],
-    "14": [
-      "anamesiscatalogservice",
-      "anamnesis_categories_table",
-      "api_appointments_session_prescriptions_endpoint",
-      "api_drug_catalog_endpoint",
-      "clinicalalertservice",
-      "diagnosi_prescrizioni_documenti_lesson",
-      "docs_03_product_roadmap_progetti_2026_11_03_123_prescrizioni_seduta_fattibilita",
-      "drug_categories_table",
-      "drug_items_table",
-      "drugcatalogservice",
-      "episodesnapshotservice",
-      "estimateschemainitializer",
-      "feature_18_soft_delete",
-      "feature_21_terminologia_fse",
-      "feature_56_session_cycle",
-      "feature_62_session_cycle",
-      "feature_67_episode_snapshot",
-      "feature_7_ddl_views",
-      "install_sql",
-      "patient_prescriptions_table",
-      "patientservice",
-      "prescrizioneservice",
-      "prescrizioni_feature_frontend",
-      "proposte_modifiche_registro",
-      "scheda_seduta_component",
-      "sessionsheetdto"
+    "17": [
+      "argparse",
+      "datetime",
+      "docx",
+      "docx_shared",
+      "io",
+      "json",
+      "path",
+      "pathlib",
+      "re",
+      "shutil",
+      "sys",
+      "tools_apply_phase4_docs",
+      "tools_apply_phase4_docs_append_section",
+      "tools_apply_phase4_docs_main",
+      "tools_apply_phase4_docs_rationale_2",
+      "tools_genera_manuale",
+      "tools_genera_manuale_add_inline",
+      "tools_genera_manuale_body",
+      "tools_genera_manuale_convert",
+      "tools_genera_manuale_convert_link",
+      "tools_genera_manuale_image_name",
+      "tools_genera_manuale_lesson_block",
+      "tools_genera_manuale_links_in",
+      "tools_genera_manuale_rationale_1",
+      "tools_genera_manuale_rationale_57",
+      "tools_genera_manuale_rationale_71",
+      "tools_genera_manuale_write"
     ],
-    "15": [
+    "18": [
       "docs_01_studio_di_fattibilita_studio_di_fattibilita",
       "docs_01_studio_di_fattibilita_studio_di_fattibilita_10_piano_di_validazione_scientifica",
       "docs_01_studio_di_fattibilita_studio_di_fattibilita_11_piano_commerciale",
@@ -601,7 +762,7 @@
       "docs_01_studio_di_fattibilita_studio_di_fattibilita_principali_competitor",
       "docs_01_studio_di_fattibilita_studio_di_fattibilita_studio_di_fattibilit\u00e0"
     ],
-    "16": [
+    "19": [
       "docs_03_product_roadmap_product_roadmap_10_15_core_ai_clinical_enterprise_developer_marketplace",
       "docs_03_product_roadmap_product_roadmap_16_api_strategy",
       "docs_03_product_roadmap_product_roadmap_17_product_lifecycle",
@@ -629,7 +790,62 @@
       "docs_03_product_roadmap_product_roadmap_9_product_portfolio",
       "docs_03_product_roadmap_product_roadmap_product_roadmap_dentalcare_pro"
     ],
-    "17": [
+    "20": [
+      "docs_05_manuale_utente_manuale_utente_analisi_ai_radiografie",
+      "docs_05_manuale_utente_manuale_utente_cartella_parodontale",
+      "docs_05_manuale_utente_manuale_utente_copilot_clinico",
+      "docs_05_manuale_utente_manuale_utente_diagnosi_prescrizioni_documenti",
+      "docs_05_manuale_utente_manuale_utente_episodio_visita",
+      "docs_05_manuale_utente_manuale_utente_esito_eseguita",
+      "docs_05_manuale_utente_manuale_utente_esito_non_eseguita",
+      "docs_05_manuale_utente_manuale_utente_esito_rinviata",
+      "docs_05_manuale_utente_manuale_utente_genera_piano",
+      "docs_05_manuale_utente_manuale_utente_impostazioni_ai",
+      "docs_05_manuale_utente_manuale_utente_inizia_visita",
+      "docs_05_manuale_utente_manuale_utente_nota_diario_clinico",
+      "docs_05_manuale_utente_manuale_utente_odontogramma",
+      "docs_05_manuale_utente_manuale_utente_reperto_ai",
+      "docs_05_manuale_utente_manuale_utente_scheda_seduta",
+      "docs_05_manuale_utente_manuale_utente_seduta_dimenticata",
+      "docs_05_manuale_utente_manuale_utente_seduta_fuori_programma",
+      "docs_05_manuale_utente_manuale_utente_stati_appuntamento",
+      "docs_05_manuale_utente_manuale_utente_stato_appuntamento_cancellato",
+      "docs_05_manuale_utente_manuale_utente_stato_appuntamento_completato",
+      "docs_05_manuale_utente_manuale_utente_stato_appuntamento_confermato",
+      "docs_05_manuale_utente_manuale_utente_stato_appuntamento_in_corso",
+      "docs_05_manuale_utente_manuale_utente_stato_appuntamento_non_presentato",
+      "docs_05_manuale_utente_manuale_utente_stato_appuntamento_presente",
+      "docs_05_manuale_utente_manuale_utente_stato_appuntamento_programmato",
+      "docs_05_manuale_utente_manuale_utente_storico_episodi"
+    ],
+    "21": [
+      "anamesiscatalogservice",
+      "anamnesis_categories_table",
+      "api_appointments_session_prescriptions_endpoint",
+      "api_drug_catalog_endpoint",
+      "clinicalalertservice",
+      "diagnosi_prescrizioni_documenti_lesson",
+      "docs_03_product_roadmap_progetti_2026_11_03_123_prescrizioni_seduta_fattibilita",
+      "drug_categories_table",
+      "drug_items_table",
+      "drugcatalogservice",
+      "episodesnapshotservice",
+      "feature_18_soft_delete",
+      "feature_21_terminologia_fse",
+      "feature_56_session_cycle",
+      "feature_62_session_cycle",
+      "feature_67_episode_snapshot",
+      "feature_7_ddl_views",
+      "install_sql",
+      "patient_prescriptions_table",
+      "patientservice",
+      "prescrizioneservice",
+      "prescrizioni_feature_frontend",
+      "proposte_modifiche_registro",
+      "scheda_seduta_component",
+      "sessionsheetdto"
+    ],
+    "22": [
       "concept_dentalcare_ai_copilot",
       "concept_dentalcare_voice",
       "docs_01_studio_di_fattibilita_02_vision",
@@ -654,39 +870,11 @@
       "docs_01_studio_di_fattibilita_02_vision_dentalcare_voice",
       "docs_01_studio_di_fattibilita_02_vision_vision"
     ],
-    "18": [
-      "docs_04_architecture_handbook_02_backend",
-      "docs_04_architecture_handbook_02_backend_02_backend_spring_boot",
-      "docs_04_architecture_handbook_02_backend_10_configurazione",
-      "docs_04_architecture_handbook_02_backend_1_panoramica",
-      "docs_04_architecture_handbook_02_backend_2_struttura_dei_package",
-      "docs_04_architecture_handbook_02_backend_3_flusso_di_una_richiesta",
-      "docs_04_architecture_handbook_02_backend_4_controller",
-      "docs_04_architecture_handbook_02_backend_5_service",
-      "docs_04_architecture_handbook_02_backend_6_persistenza_e_migrazioni_a_caldo",
-      "docs_04_architecture_handbook_02_backend_7_dto_e_validazione",
-      "docs_04_architecture_handbook_02_backend_8_gestione_errori_51_54_58",
-      "docs_04_architecture_handbook_02_backend_9_integrazioni_server_side",
-      "docs_04_architecture_handbook_02_backend__ref__docs_04_architecture_handbook_06_multitenancy",
-      "docs_04_architecture_handbook_02_backend__ref__docs_04_architecture_handbook_08_devops",
-      "docs_04_architecture_handbook_02_backend__ref__docs_04_architecture_handbook_09_deployment",
-      "docs_04_architecture_handbook_08_devops_08_devops",
-      "docs_04_architecture_handbook_08_devops_1_build",
-      "docs_04_architecture_handbook_08_devops_2_containerizzazione",
-      "docs_04_architecture_handbook_08_devops_3_configurazione_e_segreti",
-      "docs_04_architecture_handbook_08_devops_4_ambienti",
-      "docs_04_architecture_handbook_08_devops_5_versioning_e_convenzioni",
-      "docs_04_architecture_handbook_08_devops_6_osservabilit\u00e0",
-      "docs_04_architecture_handbook_08_devops__ref__docs_04_architecture_handbook_09_deployment"
-    ],
-    "19": [
+    "23": [
       "anthropic_claude",
       "brevo_smtp",
       "cohere_embed",
-      "docs_03_product_roadmap_release_1_x_llm_gateway_dentalcare_llm_gateway",
-      "docs_06_compliance_ai_act_compliance_copilot_interno_segretaria",
       "docs_06_compliance_ai_act_compliance_giulia_voice_agent_retell_ai",
-      "docs_06_compliance_ai_act_compliance_misure_implementate_al_2026_07_28",
       "docs_06_compliance_dichiarazioni_dpia__ref__docs_06_compliance_dichiarazioni_dpia",
       "dpia_dck_project_136",
       "dpia_inventario_flussi_ai",
@@ -698,35 +886,59 @@
       "handbook_cap13_audit_trail",
       "handbook_cap15_docs_service",
       "handbook_cap7_security",
+      "inmemory_token_vault",
+      "llm_ner_dentalcare_03b",
+      "llm_ner_gateway",
       "mollie_sepa",
       "openai_provider",
       "retell_provider",
       "voyage_ai"
     ],
-    "20": [
-      "docs_01_studio_di_fattibilita_08_piano_validazione",
-      "docs_01_studio_di_fattibilita_08_piano_validazione_08_piano_di_validazione",
-      "docs_01_studio_di_fattibilita_08_piano_validazione_11_roadmap",
-      "docs_01_studio_di_fattibilita_08_piano_validazione_12_deliverable",
-      "docs_01_studio_di_fattibilita_08_piano_validazione_13_conclusioni",
-      "docs_01_studio_di_fattibilita_08_piano_validazione_1_obiettivo",
-      "docs_01_studio_di_fattibilita_08_piano_validazione_2_principi",
-      "docs_01_studio_di_fattibilita_08_piano_validazione_3_obiettivi",
-      "docs_01_studio_di_fattibilita_08_piano_validazione_5_processo_di_validazione",
-      "docs_01_studio_di_fattibilita_08_piano_validazione_6_piano_di_test",
-      "docs_01_studio_di_fattibilita_08_piano_validazione_8_studi_pilota",
-      "docs_01_studio_di_fattibilita_08_piano_validazione_9_kpi",
-      "docs_01_studio_di_fattibilita_08_piano_validazione_ai_155",
-      "docs_01_studio_di_fattibilita_08_piano_validazione_anno_1",
-      "docs_01_studio_di_fattibilita_08_piano_validazione_anno_2",
-      "docs_01_studio_di_fattibilita_08_piano_validazione_anno_3",
-      "docs_01_studio_di_fattibilita_08_piano_validazione_clinici",
-      "docs_01_studio_di_fattibilita_08_piano_validazione_dentalcare_pro",
-      "docs_01_studio_di_fattibilita_08_piano_validazione_software",
-      "docs_01_studio_di_fattibilita_08_piano_validazione_test_ai",
-      "docs_01_studio_di_fattibilita_08_piano_validazione_test_software"
+    "24": [
+      "clinicalconfirmationcontroller",
+      "concept_clinical_confirmation_flow",
+      "concept_dpia_section13",
+      "concept_efp_aap_2017_classification",
+      "concept_periodontal_folder",
+      "directives_plans_2026_12_03_141_cartella_parodontale_piano",
+      "directives_ricerche_2026_12_04_parere_finale_medico_cartella_parodontale",
+      "docs_07_sottoprogetti_dentalcare_core_storico_2026_12__ref__docs_04_architecture_handbook_02_backend",
+      "docs_07_sottoprogetti_dentalcare_core_storico_2026_12__ref__docs_06_compliance_dichiarazioni_dpia",
+      "estimateschemainitializer",
+      "features_pazienti_parodontale_tab",
+      "issue_141",
+      "issue_145",
+      "issue_196",
+      "manuale_utente_oravelys_efp_aap_2017",
+      "periodontalexamcontroller",
+      "periodontalschema",
+      "release_080",
+      "service_periodontal",
+      "shared_odontogram_perio_marker",
+      "shared_periodontal"
     ],
-    "21": [
+    "25": [
+      "ai_act_compliance",
+      "ai_radiology_module",
+      "copilot_clinico",
+      "data_governance_dataset",
+      "dentalcare_credits_reputation",
+      "dentalcare_imaging_product",
+      "dicom_anonymizer",
+      "docs_03_product_roadmap_ai_roadmap",
+      "docs_03_product_roadmap_dentalcare_credits_and_reputation_spec",
+      "docs_03_product_roadmap_release_2x",
+      "l_132_2025",
+      "mdr_percorso",
+      "peer_consensus_engine",
+      "qms_medical_device",
+      "ref_04_ai",
+      "ref_05_dicom",
+      "ref_07_security",
+      "reg_eu_2017_745",
+      "reg_eu_2024_1689"
+    ],
+    "26": [
       "docs_01_studio_di_fattibilita_06_rischi_4_1_rischi_strategici",
       "docs_01_studio_di_fattibilita_06_rischi_4_2_rischi_commerciali",
       "docs_01_studio_di_fattibilita_06_rischi_4_3_rischi_tecnologici",
@@ -747,7 +959,7 @@
       "docs_01_studio_di_fattibilita_06_rischi_hallucination",
       "docs_01_studio_di_fattibilita_06_rischi_mdr"
     ],
-    "22": [
+    "27": [
       "docs_04_architecture_handbook_06_multitenancy_06_multi_tenancy",
       "docs_04_architecture_handbook_06_multitenancy_1_1_terminologia_convenzione_ufficiale",
       "docs_04_architecture_handbook_06_multitenancy_1_modello_schema_per_tenant",
@@ -768,28 +980,27 @@
       "docs_04_architecture_handbook_06_multitenancy_8_tenant_demo_e_workspace_demo",
       "docs_04_architecture_handbook_06_multitenancy_9_install_sql_come_specchio_del_db"
     ],
-    "23": [
-      "docs_04_architecture_handbook_12_clinical_record_model_12_modello_della_cartella_clinica",
-      "docs_04_architecture_handbook_12_clinical_record_model_1_principio_la_cartella_non_\u00e8_un_file",
-      "docs_04_architecture_handbook_12_clinical_record_model_2_1_1_dal_reperto_al_piano_di_cura_66",
-      "docs_04_architecture_handbook_12_clinical_record_model_2_1_encounter_ciclo_della_seduta_clinica_implementato_56_62",
-      "docs_04_architecture_handbook_12_clinical_record_model_2_2_reperto_dentale_da_snapshot_a_storia",
-      "docs_04_architecture_handbook_12_clinical_record_model_2_3_episodi_clinici_e_fotografie_implementato_67_fase_1",
-      "docs_04_architecture_handbook_12_clinical_record_model_2_4_anamnesi_tre_stati_non_due",
-      "docs_04_architecture_handbook_12_clinical_record_model_2_entit\u00e0_del_modello",
-      "docs_04_architecture_handbook_12_clinical_record_model_3_1_stati_di_una_nota_clinica",
-      "docs_04_architecture_handbook_12_clinical_record_model_3_2_correzione_addendum_non_update",
-      "docs_04_architecture_handbook_12_clinical_record_model_3_3_cancellazione",
-      "docs_04_architecture_handbook_12_clinical_record_model_3_ciclo_di_vita_dell_informazione_clinica",
-      "docs_04_architecture_handbook_12_clinical_record_model_4_audit_trail",
-      "docs_04_architecture_handbook_12_clinical_record_model_5_interoperabilit\u00e0_strategia_duale",
-      "docs_04_architecture_handbook_12_clinical_record_model_6_identit\u00e0_del_paziente",
-      "docs_04_architecture_handbook_12_clinical_record_model_7_documenti_e_immagini",
-      "docs_04_architecture_handbook_12_clinical_record_model_8_riepilogo_dello_stato",
-      "docs_04_architecture_handbook_12_clinical_record_model_regole_e_vincoli_di_integrit\u00e0_clinica",
-      "docs_04_architecture_handbook_12_clinical_record_model_riferimenti"
+    "28": [
+      "concept_ai_native_platform",
+      "concept_dentalcare_pro",
+      "concept_saas_model",
+      "docs_01_studio_di_fattibilita_01_executive_summary",
+      "docs_01_studio_di_fattibilita_01_executive_summary_10_obiettivi_del_progetto",
+      "docs_01_studio_di_fattibilita_01_executive_summary_11_visione_di_lungo_periodo",
+      "docs_01_studio_di_fattibilita_01_executive_summary_1_executive_summary",
+      "docs_01_studio_di_fattibilita_01_executive_summary_2_vision",
+      "docs_01_studio_di_fattibilita_01_executive_summary_3_mission",
+      "docs_01_studio_di_fattibilita_01_executive_summary_4_il_problema",
+      "docs_01_studio_di_fattibilita_01_executive_summary_5_la_soluzione",
+      "docs_01_studio_di_fattibilita_01_executive_summary_8_strategia_di_validazione",
+      "docs_01_studio_di_fattibilita_01_executive_summary_9_modello_di_business",
+      "docs_01_studio_di_fattibilita_01_executive_summary_dentalcare_pro",
+      "docs_01_studio_di_fattibilita_01_executive_summary_executive_summary",
+      "docs_01_studio_di_fattibilita_01_executive_summary_introduzione",
+      "docs_01_studio_di_fattibilita_01_executive_summary_la_piattaforma_ai_native_per_la_nuova_odontoiatria_digitale",
+      "docs_01_studio_di_fattibilita_01_executive_summary_studio_di_fattibilit\u00e0"
     ],
-    "24": [
+    "29": [
       "docs_05_manuale_utente_01_guida_dottoressa_01_guida_dottoressa_medico",
       "docs_05_manuale_utente_01_guida_dottoressa_0_accesso_e_orientamento",
       "docs_05_manuale_utente_01_guida_dottoressa_10_listino_prestazioni",
@@ -809,100 +1020,62 @@
       "docs_05_manuale_utente_01_guida_dottoressa_genera_piano_di_cura_66",
       "docs_05_manuale_utente_01_guida_dottoressa_riepilogo_giornata_tipo_dottoressa"
     ],
-    "25": [
-      "concept_giulia_ai",
-      "concept_oravelys_app",
-      "concept_role_amministratore",
-      "concept_role_medico",
-      "concept_role_segreteria",
-      "concept_visita_di_controllo",
-      "docs_05_manuale_utente_img_01_login",
-      "docs_05_manuale_utente_img_07_richiami",
-      "docs_05_manuale_utente_manuale_utente_oravelys_docx",
-      "docs_05_manuale_utente_readme",
-      "docs_05_manuale_utente_readme__ref__docs_04_architecture_handbook_11_data_encryption",
-      "docs_05_manuale_utente_readme__ref__docs_05_manuale_utente_01_guida_dottoressa",
-      "docs_05_manuale_utente_readme__ref__docs_05_manuale_utente_02_guida_segretaria",
-      "docs_05_manuale_utente_readme__ref__docs_05_manuale_utente_03_guida_amministratore",
-      "docs_05_manuale_utente_readme__ref__docs_05_manuale_utente_manuale_completo",
-      "docs_05_manuale_utente_readme__ref__docs_05_manuale_utente_manuale_utente",
-      "docs_05_manuale_utente_readme__ref__tools_genera_manuale"
-    ],
-    "26": [
-      "docs_04_architecture_handbook_03_frontend_episode_guard_service",
-      "docs_04_architecture_handbook_03_frontend_episode_prompt",
-      "docs_04_architecture_handbook_03_frontend_episodi_tab",
-      "docs_04_architecture_handbook_03_frontend_odontogram_chart",
-      "docs_04_architecture_handbook_03_frontend_odontogram_render",
-      "docs_04_architecture_handbook_12_clinical_record_model",
-      "docs_04_architecture_handbook_12_clinical_record_model__ref__docs_04_architecture_handbook_07_security",
-      "docs_04_architecture_handbook_12_clinical_record_model__ref__docs_04_architecture_handbook_11_data_encryption",
-      "docs_04_architecture_handbook_12_clinical_record_model__ref__docs_04_architecture_handbook_13_audit_trail",
-      "docs_04_architecture_handbook_12_clinical_record_model_audit_trail",
-      "docs_04_architecture_handbook_12_clinical_record_model_encounter",
-      "docs_04_architecture_handbook_12_clinical_record_model_episode",
-      "docs_04_architecture_handbook_12_clinical_record_model_episodediffservice",
-      "docs_04_architecture_handbook_12_clinical_record_model_odontogram",
-      "docs_04_architecture_handbook_12_clinical_record_model_planitemapplicabilityservice",
-      "docs_04_architecture_handbook_17_clinical_event_model",
-      "docs_05_manuale_utente_01_guida_dottoressa_scheda_seduta"
-    ],
-    "27": [
-      "manuale_utente_oravelys_accesso_password",
-      "manuale_utente_oravelys_agenda",
-      "manuale_utente_oravelys_ambiente_di_prova",
-      "manuale_utente_oravelys_calendario_presenze",
-      "manuale_utente_oravelys_giulia_segreteria_vocale",
-      "manuale_utente_oravelys_impostazioni_clinica",
-      "manuale_utente_oravelys_oravelys_software",
-      "manuale_utente_oravelys_paziente_non_presentato",
-      "manuale_utente_oravelys_pazienti",
-      "manuale_utente_oravelys_ruolo_titolare_amministratore",
-      "manuale_utente_oravelys_slot_agenda",
-      "manuale_utente_oravelys_vincoli_agenda",
-      "oravelys_blocco_schermo_pin",
-      "oravelys_dashboard",
-      "oravelys_impostazioni",
-      "oravelys_magazzino",
-      "oravelys_registro_accessi"
-    ],
-    "28": [
-      "concept_saas_model",
-      "docs_01_studio_di_fattibilita_01_executive_summary",
-      "docs_01_studio_di_fattibilita_01_executive_summary_10_obiettivi_del_progetto",
-      "docs_01_studio_di_fattibilita_01_executive_summary_11_visione_di_lungo_periodo",
-      "docs_01_studio_di_fattibilita_01_executive_summary_1_executive_summary",
-      "docs_01_studio_di_fattibilita_01_executive_summary_2_vision",
-      "docs_01_studio_di_fattibilita_01_executive_summary_3_mission",
-      "docs_01_studio_di_fattibilita_01_executive_summary_4_il_problema",
-      "docs_01_studio_di_fattibilita_01_executive_summary_5_la_soluzione",
-      "docs_01_studio_di_fattibilita_01_executive_summary_8_strategia_di_validazione",
-      "docs_01_studio_di_fattibilita_01_executive_summary_9_modello_di_business",
-      "docs_01_studio_di_fattibilita_01_executive_summary_dentalcare_pro",
-      "docs_01_studio_di_fattibilita_01_executive_summary_executive_summary",
-      "docs_01_studio_di_fattibilita_01_executive_summary_introduzione",
-      "docs_01_studio_di_fattibilita_01_executive_summary_la_piattaforma_ai_native_per_la_nuova_odontoiatria_digitale",
-      "docs_01_studio_di_fattibilita_01_executive_summary_studio_di_fattibilit\u00e0"
-    ],
-    "29": [
-      "directives_dentalcare_eu_ai_act_compliance_2026",
-      "directives_procedura_aggiornamento_giulia_retell",
-      "docs_06_compliance_ai_act_compliance",
-      "docs_06_compliance_retell_attivazione",
-      "docs_06_compliance_retell_attivazione_note",
-      "docs_06_compliance_retell_attivazione_registro_attivazione_giulia_rel_1_0",
-      "docs_06_compliance_retell_messaggi_configurati",
-      "docs_06_compliance_retell_retell_system_prompt_2026_07_28_png",
-      "docs_06_compliance_retell_system_prompt_rel10_2026_07_28",
-      "eu_ai_act_art50",
-      "giulia_agent",
-      "inventario_flussi_ai_per_dpo",
-      "llm_riassunti_clinici",
-      "retell_binder",
-      "segretaria_giulia_voice_disclosure_aiact",
-      "segretaria_smiledesk_agent_retell_rel10"
-    ],
     "30": [
+      "concept_agentic_dev_method",
+      "concept_docs_service_mcp",
+      "concept_graphify",
+      "docs_03_product_roadmap_release_2_x",
+      "docs_04_architecture_handbook_05_dicom",
+      "docs_04_architecture_handbook_05_dicom__ref__docs_04_architecture_handbook_04_ai",
+      "docs_04_architecture_handbook_07_security",
+      "docs_04_architecture_handbook_07_security__ref__docs_04_architecture_handbook_04_ai",
+      "docs_04_architecture_handbook_07_security__ref__docs_04_architecture_handbook_06_multitenancy",
+      "docs_04_architecture_handbook_07_security__ref__docs_04_architecture_handbook_11_data_encryption",
+      "docs_04_architecture_handbook_07_security__ref__docs_04_architecture_handbook_12_clinical_record_model",
+      "docs_04_architecture_handbook_07_security__ref__docs_04_architecture_handbook_13_audit_trail",
+      "docs_04_architecture_handbook_15_docs_service",
+      "docs_04_architecture_handbook_15_docs_service__ref__docs_06_compliance_dichiarazioni_dpia",
+      "docs_04_architecture_handbook_16_metodo_sviluppo_agenti",
+      "docs_04_architecture_handbook_architecture_handbook",
+      "docs_04_architecture_handbook_architecture_handbook__ref__docs_03_product_roadmap_progetti_clips_analysis_function_llm"
+    ],
+    "31": [
+      "concept_multitenancy",
+      "docs_01_studio_di_fattibilita_05_swot",
+      "docs_01_studio_di_fattibilita_05_swot_05_analisi_swot",
+      "docs_01_studio_di_fattibilita_05_swot_1_introduzione",
+      "docs_01_studio_di_fattibilita_05_swot_2_matrice_swot",
+      "docs_01_studio_di_fattibilita_05_swot_4_weaknesses",
+      "docs_01_studio_di_fattibilita_05_swot_7_strategie_di_mitigazione",
+      "docs_01_studio_di_fattibilita_05_swot_9_conclusioni",
+      "docs_01_studio_di_fattibilita_05_swot_assenza_di_referenze_iniziali",
+      "docs_01_studio_di_fattibilita_05_swot_cogliere_le_opportunit\u00e0",
+      "docs_01_studio_di_fattibilita_05_swot_compliance",
+      "docs_01_studio_di_fattibilita_05_swot_dentalcare_pro",
+      "docs_01_studio_di_fattibilita_05_swot_mitigare_le_minacce",
+      "docs_01_studio_di_fattibilita_05_swot_ridurre_le_debolezze",
+      "docs_01_studio_di_fattibilita_05_swot_risorse_limitate",
+      "docs_01_studio_di_fattibilita_05_swot_valorizzare_i_punti_di_forza"
+    ],
+    "32": [
+      "concept_oravelys_role_admin",
+      "concept_oravelys_role_hygienist",
+      "concept_oravelys_role_segreteria",
+      "copilot_amministrativo",
+      "manuale_utente_oravelys_ai_act",
+      "manuale_utente_oravelys_anteprima_ruolo",
+      "manuale_utente_oravelys_blocco_schermo",
+      "manuale_utente_oravelys_copilot_ai",
+      "manuale_utente_oravelys_copilot_clinico",
+      "manuale_utente_oravelys_impostazioni_clinica",
+      "manuale_utente_oravelys_impostazioni_sistema",
+      "manuale_utente_oravelys_magazzino",
+      "manuale_utente_oravelys_pseudonimo_ai",
+      "manuale_utente_oravelys_registro_accessi",
+      "manuale_utente_oravelys_ruolo_medico",
+      "manuale_utente_oravelys_visite_di_controllo"
+    ],
+    "33": [
       "docs_03_product_roadmap_progetti_2026_11_03_126_piano_freelance",
       "plan_freelance_host_studios",
       "plan_freelance_slice_s6",
@@ -920,7 +1093,7 @@
       "ref_proj_75",
       "ref_proj_99"
     ],
-    "31": [
+    "34": [
       "docs_04_architecture_handbook_06_multitenancy_concept_grace_period_deletion",
       "docs_04_architecture_handbook_06_multitenancy_concept_sandbox",
       "docs_04_architecture_handbook_06_multitenancy_create_tenant",
@@ -938,7 +1111,7 @@
       "docs_04_architecture_handbook_06_multitenancy_tenantprovisioningservice",
       "docs_04_architecture_handbook_06_multitenancy_tenantschemaregistry"
     ],
-    "32": [
+    "35": [
       "docs_04_architecture_handbook_07_security_07_sicurezza",
       "docs_04_architecture_handbook_07_security_1_autenticazione_jwt",
       "docs_04_architecture_handbook_07_security_2_autorizzazione_ruoli",
@@ -956,7 +1129,25 @@
       "docs_04_architecture_handbook_07_security_visibilit\u00e0_del_listino_per_ruolo",
       "docs_04_architecture_handbook_07_security_visibilit\u00e0_pazienti_per_ruolo_42_enforcement_server_side"
     ],
-    "33": [
+    "36": [
+      "docs_06_compliance_inventario_flussi_ai_per_dpo_1_bis_tabella_per_il_ropa_art_30",
+      "docs_06_compliance_inventario_flussi_ai_per_dpo_1_quadro_in_una_pagina",
+      "docs_06_compliance_inventario_flussi_ai_per_dpo_2_1_quali_dati_personali_escono_verso_il_fornitore_del_modello",
+      "docs_06_compliance_inventario_flussi_ai_per_dpo_2_2_il_fornitore_usa_i_dati_per_addestrare_i_propri_modelli",
+      "docs_06_compliance_inventario_flussi_ai_per_dpo_2_3_dove_sono_trattati_i_dati_serve_un_trasferimento_extra_ue",
+      "docs_06_compliance_inventario_flussi_ai_per_dpo_2_4_quanto_a_lungo_restano_i_dati_dentro_l_applicazione",
+      "docs_06_compliance_inventario_flussi_ai_per_dpo_2_5_che_misure_di_sicurezza_sono_gi\u00e0_implementate",
+      "docs_06_compliance_inventario_flussi_ai_per_dpo_2_6_il_trattamento_si_pu\u00f2_disattivare_con_quale_granularit\u00e0",
+      "docs_06_compliance_inventario_flussi_ai_per_dpo_2_7_i_dati_inviati_sono_minimizzati",
+      "docs_06_compliance_inventario_flussi_ai_per_dpo_2_le_domande_che_il_dpo_porr\u00e0_con_la_risposta_dal_codice",
+      "docs_06_compliance_inventario_flussi_ai_per_dpo_3_cosa_chiedere_nel_dpa_art_28_checklist_tecnica",
+      "docs_06_compliance_inventario_flussi_ai_per_dpo_4_errori_intelligenti_54_scheda_di_dettaglio",
+      "docs_06_compliance_inventario_flussi_ai_per_dpo_5_riferimenti",
+      "docs_06_compliance_inventario_flussi_ai_per_dpo_6_stato_e_prossimo_passo",
+      "docs_06_compliance_inventario_flussi_ai_per_dpo_inventario_dei_flussi_ai_risposte_tecniche_per_il_dpo",
+      "docs_06_compliance_inventario_flussi_ai_per_dpo_punti_aperti_tracciati_non_ancora_affrontati"
+    ],
+    "37": [
       "blocco1_audit_alerts",
       "blocco1_note_states",
       "blocco1_part_d",
@@ -973,24 +1164,7 @@
       "ref_proj_39",
       "ref_proj_73"
     ],
-    "34": [
-      "dentalcare_saas_product",
-      "docs_02_business_plan_01_executive_summary",
-      "docs_02_business_plan_06_pricing_add_on",
-      "docs_02_business_plan_06_pricing_funzioni_escluse_dal_go_live_1_0",
-      "docs_02_business_plan_06_pricing_matrice_funzionalit\u00e0",
-      "docs_02_business_plan_06_pricing_piani",
-      "docs_02_business_plan_06_pricing_pricing",
-      "docs_02_business_plan_06_pricing_principio",
-      "docs_02_business_plan_06_pricing_regola_di_upgrade",
-      "docs_02_business_plan_08_investimenti",
-      "docs_02_business_plan_business_plan",
-      "piano_clinic",
-      "piano_enterprise",
-      "piano_essential",
-      "piano_professional"
-    ],
-    "35": [
+    "38": [
       "docs_01_studio_di_fattibilita_07_clinical_advisory_board",
       "docs_01_studio_di_fattibilita_07_clinical_advisory_board_07_clinical_advisory_board",
       "docs_01_studio_di_fattibilita_07_clinical_advisory_board_10_kpi",
@@ -1007,7 +1181,7 @@
       "docs_01_studio_di_fattibilita_07_clinical_advisory_board_anno_3",
       "docs_01_studio_di_fattibilita_07_clinical_advisory_board_dentalcare_pro"
     ],
-    "36": [
+    "39": [
       "docs_03_product_roadmap_dentalcare_credits_and_reputation_spec_1_executive_summary_vision",
       "docs_03_product_roadmap_dentalcare_credits_and_reputation_spec_2_1_sistema_di_incentivazione_dentalcare_credits",
       "docs_03_product_roadmap_dentalcare_credits_and_reputation_spec_2_2_reputazione_clinica_e_ranking_peer_reputation_score",
@@ -1024,7 +1198,7 @@
       "docs_03_product_roadmap_dentalcare_credits_and_reputation_spec_milestone_3_release_4_0_community_formazione_fad",
       "docs_03_product_roadmap_dentalcare_credits_and_reputation_spec_specifiche_tecniche_e_di_prodotto_dentalcare_credits_clinical_reputation_network"
     ],
-    "37": [
+    "40": [
       "docs_04_architecture_handbook_13_audit_trail_13_audit_trail_clinico_modello_probatorio",
       "docs_04_architecture_handbook_13_audit_trail_1_probatorio_non_\u00e8_salvare_i_log",
       "docs_04_architecture_handbook_13_audit_trail_2_stato_attuale_verificato_sul_codice",
@@ -1041,7 +1215,7 @@
       "docs_04_architecture_handbook_13_audit_trail_d_modulo_interno_vs_servizio_separato_riuso",
       "docs_04_architecture_handbook_13_audit_trail_riferimenti"
     ],
-    "38": [
+    "41": [
       "docs_05_manuale_utente_manuale_utente_4_1_lista_pazienti",
       "docs_05_manuale_utente_manuale_utente_4_2_nuovo_paziente",
       "docs_05_manuale_utente_manuale_utente_4_3_scheda_paziente",
@@ -1058,87 +1232,117 @@
       "docs_05_manuale_utente_manuale_utente_step_3_dati_clinici",
       "docs_05_manuale_utente_manuale_utente_tab_anagrafica"
     ],
-    "39": [
-      "manuale_utente_oravelys_appuntamento_collegato",
-      "manuale_utente_oravelys_copilot_clinico",
-      "manuale_utente_oravelys_diario_clinico",
-      "manuale_utente_oravelys_episodio_visita",
-      "manuale_utente_oravelys_genera_piano_di_cura",
-      "manuale_utente_oravelys_nota_firmata",
-      "manuale_utente_oravelys_prestazione_in_sospeso",
-      "manuale_utente_oravelys_ruolo_igienista",
-      "manuale_utente_oravelys_ruolo_medico",
-      "oravelys_anamnesi",
-      "oravelys_listino_prestazioni",
-      "oravelys_odontogramma",
-      "oravelys_piano_di_cura",
-      "oravelys_scheda_di_seduta",
-      "oravelys_storico_episodi"
-    ],
-    "40": [
-      "ai_act_compliance",
-      "ai_radiology_module",
-      "copilot_clinico",
-      "data_governance_dataset",
-      "dentalcare_imaging_product",
-      "docs_03_product_roadmap_ai_roadmap",
-      "docs_03_product_roadmap_release_2x",
-      "gate2_commercial",
-      "l_132_2025",
-      "mdr_percorso",
-      "qms_medical_device",
-      "ref_04_ai",
-      "ref_05_dicom",
-      "ref_07_security"
-    ],
-    "41": [
-      "docs_01_studio_di_fattibilita_04_competitor",
-      "docs_01_studio_di_fattibilita_04_competitor_04_analisi_dei_competitor",
-      "docs_01_studio_di_fattibilita_04_competitor_10_conclusioni",
-      "docs_01_studio_di_fattibilita_04_competitor_1_obiettivo",
-      "docs_01_studio_di_fattibilita_04_competitor_2_executive_summary",
-      "docs_01_studio_di_fattibilita_04_competitor_3_segmentazione_competitiva",
-      "docs_01_studio_di_fattibilita_04_competitor_4_criteri_di_confronto",
-      "docs_01_studio_di_fattibilita_04_competitor_6_competitive_matrix",
-      "docs_01_studio_di_fattibilita_04_competitor_7_posizionamento_strategico",
-      "docs_01_studio_di_fattibilita_04_competitor_8_vantaggi_competitivi_sostenibili",
-      "docs_01_studio_di_fattibilita_04_competitor_9_rischi_competitivi",
-      "docs_01_studio_di_fattibilita_04_competitor_dentalcare_pro",
-      "docs_01_studio_di_fattibilita_04_competitor_player_europei_e_internazionali",
-      "docs_01_studio_di_fattibilita_04_competitor_player_italiani"
-    ],
     "42": [
-      "docs_04_architecture_handbook_04_ai_04_ai",
-      "docs_04_architecture_handbook_04_ai_1_1_errori_intelligenti_via_ai_54",
-      "docs_04_architecture_handbook_04_ai_1_2_llm_gateway_trust_boundary_e_anonimizzazione_privacy_preserving",
-      "docs_04_architecture_handbook_04_ai_1_copilot",
-      "docs_04_architecture_handbook_04_ai_2_analisi_radiologica_servizio_python",
-      "docs_04_architecture_handbook_04_ai_3_automazione_conversazionale_n8n_e_assistente_vocale_giulia",
-      "docs_04_architecture_handbook_04_ai_4_storage_degli_asset_ai",
-      "docs_04_architecture_handbook_04_ai_5_governance_e_inventario_flussi_ai_per_il_dpo_55",
-      "docs_04_architecture_handbook_04_ai_audit_delle_azioni_ai",
-      "docs_04_architecture_handbook_04_ai_gate_di_conferma_delle_scritture_pendingactionservice",
-      "docs_04_architecture_handbook_04_ai_prompt_manager",
-      "docs_04_architecture_handbook_04_ai_ruoli_e_accesso",
-      "docs_04_architecture_handbook_04_ai_stack_dell_assistente_vocale",
-      "docs_04_architecture_handbook_04_ai_tracciabilit\u00e0_e_revisione_umana"
+      "docs_07_sottoprogetti_dentalcare_core_storico_2026_12",
+      "docs_07_sottoprogetti_dentalcare_core_storico_2026_12__ref__docs_03_product_roadmap_ai_roadmap",
+      "docs_07_sottoprogetti_dentalcare_core_storico_2026_12__ref__docs_03_product_roadmap_product_roadmap",
+      "docs_07_sottoprogetti_dentalcare_core_storico_2026_12__ref__docs_03_product_roadmap_progetti_2026_11_03_123_prescrizioni_seduta_fattibilita",
+      "docs_07_sottoprogetti_dentalcare_core_storico_2026_12__ref__docs_03_product_roadmap_progetti_readme",
+      "docs_07_sottoprogetti_dentalcare_core_storico_2026_12__ref__docs_03_product_roadmap_release_1x",
+      "docs_07_sottoprogetti_dentalcare_core_storico_2026_12__ref__docs_07_sottoprogetti_dentalcare_clinical_knowledge_storico_2026_12",
+      "docs_07_sottoprogetti_dentalcare_core_storico_2026_12__ref__docs_07_sottoprogetti_dentalcare_core_readme",
+      "docs_07_sottoprogetti_dentalcare_core_storico_2026_12__ref__docs_08_storico_2026_12",
+      "issue_123",
+      "release_063",
+      "release_065",
+      "release_066",
+      "release_067",
+      "release_068"
     ],
     "43": [
-      "clips_project",
-      "docs_03_product_roadmap_product_roadmap",
-      "docs_03_product_roadmap_release_3x",
-      "docs_03_product_roadmap_release_4x",
-      "fhir_hapi_adapter",
-      "gaia_chairside_agent",
-      "gate1_golive",
-      "giulia_voice",
-      "pgvector_rag",
-      "ref_17_clinical_event_model",
-      "ref_architecture_handbook",
-      "ref_clips_analysis_function_llm",
-      "ref_clips_project_file"
+      "accessscopeservice_requirepatientvisible",
+      "accessscopeservice_visibletoprovidersql",
+      "clinicalpathcatalog",
+      "concept_per_medico_boundary",
+      "directives_plans_2026_12_03_sicurezza_rapida_182_183_piano",
+      "docs_07_sottoprogetti_dentalcare_core_storico_2026_12__ref__docs_04_architecture_handbook_07_security",
+      "issue_182",
+      "issue_183",
+      "issue_24",
+      "issue_25",
+      "patientnotvisibleexception",
+      "patientscopeinterceptor",
+      "release_064",
+      "release_069"
     ],
     "44": [
+      "analysisfunctionllm_academychatservice",
+      "analysisfunctionllm_ask_academy_tool",
+      "analysisfunctionllm_canonical_knowledge_model",
+      "analysisfunctionllm_care_pathway_cem",
+      "analysisfunctionllm_clinical_rag_service",
+      "analysisfunctionllm_cohere_voyage",
+      "analysisfunctionllm_corpus_scientifico",
+      "analysisfunctionllm_guida_dentalcare_pro",
+      "analysisfunctionllm_notebookllmclient",
+      "analysisfunctionllm_orchestratore_clinico",
+      "analysisfunctionllm_pgvector",
+      "analysisfunctionllm_redis_cache",
+      "analysisfunctionllm_service",
+      "analysisfunctionllm_sqlite_db"
+    ],
+    "45": [
+      "docs_05_manuale_utente_manuale_utente",
+      "docs_05_manuale_utente_manuale_utente_ambiente_prova",
+      "docs_05_manuale_utente_manuale_utente_avvisa_il_paziente",
+      "docs_05_manuale_utente_manuale_utente_copilot",
+      "docs_05_manuale_utente_manuale_utente_copilot_modo",
+      "docs_05_manuale_utente_manuale_utente_dashboard",
+      "docs_05_manuale_utente_manuale_utente_giulia",
+      "docs_05_manuale_utente_manuale_utente_glossario",
+      "docs_05_manuale_utente_manuale_utente_impostazioni_studio",
+      "docs_05_manuale_utente_manuale_utente_poltrone",
+      "docs_05_manuale_utente_manuale_utente_pseudonimo",
+      "docs_05_manuale_utente_manuale_utente_slot",
+      "manuale_utente_oravelys_calendario_presenze",
+      "manuale_utente_oravelys_impostazioni_agenda"
+    ],
+    "46": [
+      "advanced_odontogram_svgs",
+      "concept_anatomic_odontogram",
+      "directives_plans_2026_12_03_139_odontogramma_anatomico_piano",
+      "docs_07_sottoprogetti_dentalcare_core_storico_2026_12__ref__docs_04_architecture_handbook_03_frontend",
+      "frontend_tools_odontogram_anatomy_genera_disegni_py",
+      "issue_139",
+      "issue_189",
+      "issue_191",
+      "odontogram_render_ts",
+      "release_070",
+      "shared_components_odontogram_anatomic",
+      "shared_odontogram_anatomy",
+      "third_party_notices_md"
+    ],
+    "47": [
+      "ai_radiologica_non_diagnosi_feature",
+      "cartella_parodontale_feature",
+      "confine_per_medico_feature",
+      "dentalcare_clinical_knowledge_dec2026",
+      "doc_sync_autoallineamento",
+      "dpia_dati_parodontali",
+      "odontogramma_anatomico_feature",
+      "oravelys_0_6_4_0_6_5",
+      "oravelys_0_6_8",
+      "oravelys_0_6_9",
+      "oravelys_0_7_0",
+      "oravelys_0_7_1",
+      "oravelys_0_8_0"
+    ],
+    "48": [
+      "arch_handbook_03_frontend",
+      "dentalcare_clinical_knowledge_storico_2026_12",
+      "dentalcare_core_storico_2026_12",
+      "dentalcare_gaia_chairside_storico_2026_12",
+      "dentalcare_theme_storico_2026_12",
+      "doc_sync_readme",
+      "doc_sync_skill",
+      "docs_07_sottoprogetti_dentalcare_theme_readme",
+      "docs_07_sottoprogetti_dentalcare_theme_storico_2026_12",
+      "docs_08_storico_2026_12",
+      "docs_08_storico_readme",
+      "docs_08_storico_readme__ref__docs_07_sottoprogetti_readme",
+      "llm_ner_gateway_storico_2026_12"
+    ],
+    "49": [
       "concept_clinical_advisory_board",
       "concept_eu_ai_act_compliance",
       "concept_human_in_the_loop",
@@ -1153,22 +1357,37 @@
       "docs_01_studio_di_fattibilita_06_rischi_8_conclusioni",
       "docs_01_studio_di_fattibilita_06_rischi_dentalcare_pro"
     ],
-    "45": [
-      "docs_03_product_roadmap_release_1_x",
-      "docs_03_product_roadmap_release_1_x__ref__docs_03_product_roadmap_product_roadmap",
-      "docs_03_product_roadmap_release_1_x__ref__docs_04_architecture_handbook_architecture_handbook",
-      "docs_03_product_roadmap_release_1_x__ref__docs_05_manuale_utente_readme",
-      "docs_03_product_roadmap_release_2_x",
-      "docs_04_architecture_handbook_05_dicom",
-      "docs_04_architecture_handbook_05_dicom__ref__docs_04_architecture_handbook_04_ai",
-      "docs_04_architecture_handbook_07_security",
-      "docs_04_architecture_handbook_07_security__ref__docs_04_architecture_handbook_04_ai",
-      "docs_04_architecture_handbook_07_security__ref__docs_04_architecture_handbook_06_multitenancy",
-      "docs_04_architecture_handbook_07_security__ref__docs_04_architecture_handbook_11_data_encryption",
-      "docs_04_architecture_handbook_07_security__ref__docs_04_architecture_handbook_12_clinical_record_model",
-      "docs_04_architecture_handbook_07_security__ref__docs_04_architecture_handbook_13_audit_trail"
+    "50": [
+      "dentalcare_saas_product",
+      "docs_02_business_plan_01_executive_summary",
+      "docs_02_business_plan_06_pricing_add_on",
+      "docs_02_business_plan_06_pricing_funzioni_escluse_dal_go_live_1_0",
+      "docs_02_business_plan_06_pricing_matrice_funzionalit\u00e0",
+      "docs_02_business_plan_06_pricing_piani",
+      "docs_02_business_plan_06_pricing_pricing",
+      "docs_02_business_plan_06_pricing_principio",
+      "docs_02_business_plan_06_pricing_regola_di_upgrade",
+      "piano_clinic",
+      "piano_enterprise",
+      "piano_essential",
+      "piano_professional"
     ],
-    "46": [
+    "51": [
+      "docs_04_architecture_handbook_01_overview",
+      "docs_04_architecture_handbook_01_overview_01_overview_architetturale",
+      "docs_04_architecture_handbook_01_overview_1_cos_\u00e8",
+      "docs_04_architecture_handbook_01_overview_2_stack_tecnologico_reale",
+      "docs_04_architecture_handbook_01_overview_3_componenti_e_flusso",
+      "docs_04_architecture_handbook_01_overview_4_moduli_funzionali",
+      "docs_04_architecture_handbook_01_overview_5_principi_architetturali_applicati",
+      "docs_04_architecture_handbook_01_overview_6_stato_di_maturit\u00e0_sintesi",
+      "docs_04_architecture_handbook_01_overview__ref__docs_04_architecture_handbook_05_dicom",
+      "docs_04_architecture_handbook_06_multitenancy",
+      "docs_04_architecture_handbook_06_multitenancy__ref__docs_04_architecture_handbook_07_security",
+      "docs_04_architecture_handbook_06_multitenancy__ref__docs_04_architecture_handbook_13_audit_trail",
+      "docs_04_architecture_handbook_14_llm_ner_gateway"
+    ],
+    "52": [
       "docs_05_manuale_utente_03_guida_amministratore_03_guida_amministratore_titolare_responsabile_studio",
       "docs_05_manuale_utente_03_guida_amministratore_0_accesso_e_ruolo",
       "docs_05_manuale_utente_03_guida_amministratore_1_dashboard",
@@ -1183,7 +1402,22 @@
       "docs_05_manuale_utente_03_guida_amministratore_prompt_manager",
       "docs_05_manuale_utente_03_guida_amministratore_riepilogo_attivit\u00e0_amministratore"
     ],
-    "47": [
+    "53": [
+      "docs_07_sottoprogetti_dentalcare_core_readme",
+      "docs_07_sottoprogetti_dentalcare_core_readme__ref__docs_03_product_roadmap_product_roadmap",
+      "docs_07_sottoprogetti_dentalcare_core_readme__ref__docs_03_product_roadmap_release_1x",
+      "docs_07_sottoprogetti_dentalcare_core_readme__ref__docs_04_architecture_handbook_01_overview",
+      "docs_07_sottoprogetti_dentalcare_core_readme__ref__docs_04_architecture_handbook_07_security",
+      "docs_07_sottoprogetti_dentalcare_core_readme__ref__docs_04_architecture_handbook_12_clinical_record_model",
+      "docs_07_sottoprogetti_dentalcare_core_readme__ref__docs_04_architecture_handbook_architecture_handbook",
+      "docs_07_sottoprogetti_dentalcare_core_readme__ref__docs_06_compliance_dichiarazioni_dpia",
+      "docs_07_sottoprogetti_dentalcare_core_readme__ref__docs_07_sottoprogetti_dentalcare_core_storico_2026_12",
+      "docs_07_sottoprogetti_dentalcare_core_readme_cartella_parodontale",
+      "docs_07_sottoprogetti_dentalcare_core_readme_dpia",
+      "docs_07_sottoprogetti_dentalcare_core_readme_flusso_prepara_invia_conferma",
+      "docs_07_sottoprogetti_dentalcare_core_readme_visibilita_per_medico"
+    ],
+    "54": [
       "docs_presentazione_medico_dentalcare_pro_1_1_anamnesi_digitale_guidata_e_odontogramma_dinamico",
       "docs_presentazione_medico_dentalcare_pro_1_2_cartella_clinica_elettronica_audit_trail_probatorio",
       "docs_presentazione_medico_dentalcare_pro_1_3_copilot_ai_amministrativo_e_verbalizzazione_dentalcare_voice_assistant",
@@ -1198,21 +1432,92 @@
       "docs_presentazione_medico_dentalcare_pro_dentalcare_pro_presentazione_clinico_tecnico_legale_per_l_odontoiatria_moderna",
       "docs_presentazione_medico_dentalcare_pro_executive_summary"
     ],
-    "48": [
-      "ai_radiological_finding",
-      "confine_per_medico",
-      "dentalcare_core_storico_2026_12",
-      "dentalcare_gaia_chairside_storico_2026_12",
-      "dentalcare_theme_storico_2026_12",
-      "docs_07_sottoprogetti_dentalcare_clinical_knowledge_storico_2026_12",
-      "docs_08_storico_2026_12",
-      "docs_08_storico_readme",
-      "guida_dentalcare_pro",
-      "llm_ner_gateway_storico_2026_12",
-      "odontogramma_anatomico",
-      "oravelys_core"
+    "55": [
+      "manuale_utente_oravelys_analisi_ai_radiografie",
+      "manuale_utente_oravelys_anamnesi",
+      "manuale_utente_oravelys_appuntamento",
+      "manuale_utente_oravelys_diario_clinico",
+      "manuale_utente_oravelys_episodio",
+      "manuale_utente_oravelys_genera_piano_di_cura",
+      "manuale_utente_oravelys_nota_firmata",
+      "manuale_utente_oravelys_notazione_fdi",
+      "manuale_utente_oravelys_odontogramma",
+      "manuale_utente_oravelys_piano_di_cura",
+      "manuale_utente_oravelys_scheda_paziente",
+      "manuale_utente_oravelys_scheda_seduta",
+      "manuale_utente_oravelys_storico_episodi"
     ],
-    "49": [
+    "56": [
+      "ai_radiology_service",
+      "angular_frontend",
+      "estimate_schema_initializer",
+      "hmac_verifier",
+      "minio_storage",
+      "miniostorage",
+      "n8n_automation",
+      "periodontal_schema",
+      "platform_schema_initializer",
+      "postgresql_multitenant",
+      "spring_boot_api",
+      "sse_emitter_registry"
+    ],
+    "57": [
+      "architecture_handbook_17",
+      "chat_chiedi_allacademy",
+      "clips_analysisFunctionLLM_md",
+      "clips_clinical_knowledge",
+      "compliance_dpia_addendum_clips",
+      "docs_07_sottoprogetti_dentalcare_clinical_knowledge_readme",
+      "docs_07_sottoprogetti_dentalcare_clinical_knowledge_readme__ref__compliance_inventario_flussi_ai",
+      "docs_07_sottoprogetti_dentalcare_clinical_knowledge_storico_2026_12",
+      "guida_dentalcare_pro",
+      "product_roadmap_release_3x",
+      "project_136_dck_ricerca_ibrida",
+      "project_clips_fase4_clinical_intelligence"
+    ],
+    "58": [
+      "clinic_ticket_service",
+      "docs_06_compliance_retell_attivazione",
+      "docs_06_compliance_retell_attivazione_note",
+      "docs_06_compliance_retell_attivazione_registro_attivazione_giulia_rel_1_0",
+      "docs_06_compliance_retell_messaggi_configurati",
+      "docs_06_compliance_retell_retell_system_prompt_2026_07_28_png",
+      "docs_06_compliance_retell_system_prompt_rel10_2026_07_28",
+      "eu_ai_act_art50",
+      "giulia_agent",
+      "voice_agent_scope",
+      "voice_agent_token_service",
+      "voice_clinic_identification_service"
+    ],
+    "59": [
+      "clips_project",
+      "docs_03_product_roadmap_product_roadmap",
+      "docs_03_product_roadmap_release_3x",
+      "docs_03_product_roadmap_release_4x",
+      "fhir_hapi_adapter",
+      "gate1_golive",
+      "gate2_commercial",
+      "pgvector_rag",
+      "ref_17_clinical_event_model",
+      "ref_architecture_handbook",
+      "ref_clips_analysis_function_llm",
+      "ref_clips_project_file"
+    ],
+    "60": [
+      "concept_agenda_ui",
+      "concept_analisi_ai_radiografie",
+      "concept_clinical_note_signature",
+      "concept_odontogramma_ui",
+      "concept_preventivo_ui",
+      "concept_visite_controllo_ui",
+      "docs_04_architecture_handbook_12_clinical_record_model_dental_finding",
+      "docs_04_architecture_handbook_12_clinical_record_model_service_tooth_outcomes",
+      "docs_05_manuale_utente_01_guida_dottoressa",
+      "docs_05_manuale_utente_01_guida_dottoressa__ref__docs_05_manuale_utente_manuale_utente",
+      "docs_05_manuale_utente_img_08_medico_agenda_trascorsi",
+      "docs_07_sottoprogetti_dentalcare_core_readme_odontogramma"
+    ],
+    "61": [
       "docs_03_product_roadmap_chairside_voice_agent_spec_1_1_principali_casi_d_uso_use_cases",
       "docs_03_product_roadmap_chairside_voice_agent_spec_1_visione_del_prodotto_casi_d_uso",
       "docs_03_product_roadmap_chairside_voice_agent_spec_2_1_distribuzione_delle_operazioni_local_vs_cloud",
@@ -1226,7 +1531,7 @@
       "docs_03_product_roadmap_chairside_voice_agent_spec_6_compliance_sicurezza_ai_act",
       "docs_03_product_roadmap_chairside_voice_agent_spec_specifiche_tecniche_e_di_prodotto_assistente_vocale_hands_free_da_poltrona_chairside_agent"
     ],
-    "50": [
+    "62": [
       "docs_03_product_roadmap_release_1_x_4_scope",
       "docs_03_product_roadmap_release_1_x_ai_amministrativa_a_norma",
       "docs_03_product_roadmap_release_1_x_ambiente_pubblico_di_prova_e_formazione",
@@ -1240,21 +1545,7 @@
       "docs_03_product_roadmap_release_1_x_nucleo_clinico_valore_probatorio",
       "docs_03_product_roadmap_release_1_x_voice_agent_provisioner_retell_provisioner"
     ],
-    "51": [
-      "docs_04_architecture_handbook_03_frontend_copilot_panel",
-      "docs_04_architecture_handbook_04_ai",
-      "docs_04_architecture_handbook_04_ai__ref__docs_03_product_roadmap_ai_roadmap",
-      "docs_04_architecture_handbook_04_ai__ref__docs_03_product_roadmap_progetti_clips_analysisfunctionllm",
-      "docs_04_architecture_handbook_04_ai__ref__docs_03_product_roadmap_release_2x",
-      "docs_04_architecture_handbook_04_ai__ref__docs_04_architecture_handbook_05_dicom",
-      "docs_04_architecture_handbook_04_ai__ref__docs_04_architecture_handbook_14_llm_ner_gateway",
-      "docs_04_architecture_handbook_04_ai__ref__docs_06_compliance_inventario_flussi_ai_per_dpo",
-      "docs_04_architecture_handbook_04_ai_analysisFunctionLLM",
-      "docs_04_architecture_handbook_04_ai_clips",
-      "docs_04_architecture_handbook_04_ai_errorexplanationservice",
-      "docs_04_architecture_handbook_04_ai_giulia"
-    ],
-    "52": [
+    "63": [
       "docs_06_compliance_retell_system_prompt_rel1_0_2026_07_28_12_10_normalizzazione",
       "docs_06_compliance_retell_system_prompt_rel1_0_2026_07_28_12_11_regola_vincolante",
       "docs_06_compliance_retell_system_prompt_rel1_0_2026_07_28_12_1_richiesta_iniziale",
@@ -1268,7 +1559,7 @@
       "docs_06_compliance_retell_system_prompt_rel1_0_2026_07_28_12_9_gestione_delle_incomprensioni",
       "docs_06_compliance_retell_system_prompt_rel1_0_2026_07_28_12_raccolta_e_conferma_dell_email"
     ],
-    "53": [
+    "64": [
       "blocco1_part_c",
       "blocco1_role_segregation",
       "plan_freelance_role_model",
@@ -1281,7 +1572,7 @@
       "ref_tenantcontext",
       "ref_usercontextservice"
     ],
-    "54": [
+    "65": [
       "clips_clinical_intelligence_predictive_system",
       "docs_03_product_roadmap_progetti_readme",
       "docs_03_product_roadmap_progetti_readme__ref__docs_03_product_roadmap_progetti_2026_11_03_123_prescrizioni_seduta_fattibilita",
@@ -1294,33 +1585,46 @@
       "docs_03_product_roadmap_progetti_readme__ref__docs_04_architecture_handbook_architecture_handbook",
       "docs_03_product_roadmap_progetti_readme__ref__docs_06_compliance_proposta_dpo_126_titolarita_freelance"
     ],
-    "55": [
-      "concept_agentic_dev_method",
-      "concept_docs_service_mcp",
-      "concept_graphify",
-      "docs_04_architecture_handbook_06_multitenancy",
-      "docs_04_architecture_handbook_06_multitenancy__ref__docs_04_architecture_handbook_07_security",
-      "docs_04_architecture_handbook_06_multitenancy__ref__docs_04_architecture_handbook_13_audit_trail",
-      "docs_04_architecture_handbook_15_docs_service",
-      "docs_04_architecture_handbook_15_docs_service__ref__docs_06_compliance_dichiarazioni_dpia",
-      "docs_04_architecture_handbook_16_metodo_sviluppo_agenti",
-      "docs_04_architecture_handbook_architecture_handbook",
-      "docs_04_architecture_handbook_architecture_handbook__ref__docs_03_product_roadmap_progetti_clips_analysis_function_llm"
+    "66": [
+      "concept_piano_di_cura_ui",
+      "concept_scheda_di_seduta",
+      "docs_04_architecture_handbook_12_clinical_record_model_appointment",
+      "docs_04_architecture_handbook_12_clinical_record_model_appointment_treatment_items",
+      "docs_04_architecture_handbook_12_clinical_record_model_encounter",
+      "docs_04_architecture_handbook_12_clinical_record_model_treatment_plan_item",
+      "docs_05_manuale_utente_img_11_scheda_seduta_vuota",
+      "docs_05_manuale_utente_img_12_selettore_etichette",
+      "docs_05_manuale_utente_img_13_scheda_seduta_esiti",
+      "docs_05_manuale_utente_img_14_riepilogo_chiusura",
+      "docs_05_manuale_utente_img_20_pannello_errori"
     ],
-    "56": [
-      "docs_03_product_roadmap_release_1_x__ref__docs_03_product_roadmap_release_2x",
-      "docs_03_product_roadmap_release_1x_audit_trail",
-      "docs_03_product_roadmap_release_1x_copilot_amministrativo",
-      "docs_03_product_roadmap_release_1x_dpia",
-      "docs_03_product_roadmap_release_1x_gate1",
-      "docs_03_product_roadmap_release_1x_giulia",
-      "docs_03_product_roadmap_release_1x_llm_gateway",
-      "docs_03_product_roadmap_release_1x_mdr_compliance",
-      "docs_03_product_roadmap_release_1x_modulo_radiologico",
-      "docs_04_architecture_handbook_07_security_retell_provisioner",
-      "docs_04_architecture_handbook_07_security_voice_agent_scope"
+    "67": [
+      "docs_04_architecture_handbook_02_backend",
+      "docs_04_architecture_handbook_08_devops",
+      "docs_04_architecture_handbook_08_devops_08_devops",
+      "docs_04_architecture_handbook_08_devops_1_build",
+      "docs_04_architecture_handbook_08_devops_2_containerizzazione",
+      "docs_04_architecture_handbook_08_devops_3_configurazione_e_segreti",
+      "docs_04_architecture_handbook_08_devops_4_ambienti",
+      "docs_04_architecture_handbook_08_devops_5_versioning_e_convenzioni",
+      "docs_04_architecture_handbook_08_devops_6_osservabilit\u00e0",
+      "docs_04_architecture_handbook_08_devops__ref__docs_04_architecture_handbook_09_deployment",
+      "docs_04_architecture_handbook_09_deployment"
     ],
-    "57": [
+    "68": [
+      "docs_04_architecture_handbook_02_backend_02_backend_spring_boot",
+      "docs_04_architecture_handbook_02_backend_10_configurazione",
+      "docs_04_architecture_handbook_02_backend_1_panoramica",
+      "docs_04_architecture_handbook_02_backend_2_struttura_dei_package",
+      "docs_04_architecture_handbook_02_backend_3_flusso_di_una_richiesta",
+      "docs_04_architecture_handbook_02_backend_4_controller",
+      "docs_04_architecture_handbook_02_backend_5_service",
+      "docs_04_architecture_handbook_02_backend_6_persistenza_e_migrazioni_a_caldo",
+      "docs_04_architecture_handbook_02_backend_7_dto_e_validazione",
+      "docs_04_architecture_handbook_02_backend_8_gestione_errori_51_54_58",
+      "docs_04_architecture_handbook_02_backend_9_integrazioni_server_side"
+    ],
+    "69": [
       "docs_05_manuale_utente_manuale_utente_10_segretaria",
       "docs_05_manuale_utente_manuale_utente_13_1_prova_gratuita_per_chi_non_\u00e8_ancora_cliente",
       "docs_05_manuale_utente_manuale_utente_13_2_ambiente_di_prova_dello_studio_per_chi_\u00e8_gi\u00e0_cliente",
@@ -1333,20 +1637,7 @@
       "docs_05_manuale_utente_manuale_utente_dentalcare_pro_manuale_utente",
       "docs_05_manuale_utente_manuale_utente_indice"
     ],
-    "58": [
-      "docs_05_manuale_utente_manuale_utente_11_impostazioni",
-      "docs_05_manuale_utente_manuale_utente_agenda",
-      "docs_05_manuale_utente_manuale_utente_anagrafiche",
-      "docs_05_manuale_utente_manuale_utente_catalogo_anamnesi",
-      "docs_05_manuale_utente_manuale_utente_fatturazione",
-      "docs_05_manuale_utente_manuale_utente_preventivi",
-      "docs_05_manuale_utente_manuale_utente_professionisti",
-      "docs_05_manuale_utente_manuale_utente_richiami",
-      "docs_05_manuale_utente_manuale_utente_sedi",
-      "docs_05_manuale_utente_manuale_utente_sistema",
-      "docs_05_manuale_utente_manuale_utente_studio"
-    ],
-    "59": [
+    "70": [
       "docs_05_manuale_utente_manuale_utente_5_1_viste_calendario",
       "docs_05_manuale_utente_manuale_utente_5_2_nuovo_appuntamento",
       "docs_05_manuale_utente_manuale_utente_5_3_scheda_di_seduta",
@@ -1359,43 +1650,7 @@
       "docs_05_manuale_utente_manuale_utente_vista_prossimi",
       "docs_05_manuale_utente_manuale_utente_vista_settimana"
     ],
-    "60": [
-      "analysisfunctionllm_academychatservice",
-      "analysisfunctionllm_ask_academy_tool",
-      "analysisfunctionllm_canonical_knowledge_model",
-      "analysisfunctionllm_cohere_voyage",
-      "analysisfunctionllm_corpus_scientifico",
-      "analysisfunctionllm_guida_dentalcare_pro",
-      "analysisfunctionllm_notebookllmclient",
-      "analysisfunctionllm_redis_cache",
-      "analysisfunctionllm_service",
-      "analysisfunctionllm_sqlite_db"
-    ],
-    "61": [
-      "arch_handbook_04_ai",
-      "arch_handbook_14_llm_ner_gateway",
-      "chairside_voice_agent_spec",
-      "docs_07_sottoprogetti_dentalcare_gaia_chairside_readme",
-      "docs_07_sottoprogetti_dentalcare_gaia_chairside_readme__ref__compliance_inventario_flussi_ai",
-      "docs_07_sottoprogetti_dentalcare_gaia_chairside_storico_2026_12",
-      "docs_07_sottoprogetti_llm_ner_gateway_readme",
-      "docs_07_sottoprogetti_llm_ner_gateway_storico_2026_12",
-      "llm_ner_dentalcare_model",
-      "rizzo_pii_ner_model"
-    ],
-    "62": [
-      "architecture_handbook_17",
-      "chat_chiedi_allacademy",
-      "clips_analysisFunctionLLM_md",
-      "clips_clinical_knowledge",
-      "compliance_dpia_addendum_clips",
-      "docs_07_sottoprogetti_dentalcare_clinical_knowledge_readme",
-      "docs_07_sottoprogetti_dentalcare_clinical_knowledge_readme__ref__compliance_inventario_flussi_ai",
-      "product_roadmap_release_3x",
-      "project_136_dck_ricerca_ibrida",
-      "project_clips_fase4_clinical_intelligence"
-    ],
-    "63": [
+    "71": [
       "dck_docs_analisi_funzionale",
       "dck_docs_progettazione_tecnica",
       "docs_03_product_roadmap_progetti_2026_11_23_136_dck_ricerca_ibrida",
@@ -1407,43 +1662,7 @@
       "docs_03_product_roadmap_progetti_clips_analysisfunctionllm__ref__docs_06_compliance_fase_4_clinical_intelligence_dpia_addendum",
       "docs_03_product_roadmap_progetti_clips_analysisfunctionllm__ref__docs_06_compliance_inventario_flussi_ai_per_dpo"
     ],
-    "64": [
-      "docs_04_architecture_handbook_01_overview",
-      "docs_04_architecture_handbook_01_overview_01_overview_architetturale",
-      "docs_04_architecture_handbook_01_overview_1_cos_\u00e8",
-      "docs_04_architecture_handbook_01_overview_2_stack_tecnologico_reale",
-      "docs_04_architecture_handbook_01_overview_3_componenti_e_flusso",
-      "docs_04_architecture_handbook_01_overview_4_moduli_funzionali",
-      "docs_04_architecture_handbook_01_overview_5_principi_architetturali_applicati",
-      "docs_04_architecture_handbook_01_overview_6_stato_di_maturit\u00e0_sintesi",
-      "docs_04_architecture_handbook_01_overview__ref__docs_04_architecture_handbook_05_dicom",
-      "docs_04_architecture_handbook_01_overview__ref__docs_04_architecture_handbook_14_llm_ner_gateway"
-    ],
-    "65": [
-      "docs_04_architecture_handbook_03_frontend",
-      "docs_04_architecture_handbook_03_frontend_03_frontend_angular",
-      "docs_04_architecture_handbook_03_frontend_1_panoramica",
-      "docs_04_architecture_handbook_03_frontend_2_struttura",
-      "docs_04_architecture_handbook_03_frontend_3_feature",
-      "docs_04_architecture_handbook_03_frontend_4_service_http",
-      "docs_04_architecture_handbook_03_frontend_5_layout_a_tre_colonne",
-      "docs_04_architecture_handbook_03_frontend_6_cross_cutting",
-      "docs_04_architecture_handbook_03_frontend_7_form_e_stato",
-      "docs_04_architecture_handbook_03_frontend_8_copilot_nel_frontend"
-    ],
-    "66": [
-      "docs_05_manuale_utente_02_guida_segretaria_02_guida_segretaria_front_office",
-      "docs_05_manuale_utente_02_guida_segretaria_0_accesso",
-      "docs_05_manuale_utente_02_guida_segretaria_1_nuovo_paziente_anagrafica",
-      "docs_05_manuale_utente_02_guida_segretaria_3_richiami_recall",
-      "docs_05_manuale_utente_02_guida_segretaria_4_preventivi",
-      "docs_05_manuale_utente_02_guida_segretaria_5_fatturazione_e_incassi_50_52_53",
-      "docs_05_manuale_utente_02_guida_segretaria_6_magazzino",
-      "docs_05_manuale_utente_02_guida_segretaria_7_copilot_ai",
-      "docs_05_manuale_utente_02_guida_segretaria_8_ambiente_di_prova_e_academy_69_70",
-      "docs_05_manuale_utente_02_guida_segretaria_riepilogo_giornata_tipo_segretaria"
-    ],
-    "67": [
+    "72": [
       "docs_05_manuale_utente_manuale_utente_12_glossario_stati",
       "docs_05_manuale_utente_manuale_utente_appuntamenti",
       "docs_05_manuale_utente_manuale_utente_episodi",
@@ -1455,7 +1674,19 @@
       "docs_05_manuale_utente_manuale_utente_richiami_1193",
       "docs_05_manuale_utente_manuale_utente_tipi_di_documento"
     ],
-    "68": [
+    "73": [
+      "docs_05_manuale_utente_manuale_utente_fatturazione",
+      "docs_05_manuale_utente_manuale_utente_fatturazione_intestata_medico",
+      "docs_05_manuale_utente_manuale_utente_fatturazione_intestata_studio",
+      "docs_05_manuale_utente_manuale_utente_impostazioni_documenti",
+      "docs_05_manuale_utente_manuale_utente_prestazioni_listino",
+      "docs_05_manuale_utente_manuale_utente_registro_accessi",
+      "docs_05_manuale_utente_manuale_utente_sicurezza",
+      "docs_05_manuale_utente_manuale_utente_tariffe_medico",
+      "docs_05_manuale_utente_manuale_utente_visite_controllo",
+      "docs_05_manuale_utente_manuale_utente_whatsapp"
+    ],
+    "74": [
       "docs_06_compliance_retell_index_2026_07_28",
       "docs_06_compliance_retell_index_2026_07_28_come_aggiungere_gli_screenshot",
       "docs_06_compliance_retell_index_2026_07_28_documenti_collegati",
@@ -1467,41 +1698,41 @@
       "docs_06_compliance_retell_index_2026_07_28_raccomandate_entro_30_giorni",
       "docs_06_compliance_retell_index_2026_07_28_sezione_giulia_voice_agent_retell_ai"
     ],
-    "69": [
-      "readme_1_studio_di_fattibilit\u00e0_visione_docs_01_studio_di_fattibilita",
-      "readme_2_business_plan_docs_02_business_plan",
-      "readme_3_product_roadmap_specifiche_docs_03_product_roadmap",
-      "readme_4_manuale_architetturale_docs_04_architecture_handbook",
-      "readme_5_manuale_utente_docs_05_manuale_utente",
-      "readme_6_compliance_privacy_eu_ai_act_docs_06_compliance",
-      "readme_7_presentazioni_materiali_clinici_docs",
-      "readme_documentazione_ufficiale_dentalcare_pro",
-      "readme_indice_della_documentazione",
-      "readme_pilastri_del_progetto"
+    "75": [
+      "manuale_utente_oravelys_academy",
+      "manuale_utente_oravelys_agenda",
+      "manuale_utente_oravelys_ambiente_di_prova",
+      "manuale_utente_oravelys_avvisa_paziente",
+      "manuale_utente_oravelys_dashboard",
+      "manuale_utente_oravelys_document",
+      "manuale_utente_oravelys_giulia",
+      "manuale_utente_oravelys_glossario",
+      "manuale_utente_oravelys_oravelys",
+      "manuale_utente_oravelys_slot_agenda"
     ],
-    "70": [
-      "ai_radiology_service",
-      "eu_ai_act",
-      "mdr_regulation",
-      "miniostorage",
-      "odontogramsynservice",
-      "oravelys_analisi_ai_radiografie",
-      "oravelys_product",
-      "oravelys_v071",
-      "postgresql_multitenant"
+    "76": [
+      "aiauditservice_java",
+      "chathistoryservice_java",
+      "chatservice_java",
+      "dentalcareaitools",
+      "docs_06_compliance_inventario_flussi_ai_per_dpo",
+      "docs_06_compliance_inventario_flussi_ai_per_dpo__ref__docs_04_architecture_handbook_14_llm_ner_gateway",
+      "docs_06_compliance_inventario_flussi_ai_per_dpo__ref__docs_06_compliance_dichiarazioni_dpia",
+      "errorexplanationservice_java",
+      "tenantencryptionservice_java"
     ],
-    "71": [
-      "backend_appointmentnoticeservice",
-      "backend_appointmentservice",
-      "backend_clinicchairservice",
-      "backend_emailservice",
-      "backend_errorexplanationservice",
-      "backend_providerpresenceservice",
-      "backend_sessionservice",
-      "backend_whatsapplinks",
-      "backend_whatsappsettingsservice"
+    "77": [
+      "chairside_voice_agent_spec",
+      "docs_03_product_roadmap_chairside_voice_agent_spec",
+      "docs_03_product_roadmap_chairside_voice_agent_spec_statemachine",
+      "docs_03_product_roadmap_chairside_voice_agent_spec_vosk",
+      "docs_07_sottoprogetti_dentalcare_gaia_chairside_readme",
+      "docs_07_sottoprogetti_dentalcare_gaia_chairside_readme__ref__compliance_inventario_flussi_ai",
+      "docs_07_sottoprogetti_dentalcare_gaia_chairside_storico_2026_12",
+      "gaia_chairside_agent",
+      "giulia_voice"
     ],
-    "72": [
+    "78": [
       "concept_audit_trail",
       "concept_dentalcare_vision",
       "concept_dicom_pacs",
@@ -1512,40 +1743,18 @@
       "docs_01_studio_di_fattibilita_07_open_data_and_reputation_strategy",
       "docs_presentazione_medico_dentalcare_pro"
     ],
-    "73": [
-      "copilot_amministrativo",
-      "docs_02_business_plan_09_kpi_ai_kpi",
-      "docs_02_business_plan_09_kpi_clinical_e_compliance_kpi",
-      "docs_02_business_plan_09_kpi_dashboard_executive",
-      "docs_02_business_plan_09_kpi_gate_imaging_ai",
-      "docs_02_business_plan_09_kpi_kpi",
-      "docs_02_business_plan_09_kpi_kpi_2027",
-      "docs_02_business_plan_09_kpi_product_kpi",
-      "docs_02_business_plan_09_kpi_saas_metrics"
+    "79": [
+      "concept_calendario_presenze",
+      "concept_fatturazione_ui",
+      "concept_giulia_voice_assistant",
+      "concept_magazzino_ui",
+      "concept_security_registry",
+      "docs_04_architecture_handbook_12_clinical_record_model_audit_trail",
+      "docs_05_manuale_utente_03_guida_amministratore",
+      "docs_05_manuale_utente_img_16_admin_impostazioni",
+      "docs_05_manuale_utente_img_17_admin_professionisti"
     ],
-    "74": [
-      "dentalcare_credits_reputation",
-      "dicom_anonymizer",
-      "docs_03_product_roadmap_chairside_voice_agent_spec",
-      "docs_03_product_roadmap_chairside_voice_agent_spec_statemachine",
-      "docs_03_product_roadmap_chairside_voice_agent_spec_vosk",
-      "docs_03_product_roadmap_dentalcare_credits_and_reputation_spec",
-      "peer_consensus_engine",
-      "reg_eu_2017_745",
-      "reg_eu_2024_1689"
-    ],
-    "75": [
-      "docs_01_studio_di_fattibilita_04b_competitor_ranking_2026_07",
-      "docs_01_studio_di_fattibilita_04b_competitor_ranking_2026_07_04b_ranking_competitor_ricerca_web_luglio_2026",
-      "docs_01_studio_di_fattibilita_04b_competitor_ranking_2026_07_1_metodo",
-      "docs_01_studio_di_fattibilita_04b_competitor_ranking_2026_07_2_lettura_esecutiva",
-      "docs_01_studio_di_fattibilita_04b_competitor_ranking_2026_07_3_scoreboard_36_ordinati_per_score",
-      "docs_01_studio_di_fattibilita_04b_competitor_ranking_2026_07_5_deep_dive_i_4_critici_italiani_vs_dentalcare_pro",
-      "docs_01_studio_di_fattibilita_04b_competitor_ranking_2026_07_6_implicazioni_strategiche",
-      "docs_01_studio_di_fattibilita_04b_competitor_ranking_2026_07_7_caveat_qualit\u00e0_dati",
-      "docs_01_studio_di_fattibilita_04b_competitor_ranking_2026_07_riferimenti"
-    ],
-    "76": [
+    "80": [
       "docs_01_studio_di_fattibilita_07_open_data_and_reputation_strategy_1_executive_summary",
       "docs_01_studio_di_fattibilita_07_open_data_and_reputation_strategy_2_1_universit\u00e0_facolt\u00e0_di_medicina_odontoiatria_e_politecnici",
       "docs_01_studio_di_fattibilita_07_open_data_and_reputation_strategy_2_2_societ\u00e0_scientifiche_associazioni_odontoiatriche_andi_aio_sido_sie",
@@ -1556,18 +1765,7 @@
       "docs_01_studio_di_fattibilita_07_open_data_and_reputation_strategy_3_strategia_di_ritorno_reputazionale_commerciale_the_brand_equity_engine",
       "docs_01_studio_di_fattibilita_07_open_data_and_reputation_strategy_strategia_open_data_ai_initiative_stakeholder_e_impatto_reputazionale"
     ],
-    "77": [
-      "docs_02_business_plan_05_marketing_canali",
-      "docs_02_business_plan_05_marketing_content_strategy",
-      "docs_02_business_plan_05_marketing_funnel",
-      "docs_02_business_plan_05_marketing_kpi_marketing",
-      "docs_02_business_plan_05_marketing_marketing",
-      "docs_02_business_plan_05_marketing_messaggi_principali",
-      "docs_02_business_plan_05_marketing_personas",
-      "docs_02_business_plan_05_marketing_posizionamento",
-      "docs_02_business_plan_05_marketing_vincoli_comunicativi"
-    ],
-    "78": [
+    "81": [
       "docs_02_business_plan_07_financial_plan_assunzioni_di_base",
       "docs_02_business_plan_07_financial_plan_break_even",
       "docs_02_business_plan_07_financial_plan_costi_principali",
@@ -1578,18 +1776,18 @@
       "docs_02_business_plan_07_financial_plan_scenari",
       "docs_02_business_plan_07_financial_plan_separazione_budget_mdr"
     ],
-    "79": [
-      "docs_04_architecture_handbook_04_ai_chatcontroller",
-      "docs_04_architecture_handbook_04_ai_chatservice",
-      "docs_04_architecture_handbook_04_ai_copilot",
-      "docs_04_architecture_handbook_04_ai_copilotcontroller",
-      "docs_04_architecture_handbook_04_ai_copilotsuggestionservice",
-      "docs_04_architecture_handbook_04_ai_dentalcareaaitools",
-      "docs_04_architecture_handbook_04_ai_inmemorytoken_vault",
-      "docs_04_architecture_handbook_04_ai_llmnergateway",
-      "docs_04_architecture_handbook_04_ai_pendingactionservice"
+    "82": [
+      "docs_02_business_plan_08_investimenti",
+      "docs_02_business_plan_08_investimenti_budget_separato_imaging_ai",
+      "docs_02_business_plan_08_investimenti_filosofia",
+      "docs_02_business_plan_08_investimenti_fonti_di_finanziamento",
+      "docs_02_business_plan_08_investimenti_investimenti",
+      "docs_02_business_plan_08_investimenti_priorit\u00e0_2026",
+      "docs_02_business_plan_08_investimenti_priorit\u00e0_2027",
+      "docs_02_business_plan_08_investimenti_priorit\u00e0_2028",
+      "docs_02_business_plan_08_investimenti_stop_go"
     ],
-    "80": [
+    "83": [
       "docs_04_architecture_handbook_07_security_accessscopeservice",
       "docs_04_architecture_handbook_07_security_clinical_write_roles",
       "docs_04_architecture_handbook_07_security_clinicalpathcatalog",
@@ -1600,7 +1798,18 @@
       "docs_04_architecture_handbook_07_security_securityconfig",
       "docs_04_architecture_handbook_07_security_servicecatalogservice"
     ],
-    "81": [
+    "84": [
+      "docs_05_manuale_utente_manuale_utente_11_impostazioni",
+      "docs_05_manuale_utente_manuale_utente_agenda",
+      "docs_05_manuale_utente_manuale_utente_anagrafiche",
+      "docs_05_manuale_utente_manuale_utente_catalogo_anamnesi",
+      "docs_05_manuale_utente_manuale_utente_professionisti",
+      "docs_05_manuale_utente_manuale_utente_richiami",
+      "docs_05_manuale_utente_manuale_utente_sedi",
+      "docs_05_manuale_utente_manuale_utente_sistema",
+      "docs_05_manuale_utente_manuale_utente_studio"
+    ],
+    "85": [
       "docs_05_manuale_utente_manuale_utente_7_fatturazione",
       "docs_05_manuale_utente_manuale_utente_azioni_disponibili",
       "docs_05_manuale_utente_manuale_utente_dettaglio_fattura",
@@ -1611,18 +1820,18 @@
       "docs_05_manuale_utente_manuale_utente_stornare_un_documento_emesso",
       "docs_05_manuale_utente_manuale_utente_voci_del_documento"
     ],
-    "82": [
-      "gdpr_art35_dpia",
-      "inmemory_token_vault",
-      "llm_ner_dentalcare_03b",
-      "llm_ner_gateway",
-      "manuale_utente_oravelys_anteprima_ruolo",
-      "manuale_utente_oravelys_avviso_paziente",
-      "manuale_utente_oravelys_pseudonimizzazione_ai",
-      "oravelys_copilot_ai",
-      "oravelys_diario_clinico"
+    "86": [
+      "docs_05_manuale_utente_manuale_utente_paziente_non_presentato",
+      "docs_05_manuale_utente_manuale_utente_piano_di_cura",
+      "docs_05_manuale_utente_manuale_utente_piano_di_cura_effetti",
+      "docs_05_manuale_utente_manuale_utente_prestazione_in_sospeso",
+      "docs_05_manuale_utente_manuale_utente_prestazione_rinviata",
+      "docs_05_manuale_utente_manuale_utente_preventivi",
+      "docs_05_manuale_utente_manuale_utente_spostare_appuntamento",
+      "docs_05_manuale_utente_manuale_utente_spostare_appuntamento_collegato",
+      "docs_05_manuale_utente_manuale_utente_vincoli_agenda"
     ],
-    "83": [
+    "87": [
       "analisi_ortopanoramica_onnx",
       "dichiarazioni_dpia_official",
       "docs_06_compliance_fase_4_clinical_intelligence_dpia_addendum__ref__docs_06_compliance_fase_4_clinical_intelligence_dpia_addendum",
@@ -1632,7 +1841,7 @@
       "gdpr_art9",
       "mdr_mdsw"
     ],
-    "84": [
+    "88": [
       "concept_ai_audit_log",
       "concept_audit_hash_chain",
       "concept_clinical_audit_log",
@@ -1642,7 +1851,17 @@
       "docs_04_architecture_handbook_13_audit_trail",
       "docs_04_architecture_handbook_13_audit_trail__ref__docs_04_architecture_handbook_06_multitenancy"
     ],
-    "85": [
+    "89": [
+      "concept_ai_finding_not_clinical_status",
+      "concept_mdr_rule11",
+      "docs_07_sottoprogetti_dentalcare_core_storico_2026_12__ref__docs_04_architecture_handbook_04_ai",
+      "docs_07_sottoprogetti_dentalcare_core_storico_2026_12__ref__docs_04_architecture_handbook_12_clinical_record_model",
+      "docs_07_sottoprogetti_dentalcare_core_storico_2026_12__ref__docs_06_compliance_inventario_flussi_ai_per_dpo",
+      "issue_188",
+      "odontogramsyncservice",
+      "release_071"
+    ],
+    "90": [
       "concept_care_pathway",
       "concept_clinical_site",
       "concept_clips_clinical_event_model",
@@ -1652,7 +1871,7 @@
       "docs_03_product_roadmap_progetti_2026_11_12_fase4_clinical_intelligence",
       "docs_04_architecture_handbook_17_clinical_event_model_and_predictive_ai"
     ],
-    "86": [
+    "91": [
       "dentalcare_clinical_knowledge_repo",
       "dentalcare_core_repo",
       "dentalcare_gaia_chairside_repo",
@@ -1662,17 +1881,17 @@
       "docs_07_sottoprogetti_readme__ref__docs_08_storico_readme",
       "llm_ner_gateway_repo"
     ],
-    "87": [
-      "design_partner_program",
-      "docs_02_business_plan_03_market_strategy_canali",
-      "docs_02_business_plan_03_market_strategy_ideal_customer_profile_iniziale",
-      "docs_02_business_plan_03_market_strategy_market_strategy",
-      "docs_02_business_plan_03_market_strategy_messaggio_chiave",
-      "docs_02_business_plan_03_market_strategy_obiettivo",
-      "docs_02_business_plan_03_market_strategy_posizionamento_competitivo",
-      "docs_02_business_plan_03_market_strategy_segmentazione"
+    "92": [
+      "directives_dentalcare_eu_ai_act_compliance_2026",
+      "directives_procedura_aggiornamento_giulia_retell",
+      "docs_06_compliance_ai_act_compliance",
+      "inventario_flussi_ai_per_dpo",
+      "llm_riassunti_clinici",
+      "retell_binder",
+      "segretaria_giulia_voice_disclosure_aiact",
+      "segretaria_smiledesk_agent_retell_rel10"
     ],
-    "88": [
+    "93": [
       "docs_01_studio_di_fattibilita_03_analisi_mercato",
       "docs_01_studio_di_fattibilita_03_analisi_mercato_17_conclusioni",
       "docs_01_studio_di_fattibilita_03_analisi_mercato_18_fonti",
@@ -1682,7 +1901,7 @@
       "docs_01_studio_di_fattibilita_03_analisi_mercato_2_perch\u00e9_il_mercato_\u00e8_interessante_oggi",
       "docs_01_studio_di_fattibilita_03_analisi_mercato_nota_metodologica"
     ],
-    "89": [
+    "94": [
       "docs_01_studio_di_fattibilita_03_analisi_mercato_12_1_posizionamento_consigliato",
       "docs_01_studio_di_fattibilita_03_analisi_mercato_12_2_messaggi_chiave",
       "docs_01_studio_di_fattibilita_03_analisi_mercato_12_3_brand_territory",
@@ -1692,57 +1911,27 @@
       "docs_01_studio_di_fattibilita_03_analisi_mercato_per_studi_esistenti",
       "docs_01_studio_di_fattibilita_03_analisi_mercato_per_universit\u00e0_e_cliniche"
     ],
-    "90": [
-      "docs_02_business_plan_04_piano_commerciale_customer_success",
-      "docs_02_business_plan_04_piano_commerciale_obiettivi",
-      "docs_02_business_plan_04_piano_commerciale_offerta_di_lancio",
-      "docs_02_business_plan_04_piano_commerciale_packaging_commerciale",
-      "docs_02_business_plan_04_piano_commerciale_partnership",
-      "docs_02_business_plan_04_piano_commerciale_piano_commerciale",
-      "docs_02_business_plan_04_piano_commerciale_processo_di_vendita",
-      "docs_02_business_plan_04_piano_commerciale_regola_commerciale"
-    ],
-    "91": [
-      "docs_02_business_plan_08_investimenti_budget_separato_imaging_ai",
-      "docs_02_business_plan_08_investimenti_filosofia",
-      "docs_02_business_plan_08_investimenti_fonti_di_finanziamento",
-      "docs_02_business_plan_08_investimenti_investimenti",
-      "docs_02_business_plan_08_investimenti_priorit\u00e0_2026",
-      "docs_02_business_plan_08_investimenti_priorit\u00e0_2027",
-      "docs_02_business_plan_08_investimenti_priorit\u00e0_2028",
-      "docs_02_business_plan_08_investimenti_stop_go"
-    ],
-    "92": [
-      "docs_02_business_plan_business_plan_add_on_prioritari",
-      "docs_02_business_plan_business_plan_business_plan",
-      "docs_02_business_plan_business_plan_decisione_sui_piani",
-      "docs_02_business_plan_business_plan_documenti",
-      "docs_02_business_plan_business_plan_prossimo_lavoro",
-      "docs_02_business_plan_business_plan_regola_di_prodotto",
-      "docs_02_business_plan_business_plan_roadmap_commerciale",
-      "docs_02_business_plan_business_plan_sintesi"
-    ],
-    "93": [
-      "docs_05_manuale_utente_readme_05_manuale_utente_tenant_demo",
-      "docs_05_manuale_utente_readme_accesso_all_applicazione",
-      "docs_05_manuale_utente_readme_account_demo_tenant_demo",
-      "docs_05_manuale_utente_readme_concetti_chiave_glossario_rapido",
-      "docs_05_manuale_utente_readme_convenzioni_del_manuale",
-      "docs_05_manuale_utente_readme_indice",
-      "docs_05_manuale_utente_readme_manuale_con_schermate_reali_per_la_presentazione",
-      "docs_05_manuale_utente_readme_matrice_funzioni_ruolo"
-    ],
-    "94": [
-      "overview_ai_python_service",
-      "overview_angular_frontend",
-      "overview_minio",
-      "overview_n8n_giulia",
-      "overview_nginx",
-      "overview_postgresql",
-      "overview_spring_ai_openai",
-      "overview_spring_boot_api"
-    ],
     "95": [
+      "docs_02_business_plan_09_kpi_ai_kpi",
+      "docs_02_business_plan_09_kpi_clinical_e_compliance_kpi",
+      "docs_02_business_plan_09_kpi_dashboard_executive",
+      "docs_02_business_plan_09_kpi_gate_imaging_ai",
+      "docs_02_business_plan_09_kpi_kpi",
+      "docs_02_business_plan_09_kpi_kpi_2027",
+      "docs_02_business_plan_09_kpi_product_kpi",
+      "docs_02_business_plan_09_kpi_saas_metrics"
+    ],
+    "96": [
+      "docs_03_product_roadmap_release_1_x_llm_gateway_dentalcare_llm_gateway",
+      "docs_05_manuale_utente_screenshots_24_admin_sistema",
+      "docs_05_manuale_utente_screenshots_25_pannello_errori",
+      "docs_06_compliance_ai_act_compliance_copilot_interno_segretaria",
+      "docs_06_compliance_ai_act_compliance_misure_implementate_al_2026_07_28",
+      "impostazioni_sistema",
+      "scheda_seduta_error",
+      "smart_errors_feature"
+    ],
+    "97": [
       "plan_freelance_chair_location",
       "plan_freelance_slice_s2",
       "plan_freelance_slice_s3",
@@ -1752,7 +1941,16 @@
       "ref_clinicchairservice",
       "ref_providerpresenceservice"
     ],
-    "96": [
+    "98": [
+      "ai_copilot",
+      "audit_trail",
+      "dpia",
+      "error_explanation_service",
+      "gate_1",
+      "llm_gateway",
+      "retell_provisioner"
+    ],
+    "99": [
       "blocco1_audit_log",
       "blocco1_audit_seals",
       "blocco1_part_a",
@@ -1761,16 +1959,16 @@
       "ref_proj_129",
       "ref_tenantexportservice"
     ],
-    "97": [
-      "concept_academy",
-      "docs_05_manuale_utente_02_guida_segretaria",
-      "docs_05_manuale_utente_02_guida_segretaria_fatturazione",
-      "docs_05_manuale_utente_02_guida_segretaria_gestire_appuntamenti",
-      "docs_05_manuale_utente_img_02_segreteria_dashboard",
-      "docs_05_manuale_utente_img_03_segreteria_agenda",
-      "img_academy_02_segreteria_dashboard"
+    "100": [
+      "concept_listino_prestazioni",
+      "docs_04_architecture_handbook_12_clinical_record_model_condition_service_defaults",
+      "docs_04_architecture_handbook_12_clinical_record_model_plan_item_applicability_service",
+      "manuale_utente_oravelys_fattura",
+      "manuale_utente_oravelys_nota_di_credito",
+      "manuale_utente_oravelys_preventivo",
+      "manuale_utente_oravelys_tariffe_medico"
     ],
-    "98": [
+    "101": [
       "docs_01_studio_di_fattibilita_01_executive_summary_7_mercato_di_riferimento",
       "docs_01_studio_di_fattibilita_01_executive_summary_catene_odontoiatriche",
       "docs_01_studio_di_fattibilita_01_executive_summary_giovani_professionisti",
@@ -1779,7 +1977,7 @@
       "docs_01_studio_di_fattibilita_01_executive_summary_studi_odontoiatrici_privati",
       "docs_01_studio_di_fattibilita_01_executive_summary_universit\u00e0"
     ],
-    "99": [
+    "102": [
       "docs_01_studio_di_fattibilita_studio_di_fattibilita_5_visione_del_prodotto",
       "docs_01_studio_di_fattibilita_studio_di_fattibilita_dentalcare_academy",
       "docs_01_studio_di_fattibilita_studio_di_fattibilita_dentalcare_ai",
@@ -1788,25 +1986,16 @@
       "docs_01_studio_di_fattibilita_studio_di_fattibilita_dentalcare_vision",
       "docs_01_studio_di_fattibilita_studio_di_fattibilita_dentalcare_voice"
     ],
-    "100": [
-      "docs_02_business_plan_02_business_model_business_model",
-      "docs_02_business_plan_02_business_model_business_model_canvas",
-      "docs_02_business_plan_02_business_model_logica_di_espansione",
-      "docs_02_business_plan_02_business_model_regola_di_monetizzazione",
-      "docs_02_business_plan_02_business_model_revenue_streams",
-      "docs_02_business_plan_02_business_model_segmenti_cliente",
-      "docs_02_business_plan_02_business_model_tesi"
+    "103": [
+      "docs_03_product_roadmap_release_1_x",
+      "docs_03_product_roadmap_release_1_x__ref__docs_04_architecture_handbook_06_multitenancy",
+      "docs_03_product_roadmap_release_1_x__ref__docs_04_architecture_handbook_07_security",
+      "docs_03_product_roadmap_release_1_x__ref__docs_04_architecture_handbook_11_data_encryption",
+      "docs_03_product_roadmap_release_1_x__ref__docs_04_architecture_handbook_12_clinical_record_model",
+      "docs_03_product_roadmap_release_1_x__ref__docs_04_architecture_handbook_architecture_handbook",
+      "docs_03_product_roadmap_release_1_x__ref__docs_05_manuale_utente_readme"
     ],
-    "101": [
-      "docs_04_architecture_handbook_04_ai_aiinferenceclient",
-      "docs_04_architecture_handbook_04_ai_analysisreconciler",
-      "docs_04_architecture_handbook_04_ai_dentalcare_ai_service",
-      "docs_04_architecture_handbook_04_ai_hmacverifier",
-      "docs_04_architecture_handbook_04_ai_patientdocumentanalysisservice",
-      "docs_04_architecture_handbook_04_ai_radiology",
-      "docs_04_architecture_handbook_04_ai_sseemitterregistry"
-    ],
-    "102": [
+    "104": [
       "docs_04_architecture_handbook_08_devops_backend_build",
       "docs_04_architecture_handbook_08_devops_docker_ai",
       "docs_04_architecture_handbook_08_devops_docker_backend",
@@ -1815,16 +2004,7 @@
       "docs_04_architecture_handbook_08_devops_docker_frontend",
       "docs_04_architecture_handbook_08_devops_frontend_build"
     ],
-    "103": [
-      "docs_05_manuale_utente_01_guida_dottoressa",
-      "docs_05_manuale_utente_01_guida_dottoressa__ref__docs_05_manuale_utente_manuale_utente",
-      "docs_05_manuale_utente_01_guida_dottoressa_analisi_ai_radiografie",
-      "docs_05_manuale_utente_01_guida_dottoressa_copilot_clinico",
-      "docs_05_manuale_utente_01_guida_dottoressa_genera_piano",
-      "docs_05_manuale_utente_01_guida_dottoressa_storico_episodi",
-      "docs_05_manuale_utente_img_08_medico_agenda_trascorsi"
-    ],
-    "104": [
+    "105": [
       "docs_05_manuale_utente_01_guida_dottoressa_1_1_scheda_di_seduta_clinica_e_chiusura_56_62_65_67",
       "docs_05_manuale_utente_01_guida_dottoressa_aggiornare_il_dente_65",
       "docs_05_manuale_utente_01_guida_dottoressa_chi_pu\u00f2_registrare_62",
@@ -1833,7 +2013,7 @@
       "docs_05_manuale_utente_01_guida_dottoressa_registra_seduta_e_chiudi_seduta_60",
       "docs_05_manuale_utente_01_guida_dottoressa_registrare_gli_esiti"
     ],
-    "105": [
+    "106": [
       "docs_05_manuale_utente_manuale_utente_6_preventivi",
       "docs_05_manuale_utente_manuale_utente_avanzamento_delle_prestazioni",
       "docs_05_manuale_utente_manuale_utente_dettaglio_preventivo",
@@ -1842,7 +2022,7 @@
       "docs_05_manuale_utente_manuale_utente_nuovo_preventivo",
       "docs_05_manuale_utente_manuale_utente_voci_di_preventivo"
     ],
-    "106": [
+    "107": [
       "docs_06_compliance_ai_act_compliance_classificazione_sistemi_ai",
       "docs_06_compliance_ai_act_compliance_dentalcare_pro_conformit\u00e0_eu_ai_act",
       "docs_06_compliance_ai_act_compliance_documenti_di_riferimento",
@@ -1851,24 +2031,32 @@
       "docs_06_compliance_ai_act_compliance_procedura_aggiornamento_giulia",
       "docs_06_compliance_ai_act_compliance_scadenze_operative"
     ],
-    "107": [
-      "manuale_utente_oravelys_fatturazione",
-      "manuale_utente_oravelys_genera_visite_di_controllo",
-      "manuale_utente_oravelys_nota_di_credito",
-      "manuale_utente_oravelys_preventivo",
-      "manuale_utente_oravelys_ruolo_segreteria",
-      "manuale_utente_oravelys_tariffe_medico",
-      "manuale_utente_oravelys_visite_di_controllo"
-    ],
     "108": [
-      "concept_scheda_di_seduta",
-      "docs_05_manuale_utente_img_11_scheda_seduta_vuota",
-      "docs_05_manuale_utente_img_12_selettore_etichette",
-      "docs_05_manuale_utente_img_13_scheda_seduta_esiti",
-      "docs_05_manuale_utente_img_14_riepilogo_chiusura",
-      "docs_05_manuale_utente_img_20_pannello_errori"
+      "docs_07_sottoprogetti_dentalcare_core_readme_ai_service_python",
+      "docs_07_sottoprogetti_dentalcare_core_readme_backend_springboot",
+      "docs_07_sottoprogetti_dentalcare_core_readme_frontend_angular",
+      "docs_07_sottoprogetti_dentalcare_core_readme_minio",
+      "docs_07_sottoprogetti_dentalcare_core_readme_n8n",
+      "docs_07_sottoprogetti_dentalcare_core_readme_oravelys",
+      "docs_07_sottoprogetti_dentalcare_core_readme_postgresql"
     ],
     "109": [
+      "arch_handbook_04_ai",
+      "arch_handbook_14_llm_ner_gateway",
+      "docs_07_sottoprogetti_llm_ner_gateway_readme",
+      "docs_07_sottoprogetti_llm_ner_gateway_storico_2026_12",
+      "llm_ner_dentalcare_model",
+      "rizzo_pii_ner_model"
+    ],
+    "110": [
+      "concept_cartella_parodontale_ui",
+      "docs_04_architecture_handbook_03_frontend_features_parodontale_tab",
+      "docs_04_architecture_handbook_03_frontend_shared_odontogram_perio_marker",
+      "docs_04_architecture_handbook_03_frontend_shared_periodontal",
+      "docs_04_architecture_handbook_12_clinical_record_model_clinical_confirmation_controller",
+      "docs_04_architecture_handbook_12_clinical_record_model_periodontal_exam"
+    ],
+    "111": [
       "docs_01_studio_di_fattibilita_03_analisi_mercato_13_1_ipotesi_di_base_italia",
       "docs_01_studio_di_fattibilita_03_analisi_mercato_13_2_tam_italia",
       "docs_01_studio_di_fattibilita_03_analisi_mercato_13_3_sam_italia",
@@ -1876,7 +2064,7 @@
       "docs_01_studio_di_fattibilita_03_analisi_mercato_13_5_mercato_europeo",
       "docs_01_studio_di_fattibilita_03_analisi_mercato_13_tam_sam_som_stima_ragionata"
     ],
-    "110": [
+    "112": [
       "docs_01_studio_di_fattibilita_03_analisi_mercato_14_1_opportunit\u00e0_1_wedge_segretaria_ai",
       "docs_01_studio_di_fattibilita_03_analisi_mercato_14_2_opportunit\u00e0_2_giovani_dentisti",
       "docs_01_studio_di_fattibilita_03_analisi_mercato_14_3_opportunit\u00e0_3_clinical_advisory_board",
@@ -1884,7 +2072,7 @@
       "docs_01_studio_di_fattibilita_03_analisi_mercato_14_5_opportunit\u00e0_5_academy_e_community",
       "docs_01_studio_di_fattibilita_03_analisi_mercato_14_opportunit\u00e0_commerciali"
     ],
-    "111": [
+    "113": [
       "docs_01_studio_di_fattibilita_03_analisi_mercato_15_1_rischio_fiducia",
       "docs_01_studio_di_fattibilita_03_analisi_mercato_15_2_rischio_migrazione_dati",
       "docs_01_studio_di_fattibilita_03_analisi_mercato_15_3_rischio_regolatorio",
@@ -1892,7 +2080,7 @@
       "docs_01_studio_di_fattibilita_03_analisi_mercato_15_5_rischio_supporto",
       "docs_01_studio_di_fattibilita_03_analisi_mercato_15_rischi_di_mercato"
     ],
-    "112": [
+    "114": [
       "docs_01_studio_di_fattibilita_03_analisi_mercato_3_1_dimensione_del_mercato_professionale",
       "docs_01_studio_di_fattibilita_03_analisi_mercato_3_2_numero_di_odontoiatri",
       "docs_01_studio_di_fattibilita_03_analisi_mercato_3_3_domanda_economica_di_cure_odontoiatriche",
@@ -1900,7 +2088,7 @@
       "docs_01_studio_di_fattibilita_03_analisi_mercato_3_5_implicazioni_per_dentalcare_pro",
       "docs_01_studio_di_fattibilita_03_analisi_mercato_3_mercato_italiano_dell_odontoiatria"
     ],
-    "113": [
+    "115": [
       "docs_01_studio_di_fattibilita_03_analisi_mercato_8_1_segmento_a_giovani_dentisti_e_nuovi_studi",
       "docs_01_studio_di_fattibilita_03_analisi_mercato_8_2_segmento_b_studi_privati_tradizionali",
       "docs_01_studio_di_fattibilita_03_analisi_mercato_8_3_segmento_c_studi_associati_e_multi_riunito",
@@ -1908,15 +2096,7 @@
       "docs_01_studio_di_fattibilita_03_analisi_mercato_8_5_segmento_e_universit\u00e0_e_strutture_cliniche",
       "docs_01_studio_di_fattibilita_03_analisi_mercato_8_segmentazione_dei_clienti_target"
     ],
-    "114": [
-      "docs_01_studio_di_fattibilita_08_piano_validazione_4_ambiti_di_validazione",
-      "docs_01_studio_di_fattibilita_08_piano_validazione_ai",
-      "docs_01_studio_di_fattibilita_08_piano_validazione_clinica",
-      "docs_01_studio_di_fattibilita_08_piano_validazione_funzionale",
-      "docs_01_studio_di_fattibilita_08_piano_validazione_operativa",
-      "docs_01_studio_di_fattibilita_08_piano_validazione_tecnica"
-    ],
-    "115": [
+    "116": [
       "docs_02_business_plan_01_executive_summary_executive_summary",
       "docs_02_business_plan_01_executive_summary_obiettivo_2027",
       "docs_02_business_plan_01_executive_summary_piani_commerciali",
@@ -1924,7 +2104,7 @@
       "docs_02_business_plan_01_executive_summary_principio_regolatorio",
       "docs_02_business_plan_01_executive_summary_sintesi_strategica"
     ],
-    "116": [
+    "117": [
       "docs_04_architecture_handbook_architecture_handbook_architecture_handbook_dentalcare_pro",
       "docs_04_architecture_handbook_architecture_handbook_indice",
       "docs_04_architecture_handbook_architecture_handbook_non_ancora_implementato_roadmap",
@@ -1932,7 +2112,7 @@
       "docs_04_architecture_handbook_architecture_handbook_sintesi_tecnica",
       "docs_04_architecture_handbook_architecture_handbook_stato_del_prodotto"
     ],
-    "117": [
+    "118": [
       "docs_05_manuale_utente_manuale_utente_2_accesso_e_navigazione",
       "docs_05_manuale_utente_manuale_utente_cambio_operatore",
       "docs_05_manuale_utente_manuale_utente_interfaccia_principale",
@@ -1940,7 +2120,7 @@
       "docs_05_manuale_utente_manuale_utente_primo_accesso",
       "docs_05_manuale_utente_manuale_utente_segnalazione_errori"
     ],
-    "118": [
+    "119": [
       "docs_06_compliance_retell_system_prompt_rel1_0_2026_07_28_15_gestione_dell_esito_dei_tool_e_dei_webhook",
       "docs_06_compliance_retell_system_prompt_rel1_0_2026_07_28_se_il_tool_o_webhook_restituisce_un_errore",
       "docs_06_compliance_retell_system_prompt_rel1_0_2026_07_28_se_l_esito_\u00e8_incerto_o_ambiguo",
@@ -1948,152 +2128,145 @@
       "docs_06_compliance_retell_system_prompt_rel1_0_2026_07_28_se_la_disponibilit\u00e0_\u00e8_cambiata_senza_errore_tecnico",
       "docs_06_compliance_retell_system_prompt_rel1_0_2026_07_28_tipi_di_errore_da_trattare_come_bloccanti"
     ],
-    "119": [
-      "accessscopeservice",
-      "oravelys_confine_per_medico",
-      "oravelys_v064",
-      "oravelys_v069",
-      "patientnotvisibleexception"
-    ],
     "120": [
-      "backend_estimateschemainitializer",
-      "backend_namedparameterjdbctemplate",
-      "backend_platformschemainitializer",
-      "backend_springboot",
-      "backend_sseemitterregistry"
+      "appointment_notification_service",
+      "email_service",
+      "recall_messaging_service",
+      "whatsapp_links",
+      "whatsapp_settings_service"
     ],
     "121": [
+      "concept_episodio_clinico_ui",
+      "docs_04_architecture_handbook_03_frontend_features_episodi_tab",
+      "docs_04_architecture_handbook_12_clinical_record_model_clinical_episode",
+      "docs_04_architecture_handbook_12_clinical_record_model_episode_diff_service",
+      "docs_04_architecture_handbook_12_clinical_record_model_episode_snapshot"
+    ],
+    "122": [
       "docs_01_studio_di_fattibilita_01_executive_summary_6_elementi_distintivi",
       "docs_01_studio_di_fattibilita_01_executive_summary_ai_copilot",
       "docs_01_studio_di_fattibilita_01_executive_summary_ai_radiology_dopo_certificazione",
       "docs_01_studio_di_fattibilita_01_executive_summary_business_intelligence",
       "docs_01_studio_di_fattibilita_01_executive_summary_segretaria_ai"
     ],
-    "122": [
+    "123": [
       "docs_01_studio_di_fattibilita_02_vision_6_il_ruolo_dell_intelligenza_artificiale",
       "docs_01_studio_di_fattibilita_02_vision_miglioramento_continuo",
       "docs_01_studio_di_fattibilita_02_vision_supporto_e_non_sostituzione",
       "docs_01_studio_di_fattibilita_02_vision_trasparenza",
       "docs_01_studio_di_fattibilita_02_vision_validazione_clinica"
     ],
-    "123": [
+    "124": [
       "docs_01_studio_di_fattibilita_03_analisi_mercato_11_1_competitor_italiani",
       "docs_01_studio_di_fattibilita_03_analisi_mercato_11_2_competitor_europei_e_internazionali",
       "docs_01_studio_di_fattibilita_03_analisi_mercato_11_3_matrice_competitiva_sintetica",
       "docs_01_studio_di_fattibilita_03_analisi_mercato_11_4_conclusione_competitiva",
       "docs_01_studio_di_fattibilita_03_analisi_mercato_11_analisi_dell_offerta_e_dei_competitor"
     ],
-    "124": [
+    "125": [
       "docs_01_studio_di_fattibilita_03_analisi_mercato_4_1_cambio_generazionale",
       "docs_01_studio_di_fattibilita_03_analisi_mercato_4_2_giovani_dentisti_come_early_adopters",
       "docs_01_studio_di_fattibilita_03_analisi_mercato_4_3_studi_monoprofessionali_e_studi_associati",
       "docs_01_studio_di_fattibilita_03_analisi_mercato_4_4_gruppi_e_catene",
       "docs_01_studio_di_fattibilita_03_analisi_mercato_4_evoluzione_della_professione_odontoiatrica_in_italia"
     ],
-    "125": [
+    "126": [
       "docs_01_studio_di_fattibilita_03_analisi_mercato_5_1_professionisti_odontoiatrici_in_europa",
       "docs_01_studio_di_fattibilita_03_analisi_mercato_5_2_domanda_di_prestazioni_odontoiatriche",
       "docs_01_studio_di_fattibilita_03_analisi_mercato_5_3_bisogni_non_soddisfatti",
       "docs_01_studio_di_fattibilita_03_analisi_mercato_5_4_differenze_tra_mercati_europei",
       "docs_01_studio_di_fattibilita_03_analisi_mercato_5_mercato_europeo_dimensione_domanda_e_trend"
     ],
-    "126": [
+    "127": [
       "docs_01_studio_di_fattibilita_03_analisi_mercato_6_1_dimensione_del_mercato",
       "docs_01_studio_di_fattibilita_03_analisi_mercato_6_2_segmenti_principali",
       "docs_01_studio_di_fattibilita_03_analisi_mercato_6_3_trend_del_mercato_software",
       "docs_01_studio_di_fattibilita_03_analisi_mercato_6_4_opportunit\u00e0_per_dentalcare_pro",
       "docs_01_studio_di_fattibilita_03_analisi_mercato_6_mercato_del_dental_software_in_europa"
     ],
-    "127": [
+    "128": [
       "docs_01_studio_di_fattibilita_03_analisi_mercato_9_1_persona_1_giovane_fondatore_di_studio",
       "docs_01_studio_di_fattibilita_03_analisi_mercato_9_2_persona_2_studio_tradizionale_efficiente_ma_sovraccarico",
       "docs_01_studio_di_fattibilita_03_analisi_mercato_9_3_persona_3_direttore_di_gruppo_multi_sede",
       "docs_01_studio_di_fattibilita_03_analisi_mercato_9_4_persona_4_professore_universitario_direttore_sanitario",
       "docs_01_studio_di_fattibilita_03_analisi_mercato_9_customer_personas"
     ],
-    "128": [
-      "docs_01_studio_di_fattibilita_04_competitor_5_analisi_sintetica_dei_principali_competitor",
-      "docs_01_studio_di_fattibilita_04_competitor_byte_sesamo",
-      "docs_01_studio_di_fattibilita_04_competitor_carestream_planmeca",
-      "docs_01_studio_di_fattibilita_04_competitor_curve_dental",
-      "docs_01_studio_di_fattibilita_04_competitor_dentally"
-    ],
     "129": [
-      "docs_01_studio_di_fattibilita_04b_competitor_ranking_2026_07_1_assistente_vocale_hands_free_da_poltrona_chairside_agent",
-      "docs_01_studio_di_fattibilita_04b_competitor_ranking_2026_07_2_peer_consensus_clinical_reputation_network_dentalcare_credits",
-      "docs_01_studio_di_fattibilita_04b_competitor_ranking_2026_07_3_visualizzatore_pacs_cloud_radiologia_ai_integrata_yolo",
-      "docs_01_studio_di_fattibilita_04b_competitor_ranking_2026_07_4_giulia_voice_receptionist_telefonico_ai_24_7",
-      "docs_01_studio_di_fattibilita_04b_competitor_ranking_2026_07_8_nuove_opportunit\u00e0_di_prodotto_e_stime_di_pricing"
+      "docs_01_studio_di_fattibilita_05_swot_3_1_ai_first",
+      "docs_01_studio_di_fattibilita_05_swot_3_2_ecosistema_integrato",
+      "docs_01_studio_di_fattibilita_05_swot_3_3_architettura_moderna",
+      "docs_01_studio_di_fattibilita_05_swot_3_4_visione_di_lungo_periodo",
+      "docs_01_studio_di_fattibilita_05_swot_3_strengths"
     ],
     "130": [
-      "docs_01_studio_di_fattibilita_04b_competitor_ranking_2026_07_4_perch\u00e9_contano_per_tier",
-      "docs_01_studio_di_fattibilita_04b_competitor_ranking_2026_07_critical_75",
-      "docs_01_studio_di_fattibilita_04b_competitor_ranking_2026_07_high_60_74",
-      "docs_01_studio_di_fattibilita_04b_competitor_ranking_2026_07_low_45_overlap_minimo_o_geografia_architettura_sbagliata",
-      "docs_01_studio_di_fattibilita_04b_competitor_ranking_2026_07_medium_45_59_benchmark_di_categoria_geografia_lontana"
+      "docs_01_studio_di_fattibilita_05_swot_5_opportunities",
+      "docs_01_studio_di_fattibilita_05_swot_crescita_del_mercato",
+      "docs_01_studio_di_fattibilita_05_swot_espansione_europea",
+      "docs_01_studio_di_fattibilita_05_swot_giovani_dentisti",
+      "docs_01_studio_di_fattibilita_05_swot_partnership"
     ],
     "131": [
+      "docs_01_studio_di_fattibilita_05_swot_8_swot_tows",
+      "docs_01_studio_di_fattibilita_05_swot_so_strengths_opportunities",
+      "docs_01_studio_di_fattibilita_05_swot_st_strengths_threats",
+      "docs_01_studio_di_fattibilita_05_swot_wo_weaknesses_opportunities",
+      "docs_01_studio_di_fattibilita_05_swot_wt_weaknesses_threats"
+    ],
+    "132": [
       "docs_01_studio_di_fattibilita_07_clinical_advisory_board_4_principi_guida",
       "docs_01_studio_di_fattibilita_07_clinical_advisory_board_centralit\u00e0_del_paziente",
       "docs_01_studio_di_fattibilita_07_clinical_advisory_board_evidence_based_dentistry",
       "docs_01_studio_di_fattibilita_07_clinical_advisory_board_human_in_the_loop",
       "docs_01_studio_di_fattibilita_07_clinical_advisory_board_innovazione_responsabile"
     ],
-    "132": [
+    "133": [
       "docs_01_studio_di_fattibilita_07_clinical_advisory_board_5_composizione_proposta",
       "docs_01_studio_di_fattibilita_07_clinical_advisory_board_comitato_clinico",
       "docs_01_studio_di_fattibilita_07_clinical_advisory_board_comitato_regolatorio",
       "docs_01_studio_di_fattibilita_07_clinical_advisory_board_comitato_scientifico",
       "docs_01_studio_di_fattibilita_07_clinical_advisory_board_comitato_tecnologico"
     ],
-    "133": [
+    "134": [
       "docs_01_studio_di_fattibilita_07_clinical_advisory_board_6_ruoli_e_responsabilit\u00e0",
       "docs_01_studio_di_fattibilita_07_clinical_advisory_board_membri_clinici",
       "docs_01_studio_di_fattibilita_07_clinical_advisory_board_membri_scientifici",
       "docs_01_studio_di_fattibilita_07_clinical_advisory_board_presidente_del_cab",
       "docs_01_studio_di_fattibilita_07_clinical_advisory_board_team_dentalcare_pro"
     ],
-    "134": [
+    "135": [
       "docs_01_studio_di_fattibilita_07_clinical_advisory_board_8_ambiti_prioritari",
       "docs_01_studio_di_fattibilita_07_clinical_advisory_board_ai_copilot",
       "docs_01_studio_di_fattibilita_07_clinical_advisory_board_ai_radiology",
       "docs_01_studio_di_fattibilita_07_clinical_advisory_board_gestionale",
       "docs_01_studio_di_fattibilita_07_clinical_advisory_board_segretaria_ai"
     ],
-    "135": [
-      "docs_01_studio_di_fattibilita_08_piano_validazione_10_ruoli",
-      "docs_01_studio_di_fattibilita_08_piano_validazione_clinical_advisory_board",
-      "docs_01_studio_di_fattibilita_08_piano_validazione_qa",
-      "docs_01_studio_di_fattibilita_08_piano_validazione_studi_pilota",
-      "docs_01_studio_di_fattibilita_08_piano_validazione_team_di_sviluppo"
-    ],
     "136": [
+      "docs_04_architecture_handbook_03_frontend_shared_odontogram_anatomic",
+      "docs_04_architecture_handbook_03_frontend_shared_odontogram_anatomy",
+      "docs_04_architecture_handbook_03_frontend_shared_odontogram_chart",
+      "docs_04_architecture_handbook_03_frontend_shared_odontogram_render",
+      "docs_04_architecture_handbook_03_frontend_tools_odontogram_anatomy"
+    ],
+    "137": [
       "docs_04_architecture_handbook_05_dicom_05_dicom_imaging",
       "docs_04_architecture_handbook_05_dicom_1_cosa_c_\u00e8_oggi",
       "docs_04_architecture_handbook_05_dicom_2_cosa_manca_per_il_supporto_dicom",
       "docs_04_architecture_handbook_05_dicom_3_note_di_progettazione_quando_verr\u00e0_affrontato",
       "docs_04_architecture_handbook_05_dicom_stato_attuale_non_implementato_roadmap"
     ],
-    "137": [
+    "138": [
       "docs_04_architecture_handbook_07_security_configmasterkeyprovider",
       "docs_04_architecture_handbook_07_security_field_encryption",
       "docs_04_architecture_handbook_07_security_masterkeyprovider",
       "docs_04_architecture_handbook_07_security_tenantencryptionservice",
       "docs_04_architecture_handbook_08_devops_secrets_management"
     ],
-    "138": [
+    "139": [
       "docs_04_architecture_handbook_07_security_jwt_auth_sessions",
       "docs_04_architecture_handbook_07_security_jwtauthenticationfilter",
       "docs_04_architecture_handbook_07_security_jwtservice",
       "docs_04_architecture_handbook_07_security_platformroleservice",
       "docs_04_architecture_handbook_07_security_sessionservice"
-    ],
-    "139": [
-      "docs_05_manuale_utente_03_guida_amministratore",
-      "docs_05_manuale_utente_03_guida_amministratore_impostazioni_ai",
-      "docs_05_manuale_utente_03_guida_amministratore_impostazioni_sicurezza",
-      "docs_05_manuale_utente_img_16_admin_impostazioni",
-      "docs_05_manuale_utente_img_17_admin_professionisti"
     ],
     "140": [
       "docs_05_manuale_utente_manuale_utente_3_dashboard",
@@ -2110,48 +2283,47 @@
       "docs_05_manuale_utente_manuale_utente_registrare_un_contatto"
     ],
     "142": [
-      "docs_05_manuale_utente_screenshots_24_admin_sistema",
-      "docs_05_manuale_utente_screenshots_25_pannello_errori",
-      "impostazioni_sistema",
-      "scheda_seduta_error",
-      "smart_errors_feature"
-    ],
-    "143": [
       "docs_06_compliance_retell_system_prompt_rel1_0_2026_07_28_14_uso_dei_tool",
       "docs_06_compliance_retell_system_prompt_rel1_0_2026_07_28_tool_book_appointment",
       "docs_06_compliance_retell_system_prompt_rel1_0_2026_07_28_tool_cancel_appointment",
       "docs_06_compliance_retell_system_prompt_rel1_0_2026_07_28_tool_check_availability",
       "docs_06_compliance_retell_system_prompt_rel1_0_2026_07_28_tool_modify_appointment"
     ],
-    "144": [
-      "analysisfunctionllm_care_pathway_cem",
-      "analysisfunctionllm_clinical_rag_service",
-      "analysisfunctionllm_orchestratore_clinico",
-      "analysisfunctionllm_pgvector"
+    "143": [
+      "appointment_notice_service",
+      "appointment_service",
+      "clinic_chair_service",
+      "provider_presence_service"
     ],
-    "145": [
+    "144": [
       "docs_01_studio_di_fattibilita_03_analisi_mercato_03_analisi_di_mercato",
       "docs_01_studio_di_fattibilita_03_analisi_mercato_dentalcare_pro",
       "docs_01_studio_di_fattibilita_03_analisi_mercato_focus_italia_ed_europa_per_piattaforma_saas_ai_native_odontoiatrica",
       "docs_01_studio_di_fattibilita_03_analisi_mercato_indice"
     ],
-    "146": [
+    "145": [
       "docs_01_studio_di_fattibilita_03_analisi_mercato_10_1_domanda_esplicita",
       "docs_01_studio_di_fattibilita_03_analisi_mercato_10_2_domanda_latente",
       "docs_01_studio_di_fattibilita_03_analisi_mercato_10_3_domanda_emergente",
       "docs_01_studio_di_fattibilita_03_analisi_mercato_10_analisi_della_domanda_per_dentalcare_pro"
     ],
-    "147": [
+    "146": [
       "docs_01_studio_di_fattibilita_03_analisi_mercato_16_1_priorit\u00e0_prodotto_per_italia",
       "docs_01_studio_di_fattibilita_03_analisi_mercato_16_2_priorit\u00e0_commerciale",
       "docs_01_studio_di_fattibilita_03_analisi_mercato_16_3_priorit\u00e0_marketing",
       "docs_01_studio_di_fattibilita_03_analisi_mercato_16_implicazioni_per_roadmap_e_go_to_market"
     ],
-    "148": [
+    "147": [
       "docs_01_studio_di_fattibilita_03_analisi_mercato_7_1_digital_dentistry",
       "docs_01_studio_di_fattibilita_03_analisi_mercato_7_2_ai_in_dentistry",
       "docs_01_studio_di_fattibilita_03_analisi_mercato_7_3_implicazioni_regolatorie",
       "docs_01_studio_di_fattibilita_03_analisi_mercato_7_digital_dentistry_e_ai_in_dentistry"
+    ],
+    "148": [
+      "docs_01_studio_di_fattibilita_05_swot_6_threats",
+      "docs_01_studio_di_fattibilita_05_swot_competitor_consolidati",
+      "docs_01_studio_di_fattibilita_05_swot_evoluzione_normativa",
+      "docs_01_studio_di_fattibilita_05_swot_evoluzione_tecnologica"
     ],
     "149": [
       "docs_01_studio_di_fattibilita_06_rischi_6_piano_di_mitigazione",
@@ -2160,551 +2332,534 @@
       "docs_01_studio_di_fattibilita_06_rischi_medio_termine_12_24_mesi"
     ],
     "150": [
-      "docs_01_studio_di_fattibilita_08_piano_validazione_7_validazione_dei_moduli_ai",
-      "docs_01_studio_di_fattibilita_08_piano_validazione_ai_radiology",
-      "docs_01_studio_di_fattibilita_08_piano_validazione_copilot",
-      "docs_01_studio_di_fattibilita_08_piano_validazione_segretaria_ai"
-    ],
-    "151": [
       "docs_01_studio_di_fattibilita_studio_di_fattibilita_2_analisi_di_mercato",
       "docs_01_studio_di_fattibilita_studio_di_fattibilita_mercato_europeo",
       "docs_01_studio_di_fattibilita_studio_di_fattibilita_mercato_italiano",
       "docs_01_studio_di_fattibilita_studio_di_fattibilita_trend"
     ],
-    "152": [
-      "docs_02_business_plan_03_market_strategy_aprile_giugno_2027_vendita_controllata",
-      "docs_02_business_plan_03_market_strategy_gennaio_marzo_2027_design_partner_program",
-      "docs_02_business_plan_03_market_strategy_go_to_market",
-      "docs_02_business_plan_03_market_strategy_secondo_semestre_2027_espansione"
-    ],
-    "153": [
-      "docs_04_architecture_handbook_03_frontend_angular_spa",
-      "docs_04_architecture_handbook_03_frontend_core_services",
-      "docs_04_architecture_handbook_03_frontend_features",
-      "docs_04_architecture_handbook_03_frontend_shared_components"
-    ],
-    "154": [
+    "151": [
       "docs_04_architecture_handbook_06_multitenancy_accessscopeservice",
       "docs_04_architecture_handbook_06_multitenancy_concept_tenant_isolation",
       "docs_04_architecture_handbook_06_multitenancy_invoiceservice",
       "docs_04_architecture_handbook_06_multitenancy_securityconfig"
     ],
-    "155": [
-      "docs_05_manuale_utente_02_guida_segretaria_2_agenda_e_appuntamenti",
-      "docs_05_manuale_utente_02_guida_segretaria_creare_un_appuntamento",
-      "docs_05_manuale_utente_02_guida_segretaria_presente_e_in_corso_67",
-      "docs_05_manuale_utente_02_guida_segretaria_spostare_modificare_annullare"
-    ],
-    "156": [
+    "152": [
       "docs_05_manuale_utente_manuale_utente_9_magazzino",
       "docs_05_manuale_utente_manuale_utente_tab_fornitori",
       "docs_05_manuale_utente_manuale_utente_tab_movimenti",
       "docs_05_manuale_utente_manuale_utente_tab_prodotti"
     ],
-    "157": [
+    "153": [
       "docs_06_compliance_retell_messaggi_configurati_1_welcome_message_primo_turno_ai_speaks_first",
       "docs_06_compliance_retell_messaggi_configurati_2_clausola_di_identit\u00e0_nel_system_prompt",
       "docs_06_compliance_retell_messaggi_configurati_da_fare",
       "docs_06_compliance_retell_messaggi_configurati_messaggi_configurati_su_retell_giulia_rel_1_0"
     ],
-    "158": [
-      "arch_handbook_03_frontend",
-      "docs_07_sottoprogetti_dentalcare_theme_readme",
-      "docs_07_sottoprogetti_dentalcare_theme_storico_2026_12"
+    "154": [
+      "demo_seed_service",
+      "demo_workspace_purge_scheduler",
+      "demo_workspace_service"
     ],
-    "159": [
+    "155": [
       "docs_01_studio_di_fattibilita_studio_di_fattibilita_executive_summary",
       "docs_01_studio_di_fattibilita_studio_di_fattibilita_mission",
       "docs_01_studio_di_fattibilita_studio_di_fattibilita_vision"
     ],
-    "160": [
-      "docs_04_architecture_handbook_03_frontend_app_mode_service",
-      "docs_04_architecture_handbook_03_frontend_auth_service",
-      "docs_04_architecture_handbook_03_frontend_http_interceptor"
-    ],
-    "161": [
-      "docs_04_architecture_handbook_03_frontend_odontogram_anatomic",
-      "docs_04_architecture_handbook_03_frontend_odontogram_anatomy",
-      "docs_04_architecture_handbook_03_frontend_tools_odontogram_anatomy"
-    ],
-    "162": [
+    "156": [
       "docs_04_architecture_handbook_06_multitenancy_concept_academy",
       "docs_04_architecture_handbook_06_multitenancy_concept_demo_workspace",
       "docs_04_architecture_handbook_06_multitenancy_demoseedservice"
     ],
-    "163": [
-      "n8n_giulia_workflows",
-      "oravelys_giulia_segreteria_vocale",
-      "retell_ai_provider"
+    "157": [
+      "gaia_assistente_vocale",
+      "giulia_segretaria",
+      "oravelys_0_6_6"
     ],
-    "164": [
+    "158": [
+      "invoice_delivery_service",
+      "invoice_pdf_service",
+      "invoice_service"
+    ],
+    "159": [
       "plan_freelance_billing_rendiconto",
       "ref_invoiceservice",
       "ref_proj_44"
     ],
-    "165": [
+    "160": [
       "plan_freelance_slice_s4",
       "ref_planlimitsservice",
       "ref_tenantprovisioningservice"
     ],
-    "166": [
+    "161": [
       "plan_freelance_slice_s5",
       "ref_proj_100",
       "ref_voiceclinicidentificationservice"
     ],
-    "167": [
-      "backend_jwtauthenticationfilter",
-      "backend_tenantcontext"
-    ],
-    "168": [
-      "backend_voiceagentscope",
-      "backend_voiceagenttokenservice"
-    ],
-    "169": [
-      "concept_fattura",
-      "docs_05_manuale_utente_img_06_fatturazione"
-    ],
-    "170": [
+    "162": [
       "dentalcare_pro_app",
       "docs_05_manuale_utente_screenshots_01_login"
     ],
-    "171": [
+    "163": [
+      "docs_04_architecture_handbook_03_frontend_app_mode_service",
+      "docs_04_architecture_handbook_03_frontend_auth_service"
+    ],
+    "164": [
       "docs_04_architecture_handbook_03_frontend_appointment_notice_service",
       "docs_04_architecture_handbook_03_frontend_patient_notice_prompt"
     ],
-    "172": [
+    "165": [
+      "docs_04_architecture_handbook_03_frontend_episode_guard_service",
+      "docs_04_architecture_handbook_03_frontend_episode_prompt"
+    ],
+    "166": [
       "docs_04_architecture_handbook_05_dicom_concept_dicom_support",
       "docs_04_architecture_handbook_05_dicom_concept_minio_dicom"
     ],
-    "173": [
+    "167": [
       "docs_04_architecture_handbook_06_multitenancy_appointmentservice",
       "docs_04_architecture_handbook_06_multitenancy_scheduleconfig"
     ],
-    "174": [
+    "168": [
       "docs_04_architecture_handbook_06_multitenancy_concept_schema_per_tenant",
       "docs_04_architecture_handbook_06_multitenancy_database_install_sql"
     ],
-    "175": [
+    "169": [
       "docs_05_manuale_utente_screenshots_23_preventivo_avanzamento",
       "preventivo_module"
     ],
-    "176": [
-      "oravelys_v070",
-      "oravelys_vista_anatomica"
+    "170": [
+      "episode_service",
+      "session_service"
     ],
-    "177": [
+    "171": [
+      "jwt_authentication_filter",
+      "tenant_context"
+    ],
+    "172": [
       "service_dentalcarepro_backend",
       "service_dentalcarepro_frontend"
     ],
+    "173": [
+      "academy_content_initializer"
+    ],
+    "174": [
+      "academy_editor_service"
+    ],
+    "175": [
+      "academy_service"
+    ],
+    "176": [
+      "appointment_no_show_scheduler"
+    ],
+    "177": [
+      "concept_app_mode_demo_trial"
+    ],
     "178": [
-      "backend_academycontentinitializer"
+      "concept_oravelys_role_doctor"
     ],
     "179": [
-      "backend_academyeditorservice"
-    ],
-    "180": [
-      "backend_academyservice"
-    ],
-    "181": [
-      "backend_appointmentnoshow_scheduler"
-    ],
-    "182": [
-      "backend_appointmentnotificationservice"
-    ],
-    "183": [
-      "backend_clinicticketservice"
-    ],
-    "184": [
-      "backend_demoseedservice"
-    ],
-    "185": [
-      "backend_demoworkspacepurgescheduler"
-    ],
-    "186": [
-      "backend_demoworkspaceservice"
-    ],
-    "187": [
-      "backend_episodediffservice"
-    ],
-    "188": [
-      "backend_episodeservice"
-    ],
-    "189": [
-      "backend_episodesnapshotservice"
-    ],
-    "190": [
-      "backend_globalexceptionhandler"
-    ],
-    "191": [
-      "backend_hmacverifier"
-    ],
-    "192": [
-      "backend_invoicedeliveryservice"
-    ],
-    "193": [
-      "backend_invoicepdfservice"
-    ],
-    "194": [
-      "backend_invoiceservice"
-    ],
-    "195": [
-      "backend_patientmailrouting"
-    ],
-    "196": [
-      "backend_patientphoneindexservice"
-    ],
-    "197": [
-      "backend_planitemapplicabilityservice"
-    ],
-    "198": [
-      "backend_recallmessagingservice"
-    ],
-    "199": [
-      "backend_sandboxservice"
-    ],
-    "200": [
-      "backend_voiceattemptlimiter"
-    ],
-    "201": [
-      "backend_voiceclinicidentificationservice"
-    ],
-    "202": [
-      "backend_voicetrialquotaservice"
-    ],
-    "203": [
       "docs_01_studio_di_fattibilita_01_executive_summary_00_cover"
     ],
-    "204": [
+    "180": [
       "docs_01_studio_di_fattibilita_01_executive_summary_01_lettera_del_founder"
     ],
-    "205": [
+    "181": [
       "docs_01_studio_di_fattibilita_01_executive_summary_02_la_nostra_visione"
     ],
-    "206": [
+    "182": [
       "docs_01_studio_di_fattibilita_01_executive_summary_03_il_problema"
     ],
-    "207": [
+    "183": [
       "docs_01_studio_di_fattibilita_01_executive_summary_04_la_soluzione"
     ],
-    "208": [
+    "184": [
       "docs_01_studio_di_fattibilita_01_executive_summary_05_perch\u00e9_ora"
     ],
-    "209": [
+    "185": [
       "docs_01_studio_di_fattibilita_01_executive_summary_06_mercato"
     ],
-    "210": [
+    "186": [
       "docs_01_studio_di_fattibilita_01_executive_summary_07_il_vantaggio_competitivo"
     ],
-    "211": [
+    "187": [
       "docs_01_studio_di_fattibilita_01_executive_summary_08_la_piattaforma"
     ],
-    "212": [
+    "188": [
       "docs_01_studio_di_fattibilita_01_executive_summary_09_la_strategia"
     ],
-    "213": [
+    "189": [
       "docs_01_studio_di_fattibilita_01_executive_summary_10_la_roadmap"
     ],
-    "214": [
+    "190": [
       "docs_01_studio_di_fattibilita_01_executive_summary_11_i_numeri"
     ],
-    "215": [
+    "191": [
       "docs_01_studio_di_fattibilita_01_executive_summary_12_clinical_advisory_board"
     ],
-    "216": [
+    "192": [
       "docs_01_studio_di_fattibilita_01_executive_summary_13_investment_highlights"
     ],
-    "217": [
+    "193": [
       "docs_01_studio_di_fattibilita_01_executive_summary_14_call_to_action"
     ],
-    "218": [
+    "194": [
       "docs_01_studio_di_fattibilita_01_executive_summary_executive_summary_completo"
     ],
-    "219": [
+    "195": [
       "docs_01_studio_di_fattibilita_08_piano_validazione_00_introduzione"
     ],
-    "220": [
+    "196": [
       "docs_01_studio_di_fattibilita_08_piano_validazione_01_validation_master_plan"
     ],
-    "221": [
+    "197": [
       "docs_01_studio_di_fattibilita_08_piano_validazione_02_framework_normativo"
     ],
-    "222": [
+    "198": [
       "docs_01_studio_di_fattibilita_08_piano_validazione_03_quality_management_system"
     ],
-    "223": [
+    "199": [
       "docs_01_studio_di_fattibilita_08_piano_validazione_04_requisiti_e_traceability"
     ],
-    "224": [
+    "200": [
       "docs_01_studio_di_fattibilita_08_piano_validazione_05_software_validation"
     ],
-    "225": [
+    "201": [
       "docs_01_studio_di_fattibilita_08_piano_validazione_06_clinical_validation"
     ],
-    "226": [
+    "202": [
       "docs_01_studio_di_fattibilita_08_piano_validazione_07_ai_validation"
     ],
-    "227": [
+    "203": [
       "docs_01_studio_di_fattibilita_08_piano_validazione_08_radiology_ai_validation"
     ],
-    "228": [
+    "204": [
       "docs_01_studio_di_fattibilita_08_piano_validazione_09_testing_strategy"
     ],
-    "229": [
+    "205": [
       "docs_01_studio_di_fattibilita_08_piano_validazione_10_cybersecurity_validation"
     ],
-    "230": [
+    "206": [
       "docs_01_studio_di_fattibilita_08_piano_validazione_11_performance_validation"
     ],
-    "231": [
+    "207": [
       "docs_01_studio_di_fattibilita_08_piano_validazione_12_deployment_qualification"
     ],
-    "232": [
+    "208": [
       "docs_01_studio_di_fattibilita_08_piano_validazione_13_post_market_surveillance"
     ],
-    "233": [
+    "209": [
       "docs_01_studio_di_fattibilita_08_piano_validazione_14_kpi"
     ],
-    "234": [
+    "210": [
       "docs_01_studio_di_fattibilita_08_piano_validazione_15_roadmap"
     ],
-    "235": [
+    "211": [
       "docs_01_studio_di_fattibilita_08_piano_validazione_16_templates"
     ],
-    "236": [
+    "212": [
       "docs_01_studio_di_fattibilita_08_piano_validazione_piano_validazione_definitivo"
     ],
-    "237": [
+    "213": [
       "docs_03_product_roadmap_progetti_2026_11_12_fase_4_clinical_intelligence__ref__docs_06_compliance_dichiarazioni_dpia"
     ],
-    "238": [
-      "docs_03_product_roadmap_release_1x_encounter"
-    ],
-    "239": [
-      "docs_03_product_roadmap_release_1x_gaia"
-    ],
-    "240": [
-      "docs_03_product_roadmap_release_1x_storico_episodi"
-    ],
-    "241": [
+    "214": [
       "docs_03_product_roadmap_release_3_x"
     ],
-    "242": [
+    "215": [
       "docs_03_product_roadmap_release_4_x"
     ],
-    "243": [
+    "216": [
       "docs_03_product_roadmap_release_5_x"
     ],
-    "244": [
+    "217": [
       "docs_03_product_roadmap_release_5x"
     ],
-    "245": [
+    "218": [
       "docs_03_product_roadmap_vision"
     ],
-    "246": [
-      "docs_04_architecture_handbook_03_frontend_academy_feature"
+    "219": [
+      "docs_04_architecture_handbook_03_frontend_angular_spa"
     ],
-    "247": [
-      "docs_04_architecture_handbook_03_frontend_agenda_feature"
+    "220": [
+      "docs_04_architecture_handbook_03_frontend_app_config"
     ],
-    "248": [
-      "docs_04_architecture_handbook_03_frontend_auth_guard"
+    "221": [
+      "docs_04_architecture_handbook_03_frontend_core_services"
     ],
-    "249": [
-      "docs_04_architecture_handbook_03_frontend_impostazioni_feature"
+    "222": [
+      "docs_04_architecture_handbook_03_frontend_features_academy"
     ],
-    "250": [
+    "223": [
+      "docs_04_architecture_handbook_03_frontend_features_admin_tenant"
+    ],
+    "224": [
+      "docs_04_architecture_handbook_03_frontend_features_agenda"
+    ],
+    "225": [
+      "docs_04_architecture_handbook_03_frontend_features_impostazioni"
+    ],
+    "226": [
+      "docs_04_architecture_handbook_03_frontend_http_interceptor"
+    ],
+    "227": [
       "docs_04_architecture_handbook_03_frontend_layout_service"
     ],
-    "251": [
+    "228": [
+      "docs_04_architecture_handbook_03_frontend_odontogram_view_preference_service"
+    ],
+    "229": [
       "docs_04_architecture_handbook_03_frontend_whatsapp_config_service"
     ],
-    "252": [
+    "230": [
       "docs_04_architecture_handbook_04_ai__ref__docs_03_product_roadmap_release_1x"
     ],
-    "253": [
+    "231": [
       "docs_04_architecture_handbook_06_multitenancy_platformschemainitializer"
     ],
-    "254": [
+    "232": [
       "docs_04_architecture_handbook_07_security_hmacverifier"
     ],
-    "255": [
+    "233": [
       "docs_04_architecture_handbook_07_security_publicroatelimitfilter"
     ],
-    "256": [
+    "234": [
+      "docs_04_architecture_handbook_07_security_voice_agent_scope"
+    ],
+    "235": [
       "docs_04_architecture_handbook_08_devops_healthcheck"
     ],
-    "257": [
+    "236": [
       "docs_04_architecture_handbook_08_devops_minio_prefix_isolation"
     ],
-    "258": [
+    "237": [
+      "docs_04_architecture_handbook_12_clinical_record_model_fhir_mapping"
+    ],
+    "238": [
+      "docs_04_architecture_handbook_12_clinical_record_model_patient"
+    ],
+    "239": [
+      "docs_04_architecture_handbook_12_clinical_record_model_tenant_clinic"
+    ],
+    "240": [
       "docs_05_manuale_utente_img_05_preventivi_lista"
     ],
-    "259": [
+    "241": [
       "docs_05_manuale_utente_img_09_piano_cura_in_sospeso"
     ],
-    "260": [
+    "242": [
       "docs_05_manuale_utente_img_10_togli_dal_piano_motivo"
     ],
-    "261": [
+    "243": [
       "docs_05_manuale_utente_img_15_preventivo_avanzamento"
     ],
-    "262": [
+    "244": [
       "docs_05_manuale_utente_img_18_admin_sistema_errori"
     ],
-    "263": [
+    "245": [
       "docs_05_manuale_utente_img_19_admin_ai_prompt"
     ],
-    "264": [
+    "246": [
+      "docs_05_manuale_utente_manuale_completo__ref__docs_05_manuale_utente_readme"
+    ],
+    "247": [
+      "docs_05_manuale_utente_manuale_utente_copilot_limiti"
+    ],
+    "248": [
+      "docs_05_manuale_utente_manuale_utente_magazzino"
+    ],
+    "249": [
       "docs_06_compliance_retell_index_2026_07_28_evidenze_art_50"
     ],
-    "265": [
+    "250": [
+      "docs_07_sottoprogetti_dentalcare_core_storico_2026_12__ref__docs_05_manuale_utente_manuale_utente"
+    ],
+    "251": [
       "docs_templates_adr"
     ],
-    "266": [
+    "252": [
       "docs_templates_architecturedecision"
     ],
-    "267": [
+    "253": [
       "docs_templates_businesscase"
     ],
-    "268": [
+    "254": [
       "docs_templates_clinicalvalidation"
     ],
-    "269": [
+    "255": [
       "docs_templates_feature"
     ],
-    "270": [
+    "256": [
       "docs_templates_meeting"
     ],
-    "271": [
+    "257": [
       "docs_templates_release"
     ],
-    "272": [
+    "258": [
       "docs_templates_rfc"
     ],
-    "273": [
+    "259": [
       "docs_templates_usecase"
     ],
-    "274": [
+    "260": [
+      "episode_diff_service"
+    ],
+    "261": [
+      "episode_snapshot_service"
+    ],
+    "262": [
+      "eu_ai_act"
+    ],
+    "263": [
       "feature_magazzino"
     ],
-    "275": [
+    "264": [
+      "gdpr_art35_dpia"
+    ],
+    "265": [
+      "global_exception_handler"
+    ],
+    "266": [
       "graphify_out_converted_dentalcare_pro_executive_summary_draft_v1_12f181d3"
     ],
-    "276": [
-      "manuale_utente_oravelys_scheda_paziente"
+    "267": [
+      "manuale_utente_oravelys_gdpr"
     ],
-    "277": [
-      "oravelys_visite_di_controllo"
+    "268": [
+      "n8n_giulia_workflows"
     ],
-    "278": [
+    "269": [
+      "oravelys_0_6_7"
+    ],
+    "270": [
+      "patient_mail_routing"
+    ],
+    "271": [
+      "patient_phone_index_service"
+    ],
+    "272": [
+      "plan_item_applicability_service"
+    ],
+    "273": [
       "ref_clinicalsettingsservice"
     ],
-    "279": [
+    "274": [
+      "retell_ai_provider"
+    ],
+    "275": [
+      "sandbox_service"
+    ],
+    "276": [
       "service_dentalcare_ai_service"
     ],
-    "280": [
+    "277": [
       "service_minio"
+    ],
+    "278": [
+      "voice_attempt_limiter"
+    ],
+    "279": [
+      "voice_trial_quota_service"
     ]
   },
   "cohesion": {
-    "0": 0.05821917808219178,
-    "1": 0.0467687074829932,
-    "2": 0.0627177700348432,
-    "3": 0.05555555555555555,
-    "4": 0.05405405405405406,
-    "5": 0.05714285714285714,
-    "6": 0.06060606060606061,
-    "7": 0.06060606060606061,
-    "8": 0.0625,
-    "9": 0.07741935483870968,
-    "10": 0.08505747126436781,
-    "11": 0.06896551724137931,
-    "12": 0.07142857142857142,
-    "13": 0.07142857142857142,
-    "14": 0.09538461538461539,
-    "15": 0.07692307692307693,
-    "16": 0.07692307692307693,
-    "17": 0.09881422924901186,
-    "18": 0.08695652173913043,
-    "19": 0.11688311688311688,
-    "20": 0.09523809523809523,
-    "21": 0.10526315789473684,
-    "22": 0.10526315789473684,
-    "23": 0.10526315789473684,
-    "24": 0.1111111111111111,
-    "25": 0.125,
-    "26": 0.1323529411764706,
-    "27": 0.19117647058823528,
-    "28": 0.125,
-    "29": 0.20833333333333334,
-    "30": 0.13333333333333333,
-    "31": 0.13333333333333333,
-    "32": 0.125,
-    "33": 0.1619047619047619,
-    "34": 0.18095238095238095,
-    "35": 0.13333333333333333,
-    "36": 0.13333333333333333,
-    "37": 0.13333333333333333,
+    "0": 0.059154929577464786,
+    "1": 0.04343971631205674,
+    "2": 0.045454545454545456,
+    "3": 0.053156146179401995,
+    "4": 0.046511627906976744,
+    "5": 0.0627177700348432,
+    "6": 0.05,
+    "7": 0.05,
+    "8": 0.05263157894736842,
+    "9": 0.05555555555555555,
+    "10": 0.05555555555555555,
+    "11": 0.05714285714285714,
+    "12": 0.058823529411764705,
+    "13": 0.0625,
+    "14": 0.07741935483870968,
+    "15": 0.07142857142857142,
+    "16": 0.07142857142857142,
+    "17": 0.09401709401709402,
+    "18": 0.07692307692307693,
+    "19": 0.07692307692307693,
+    "20": 0.09846153846153846,
+    "21": 0.1,
+    "22": 0.09881422924901186,
+    "23": 0.1038961038961039,
+    "24": 0.11904761904761904,
+    "25": 0.17543859649122806,
+    "26": 0.10526315789473684,
+    "27": 0.10526315789473684,
+    "28": 0.1111111111111111,
+    "29": 0.1111111111111111,
+    "30": 0.13970588235294118,
+    "31": 0.125,
+    "32": 0.15833333333333333,
+    "33": 0.13333333333333333,
+    "34": 0.13333333333333333,
+    "35": 0.125,
+    "36": 0.125,
+    "37": 0.1619047619047619,
     "38": 0.13333333333333333,
-    "39": 0.2857142857142857,
-    "40": 0.23076923076923078,
-    "41": 0.14285714285714285,
-    "42": 0.14285714285714285,
-    "43": 0.1794871794871795,
-    "44": 0.1794871794871795,
-    "45": 0.1794871794871795,
-    "46": 0.15384615384615385,
-    "47": 0.15384615384615385,
-    "48": 0.21212121212121213,
-    "49": 0.16666666666666666,
-    "50": 0.16666666666666666,
-    "51": 0.16666666666666666,
-    "52": 0.16666666666666666,
-    "53": 0.18181818181818182,
-    "54": 0.18181818181818182,
-    "55": 0.18181818181818182,
-    "56": 0.2,
+    "39": 0.13333333333333333,
+    "40": 0.13333333333333333,
+    "41": 0.13333333333333333,
+    "42": 0.13333333333333333,
+    "43": 0.2087912087912088,
+    "44": 0.14285714285714285,
+    "45": 0.2087912087912088,
+    "46": 0.19230769230769232,
+    "47": 0.20512820512820512,
+    "48": 0.15384615384615385,
+    "49": 0.1794871794871795,
+    "50": 0.19230769230769232,
+    "51": 0.15384615384615385,
+    "52": 0.15384615384615385,
+    "53": 0.19230769230769232,
+    "54": 0.15384615384615385,
+    "55": 0.23076923076923078,
+    "56": 0.16666666666666666,
     "57": 0.18181818181818182,
-    "58": 0.2,
+    "58": 0.30303030303030304,
     "59": 0.18181818181818182,
-    "60": 0.2,
-    "61": 0.2222222222222222,
-    "62": 0.2,
-    "63": 0.2,
-    "64": 0.2,
-    "65": 0.2,
-    "66": 0.2,
-    "67": 0.2,
-    "68": 0.2,
-    "69": 0.2,
-    "70": 0.2222222222222222,
-    "71": 0.2222222222222222,
-    "72": 0.3611111111111111,
-    "73": 0.2222222222222222,
-    "74": 0.25,
-    "75": 0.2222222222222222,
+    "60": 0.18181818181818182,
+    "61": 0.16666666666666666,
+    "62": 0.16666666666666666,
+    "63": 0.16666666666666666,
+    "64": 0.18181818181818182,
+    "65": 0.18181818181818182,
+    "66": 0.18181818181818182,
+    "67": 0.18181818181818182,
+    "68": 0.18181818181818182,
+    "69": 0.18181818181818182,
+    "70": 0.18181818181818182,
+    "71": 0.2,
+    "72": 0.2,
+    "73": 0.2,
+    "74": 0.2,
+    "75": 0.24444444444444444,
     "76": 0.2222222222222222,
     "77": 0.2222222222222222,
-    "78": 0.2222222222222222,
+    "78": 0.3611111111111111,
     "79": 0.2222222222222222,
     "80": 0.2222222222222222,
     "81": 0.2222222222222222,
     "82": 0.2222222222222222,
-    "83": 0.25,
-    "84": 0.32142857142857145,
-    "85": 0.39285714285714285,
-    "86": 0.25,
+    "83": 0.2222222222222222,
+    "84": 0.2222222222222222,
+    "85": 0.2222222222222222,
+    "86": 0.2777777777777778,
     "87": 0.25,
-    "88": 0.25,
-    "89": 0.25,
-    "90": 0.25,
+    "88": 0.32142857142857145,
+    "89": 0.2857142857142857,
+    "90": 0.39285714285714285,
     "91": 0.25,
     "92": 0.25,
     "93": 0.25,
     "94": 0.25,
     "95": 0.25,
     "96": 0.2857142857142857,
-    "97": 0.2857142857142857,
+    "97": 0.25,
     "98": 0.2857142857142857,
     "99": 0.2857142857142857,
     "100": 0.2857142857142857,
@@ -2714,10 +2869,10 @@
     "104": 0.2857142857142857,
     "105": 0.2857142857142857,
     "106": 0.2857142857142857,
-    "107": 0.3333333333333333,
-    "108": 0.3333333333333333,
-    "109": 0.3333333333333333,
-    "110": 0.3333333333333333,
+    "107": 0.2857142857142857,
+    "108": 0.2857142857142857,
+    "109": 0.4,
+    "110": 0.4,
     "111": 0.3333333333333333,
     "112": 0.3333333333333333,
     "113": 0.3333333333333333,
@@ -2726,8 +2881,8 @@
     "116": 0.3333333333333333,
     "117": 0.3333333333333333,
     "118": 0.3333333333333333,
-    "119": 0.4,
-    "120": 0.4,
+    "119": 0.3333333333333333,
+    "120": 0.5,
     "121": 0.4,
     "122": 0.4,
     "123": 0.4,
@@ -2750,7 +2905,7 @@
     "140": 0.4,
     "141": 0.4,
     "142": 0.4,
-    "143": 0.4,
+    "143": 0.5,
     "144": 0.5,
     "145": 0.5,
     "146": 0.5,
@@ -2761,19 +2916,19 @@
     "151": 0.5,
     "152": 0.5,
     "153": 0.5,
-    "154": 0.5,
-    "155": 0.5,
-    "156": 0.5,
-    "157": 0.5,
+    "154": 0.6666666666666666,
+    "155": 0.6666666666666666,
+    "156": 0.6666666666666666,
+    "157": 0.6666666666666666,
     "158": 0.6666666666666666,
     "159": 0.6666666666666666,
     "160": 0.6666666666666666,
     "161": 0.6666666666666666,
-    "162": 0.6666666666666666,
-    "163": 0.6666666666666666,
-    "164": 0.6666666666666666,
-    "165": 0.6666666666666666,
-    "166": 0.6666666666666666,
+    "162": 1.0,
+    "163": 1.0,
+    "164": 1.0,
+    "165": 1.0,
+    "166": 1.0,
     "167": 1.0,
     "168": 1.0,
     "169": 1.0,
@@ -2886,14 +3041,13 @@
     "276": 1.0,
     "277": 1.0,
     "278": 1.0,
-    "279": 1.0,
-    "280": 1.0
+    "279": 1.0
   },
   "gods": [
     {
       "id": "docs_03_product_roadmap_release_1_x_release_1_x_gestionale_odontoiatrico_con_ai_amministrativa",
       "label": "Release 1.x \u2014 Gestionale odontoiatrico con AI amministrativa",
-      "degree": 45
+      "degree": 57
     },
     {
       "id": "docs_03_product_roadmap_ai_roadmap_ai_roadmap_dentalcare_pro",
@@ -2926,33 +3080,22 @@
       "degree": 22
     },
     {
-      "id": "docs_03_product_roadmap_ai_roadmap",
-      "label": "AI Roadmap",
-      "degree": 22
-    },
-    {
       "id": "docs_03_product_roadmap_progetti_2026_11_04_018_blocco_1_valore_probatorio",
       "label": "#18 Blocco 1 \u2014 Valore Probatorio della Cartella Clinica",
       "degree": 22
     },
     {
-      "id": "docs_01_studio_di_fattibilita_01_executive_summary",
-      "label": "Executive Summary - Studio di Fattibilit\u00e0",
-      "degree": 21
+      "id": "docs_03_product_roadmap_ai_roadmap",
+      "label": "AI Roadmap",
+      "degree": 22
+    },
+    {
+      "id": "release_080",
+      "label": "Release 0.8.0 \u2014 Cartella Parodontale e Odontogramma Anatomico",
+      "degree": 22
     }
   ],
   "surprises": [
-    {
-      "source": "Analisi AI delle Radiografie",
-      "target": "Pseudonimizzazione Dati per AI",
-      "source_files": [
-        "docs/05-Manuale-Utente/MANUALE_UTENTE.md",
-        "graphify-out/converted/Manuale_Utente_Oravelys_3b501922.md"
-      ],
-      "confidence": "INFERRED",
-      "relation": "conceptually_related_to",
-      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; bridges separate communities; peripheral node `Pseudonimizzazione Dati per AI` unexpectedly reaches hub `Analisi AI delle Radiografie`"
-    },
     {
       "source": "CLIPS - Clinical Intelligence Predictive System",
       "target": "DentalCare AI Copilot",
@@ -2973,7 +3116,7 @@
       ],
       "confidence": "INFERRED",
       "relation": "references",
-      "why": "inferred connection - not explicitly stated in source; crosses file types (doc \u2194 image); bridges separate communities"
+      "why": "inferred connection - not explicitly stated in source; crosses file types (doc \u2194 image)"
     },
     {
       "source": "Errori Intelligenti \u2014 Riscrivi in Linguaggio Comprensibile",
@@ -2984,22 +3127,33 @@
       ],
       "confidence": "INFERRED",
       "relation": "conceptually_related_to",
-      "why": "inferred connection - not explicitly stated in source; crosses file types (doc \u2194 image); bridges separate communities"
+      "why": "inferred connection - not explicitly stated in source; crosses file types (doc \u2194 image)"
     },
     {
-      "source": "Odontogramma Feature",
-      "target": "Odontogram (Dental Finding)",
+      "source": "Release 1.x \u2014 Gestionale odontoiatrico con AI amministrativa",
+      "target": "DentalCare Pro Platform",
       "source_files": [
-        "docs/05-Manuale-Utente/screenshots/08-med-odontogramma.png",
-        "docs/04-Architecture-Handbook/12-Clinical-Record-Model.md"
+        "docs/03-Product-Roadmap/Release-1.x.md",
+        "README.md"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "connects across different repos/directories; bridges separate communities"
+    },
+    {
+      "source": "Screenshot Retell System Prompt \u00a720 Regole Vincolanti \u2014 Giulia Agent",
+      "target": "EU AI Act Art. 50 \u2014 Disclosure AI",
+      "source_files": [
+        "docs/06-Compliance/retell/retell-system-prompt-2026-07-28.png",
+        "docs/06-Compliance/AI-Act-Compliance.md"
       ],
       "confidence": "INFERRED",
-      "relation": "conceptually_related_to",
-      "why": "inferred connection - not explicitly stated in source; crosses file types (image \u2194 doc); bridges separate communities"
+      "relation": "references",
+      "why": "inferred connection - not explicitly stated in source; crosses file types (image \u2194 doc)"
     }
   ],
   "tokens": {
-    "input": 9804,
-    "output": 4734
+    "input": 214934,
+    "output": 122520
   }
 }

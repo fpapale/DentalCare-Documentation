@@ -104,6 +104,7 @@ Ogni modulo con le sue lezioni in una riga e le schermate principali. Il testo c
 *Odontogramma, piani di cura, storico degli episodi, documenti e analisi AI.*
 
 - **[L'odontogramma](MANUALE_UTENTE.md#lezione-odontogramma)** — Superfici, condizioni del dente e legenda.
+- **[La cartella parodontale](MANUALE_UTENTE.md#lezione-cartella-parodontale)** — Esame parodontale: immissione rapida, griglia, invio al dentista e conferma.
 - **[Dal dente al piano: «Genera piano di cura»](MANUALE_UTENTE.md#lezione-genera-piano)** — Cosa viene proposto, cosa no e perché.
 - **[Il piano di cura](MANUALE_UTENTE.md#lezione-piano-di-cura)** — Stati, prestazioni, Pianifica appuntamento e prestazioni in sospeso.
 - **[Lo storico degli episodi](MANUALE_UTENTE.md#lezione-storico-episodi)** — Com'era il paziente prima di una visita, e cosa è cambiato.

@@ -124,6 +124,7 @@ Contengono la logica e le transazioni. Pattern ricorrenti:
   Le tabelle globali dello schema `dentalcare` aggiunte da #69 (registro tenant, Academy,
   ruoli di piattaforma) le crea `PlatformSchemaInitializer`, che gira per primo.
 - **DDL transazionale e zero-downtime (#64)**: per prevenire risposte HTTP 500 durante il riavvio del backend, `EstimateSchemaInitializer` esegue l'aggiornamento delle viste (`v_agenda_daily`, `v_patient_dashboard`, etc.) in modalità DDL transazionale atomica (`replaceView()` in singola transazione PostgreSQL), garantendo che i client in volo non vedano mai oggetti mancanti.
+- **Tabelle della cartella parodontale (#141, 0.8.0)**: create in ogni schema tenant **all'avvio** dalla stessa patch idempotente (`EstimateSchemaInitializer`, `PeriodontalSchema`), senza una patch del database a mano; i dati dimostrativi (D10) arrivano al primo avvio in sviluppo.
 
 ## 7. DTO e validazione
 
@@ -180,6 +181,12 @@ acceso), `app.demo-workspace.public-registration` (prova gratuita, spenta),
 `app.sandbox.enabled` (ambiente di prova degli studi, spento), `app.academy.enabled`,
 `app.academy.editor-emails`, `app.demo-workspace.*` (durata, pulizia, tetti giornalieri,
 destinatario delle richieste di attivazione), `app.rate-limit.*`.
+
+Cartella parodontale (#141, 0.8.0): `app.periodontal.*` — soglie di lettura (`pocket-mm`,
+`deep-pocket-mm`, `mobility-flag`, `change-mm`), età (`min-age-years`, `adolescent-until-years`)
+e `owner-confirm` (se acceso, anche il titolare del tenant conferma un esame, dichiarando albo e
+numero). Ogni esame salva le soglie con cui è nato: cambiarle vale per gli esami nuovi. In
+collaudo e in vetrina `APP_PERIODONTAL_OWNERCONFIRM=true` nei `docker-compose`.
 
 I segreti reali stanno in file esterni gitignored (`backend/config/` in dev,
 `config/application-prod.properties` montata in prod), che sovrascrivono i default

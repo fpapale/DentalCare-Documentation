@@ -36,6 +36,7 @@ Le prime tre domande riguardano il **modello dati**; la quarta l'**audit trail**
 | **Prescrizione** | terapia prescritta | ✅ implementato |
 | **Documento** | immagini, referti, consensi acquisiti | ✅ implementato · integrità in Release 1.x |
 | **Analisi AI** + revisione | proposta algoritmica e sua verifica | ✅ implementato (vedi [04-AI](04-AI.md)) |
+| **Esame parodontale** | sei siti per dente, indici, classificazione 2017, flusso di conferma | ✅ **implementato (#141, Fase 1, senza AI)** · vedi §2.4 |
 | **Consenso** | consenso informato versionato | 🔨 Release 1.x |
 | **Audit event** | accessi e operazioni | 🔨 Release 1.x |
 | **Preventivo / Fattura** | piano economico | ✅ implementato |
@@ -162,7 +163,65 @@ ruoli clinici anche in lettura.
 e odontogramma all'episodio. La consultazione non ne ha bisogno, perché lavora sulle differenze
 fra fotografie.
 
-### 2.4 Anamnesi: tre stati, non due
+### 2.4 Cartella parodontale (implementato #141, Fase 1)
+
+La **cartella parodontale** (0.8.0, #141, Fase 1, **senza AI**) è un modulo clinico che
+registra l'esame parodontale del paziente nella sua scheda. È visibile a medici e igienisti;
+il titolare la legge, la segreteria non la vede. Le sue tabelle nascono in ogni schema tenant
+**all'avvio**, senza una patch del database.
+
+**Modello dell'esame:**
+
+```text
+periodontal_exam             (per sede, nello schema del tenant)
+  type        initial | reassessment | maintenance
+  origin      measured_in_session | transcribed
+  scope       full_mouth | partial                 status  draft | pending | confirmed | returned
+  thresholds  soglie salvate con l'esame (sondaggio, tasca profonda, mobilità, variazione)
+  classification  diagnosi EFP/AAP 2017, scritta dal dentista (o «non espressa»)
+  risk_data   fumo, diabete, HbA1c, perdita ossea      supersedes_id  per la correzione
+     │ 1..N denti · 6 siti per dente
+     ▼
+  valori per sito: sondaggio, sanguinamento, recessione, placca, forcazioni, mobilità, suppurazione
+```
+
+- **Sei siti per dente**, immessi in giri (sondaggio, sanguinamento, recessione) e tratti,
+  con un'**immissione rapida** testuale e salvataggio automatico. Lo stato dei denti da sondare
+  si copia dall'odontogramma all'apertura; un dente segnato assente **solo nell'esame non cambia
+  l'odontogramma**: nasce una segnalazione per il dentista (il dente non cambia stato da solo,
+  come per la seduta #65).
+- **Indici e controlli** (sanguinamento, placca, siti profondi, sondaggio massimo, perdita di
+  attacco) sono calcoli **puri e deterministici**, senza AI. Il vuoto non vale zero.
+- **Classificazione EFP/AAP 2017** scelta **solo dal dentista**, a mano: nessuna proposta né
+  preselezione. La proposta automatica di stadio e grado è una funzione **futura** (rischio
+  dispositivo medico, MDR regola 11), fuori da questa versione.
+- **Flusso di conferma** (vedi §2.4.1): l'igienista prepara e invia, il medico conferma o
+  restituisce con il motivo. Un esame **confermato non si modifica**, nemmeno via SQL diretto:
+  **Correggi** apre una versione nuova con il motivo (`supersedes_id`), e quella confermata
+  resta valida finché la nuova non è confermata. Il **titolare** conferma solo con l'interruttore
+  `app.periodontal.owner-confirm` acceso e dichiarando albo e numero di iscrizione.
+- **Soglie, età e interruttore del titolare** sono proprietà `app.periodontal.*` (vedi
+  [02-Backend](02-Backend.md)): ogni esame salva le soglie con cui è nato. Sotto i 12 anni
+  la cartella non si apre; fino ai 17 compare l'avviso sulle pseudotasche.
+- **Confronto** con un esame precedente (a pari copertura), **PDF** dell'esame (una bozza esce
+  con la filigrana), e segno **«P»** nell'odontogramma anatomico sul dente con sondaggio ≥ 6 mm
+  o mobilità di grado ≥ 2 nell'ultimo esame confermato che l'ha valutato (vedi
+  [03-Frontend](03-Frontend.md)).
+- Ogni accesso all'esame è un evento clinico (`AuditResourceType.PERIODONTAL_EXAM`) e passa dal
+  confine «per medico» e dai controlli di ruolo lato server (`ClinicalPathCatalog`,
+  `PatientGuard`).
+
+#### 2.4.1 Flusso di conferma clinica (riusabile)
+
+La pagina **«Da confermare»** (e «Restituite») è servita da un flusso **generico** di conferma
+clinica (`ClinicalConfirmationController`, `/api/clinical-confirmations/**`), fuori dal catalogo
+dei percorsi, riservato ai soli ruoli clinici; chi può confermare e il confine «per medico» li
+applica il service. Un atto clinico nasce **preparato**, viene **inviato**, poi **confermato**
+oppure **restituito con il motivo**; dal cruscotto un riquadro «Da confermare» porta all'elenco.
+La cartella parodontale è il primo uso; l'**odontogramma provvisorio dell'igienista** (#145)
+riuserà lo stesso disegno.
+
+### 2.5 Anamnesi: tre stati, non due
 
 Una voce di anamnesi assente è ambigua: non si distingue *"negato dal paziente"* da *"non
 indagato"*. Il modello di riferimento richiede per ogni voce: **stato** (presente /
@@ -313,6 +372,7 @@ controllo di coerenza tra immagine e paziente selezionato.
 | **Encounter** (ciclo della seduta) | ✅ implementato (#56-#62) · FK `encounter_id` su diagnosi, prescrizioni, anamnesi e odontogramma in Release 1.x |
 | **Episodi clinici con fotografie prima/dopo** | ✅ implementato (#67, Fase 1) · riepilogo AI in Fase 2 |
 | Odontogramma aggiornato dalla seduta, con autore | ✅ implementato (#65), solo su conferma del medico |
+| **Cartella parodontale** (sei siti, indici, classificazione 2017, conferma) | ✅ implementato (#141, Fase 1, senza AI); proposta AI di stadio e grado in una fase futura |
 | Scheda di seduta in tre passi (prima, esito, odontogramma) | ✅ implementato (#106): nessun esito né dente preselezionato, chiusura separata |
 | Stato «Non presentato» automatico | ✅ implementato (#108): la notte dopo, solo senza esiti né visita avviata; marcato «automatico» (`status_auto_at`) e correggibile, mai silenzioso (DPIA D-27) |
 | **Finalizzazione e addendum** | 🔨 Release 1.x |

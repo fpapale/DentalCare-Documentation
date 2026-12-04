@@ -1,6 +1,6 @@
 # dentalcare-clinical-knowledge — DentalCare Clinical Knowledge (DCK/CKM)
 
-**Ultimo allineamento:** 04/12/2026 · in collaudo · commit `8b98b33`
+**Ultimo allineamento:** 04/12/2026 · in collaudo · commit `da3daee`
 
 ## Cos'è
 

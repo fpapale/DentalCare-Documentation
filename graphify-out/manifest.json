@@ -438,10 +438,10 @@
     "semantic_hash": "0c50bdc50f83b3661d8d13cd40d6d651"
   },
   "docs/05-Manuale-Utente/03-Guida-Amministratore.md": {
-    "mtime": 1796386785.1591544,
-    "seen": 1796387121.4264772,
-    "ast_hash": "ab2605cb9814f2992d236692b4bd3ea1",
-    "semantic_hash": ""
+    "mtime": 1796409376.8355575,
+    "seen": 1796409612.1547675,
+    "ast_hash": "ec4631052a111f1cd8a3544027b2dd41",
+    "semantic_hash": "ec4631052a111f1cd8a3544027b2dd41"
   },
   "docs/05-Manuale-Utente/Manuale-Completo.md": {
     "mtime": 1796407258.1676598,
@@ -605,10 +605,10 @@
     "semantic_hash": "8f1ea134052448d48b571a693268a57b"
   },
   "docs/05-Manuale-Utente/MANUALE_UTENTE.md": {
-    "mtime": 1796386785.1543922,
-    "seen": 1796387121.4264784,
-    "ast_hash": "a01200b076e0046bf0f4eb9ee612bc48",
-    "semantic_hash": ""
+    "mtime": 1796409376.8355575,
+    "seen": 1796409612.1547687,
+    "ast_hash": "2575e73a659be6e340b54436d91dd1c1",
+    "semantic_hash": "2575e73a659be6e340b54436d91dd1c1"
   },
   "docs/06-Compliance/AI-Act-Compliance.md": {
     "mtime": 1796291395.625728,
@@ -851,8 +851,8 @@
     "semantic_hash": "26769f29386e3d335bf2f04252ed7c33"
   },
   "tools/genera_manuale.py": {
-    "mtime": 1796407083.0739322,
-    "seen": 1796409261.6867957,
+    "mtime": 1796409359.1923785,
+    "seen": 1796409612.1547656,
     "ast_hash": "6d4f566ff00508c36255e2f873dd13c2",
     "semantic_hash": "6d4f566ff00508c36255e2f873dd13c2"
   },
@@ -983,8 +983,8 @@
     "semantic_hash": "dc28872fe62c3ea445514c8f3c3ae6af"
   },
   "tools/apply_phase4_docs.py": {
-    "mtime": 1796407083.0720704,
-    "seen": 1796409261.686791,
+    "mtime": 1796409359.1914082,
+    "seen": 1796409612.1547606,
     "ast_hash": "c82b1b1c93e7f8f3b4fe82a9471ec703",
     "semantic_hash": "c82b1b1c93e7f8f3b4fe82a9471ec703"
   },
@@ -1049,16 +1049,16 @@
     "semantic_hash": "24c3f82219372113dbd2c3a3209123e1"
   },
   "docs/07-Sottoprogetti/dentalcare-clinical-knowledge/README.md": {
-    "mtime": 1796387406.7391498,
-    "seen": 1796387534.357354,
-    "ast_hash": "817421b9cb1c915d17fe7ec908bdf140",
-    "semantic_hash": "817421b9cb1c915d17fe7ec908bdf140"
+    "mtime": 1796409449.6751401,
+    "seen": 1796409612.15477,
+    "ast_hash": "105af5daa0e468f6dcbe0eb8c9414993",
+    "semantic_hash": "105af5daa0e468f6dcbe0eb8c9414993"
   },
   "docs/07-Sottoprogetti/dentalcare-clinical-knowledge/storico/2026-12.md": {
-    "mtime": 1796387388.758833,
-    "seen": 1796387534.357356,
-    "ast_hash": "df00ad3c971c78665e83e6a244fd0a97",
-    "semantic_hash": "df00ad3c971c78665e83e6a244fd0a97"
+    "mtime": 1796409460.5392387,
+    "seen": 1796409612.1547709,
+    "ast_hash": "92581db5daa7f3756ea8dbc844524507",
+    "semantic_hash": "92581db5daa7f3756ea8dbc844524507"
   },
   "docs/07-Sottoprogetti/dentalcare-core/README.md": {
     "mtime": 1796407375.958554,
@@ -1109,10 +1109,10 @@
     "semantic_hash": "b23efe91e64d40ed63b43c01a5c55fc4"
   },
   "docs/08-Storico/2026-12.md": {
-    "mtime": 1796407506.3935137,
-    "seen": 1796409261.6868076,
-    "ast_hash": "d53b21c307d8049a31ca5a32b1af7605",
-    "semantic_hash": "d53b21c307d8049a31ca5a32b1af7605"
+    "mtime": 1796409466.543292,
+    "seen": 1796409612.154772,
+    "ast_hash": "7a32093d4afd2cf871404ea66e782778",
+    "semantic_hash": "7a32093d4afd2cf871404ea66e782778"
   },
   "docs/08-Storico/README.md": {
     "mtime": 1796407511.1925488,

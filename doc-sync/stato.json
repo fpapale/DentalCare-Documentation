@@ -7,10 +7,10 @@
     "nota": "0.7.1 (correzione, parere del medico del team, «Fermala, e anche #188»): un reperto dell'analisi AI non è stato clinico. La «Conferma revisione» non scrive più nell'odontogramma (tolto OdontogramSyncService: prima vi riscriveva i reperti, anche quelli da verificare, con traduzioni cliniche sbagliate). #188 fatta (collaudo): un reperto AI da confermare non è proposto in «Genera piano di cura» (va fra le «Non proposte»), non conta come stato del dente e il Copilot non ne fa preventivi (lo presenta come reperto da confermare). Cancellare la radiografia non trasforma più i reperti in righe manuali; lo storico non li mostra come cure perse; il seed demo non contiene più righe AI. Banner dell'analisi riscritto. #94 corretta (il backend scriveva già); #187 aggiornata con le indicazioni del medico (conferma reperto per reperto, lesione periapicale come reperto proprio, MDR e parere DPO prima dei pazienti reali). Due lezioni Academy aggiornate, manuale rigenerato; nessuna patch del database; nessuna nuova voce D-xx. Da risincronizzare il CKM per le due lezioni."
   },
   "dentalcare-clinical-knowledge": {
-    "commit": "4b48eab57968f82f62a9edc842b9113f8b75750c",
+    "commit": "8b98b33b29fc1588e9ab1ad8b0e99c3fedd9c6b4",
     "versione": null,
-    "documentato_il": "2026-12-03",
-    "nota": "base Guida_DentalCare_Pro allineata alle lezioni di Oravelys 0.7.0 (#139, #189): nuova vista anatomica dell'odontogramma accanto alla schematica (scelta ricordata sul dispositivo, dati invariati), modalità Stato/Piano di cura, segno AI sui reperti non ancora confermati (per ora proposti anche da «Genera piano di cura»), etichette rinominate (trattamento endodontico, ponte pilastro/elemento, incluso fra gli assenti o non erotti), paziente aperto sulla Cartella Clinica per medici/igienisti/titolare; copia delle lezioni rigenerate nel manuale di dentalcare-core, nessuna modifica del servizio"
+    "documentato_il": "2026-12-04",
+    "nota": "base Guida_DentalCare_Pro allineata alle lezioni di Oravelys 0.7.1 (#188): le due lezioni «Genera il piano di cura» e «L'odontogramma» spiegano ora che un reperto dell'analisi AI non confermato (segno AI) non è una diagnosi e non conta come stato del dente, «Genera piano di cura» non lo propone più ma lo elenca fra le «Non proposte» (prima lo proponeva senza la sigla AI), l'analisi delle radiografie non scrive nell'odontogramma e un reperto AI va registrato dal medico a suo nome; copia delle lezioni rigenerate nel manuale di dentalcare-core, chiude il «da risincronizzare in CKM» della 0.7.1, nessuna modifica del servizio"
   },
   "dentalcare-theme": {
     "commit": "5aee39b042a4fe0f714c69b348864dce749035bb",

@@ -851,8 +851,8 @@
     "semantic_hash": "26769f29386e3d335bf2f04252ed7c33"
   },
   "tools/genera_manuale.py": {
-    "mtime": 1796386598.1681125,
-    "seen": 1796387121.4264705,
+    "mtime": 1796387272.0564091,
+    "seen": 1796387534.357351,
     "ast_hash": "6d4f566ff00508c36255e2f873dd13c2",
     "semantic_hash": "6d4f566ff00508c36255e2f873dd13c2"
   },
@@ -983,8 +983,8 @@
     "semantic_hash": "dc28872fe62c3ea445514c8f3c3ae6af"
   },
   "tools/apply_phase4_docs.py": {
-    "mtime": 1796386598.1681125,
-    "seen": 1796387121.4264657,
+    "mtime": 1796387272.055642,
+    "seen": 1796387534.3573453,
     "ast_hash": "c82b1b1c93e7f8f3b4fe82a9471ec703",
     "semantic_hash": "c82b1b1c93e7f8f3b4fe82a9471ec703"
   },
@@ -1049,16 +1049,16 @@
     "semantic_hash": "24c3f82219372113dbd2c3a3209123e1"
   },
   "docs/07-Sottoprogetti/dentalcare-clinical-knowledge/README.md": {
-    "mtime": 1796323727.4874806,
-    "seen": 1796324670.195606,
-    "ast_hash": "e5a5026609db330dd982a570ed048352",
-    "semantic_hash": "e5a5026609db330dd982a570ed048352"
+    "mtime": 1796387406.7391498,
+    "seen": 1796387534.357354,
+    "ast_hash": "817421b9cb1c915d17fe7ec908bdf140",
+    "semantic_hash": "817421b9cb1c915d17fe7ec908bdf140"
   },
   "docs/07-Sottoprogetti/dentalcare-clinical-knowledge/storico/2026-12.md": {
-    "mtime": 1796323737.0984683,
-    "seen": 1796324670.1956081,
-    "ast_hash": "f4f33119ce7c471ae2d0b785aab4a6ec",
-    "semantic_hash": "f4f33119ce7c471ae2d0b785aab4a6ec"
+    "mtime": 1796387388.758833,
+    "seen": 1796387534.357356,
+    "ast_hash": "df00ad3c971c78665e83e6a244fd0a97",
+    "semantic_hash": "df00ad3c971c78665e83e6a244fd0a97"
   },
   "docs/07-Sottoprogetti/dentalcare-core/README.md": {
     "mtime": 1796386801.0261688,
@@ -1109,10 +1109,10 @@
     "semantic_hash": "b23efe91e64d40ed63b43c01a5c55fc4"
   },
   "docs/08-Storico/2026-12.md": {
-    "mtime": 1796386877.309733,
-    "seen": 1796387121.426483,
-    "ast_hash": "3666c2395ff4b88012a7e2ad9a773fcc",
-    "semantic_hash": "3666c2395ff4b88012a7e2ad9a773fcc"
+    "mtime": 1796387401.5770586,
+    "seen": 1796387534.3573575,
+    "ast_hash": "35167ed7740bf4e574dbd4b5a284b281",
+    "semantic_hash": "35167ed7740bf4e574dbd4b5a284b281"
   },
   "docs/08-Storico/README.md": {
     "mtime": 1796386884.8119013,

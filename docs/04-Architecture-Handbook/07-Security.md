@@ -188,7 +188,41 @@ strumenti clinici del Copilot) restavano raggiungibili. La 0.6.4 estende il conf
 - **Non cambiano** la visibilità condivisa (`shared`), il titolare e l'amministratore;
   la segreteria resta fuori dai dati clinici (403, #67).
 
-I seguiti della revisione finale della 0.6.4 sono nelle proposte #181–#183, 🔨 in lavorazione.
+Il confine è stato **collaudato il 03/12/2026** con le utenze demo (#24): un dentista vede i soli
+pazienti con cui ha un rapporto di cura o un appuntamento, e su quello senza rapporto la scheda e gli
+episodi rispondono 404, con gli appuntamenti filtrati dal server.
+
+I seguiti della revisione finale della 0.6.4 sono stati in parte chiusi nella 0.6.9 (#182, #183, sotto);
+restano aperte la #181 (prenotazione, preventivi e assistente fuori dal confine) e la nuova #186
+(messaggio del 404 e autore dei preventivi fuori dal Copilot), 🔨 in lavorazione.
+
+### Confine «per medico»: registro degli accessi, autore e bozze orfane (#182, #183) — 0.6.9
+
+La 0.6.9 chiude due difetti della revisione finale della 0.6.4.
+
+- **Un solo rifiuto nel registro (#182).** Il rifiuto del confine è ora un'eccezione propria
+  (`PatientNotVisibleException`, sempre 404 per il client). Il registro degli accessi scrive **un
+  solo evento DENIED** con la regola `scope:per_provider` e il percorso, indicando il paziente anche
+  quando il percorso non lo nomina (piano nuovo, paziente nel corpo). Prima download e stream
+  segnavano una lettura «riuscita» prima del 404, mentre letture e scritture respinte e i rifiuti
+  degli strumenti del Copilot non lasciavano alcun evento. Download e stream controllano ora la
+  visibilità **prima** della lettura anticipata: se il registro non scrive o il controllo non si può
+  fare, la risposta è 503, non una lettura non tracciata.
+- **Autore con l'utente vero (#182).** I preventivi creati dal Copilot e i contatti dei richiami
+  vanno a nome dell'**utente vero** (`authorProviderIdOrNull()`), non della persona dell'«Anteprima
+  ruolo». Il medico di riferimento di un paziente nuovo creato con la persona resta, per scelta del
+  committente del 03/12/2026, la persona.
+- **Regola di visibilità in un punto solo (#183).** La regola «per medico» era scritta in cinque
+  punti, con copie che divergevano. Ora un solo frammento (`AccessScopeService.visibleToProviderSql`)
+  serve controllo, filtro delle bozze, elenco e scheda dei pazienti e filtro dei richiami; un test su
+  PostgreSQL dimostra che le vie danno gli stessi pazienti e un altro controlla che il codice non ne
+  abbia altre copie.
+- **Bozze orfane (#183).** Una bozza su un paziente che il medico non vede più spariva da «Note da
+  firmare» senza avviso. Ora resta nell'elenco con l'etichetta «paziente non più visibile» e senza
+  collegamento alla cartella; il riquadro della dashboard la conta. Solo l'**autore** la apre, ne
+  legge il testo e può firmarla (con conferma) o annullarla con un motivo, anche se non è abbandonata;
+  dopo la firma non può più aprirla né annullarla. Il resto della cartella di quel paziente resta
+  chiuso (404).
 
 ### Anteprima ruolo: l'autore resta l'utente vero (#25) — 0.6.4
 

@@ -1,6 +1,6 @@
 # #123 — Prescrizioni farmacologiche a fine seduta, da catalogo farmaci ATC
 
-**Stato:** Confermata — 03/11/2026 (decisioni in §6) · **Fase:** 1 (nessuna AI) · **Registro:** proposte-modifiche.md (registro interno delle proposte) #123
+**Stato:** Confermata — 03/11/2026 (decisioni in §6); dal 03/12/2026 nel **gate di Fase 1** (decisione del committente, da completare prima dei pazienti reali) · **Fase:** 1 (nessuna AI) · **Registro:** proposte-modifiche.md (registro interno delle proposte) #123
 
 ## 1. Richiesta del committente (03/11/2026)
 

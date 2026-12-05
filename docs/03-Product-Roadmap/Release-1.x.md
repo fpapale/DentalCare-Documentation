@@ -71,7 +71,7 @@ DentalCare non può. Al termine di Release 1.x, sì.
 ### Identità, accessi e usabilità operativa
 - **MFA** per professionisti e amministratori.
 - **Segregazione dei ruoli verificata lato server** — ✅ **Fatta (dev, #42, #44, #62)**: `AccessScopeService` per visibilità pazienti e `/api/appointments/*/session/**` protetto da `CLINICAL_WRITE_ROLES` (la segreteria non può firmare atti clinici).
-- **Relazione di cura** come criterio di autorizzazione — ✅ **in collaudo (#24, 0.6.4)**: con la visibilità «per medico» il confine sui dati clinici (cartella, odontogramma, anamnesi, episodi, diagnosi, prescrizioni, documenti, piani, seduta) è deciso dal server, con 404 per il medico che non è di riferimento e non ha un appuntamento con il paziente; l'igienista vede chi tratta. Il menu «Anteprima ruolo» non cambia l'autore di un atto (#25). Restano aperte tre vie (#181–#183). Dettaglio in [07-Security](../04-Architecture-Handbook/07-Security.md).
+- **Relazione di cura** come criterio di autorizzazione — ✅ **in collaudo (#24, 0.6.4; collaudata il 03/12/2026)**: con la visibilità «per medico» il confine sui dati clinici (cartella, odontogramma, anamnesi, episodi, diagnosi, prescrizioni, documenti, piani, seduta) è deciso dal server, con 404 per il medico che non è di riferimento e non ha un appuntamento con il paziente; l'igienista vede chi tratta. Il menu «Anteprima ruolo» non cambia l'autore di un atto (#25). La 0.6.9 chiude due seguiti: ogni accesso respinto lascia un solo rifiuto nel registro e i preventivi e i richiami del Copilot vanno all'utente vero (#182); la regola di visibilità è in un punto solo e le bozze su un paziente non più visibile restano firmabili dall'autore (#183). Restano aperte la #181 e la nuova #186. Dettaglio in [07-Security](../04-Architecture-Handbook/07-Security.md).
 - **Merge dei duplicati** paziente con approvazione e audit.
 - **Layout tablet 10" e mobile** — ✅ **Fatta (dev, #72)**: menu con etichette da `md`, logout sempre visibile,
   target touch; menu riducibile alle icone e pannello destro nascondibile.
@@ -161,7 +161,10 @@ DentalCare non può. Al termine di Release 1.x, sì.
 - **Kill switch** per modulo e **gate no-clinical** sul modulo radiologico.
 - Logging AI esteso (paziente, esito, correlation ID).
 
-### Chairside Agent “Ehi Giulia”
+### Chairside Agent “Ehi Gaia” (Gaia)
+
+Dal 03/12/2026 l'assistente alla poltrona si chiama **Gaia** e la hotword è «Ehi Gaia»
+(#39, decisione del committente); **Giulia** resta la segretaria al telefono e online.
 
 Canale vocale hands-free del **Copilot esistente**, disponibile dalla postazione di
 poltrona. La richiesta pronunciata viene trascritta nella stessa chat e sessione del
@@ -217,7 +220,7 @@ Rimandati consapevolmente al post-Release 1.x:
 - connettore FSE 2.0;
 - portale paziente;
 - terminology service;
-- charting parodontale avanzato ed esame obiettivo strutturato;
+- esame obiettivo strutturato e **charting parodontale avanzato con proposta AI di stadio e grado** (la **cartella parodontale** di base — sei siti, indici, classificazione 2017 scritta dal medico, conferma, confronto e PDF — è in collaudo dalla 0.8.0, #141 Fase 1, senza AI; vedi [storico dentalcare-core](../07-Sottoprogetti/dentalcare-core/storico/2026-12.md));
 - **WhatsApp automatico** (API Meta: promemoria del giorno prima, stato di consegna, risposte) e **prenotazioni e
   disdette via WhatsApp** dei pazienti registrati (#111 fasi B-D, #112);
 - interfaccia nelle **lingue dell'UE** con traduzione assistita (#71);
@@ -272,7 +275,7 @@ non sulle funzioni.
 |---|---|
 | **Copilot conversazionale** | ✅ modalità amministrativa, con conferma umana obbligatoria per ogni scrittura; modalità clinica spenta in Fase 1 (#114) |
 | **Giulia, segreteria telefonica** (prenotazioni, spostamenti, cancellazioni) | ✅ inclusa, con disclosure e fallback umano — un agente e un numero per tutte le cliniche (#100); limite nelle prove (#109) |
-| **Chairside Agent “Ehi Giulia”** (Copilot hands-free in poltrona) | 📋 incluso nello scope; attivazione subordinata a doppio gate, DPIA e pilota |
+| **Chairside Agent “Ehi Gaia”** (Gaia, Copilot hands-free in poltrona) | 📋 incluso nello scope; attivazione subordinata a doppio gate, DPIA e pilota |
 | **Analisi radiologica** | 🔒 **disattivato** in produzione clinica → Release 2.x |
 
 Vedi [AI-Roadmap](AI-Roadmap.md) per la classificazione regolatoria di ciascuno.

@@ -1,24 +1,15 @@
 {
-  ".agents/rules/graphify.md": {
-    "mtime": 1784629220.0,
-    "ast_hash": "a0e4d192b9e2e17256124dbfc8e24e6a",
-    "semantic_hash": ""
-  },
-  ".agents/workflows/graphify.md": {
-    "mtime": 1784629220.0,
-    "ast_hash": "637776aa6f7496d069afe7520c845c8a",
-    "semantic_hash": ""
-  },
   "README.md": {
-    "mtime": 1793192038.0,
-    "seen": 1793192828.4680474,
-    "ast_hash": "2dcb4a118f43b48dcce09c1c68a2b069",
-    "semantic_hash": "2dcb4a118f43b48dcce09c1c68a2b069"
+    "mtime": 1796293963.883034,
+    "seen": 1796295940.0761573,
+    "ast_hash": "431339067ee7e682bef20836d24f2178",
+    "semantic_hash": "431339067ee7e682bef20836d24f2178"
   },
   "docs/01-Studio-di-Fattibilita/01-Executive-Summary.md": {
-    "mtime": 1784546048.0,
-    "ast_hash": "ba4414aafcb75fddbbb216b24a480e23",
-    "semantic_hash": ""
+    "mtime": 1796293963.8838649,
+    "seen": 1796295940.0761614,
+    "ast_hash": "b1d46e3d5ca0820618abe3fb21c3a413",
+    "semantic_hash": "b1d46e3d5ca0820618abe3fb21c3a413"
   },
   "docs/01-Studio-di-Fattibilita/01-Executive-Summary/00-Cover.md": {
     "mtime": 1782901912.51,
@@ -101,14 +92,16 @@
     "semantic_hash": ""
   },
   "docs/01-Studio-di-Fattibilita/02-Vision.md": {
-    "mtime": 1782900468.0,
-    "ast_hash": "57a054e4f732f4884ccb2e03ca19719c",
-    "semantic_hash": ""
+    "mtime": 1796293963.8840716,
+    "seen": 1796295940.0761654,
+    "ast_hash": "61b5e1a29e4457a85757eec299f36844",
+    "semantic_hash": "61b5e1a29e4457a85757eec299f36844"
   },
   "docs/01-Studio-di-Fattibilita/03-Analisi-Mercato.md": {
-    "mtime": 1782901102.0,
+    "mtime": 1796293963.8840716,
+    "seen": 1796295940.0761676,
     "ast_hash": "015beb41d55dac3a255de5b3e8fd8ec8",
-    "semantic_hash": ""
+    "semantic_hash": "015beb41d55dac3a255de5b3e8fd8ec8"
   },
   "docs/01-Studio-di-Fattibilita/04-Competitor.md": {
     "mtime": 1784751872.0,
@@ -116,24 +109,28 @@
     "semantic_hash": "39795d8fd7d246ea9a558272e17bdf3c"
   },
   "docs/01-Studio-di-Fattibilita/05-SWOT.md": {
-    "mtime": 1782901280.0,
+    "mtime": 1796293963.8840716,
+    "seen": 1796295940.0761707,
     "ast_hash": "7b3a5fe6c0e9692b4136b37c475ad8b9",
-    "semantic_hash": ""
+    "semantic_hash": "7b3a5fe6c0e9692b4136b37c475ad8b9"
   },
   "docs/01-Studio-di-Fattibilita/06-Rischi.md": {
-    "mtime": 1782901338.0,
+    "mtime": 1796293963.8848267,
+    "seen": 1796295940.076173,
     "ast_hash": "4106b6d355b4c4a231d4edd58894d578",
-    "semantic_hash": ""
+    "semantic_hash": "4106b6d355b4c4a231d4edd58894d578"
   },
   "docs/01-Studio-di-Fattibilita/07-Clinical-Advisory-Board.md": {
-    "mtime": 1782901418.0,
+    "mtime": 1796293963.8848267,
+    "seen": 1796295940.0761757,
     "ast_hash": "e68d1dcb3f3d767d6339c7777b39010d",
-    "semantic_hash": ""
+    "semantic_hash": "e68d1dcb3f3d767d6339c7777b39010d"
   },
   "docs/01-Studio-di-Fattibilita/08-Piano-Validazione.md": {
-    "mtime": 1782901498.0,
+    "mtime": 1796293963.8848267,
+    "seen": 1796295940.076181,
     "ast_hash": "8526f9e94cbe51af406564efa3913f96",
-    "semantic_hash": ""
+    "semantic_hash": "8526f9e94cbe51af406564efa3913f96"
   },
   "docs/01-Studio-di-Fattibilita/08-Piano-Validazione/00-Introduzione.md": {
     "mtime": 1782901769.97,
@@ -201,354 +198,400 @@
     "semantic_hash": ""
   },
   "docs/01-Studio-di-Fattibilita/08-Piano-Validazione/13-Post-Market-Surveillance.md": {
-    "mtime": 1782901769.99,
+    "mtime": 1796293963.8852317,
+    "seen": 1796295940.0761824,
     "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
-    "semantic_hash": ""
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
   },
   "docs/01-Studio-di-Fattibilita/08-Piano-Validazione/14-KPI.md": {
-    "mtime": 1782901770.0,
+    "mtime": 1796293963.8852317,
+    "seen": 1796295940.0761838,
     "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
-    "semantic_hash": ""
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
   },
   "docs/01-Studio-di-Fattibilita/08-Piano-Validazione/15-Roadmap.md": {
-    "mtime": 1782901770.0,
+    "mtime": 1796293963.8852317,
+    "seen": 1796295940.076185,
     "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
-    "semantic_hash": ""
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
   },
   "docs/01-Studio-di-Fattibilita/08-Piano-Validazione/16-Templates.md": {
-    "mtime": 1782901770.0,
+    "mtime": 1796293963.8852317,
+    "seen": 1796295940.0761864,
     "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
-    "semantic_hash": ""
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
   },
   "docs/01-Studio-di-Fattibilita/08-Piano-Validazione/Piano-Validazione-Definitivo.md": {
-    "mtime": 1782901770.0,
+    "mtime": 1796293963.8852317,
+    "seen": 1796295940.0761876,
     "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
-    "semantic_hash": ""
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
   },
   "docs/01-Studio-di-Fattibilita/Studio-di-Fattibilita.md": {
-    "mtime": 1784751900.0,
-    "ast_hash": "c0325b21a48e227a512455dcf5fd8c49",
-    "semantic_hash": "c0325b21a48e227a512455dcf5fd8c49"
+    "mtime": 1796293963.8852317,
+    "seen": 1796295940.076189,
+    "ast_hash": "2b09b5f950ee7b9121cfb4fd1bffc4f8",
+    "semantic_hash": "2b09b5f950ee7b9121cfb4fd1bffc4f8"
   },
   "docs/02-Business-Plan/01-Executive-Summary.md": {
-    "mtime": 1784546048.0,
-    "ast_hash": "b1278804b31af42f70d4ab44fe0d92e6",
-    "semantic_hash": ""
+    "mtime": 1796291395.5571895,
+    "seen": 1796293889.6559181,
+    "ast_hash": "cb223fac46e781c98d106ca5c79d862a",
+    "semantic_hash": "cb223fac46e781c98d106ca5c79d862a"
   },
   "docs/02-Business-Plan/02-Business-Model.md": {
-    "mtime": 1784546048.0,
-    "ast_hash": "bc205312d287d2e967bd067b5d4fb7f6",
-    "semantic_hash": ""
+    "mtime": 1796291395.557586,
+    "seen": 1796293889.6559196,
+    "ast_hash": "2f6f2fe9b2941ab7e181f284e3fd2e8f",
+    "semantic_hash": "2f6f2fe9b2941ab7e181f284e3fd2e8f"
   },
   "docs/02-Business-Plan/03-Market-Strategy.md": {
-    "mtime": 1784546048.0,
-    "ast_hash": "a6f0da4e467732974746057a55dd0e72",
-    "semantic_hash": ""
+    "mtime": 1796291395.557586,
+    "seen": 1796293889.6559207,
+    "ast_hash": "2fb4a484c8c452e63383e86eb7880042",
+    "semantic_hash": "2fb4a484c8c452e63383e86eb7880042"
   },
   "docs/02-Business-Plan/04-Piano-Commerciale.md": {
-    "mtime": 1784546048.0,
-    "ast_hash": "af3526574df0f745529932a3e603a31d",
-    "semantic_hash": ""
+    "mtime": 1796291395.557586,
+    "seen": 1796293889.6559217,
+    "ast_hash": "b9cd2a31a169eb23bed32b773d6b25c5",
+    "semantic_hash": "b9cd2a31a169eb23bed32b773d6b25c5"
   },
   "docs/02-Business-Plan/05-Marketing.md": {
-    "mtime": 1784546048.0,
-    "ast_hash": "eb566babc92c09ab8b94bb76cf16c2ca",
-    "semantic_hash": ""
+    "mtime": 1796291395.557586,
+    "seen": 1796293889.6559227,
+    "ast_hash": "9709e095f1e5a0641359f49c1f3edfc6",
+    "semantic_hash": "9709e095f1e5a0641359f49c1f3edfc6"
   },
   "docs/02-Business-Plan/06-Pricing.md": {
-    "mtime": 1784546048.0,
-    "ast_hash": "c790e34347d05ac5a1c0ac56f3821406",
-    "semantic_hash": ""
+    "mtime": 1796291395.557586,
+    "seen": 1796293889.6559234,
+    "ast_hash": "e499a8451936e6df380e4579a880044d",
+    "semantic_hash": "e499a8451936e6df380e4579a880044d"
   },
   "docs/02-Business-Plan/07-Financial-Plan.md": {
-    "mtime": 1784546048.0,
-    "ast_hash": "dfb89ef9cc59a3b5d3f27521099fa49b",
-    "semantic_hash": ""
+    "mtime": 1796291395.557586,
+    "seen": 1796293889.6559246,
+    "ast_hash": "9c698feb61ca2ba3e152541d64ee66c5",
+    "semantic_hash": "9c698feb61ca2ba3e152541d64ee66c5"
   },
   "docs/02-Business-Plan/08-Investimenti.md": {
-    "mtime": 1784546048.0,
-    "ast_hash": "89cac5c1b9970a1dcee0bb5a94050d8d",
-    "semantic_hash": ""
+    "mtime": 1796291395.557586,
+    "seen": 1796293889.6559255,
+    "ast_hash": "4720c63a6e3217d4a4c948f0aa99be44",
+    "semantic_hash": "4720c63a6e3217d4a4c948f0aa99be44"
   },
   "docs/02-Business-Plan/09-KPI.md": {
-    "mtime": 1784546048.0,
-    "ast_hash": "debb4ecb1402737edf8f237c800ebebf",
-    "semantic_hash": ""
+    "mtime": 1796291395.557586,
+    "seen": 1796293889.6559265,
+    "ast_hash": "50862376237144436ff0876f0a7c09f3",
+    "semantic_hash": "50862376237144436ff0876f0a7c09f3"
   },
   "docs/02-Business-Plan/Business-Plan.md": {
-    "mtime": 1784546048.0,
-    "ast_hash": "979ece93c4f551cdf79b1f131d1b63a9",
-    "semantic_hash": ""
+    "mtime": 1796291395.557586,
+    "seen": 1796293889.6559272,
+    "ast_hash": "1cd32ad7600512c3a4d0408c24e7e717",
+    "semantic_hash": "1cd32ad7600512c3a4d0408c24e7e717"
   },
   "docs/03-Product-Roadmap/AI-Roadmap.md": {
-    "mtime": 1793191868.0,
-    "seen": 1793192828.468049,
-    "ast_hash": "7db4c66bd0a67d46f90bb57c6b3f229e",
-    "semantic_hash": "7db4c66bd0a67d46f90bb57c6b3f229e"
+    "mtime": 1796291612.3611052,
+    "seen": 1796293889.6559289,
+    "ast_hash": "7724892a5de100355b51d50411ad3b61",
+    "semantic_hash": "7724892a5de100355b51d50411ad3b61"
   },
   "docs/03-Product-Roadmap/Product-Roadmap.md": {
-    "mtime": 1793191868.0,
-    "seen": 1793192828.46805,
-    "ast_hash": "6a81405ff0fca4f69b2fb6407b67b38c",
-    "semantic_hash": "6a81405ff0fca4f69b2fb6407b67b38c"
+    "mtime": 1796291614.7261295,
+    "seen": 1796293889.655933,
+    "ast_hash": "7195d15285375edcf6dbdb410fea2e82",
+    "semantic_hash": "7195d15285375edcf6dbdb410fea2e82"
   },
   "docs/03-Product-Roadmap/Release-1.x.md": {
-    "mtime": 1793188354.0,
-    "seen": 1793192828.468051,
-    "ast_hash": "057ddb7548cd83f852139df4b3add5b2",
-    "semantic_hash": "057ddb7548cd83f852139df4b3add5b2"
+    "mtime": 1796407454.5811343,
+    "seen": 1796409261.686798,
+    "ast_hash": "ddb868cd54e6899c79daa81541a2c462",
+    "semantic_hash": "ddb868cd54e6899c79daa81541a2c462"
   },
   "docs/03-Product-Roadmap/Release-2.x.md": {
-    "mtime": 1784546048.0,
-    "ast_hash": "8135736073aab3a5fb7496240dc0b300",
-    "semantic_hash": ""
+    "mtime": 1796291395.5582216,
+    "seen": 1796293889.655941,
+    "ast_hash": "076213245e453eeceb8d4b23716f0cd7",
+    "semantic_hash": "076213245e453eeceb8d4b23716f0cd7"
   },
   "docs/03-Product-Roadmap/Release-3.x.md": {
-    "mtime": 1782902824.0,
-    "ast_hash": "dd86d794fcb55942f6460fde207fb46a",
-    "semantic_hash": ""
+    "mtime": 1796291395.5582216,
+    "seen": 1796293889.655942,
+    "ast_hash": "3c033d42ccb3a486c96a92f5dec8551b",
+    "semantic_hash": "3c033d42ccb3a486c96a92f5dec8551b"
   },
   "docs/03-Product-Roadmap/Release-4.x.md": {
-    "mtime": 1782902850.0,
-    "ast_hash": "8c03a71e1764be6d3530ec36493950c5",
-    "semantic_hash": ""
+    "mtime": 1796291395.5582216,
+    "seen": 1796293889.655943,
+    "ast_hash": "208995e6a9305a4139b70c8d32823dcf",
+    "semantic_hash": "208995e6a9305a4139b70c8d32823dcf"
   },
   "docs/03-Product-Roadmap/Release-5.x.md": {
-    "mtime": 1782902892.0,
-    "ast_hash": "380f5a0fa6a42256b71c484f05b7a559",
-    "semantic_hash": ""
+    "mtime": 1796291395.5582216,
+    "seen": 1796293889.6559436,
+    "ast_hash": "dad1f75d4bc6fae0774d708bf2318fd8",
+    "semantic_hash": "dad1f75d4bc6fae0774d708bf2318fd8"
   },
   "docs/03-Product-Roadmap/Vision.md": {
-    "mtime": 1782902922.0,
-    "ast_hash": "26e63c1040be9b5705f1dd70f763ec1d",
-    "semantic_hash": ""
+    "mtime": 1796293963.8878267,
+    "seen": 1796295940.0761921,
+    "ast_hash": "f1bf231bca49f111002c8ecfa8072463",
+    "semantic_hash": "f1bf231bca49f111002c8ecfa8072463"
   },
   "docs/04-Architecture-Handbook/01-Overview.md": {
-    "mtime": 1793188438.0,
-    "seen": 1793192828.468052,
-    "ast_hash": "53e0162786121c1318e0a3c4b9c83164",
-    "semantic_hash": "53e0162786121c1318e0a3c4b9c83164"
+    "mtime": 1796407546.6558154,
+    "seen": 1796409261.6867993,
+    "ast_hash": "981bbeca7730160cd9ec3ab6c69a07d5",
+    "semantic_hash": "981bbeca7730160cd9ec3ab6c69a07d5"
   },
   "docs/04-Architecture-Handbook/02-Backend.md": {
-    "mtime": 1793188406.0,
-    "seen": 1793192828.4680526,
-    "ast_hash": "bf00c3e09ecf5aafd41502dbbbb1f32d",
-    "semantic_hash": "bf00c3e09ecf5aafd41502dbbbb1f32d"
+    "mtime": 1796407445.8490713,
+    "seen": 1796409261.6868005,
+    "ast_hash": "3565aef311c6b02ba87a90aa927af1b9",
+    "semantic_hash": "3565aef311c6b02ba87a90aa927af1b9"
   },
   "docs/04-Architecture-Handbook/03-Frontend.md": {
-    "mtime": 1793188472.0,
-    "seen": 1793192828.4680533,
-    "ast_hash": "09e63395f3b22203fc8c5c5c96f8ebab",
-    "semantic_hash": "09e63395f3b22203fc8c5c5c96f8ebab"
+    "mtime": 1796407422.3079,
+    "seen": 1796409261.6868012,
+    "ast_hash": "9dc70c0015d01346533e5ea2bfdb5208",
+    "semantic_hash": "9dc70c0015d01346533e5ea2bfdb5208"
   },
   "docs/04-Architecture-Handbook/04-AI.md": {
-    "mtime": 1793188438.0,
-    "seen": 1793192828.468054,
-    "ast_hash": "8003efbeaa7f608d041714bc0938dc9a",
-    "semantic_hash": "8003efbeaa7f608d041714bc0938dc9a"
+    "mtime": 1796386817.097483,
+    "seen": 1796387121.4264727,
+    "ast_hash": "477067435da49e0e8425ef63967cc16a",
+    "semantic_hash": "477067435da49e0e8425ef63967cc16a"
   },
   "docs/04-Architecture-Handbook/05-DICOM.md": {
-    "mtime": 1784546048.0,
-    "ast_hash": "72e0103970914bebc8d797eb34d6d3f4",
-    "semantic_hash": ""
+    "mtime": 1796291395.5592546,
+    "seen": 1796293889.6559455,
+    "ast_hash": "dc9227e26f1a9286061216d7ccc4a25e",
+    "semantic_hash": "dc9227e26f1a9286061216d7ccc4a25e"
   },
   "docs/04-Architecture-Handbook/06-Multitenancy.md": {
-    "mtime": 1793188472.0,
-    "seen": 1793192828.4680545,
-    "ast_hash": "56570a688c351545f0a9dd8ae5ebc68d",
-    "semantic_hash": "56570a688c351545f0a9dd8ae5ebc68d"
+    "mtime": 1796291395.5592546,
+    "seen": 1796293889.6559465,
+    "ast_hash": "d782a03d3ec66de124c7f4e58623ee93",
+    "semantic_hash": "d782a03d3ec66de124c7f4e58623ee93"
   },
   "docs/04-Architecture-Handbook/07-Security.md": {
-    "mtime": 1793188472.0,
-    "seen": 1793192828.4680552,
-    "ast_hash": "e73182aedb71ddfa976a79fca5cfbcc1",
-    "semantic_hash": "e73182aedb71ddfa976a79fca5cfbcc1"
+    "mtime": 1796305328.9859023,
+    "seen": 1796306740.3268948,
+    "ast_hash": "0ebd34160c21fa7c30f39e4ecfce9273",
+    "semantic_hash": "0ebd34160c21fa7c30f39e4ecfce9273"
   },
   "docs/04-Architecture-Handbook/08-DevOps.md": {
-    "mtime": 1790666534.0,
-    "ast_hash": "86aa80431300dc97b9f7ce84c01790dc",
-    "semantic_hash": ""
+    "mtime": 1796291395.5592546,
+    "seen": 1796293889.6559489,
+    "ast_hash": "7eaebd0d9252d0cd4bc71a52e313eb5e",
+    "semantic_hash": "7eaebd0d9252d0cd4bc71a52e313eb5e"
   },
   "docs/04-Architecture-Handbook/09-Deployment.md": {
-    "mtime": 1790631398.0,
-    "ast_hash": "b2b9583480081809a85385da84aeee7a",
-    "semantic_hash": ""
+    "mtime": 1796291395.5592546,
+    "seen": 1796293889.6559496,
+    "ast_hash": "a279e9b70f2d523819f9f07b3bd7fdf4",
+    "semantic_hash": "a279e9b70f2d523819f9f07b3bd7fdf4"
   },
   "docs/04-Architecture-Handbook/10-Testing.md": {
-    "mtime": 1790631398.0,
-    "ast_hash": "a5638c727b6994a480bf0362f2c364c3",
-    "semantic_hash": ""
+    "mtime": 1796291395.5592546,
+    "seen": 1796293889.6559508,
+    "ast_hash": "a292ec15a20093ab3f5ceb5aa7ac4f34",
+    "semantic_hash": "a292ec15a20093ab3f5ceb5aa7ac4f34"
   },
   "docs/04-Architecture-Handbook/11-Data-Encryption.md": {
-    "mtime": 1784546048.0,
-    "ast_hash": "2dd981f5ef25e38983a87c368329b1b9",
-    "semantic_hash": ""
+    "mtime": 1796291395.5592546,
+    "seen": 1796293889.6559515,
+    "ast_hash": "65c995994e0bbf08b86cab2ec362c23d",
+    "semantic_hash": "65c995994e0bbf08b86cab2ec362c23d"
   },
   "docs/04-Architecture-Handbook/12-Clinical-Record-Model.md": {
-    "mtime": 1793188484.0,
-    "seen": 1793192828.4680562,
-    "ast_hash": "76f3c91312562499d2da0b7013290173",
-    "semantic_hash": "76f3c91312562499d2da0b7013290173"
+    "mtime": 1796407411.48282,
+    "seen": 1796409261.6868021,
+    "ast_hash": "7e945d0dde9ce40479dceb597503da14",
+    "semantic_hash": "7e945d0dde9ce40479dceb597503da14"
   },
   "docs/04-Architecture-Handbook/13-Audit-Trail.md": {
-    "mtime": 1790631398.0,
-    "ast_hash": "3af1a1e4cbcfc46540c76a763ece879d",
-    "semantic_hash": ""
+    "mtime": 1796291395.5597284,
+    "seen": 1796293889.6559536,
+    "ast_hash": "b9ff53b0ba2708a937d01fc8d82d324b",
+    "semantic_hash": "b9ff53b0ba2708a937d01fc8d82d324b"
   },
   "docs/04-Architecture-Handbook/Architecture-Handbook.md": {
-    "mtime": 1792175626.0,
-    "ast_hash": "366d419702f846d8386847fb80f479ca",
-    "semantic_hash": ""
+    "mtime": 1796291395.5597284,
+    "seen": 1796293889.6559584,
+    "ast_hash": "a88507577bafe8f2ef9181d0fa2ce120",
+    "semantic_hash": "a88507577bafe8f2ef9181d0fa2ce120"
   },
   "docs/05-Manuale-Utente/01-Guida-Dottoressa.md": {
-    "mtime": 1793188280.0,
-    "seen": 1793192828.468057,
-    "ast_hash": "3ed209543b3fab53246b782d25502b18",
-    "semantic_hash": "3ed209543b3fab53246b782d25502b18"
+    "mtime": 1796463051.1250184,
+    "seen": 1796464661.3176677,
+    "ast_hash": "27ca9cd8b38fe2d8a4e8794285958687",
+    "semantic_hash": "27ca9cd8b38fe2d8a4e8794285958687"
   },
   "docs/05-Manuale-Utente/02-Guida-Segretaria.md": {
-    "mtime": 1793188280.0,
-    "seen": 1793192828.4680576,
-    "ast_hash": "f80c946ae9016ab9034059d00b66b091",
-    "semantic_hash": "f80c946ae9016ab9034059d00b66b091"
+    "mtime": 1796463051.1262212,
+    "seen": 1796464661.3176694,
+    "ast_hash": "05bc8e771531d123d3ec22b22d9988d3",
+    "semantic_hash": "05bc8e771531d123d3ec22b22d9988d3"
   },
   "docs/05-Manuale-Utente/03-Guida-Amministratore.md": {
-    "mtime": 1793188280.0,
-    "seen": 1793192828.468058,
-    "ast_hash": "315b9dbae16bc17209d6ef38e7a8c2e8",
-    "semantic_hash": "315b9dbae16bc17209d6ef38e7a8c2e8"
+    "mtime": 1796463051.1275077,
+    "seen": 1796464661.3176703,
+    "ast_hash": "0d6c6071720c2a23e1fd44ff9d30aef2",
+    "semantic_hash": "0d6c6071720c2a23e1fd44ff9d30aef2"
   },
   "docs/05-Manuale-Utente/Manuale-Completo.md": {
-    "mtime": 1793188280.0,
-    "seen": 1793192828.46806,
-    "ast_hash": "219cdbf6fcc33982fcfaa24691b0ec59",
-    "semantic_hash": "219cdbf6fcc33982fcfaa24691b0ec59"
+    "mtime": 1796463051.127676,
+    "seen": 1796464661.3176715,
+    "ast_hash": "6cd1c68530cbfae629b22fa8d68a7491",
+    "semantic_hash": "6cd1c68530cbfae629b22fa8d68a7491"
   },
   "docs/05-Manuale-Utente/README.md": {
-    "mtime": 1793185090.0,
-    "seen": 1793192828.4680607,
-    "ast_hash": "326deaec7689f6cc9fffbfdc4a7098f8",
-    "semantic_hash": "326deaec7689f6cc9fffbfdc4a7098f8"
+    "mtime": 1796291395.5707283,
+    "seen": 1796293889.6559625,
+    "ast_hash": "4c5bdf95dae2f3f2e2e0c38bfd8d3b3a",
+    "semantic_hash": "4c5bdf95dae2f3f2e2e0c38bfd8d3b3a"
   },
   "docs/templates/ADR.md": {
-    "mtime": 1782903484.0,
-    "ast_hash": "26226f1aaeece32da9457745d72fb762",
-    "semantic_hash": ""
+    "mtime": 1796291395.6283712,
+    "seen": 1796293889.6559815,
+    "ast_hash": "e20cdb816f87a65fedae4d396600a65f",
+    "semantic_hash": "e20cdb816f87a65fedae4d396600a65f"
   },
   "docs/templates/ArchitectureDecision.md": {
-    "mtime": 1782903570.0,
-    "ast_hash": "082eee7d2d9a2fb865811caf49e004a6",
-    "semantic_hash": ""
+    "mtime": 1796291395.6284237,
+    "seen": 1796293889.6559825,
+    "ast_hash": "eade9557659e1562aafd988c86c5cfa1",
+    "semantic_hash": "eade9557659e1562aafd988c86c5cfa1"
   },
   "docs/templates/BusinessCase.md": {
-    "mtime": 1782903614.0,
-    "ast_hash": "1b6ff969c36fb98ee4f63c7345e8de55",
-    "semantic_hash": ""
+    "mtime": 1796291395.6284237,
+    "seen": 1796293889.6559834,
+    "ast_hash": "471beac2796beb190b67314c011ebc6f",
+    "semantic_hash": "471beac2796beb190b67314c011ebc6f"
   },
   "docs/templates/ClinicalValidation.md": {
-    "mtime": 1782903656.0,
-    "ast_hash": "76556055d2e55f0230ae54cee1a6b5c3",
-    "semantic_hash": ""
+    "mtime": 1796291395.6284237,
+    "seen": 1796293889.6559842,
+    "ast_hash": "5443bd3113465ea779e4ac27469b51e1",
+    "semantic_hash": "5443bd3113465ea779e4ac27469b51e1"
   },
   "docs/templates/Feature.md": {
-    "mtime": 1782903710.0,
-    "ast_hash": "9d938217445a01c5e866b7eec87f3319",
-    "semantic_hash": ""
+    "mtime": 1796291395.6284237,
+    "seen": 1796293889.655985,
+    "ast_hash": "943de4a225f4c1297417ebafd5ec1bcd",
+    "semantic_hash": "943de4a225f4c1297417ebafd5ec1bcd"
   },
   "docs/templates/Meeting.md": {
-    "mtime": 1782903740.0,
-    "ast_hash": "9d938217445a01c5e866b7eec87f3319",
-    "semantic_hash": ""
+    "mtime": 1796291395.6284237,
+    "seen": 1796293889.6559858,
+    "ast_hash": "943de4a225f4c1297417ebafd5ec1bcd",
+    "semantic_hash": "943de4a225f4c1297417ebafd5ec1bcd"
   },
   "docs/templates/RFC.md": {
-    "mtime": 1782903818.0,
-    "ast_hash": "158ecf1c4a4ed3b6a7c040bda6cc3e9d",
-    "semantic_hash": ""
+    "mtime": 1796291395.6284237,
+    "seen": 1796293889.6559868,
+    "ast_hash": "a534e20055849975eaa0491b52875b2d",
+    "semantic_hash": "a534e20055849975eaa0491b52875b2d"
   },
   "docs/templates/Release.md": {
-    "mtime": 1782903770.0,
-    "ast_hash": "6ea061df83611f41218779e2e8a19d80",
-    "semantic_hash": ""
+    "mtime": 1796291395.6284237,
+    "seen": 1796293889.6559875,
+    "ast_hash": "614c697096d9114fc9aba17361345abd",
+    "semantic_hash": "614c697096d9114fc9aba17361345abd"
   },
   "docs/templates/UseCase.md": {
-    "mtime": 1782903862.0,
-    "ast_hash": "854f0170a6979ad35de609f9a03ce6ba",
-    "semantic_hash": ""
+    "mtime": 1796291395.6284237,
+    "seen": 1796293889.6559882,
+    "ast_hash": "3faec65b63024f23734f15b8e460dfc0",
+    "semantic_hash": "3faec65b63024f23734f15b8e460dfc0"
   },
   "docs/05-Manuale-Utente/screenshots/01-login.png": {
-    "mtime": 1784546048.0,
+    "mtime": 1796291395.612728,
+    "seen": 1796293889.6560256,
     "ast_hash": "bf84875cd0798f34575362f7794d6532",
-    "semantic_hash": ""
+    "semantic_hash": "bf84875cd0798f34575362f7794d6532"
   },
   "docs/05-Manuale-Utente/screenshots/02-seg-dashboard.png": {
-    "mtime": 1784546048.0,
+    "mtime": 1796291395.612728,
+    "seen": 1796293889.6560266,
     "ast_hash": "82ff1fccaa46b214b2fc1091b6890462",
-    "semantic_hash": ""
+    "semantic_hash": "82ff1fccaa46b214b2fc1091b6890462"
   },
   "docs/05-Manuale-Utente/screenshots/03-seg-agenda.png": {
-    "mtime": 1784546048.0,
+    "mtime": 1796291395.613728,
+    "seen": 1796293889.6560273,
     "ast_hash": "bf4e8425712809cddc5099d34be3d5a3",
-    "semantic_hash": ""
-  },
-  "docs/05-Manuale-Utente/screenshots/04-seg-pazienti.png": {
-    "mtime": 1784546048.0,
-    "ast_hash": "74ea5c2bb0208cefe821ca8ffc876e6a",
-    "semantic_hash": ""
+    "semantic_hash": "bf4e8425712809cddc5099d34be3d5a3"
   },
   "docs/05-Manuale-Utente/screenshots/05-seg-copilot.png": {
-    "mtime": 1784546048.0,
+    "mtime": 1796291395.613728,
+    "seen": 1796293889.6560285,
     "ast_hash": "c0d876e82c36b4e840898672640e169e",
-    "semantic_hash": ""
+    "semantic_hash": "c0d876e82c36b4e840898672640e169e"
   },
   "docs/05-Manuale-Utente/screenshots/06-med-dashboard.png": {
-    "mtime": 1784546048.0,
+    "mtime": 1796291395.614728,
+    "seen": 1796293889.6560295,
     "ast_hash": "969436e32f66ab39fd27e85642bfb475",
-    "semantic_hash": ""
+    "semantic_hash": "969436e32f66ab39fd27e85642bfb475"
   },
   "docs/05-Manuale-Utente/screenshots/07-med-scheda.png": {
-    "mtime": 1784546048.0,
+    "mtime": 1796291395.614728,
+    "seen": 1796293889.6560304,
     "ast_hash": "7eacea95345781388f62fd7556f4d723",
-    "semantic_hash": ""
+    "semantic_hash": "7eacea95345781388f62fd7556f4d723"
   },
   "docs/05-Manuale-Utente/screenshots/08-med-odontogramma.png": {
-    "mtime": 1784546048.0,
+    "mtime": 1796291395.615728,
+    "seen": 1796293889.6560314,
     "ast_hash": "4becdd97db953f1359477a1b4eb996d4",
-    "semantic_hash": ""
+    "semantic_hash": "4becdd97db953f1359477a1b4eb996d4"
   },
   "docs/05-Manuale-Utente/screenshots/09-med-cartella.png": {
-    "mtime": 1784546048.0,
+    "mtime": 1796291395.615728,
+    "seen": 1796293889.6560323,
     "ast_hash": "31a4c4f2bf177cd942832523f73e8508",
-    "semantic_hash": ""
+    "semantic_hash": "31a4c4f2bf177cd942832523f73e8508"
   },
   "docs/05-Manuale-Utente/screenshots/10-admin-impostazioni.png": {
-    "mtime": 1784546048.0,
+    "mtime": 1796291395.616728,
+    "seen": 1796293889.656033,
     "ast_hash": "9e1791f8804be75bfbc62c78bc7ebd97",
-    "semantic_hash": ""
+    "semantic_hash": "9e1791f8804be75bfbc62c78bc7ebd97"
   },
   "docs/05-Manuale-Utente/screenshots/11-admin-ai.png": {
-    "mtime": 1784546048.0,
+    "mtime": 1796291395.616728,
+    "seen": 1796293889.656034,
     "ast_hash": "282eaacb5af877632241add288df1a7e",
-    "semantic_hash": ""
+    "semantic_hash": "282eaacb5af877632241add288df1a7e"
   },
   "docs/05-Manuale-Utente/screenshots/12-admin-prestazioni.png": {
-    "mtime": 1784546048.0,
+    "mtime": 1796291395.617728,
+    "seen": 1796293889.6560347,
     "ast_hash": "9a6456b929b60b3935465a6188176d5e",
-    "semantic_hash": ""
+    "semantic_hash": "9a6456b929b60b3935465a6188176d5e"
   },
   "docs/Presentazione-Medico-DentalCare-Pro.md": {
-    "mtime": 1784629788.0,
+    "mtime": 1796293963.959437,
+    "seen": 1796295940.0761995,
     "ast_hash": "36cc428760a3ff909594df1087b30fbc",
-    "semantic_hash": ""
+    "semantic_hash": "36cc428760a3ff909594df1087b30fbc"
   },
   "docs/03-Product-Roadmap/DentalCare-Credits-and-Reputation-Spec.md": {
-    "mtime": 1784642452.0,
+    "mtime": 1796291395.5579035,
+    "seen": 1796293889.6559312,
     "ast_hash": "87e3f9b454e85321351a14cb673fdb3c",
-    "semantic_hash": ""
+    "semantic_hash": "87e3f9b454e85321351a14cb673fdb3c"
   },
   "docs/01-Studio-di-Fattibilita/07-Open-Data-and-Reputation-Strategy.md": {
-    "mtime": 1784643482.0,
+    "mtime": 1796293963.8848267,
+    "seen": 1796295940.0761776,
     "ast_hash": "ead89b7d8484324c3edc9a324f78b082",
-    "semantic_hash": ""
+    "semantic_hash": "ead89b7d8484324c3edc9a324f78b082"
   },
   "docs/01-Studio-di-Fattibilita/04b-Competitor-Ranking-2026-07.md": {
     "mtime": 1784754976.0,
@@ -556,26 +599,28 @@
     "semantic_hash": "33640a280e16a8a93fed28ad86ffbf5e"
   },
   "docs/03-Product-Roadmap/Chairside-Voice-Agent-Spec.md": {
-    "mtime": 1784801516.0,
+    "mtime": 1796291395.5579035,
+    "seen": 1796293889.6559298,
     "ast_hash": "8f1ea134052448d48b571a693268a57b",
-    "semantic_hash": ""
+    "semantic_hash": "8f1ea134052448d48b571a693268a57b"
   },
   "docs/05-Manuale-Utente/MANUALE_UTENTE.md": {
-    "mtime": 1793188280.0,
-    "seen": 1793192828.468059,
-    "ast_hash": "bea8fd961af4b91f77b9f899c6b3222c",
-    "semantic_hash": "bea8fd961af4b91f77b9f899c6b3222c"
-  },
-  "docs/06-Compliance/AI-Act-Compliance.md": {
-    "mtime": 1790016848.0,
-    "ast_hash": "af07cb7cb153fb68fcb5623017dee0d2",
+    "mtime": 1796409376.8355575,
+    "seen": 1796409612.1547687,
+    "ast_hash": "2575e73a659be6e340b54436d91dd1c1",
     "semantic_hash": ""
   },
+  "docs/06-Compliance/AI-Act-Compliance.md": {
+    "mtime": 1796291395.625728,
+    "seen": 1796293889.6559632,
+    "ast_hash": "af07cb7cb153fb68fcb5623017dee0d2",
+    "semantic_hash": "af07cb7cb153fb68fcb5623017dee0d2"
+  },
   "docs/06-Compliance/inventario-flussi-ai-per-dpo.md": {
-    "mtime": 1793192000.0,
-    "seen": 1793192828.4680624,
-    "ast_hash": "6f12fc97d26a1292a7e560f820aa72db",
-    "semantic_hash": "6f12fc97d26a1292a7e560f820aa72db"
+    "mtime": 1796386828.8527112,
+    "seen": 1796387121.42648,
+    "ast_hash": "213c64f8f8b2a97747d09305d1111a4e",
+    "semantic_hash": "213c64f8f8b2a97747d09305d1111a4e"
   },
   "docs/06-Compliance/retell/INDEX-2026-07-28.md": {
     "mtime": 1793191918.0,
@@ -584,325 +629,525 @@
     "semantic_hash": "5c3ea41c046eed81588f0f4dffda6b4d"
   },
   "docs/06-Compliance/retell/attivazione.md": {
-    "mtime": 1785248238.0,
+    "mtime": 1796291395.6269627,
+    "seen": 1796293889.655968,
     "ast_hash": "a3c6e6a19dffa9f43976ee14ae48e952",
-    "semantic_hash": ""
+    "semantic_hash": "a3c6e6a19dffa9f43976ee14ae48e952"
   },
   "docs/06-Compliance/retell/messaggi-configurati.md": {
-    "mtime": 1789994208.0,
+    "mtime": 1796291395.6269627,
+    "seen": 1796293889.6559687,
     "ast_hash": "1fc47c13c65987f0ccac66da756eefad",
-    "semantic_hash": ""
+    "semantic_hash": "1fc47c13c65987f0ccac66da756eefad"
   },
   "docs/06-Compliance/retell/system-prompt-REL1.0-2026-07-28.md": {
-    "mtime": 1785247868.0,
+    "mtime": 1796291395.6269627,
+    "seen": 1796293889.6559699,
     "ast_hash": "8c8e53e43f4c108ae576736574a6cbab",
-    "semantic_hash": ""
+    "semantic_hash": "8c8e53e43f4c108ae576736574a6cbab"
   },
   "docs/06-Compliance/retell/retell-system-prompt-2026-07-28.png": {
-    "mtime": 1789993858.0,
+    "mtime": 1796291395.6269627,
+    "seen": 1796293889.6560469,
     "ast_hash": "0976045d19cdac6f2a126be66ec30f2f",
-    "semantic_hash": ""
+    "semantic_hash": "0976045d19cdac6f2a126be66ec30f2f"
   },
   "docs/05-Manuale-Utente/screenshots/13-seg-preventivi-avanzamento.png": {
-    "mtime": 1790020402.0,
+    "mtime": 1796291395.618728,
+    "seen": 1796293889.6560357,
     "ast_hash": "5c8a03fffef493af86f3359c88d4a7e0",
-    "semantic_hash": ""
+    "semantic_hash": "5c8a03fffef493af86f3359c88d4a7e0"
   },
   "docs/05-Manuale-Utente/screenshots/14-seg-fatturazione.png": {
-    "mtime": 1790020402.0,
-    "ast_hash": "10b7f8ab2865c7595f54f94fc1c36da8",
-    "semantic_hash": ""
-  },
-  "docs/05-Manuale-Utente/screenshots/15-seg-richiami.png": {
-    "mtime": 1790020402.0,
-    "ast_hash": "774a35829c2c4720b067df429031c6d9",
-    "semantic_hash": ""
-  },
-  "docs/05-Manuale-Utente/screenshots/16-med-agenda-trascorsi.png": {
-    "mtime": 1790020402.0,
-    "ast_hash": "2d60749771abfaf98268891def7f745c",
-    "semantic_hash": ""
-  },
-  "docs/05-Manuale-Utente/screenshots/17-med-seduta-vuota.png": {
-    "mtime": 1790020402.0,
-    "ast_hash": "d31d60682fd90f3525d5e80970f53e24",
-    "semantic_hash": ""
-  },
-  "docs/05-Manuale-Utente/screenshots/18-med-selettore-etichette.png": {
-    "mtime": 1790020402.0,
-    "ast_hash": "c8b8492fa6ce6a81b18b48c3d6ee446f",
-    "semantic_hash": ""
-  },
-  "docs/05-Manuale-Utente/screenshots/19-med-seduta-esiti.png": {
-    "mtime": 1790020402.0,
-    "ast_hash": "1d8660a80970ae3433b18fd2c62054b0",
-    "semantic_hash": ""
-  },
-  "docs/05-Manuale-Utente/screenshots/20-med-riepilogo-chiusura.png": {
-    "mtime": 1790020402.0,
-    "ast_hash": "a3c691197546ad418d85a6c277b8aa0f",
-    "semantic_hash": ""
-  },
-  "docs/05-Manuale-Utente/screenshots/21-med-piano-sospeso.png": {
-    "mtime": 1790020402.0,
-    "ast_hash": "633f519b91dc6970ae8b3afdb1ea5e35",
-    "semantic_hash": ""
-  },
-  "docs/05-Manuale-Utente/screenshots/22-med-togli-dal-piano.png": {
-    "mtime": 1790020404.0,
-    "ast_hash": "2d8b7d9b10be5a4bc0b47e7416a11b2f",
-    "semantic_hash": ""
-  },
-  "docs/05-Manuale-Utente/screenshots/23-preventivo-avanzamento.png": {
-    "mtime": 1790020404.0,
-    "ast_hash": "ef095520374e3db98932c2742a8cfc7d",
-    "semantic_hash": ""
-  },
-  "docs/05-Manuale-Utente/screenshots/24-admin-sistema.png": {
-    "mtime": 1790020404.0,
-    "ast_hash": "9f3b8df06f59366deb4670b7dbc1dfde",
-    "semantic_hash": ""
-  },
-  "docs/05-Manuale-Utente/screenshots/25-pannello-errori.png": {
-    "mtime": 1790020404.0,
-    "ast_hash": "80166b737b352a07a6fc3181e86eeb0a",
-    "semantic_hash": ""
-  },
-  "docs/05-Manuale-Utente/img/01-login.png": {
-    "mtime": 1790017562.0,
-    "ast_hash": "ac951696ede85405657d363269c56377",
-    "semantic_hash": ""
-  },
-  "docs/05-Manuale-Utente/img/02-segreteria-dashboard.png": {
-    "mtime": 1790017582.0,
-    "ast_hash": "41067be153559f6e5ef3b6ec01e320ed",
-    "semantic_hash": ""
-  },
-  "docs/05-Manuale-Utente/img/03-segreteria-agenda.png": {
-    "mtime": 1790017590.0,
-    "ast_hash": "0a8d37dc550938a2edaad44ff811df93",
-    "semantic_hash": ""
-  },
-  "docs/05-Manuale-Utente/img/04-segreteria-pazienti.png": {
-    "mtime": 1790017608.0,
-    "ast_hash": "aef555544d82d6c8f90d86f141c7bc97",
-    "semantic_hash": ""
-  },
-  "docs/05-Manuale-Utente/img/05-preventivi-lista.png": {
-    "mtime": 1790017618.0,
-    "ast_hash": "5c8a03fffef493af86f3359c88d4a7e0",
-    "semantic_hash": ""
-  },
-  "docs/05-Manuale-Utente/img/06-fatturazione.png": {
-    "mtime": 1790017632.0,
-    "ast_hash": "10b7f8ab2865c7595f54f94fc1c36da8",
-    "semantic_hash": ""
-  },
-  "docs/05-Manuale-Utente/img/07-richiami.png": {
-    "mtime": 1790017642.0,
-    "ast_hash": "774a35829c2c4720b067df429031c6d9",
-    "semantic_hash": ""
-  },
-  "docs/05-Manuale-Utente/img/08-medico-agenda-trascorsi.png": {
-    "mtime": 1790017678.0,
-    "ast_hash": "2d60749771abfaf98268891def7f745c",
-    "semantic_hash": ""
-  },
-  "docs/05-Manuale-Utente/img/09-piano-cura-in-sospeso.png": {
-    "mtime": 1790017696.0,
-    "ast_hash": "633f519b91dc6970ae8b3afdb1ea5e35",
-    "semantic_hash": ""
-  },
-  "docs/05-Manuale-Utente/img/10-togli-dal-piano-motivo.png": {
-    "mtime": 1790017718.0,
-    "ast_hash": "2d8b7d9b10be5a4bc0b47e7416a11b2f",
-    "semantic_hash": ""
-  },
-  "docs/05-Manuale-Utente/img/11-scheda-seduta-vuota.png": {
-    "mtime": 1790017758.0,
-    "ast_hash": "d31d60682fd90f3525d5e80970f53e24",
-    "semantic_hash": ""
-  },
-  "docs/05-Manuale-Utente/img/12-selettore-etichette.png": {
-    "mtime": 1790017798.0,
-    "ast_hash": "c8b8492fa6ce6a81b18b48c3d6ee446f",
-    "semantic_hash": ""
-  },
-  "docs/05-Manuale-Utente/img/13-scheda-seduta-esiti.png": {
-    "mtime": 1790017846.0,
-    "ast_hash": "1d8660a80970ae3433b18fd2c62054b0",
-    "semantic_hash": ""
-  },
-  "docs/05-Manuale-Utente/img/14-riepilogo-chiusura.png": {
-    "mtime": 1790017876.0,
-    "ast_hash": "a3c691197546ad418d85a6c277b8aa0f",
-    "semantic_hash": ""
-  },
-  "docs/05-Manuale-Utente/img/15-preventivo-avanzamento.png": {
-    "mtime": 1790017904.0,
-    "ast_hash": "ef095520374e3db98932c2742a8cfc7d",
-    "semantic_hash": ""
-  },
-  "docs/05-Manuale-Utente/img/16-admin-impostazioni.png": {
-    "mtime": 1790017938.0,
-    "ast_hash": "092aabd599b718ec973385dcbc5c0739",
-    "semantic_hash": ""
-  },
-  "docs/05-Manuale-Utente/img/17-admin-professionisti.png": {
-    "mtime": 1790017954.0,
-    "ast_hash": "91f85e06ce87b2e877fabab7a4921faf",
-    "semantic_hash": ""
-  },
-  "docs/05-Manuale-Utente/img/18-admin-sistema-errori.png": {
-    "mtime": 1790017964.0,
-    "ast_hash": "9f3b8df06f59366deb4670b7dbc1dfde",
-    "semantic_hash": ""
-  },
-  "docs/05-Manuale-Utente/img/19-admin-ai-prompt.png": {
-    "mtime": 1790017992.0,
-    "ast_hash": "427575f700690531646b0ff807976c14",
-    "semantic_hash": ""
-  },
-  "docs/05-Manuale-Utente/img/20-pannello-errori.png": {
-    "mtime": 1790018022.0,
-    "ast_hash": "80166b737b352a07a6fc3181e86eeb0a",
-    "semantic_hash": ""
-  },
-  "docs/04-Architecture-Handbook/14-LLM-NER-Gateway.md": {
-    "mtime": 1792344174.0,
-    "ast_hash": "2543e16357d3e0f0761542843ba014e6",
-    "semantic_hash": ""
-  },
-  "tools/genera_manuale.py": {
-    "mtime": 1793185046.0,
-    "seen": 1793192828.4680436,
-    "ast_hash": "92afdc8892375d5c6925a8f1abdb298c",
-    "semantic_hash": "92afdc8892375d5c6925a8f1abdb298c"
-  },
-  "docs/06-Compliance/dichiarazioni-dpia.md": {
-    "mtime": 1793192000.0,
-    "seen": 1793192828.4680617,
-    "ast_hash": "5828faae2a2e81c86c66d5bedf8e25c3",
-    "semantic_hash": "5828faae2a2e81c86c66d5bedf8e25c3"
-  },
-  "docs/05-Manuale-Utente/img/academy/02-segreteria-dashboard.png": {
-    "mtime": 1793188280.0,
-    "seen": 1793192828.468064,
-    "ast_hash": "6147225595a43efcf290d2bcdc2c93db",
-    "semantic_hash": "6147225595a43efcf290d2bcdc2c93db"
-  },
-  "docs/05-Manuale-Utente/img/academy/03-segreteria-agenda.png": {
-    "mtime": 1793188280.0,
-    "seen": 1793192828.4680645,
-    "ast_hash": "0dd074934c72731d9a69c63984d64725",
-    "semantic_hash": "0dd074934c72731d9a69c63984d64725"
-  },
-  "docs/05-Manuale-Utente/img/academy/04-segreteria-pazienti.png": {
-    "mtime": 1793188280.0,
-    "seen": 1793192828.4680655,
-    "ast_hash": "aef555544d82d6c8f90d86f141c7bc97",
-    "semantic_hash": "aef555544d82d6c8f90d86f141c7bc97"
-  },
-  "docs/05-Manuale-Utente/img/academy/06-fatturazione.png": {
-    "mtime": 1793188280.0,
-    "seen": 1793192828.4680662,
+    "mtime": 1796291395.618728,
+    "seen": 1796293889.6560366,
     "ast_hash": "10b7f8ab2865c7595f54f94fc1c36da8",
     "semantic_hash": "10b7f8ab2865c7595f54f94fc1c36da8"
   },
-  "docs/05-Manuale-Utente/img/academy/07-richiami.png": {
-    "mtime": 1793188280.0,
-    "seen": 1793192828.468067,
-    "ast_hash": "f10b7ee5c4f9ff0692f912ab87667e75",
-    "semantic_hash": "f10b7ee5c4f9ff0692f912ab87667e75"
+  "docs/05-Manuale-Utente/screenshots/15-seg-richiami.png": {
+    "mtime": 1796291395.619728,
+    "seen": 1796293889.6560373,
+    "ast_hash": "774a35829c2c4720b067df429031c6d9",
+    "semantic_hash": "774a35829c2c4720b067df429031c6d9"
   },
-  "docs/05-Manuale-Utente/img/academy/08-medico-agenda-trascorsi.png": {
-    "mtime": 1793188280.0,
-    "seen": 1793192828.4680676,
+  "docs/05-Manuale-Utente/screenshots/16-med-agenda-trascorsi.png": {
+    "mtime": 1796291395.620728,
+    "seen": 1796293889.6560383,
     "ast_hash": "2d60749771abfaf98268891def7f745c",
     "semantic_hash": "2d60749771abfaf98268891def7f745c"
   },
-  "docs/05-Manuale-Utente/img/academy/09-piano-cura-in-sospeso.png": {
-    "mtime": 1793188280.0,
-    "seen": 1793192828.4680681,
-    "ast_hash": "633f519b91dc6970ae8b3afdb1ea5e35",
-    "semantic_hash": "633f519b91dc6970ae8b3afdb1ea5e35"
+  "docs/05-Manuale-Utente/screenshots/17-med-seduta-vuota.png": {
+    "mtime": 1796291395.620728,
+    "seen": 1796293889.6560395,
+    "ast_hash": "d31d60682fd90f3525d5e80970f53e24",
+    "semantic_hash": "d31d60682fd90f3525d5e80970f53e24"
   },
-  "docs/05-Manuale-Utente/img/academy/11-scheda-seduta-vuota.png": {
-    "mtime": 1793188280.0,
-    "seen": 1793192828.4680686,
-    "ast_hash": "ed0b0b5181771a1256ab6257351a4bef",
-    "semantic_hash": "ed0b0b5181771a1256ab6257351a4bef"
+  "docs/05-Manuale-Utente/screenshots/18-med-selettore-etichette.png": {
+    "mtime": 1796291395.621728,
+    "seen": 1796293889.6560402,
+    "ast_hash": "c8b8492fa6ce6a81b18b48c3d6ee446f",
+    "semantic_hash": "c8b8492fa6ce6a81b18b48c3d6ee446f"
   },
-  "docs/05-Manuale-Utente/img/academy/13-scheda-seduta-esiti.png": {
-    "mtime": 1793188280.0,
-    "seen": 1793192828.4680693,
-    "ast_hash": "445de6fe137f2b893c97d8177ca7064f",
-    "semantic_hash": "445de6fe137f2b893c97d8177ca7064f"
+  "docs/05-Manuale-Utente/screenshots/19-med-seduta-esiti.png": {
+    "mtime": 1796291395.621728,
+    "seen": 1796293889.656041,
+    "ast_hash": "1d8660a80970ae3433b18fd2c62054b0",
+    "semantic_hash": "1d8660a80970ae3433b18fd2c62054b0"
   },
-  "docs/05-Manuale-Utente/img/academy/14-riepilogo-chiusura.png": {
-    "mtime": 1793188280.0,
-    "seen": 1793192828.4680705,
+  "docs/05-Manuale-Utente/screenshots/20-med-riepilogo-chiusura.png": {
+    "mtime": 1796291395.6227279,
+    "seen": 1796293889.656042,
     "ast_hash": "a3c691197546ad418d85a6c277b8aa0f",
     "semantic_hash": "a3c691197546ad418d85a6c277b8aa0f"
   },
-  "docs/05-Manuale-Utente/img/academy/15-preventivo-avanzamento.png": {
-    "mtime": 1793188280.0,
-    "seen": 1793192828.4680712,
+  "docs/05-Manuale-Utente/screenshots/21-med-piano-sospeso.png": {
+    "mtime": 1796291395.6227279,
+    "seen": 1796293889.6560428,
+    "ast_hash": "633f519b91dc6970ae8b3afdb1ea5e35",
+    "semantic_hash": "633f519b91dc6970ae8b3afdb1ea5e35"
+  },
+  "docs/05-Manuale-Utente/screenshots/22-med-togli-dal-piano.png": {
+    "mtime": 1796291395.623728,
+    "seen": 1796293889.6560435,
+    "ast_hash": "2d8b7d9b10be5a4bc0b47e7416a11b2f",
+    "semantic_hash": "2d8b7d9b10be5a4bc0b47e7416a11b2f"
+  },
+  "docs/05-Manuale-Utente/screenshots/23-preventivo-avanzamento.png": {
+    "mtime": 1796291395.624728,
+    "seen": 1796293889.6560442,
     "ast_hash": "ef095520374e3db98932c2742a8cfc7d",
     "semantic_hash": "ef095520374e3db98932c2742a8cfc7d"
   },
-  "docs/05-Manuale-Utente/img/academy/20-pannello-errori.png": {
-    "mtime": 1793188280.0,
-    "seen": 1793192828.468072,
+  "docs/05-Manuale-Utente/screenshots/24-admin-sistema.png": {
+    "mtime": 1796291395.624728,
+    "seen": 1796293889.6560452,
+    "ast_hash": "9f3b8df06f59366deb4670b7dbc1dfde",
+    "semantic_hash": "9f3b8df06f59366deb4670b7dbc1dfde"
+  },
+  "docs/05-Manuale-Utente/screenshots/25-pannello-errori.png": {
+    "mtime": 1796291395.625728,
+    "seen": 1796293889.6560462,
     "ast_hash": "80166b737b352a07a6fc3181e86eeb0a",
     "semantic_hash": "80166b737b352a07a6fc3181e86eeb0a"
   },
+  "docs/05-Manuale-Utente/img/01-login.png": {
+    "mtime": 1796291395.5727284,
+    "seen": 1796293889.6559896,
+    "ast_hash": "ac951696ede85405657d363269c56377",
+    "semantic_hash": "ac951696ede85405657d363269c56377"
+  },
+  "docs/05-Manuale-Utente/img/02-segreteria-dashboard.png": {
+    "mtime": 1796291395.5737283,
+    "seen": 1796293889.6559908,
+    "ast_hash": "41067be153559f6e5ef3b6ec01e320ed",
+    "semantic_hash": "41067be153559f6e5ef3b6ec01e320ed"
+  },
+  "docs/05-Manuale-Utente/img/03-segreteria-agenda.png": {
+    "mtime": 1796291395.5747283,
+    "seen": 1796293889.6559916,
+    "ast_hash": "0a8d37dc550938a2edaad44ff811df93",
+    "semantic_hash": "0a8d37dc550938a2edaad44ff811df93"
+  },
+  "docs/05-Manuale-Utente/img/05-preventivi-lista.png": {
+    "mtime": 1796291395.5747283,
+    "seen": 1796293889.6559923,
+    "ast_hash": "5c8a03fffef493af86f3359c88d4a7e0",
+    "semantic_hash": "5c8a03fffef493af86f3359c88d4a7e0"
+  },
+  "docs/05-Manuale-Utente/img/06-fatturazione.png": {
+    "mtime": 1796291395.5757284,
+    "seen": 1796293889.6559935,
+    "ast_hash": "10b7f8ab2865c7595f54f94fc1c36da8",
+    "semantic_hash": "10b7f8ab2865c7595f54f94fc1c36da8"
+  },
+  "docs/05-Manuale-Utente/img/07-richiami.png": {
+    "mtime": 1796291395.5767283,
+    "seen": 1796293889.6559942,
+    "ast_hash": "774a35829c2c4720b067df429031c6d9",
+    "semantic_hash": "774a35829c2c4720b067df429031c6d9"
+  },
+  "docs/05-Manuale-Utente/img/08-medico-agenda-trascorsi.png": {
+    "mtime": 1796291395.5767283,
+    "seen": 1796293889.655995,
+    "ast_hash": "2d60749771abfaf98268891def7f745c",
+    "semantic_hash": "2d60749771abfaf98268891def7f745c"
+  },
+  "docs/05-Manuale-Utente/img/09-piano-cura-in-sospeso.png": {
+    "mtime": 1796291395.5777283,
+    "seen": 1796293889.6559958,
+    "ast_hash": "633f519b91dc6970ae8b3afdb1ea5e35",
+    "semantic_hash": "633f519b91dc6970ae8b3afdb1ea5e35"
+  },
+  "docs/05-Manuale-Utente/img/10-togli-dal-piano-motivo.png": {
+    "mtime": 1796291395.5787282,
+    "seen": 1796293889.6559966,
+    "ast_hash": "2d8b7d9b10be5a4bc0b47e7416a11b2f",
+    "semantic_hash": "2d8b7d9b10be5a4bc0b47e7416a11b2f"
+  },
+  "docs/05-Manuale-Utente/img/11-scheda-seduta-vuota.png": {
+    "mtime": 1796291395.5787282,
+    "seen": 1796293889.6559975,
+    "ast_hash": "d31d60682fd90f3525d5e80970f53e24",
+    "semantic_hash": "d31d60682fd90f3525d5e80970f53e24"
+  },
+  "docs/05-Manuale-Utente/img/12-selettore-etichette.png": {
+    "mtime": 1796291395.5797284,
+    "seen": 1796293889.6559982,
+    "ast_hash": "c8b8492fa6ce6a81b18b48c3d6ee446f",
+    "semantic_hash": "c8b8492fa6ce6a81b18b48c3d6ee446f"
+  },
+  "docs/05-Manuale-Utente/img/13-scheda-seduta-esiti.png": {
+    "mtime": 1796291395.5797284,
+    "seen": 1796293889.655999,
+    "ast_hash": "1d8660a80970ae3433b18fd2c62054b0",
+    "semantic_hash": "1d8660a80970ae3433b18fd2c62054b0"
+  },
+  "docs/05-Manuale-Utente/img/14-riepilogo-chiusura.png": {
+    "mtime": 1796291395.5807283,
+    "seen": 1796293889.6560001,
+    "ast_hash": "a3c691197546ad418d85a6c277b8aa0f",
+    "semantic_hash": "a3c691197546ad418d85a6c277b8aa0f"
+  },
+  "docs/05-Manuale-Utente/img/15-preventivo-avanzamento.png": {
+    "mtime": 1796291395.5817282,
+    "seen": 1796293889.6560013,
+    "ast_hash": "ef095520374e3db98932c2742a8cfc7d",
+    "semantic_hash": "ef095520374e3db98932c2742a8cfc7d"
+  },
+  "docs/05-Manuale-Utente/img/16-admin-impostazioni.png": {
+    "mtime": 1796291395.5817282,
+    "seen": 1796293889.656002,
+    "ast_hash": "092aabd599b718ec973385dcbc5c0739",
+    "semantic_hash": "092aabd599b718ec973385dcbc5c0739"
+  },
+  "docs/05-Manuale-Utente/img/17-admin-professionisti.png": {
+    "mtime": 1796291395.5827284,
+    "seen": 1796293889.656003,
+    "ast_hash": "91f85e06ce87b2e877fabab7a4921faf",
+    "semantic_hash": "91f85e06ce87b2e877fabab7a4921faf"
+  },
+  "docs/05-Manuale-Utente/img/18-admin-sistema-errori.png": {
+    "mtime": 1796291395.5827284,
+    "seen": 1796293889.6560044,
+    "ast_hash": "9f3b8df06f59366deb4670b7dbc1dfde",
+    "semantic_hash": "9f3b8df06f59366deb4670b7dbc1dfde"
+  },
+  "docs/05-Manuale-Utente/img/19-admin-ai-prompt.png": {
+    "mtime": 1796291395.5837283,
+    "seen": 1796293889.6560051,
+    "ast_hash": "427575f700690531646b0ff807976c14",
+    "semantic_hash": "427575f700690531646b0ff807976c14"
+  },
+  "docs/05-Manuale-Utente/img/20-pannello-errori.png": {
+    "mtime": 1796291395.5837283,
+    "seen": 1796293889.6560059,
+    "ast_hash": "80166b737b352a07a6fc3181e86eeb0a",
+    "semantic_hash": "80166b737b352a07a6fc3181e86eeb0a"
+  },
+  "docs/04-Architecture-Handbook/14-LLM-NER-Gateway.md": {
+    "mtime": 1796291395.5597284,
+    "seen": 1796293889.6559546,
+    "ast_hash": "26769f29386e3d335bf2f04252ed7c33",
+    "semantic_hash": "26769f29386e3d335bf2f04252ed7c33"
+  },
+  "tools/genera_manuale.py": {
+    "mtime": 1796462873.0583744,
+    "seen": 1796464661.317663,
+    "ast_hash": "6d4f566ff00508c36255e2f873dd13c2",
+    "semantic_hash": "6d4f566ff00508c36255e2f873dd13c2"
+  },
+  "docs/06-Compliance/dichiarazioni-dpia.md": {
+    "mtime": 1796291395.6264753,
+    "seen": 1796293889.655965,
+    "ast_hash": "d62036b573d3eb03a0f21c2e2509a849",
+    "semantic_hash": "d62036b573d3eb03a0f21c2e2509a849"
+  },
+  "docs/05-Manuale-Utente/img/academy/02-segreteria-dashboard.png": {
+    "mtime": 1796291395.5857282,
+    "seen": 1796293889.6560068,
+    "ast_hash": "f495b27757511846732f37ed0478c0dd",
+    "semantic_hash": "f495b27757511846732f37ed0478c0dd"
+  },
+  "docs/05-Manuale-Utente/img/academy/03-segreteria-agenda.png": {
+    "mtime": 1796291395.5867283,
+    "seen": 1796293889.656008,
+    "ast_hash": "34acca79ac72a5be9e1e78b16aacb6d6",
+    "semantic_hash": "34acca79ac72a5be9e1e78b16aacb6d6"
+  },
+  "docs/05-Manuale-Utente/img/academy/04-segreteria-pazienti.png": {
+    "mtime": 1796291395.5877283,
+    "seen": 1796293889.656009,
+    "ast_hash": "034d66c3e9178a49be7a288d09d844d7",
+    "semantic_hash": "034d66c3e9178a49be7a288d09d844d7"
+  },
+  "docs/05-Manuale-Utente/img/academy/06-fatturazione.png": {
+    "mtime": 1796291395.589728,
+    "seen": 1796293889.6560097,
+    "ast_hash": "aa5df054c2a1902df374cd759d3bd990",
+    "semantic_hash": "aa5df054c2a1902df374cd759d3bd990"
+  },
+  "docs/05-Manuale-Utente/img/academy/07-richiami.png": {
+    "mtime": 1796291395.5907283,
+    "seen": 1796293889.6560109,
+    "ast_hash": "4ed611e0afb2ca5f138ade9c012e47de",
+    "semantic_hash": "4ed611e0afb2ca5f138ade9c012e47de"
+  },
+  "docs/05-Manuale-Utente/img/academy/08-medico-agenda-trascorsi.png": {
+    "mtime": 1796291395.5927281,
+    "seen": 1796293889.6560116,
+    "ast_hash": "5fb11d93dc8ca4b3938eeec4e51561c9",
+    "semantic_hash": "5fb11d93dc8ca4b3938eeec4e51561c9"
+  },
+  "docs/05-Manuale-Utente/img/academy/09-piano-cura-in-sospeso.png": {
+    "mtime": 1796291395.5937283,
+    "seen": 1796293889.6560125,
+    "ast_hash": "1436634de48d91e64b1eb72aca4f9693",
+    "semantic_hash": "1436634de48d91e64b1eb72aca4f9693"
+  },
+  "docs/05-Manuale-Utente/img/academy/11-scheda-seduta-vuota.png": {
+    "mtime": 1796291395.5947282,
+    "seen": 1796293889.6560133,
+    "ast_hash": "ee5d10686b67bf14d2b5522ed49609d7",
+    "semantic_hash": "ee5d10686b67bf14d2b5522ed49609d7"
+  },
+  "docs/05-Manuale-Utente/img/academy/13-scheda-seduta-esiti.png": {
+    "mtime": 1796291395.596728,
+    "seen": 1796293889.6560144,
+    "ast_hash": "f97b49daaa5e3a613c4af0fe514df5a3",
+    "semantic_hash": "f97b49daaa5e3a613c4af0fe514df5a3"
+  },
+  "docs/05-Manuale-Utente/img/academy/14-riepilogo-chiusura.png": {
+    "mtime": 1796291395.5977283,
+    "seen": 1796293889.6560152,
+    "ast_hash": "e39ceee19234e07df06d4693e4234369",
+    "semantic_hash": "e39ceee19234e07df06d4693e4234369"
+  },
+  "docs/05-Manuale-Utente/img/academy/15-preventivo-avanzamento.png": {
+    "mtime": 1796291395.599728,
+    "seen": 1796293889.656016,
+    "ast_hash": "0e65d10ee864f029fd4f7d81e1e6e6ad",
+    "semantic_hash": "0e65d10ee864f029fd4f7d81e1e6e6ad"
+  },
+  "docs/05-Manuale-Utente/img/academy/20-pannello-errori.png": {
+    "mtime": 1796291395.600728,
+    "seen": 1796293889.6560168,
+    "ast_hash": "b71bfe856aefa4ede49bcf8b04eb0257",
+    "semantic_hash": "b71bfe856aefa4ede49bcf8b04eb0257"
+  },
   "docs/05-Manuale-Utente/img/academy/21-storico-episodi.png": {
-    "mtime": 1793188280.0,
-    "seen": 1793192828.4680727,
-    "ast_hash": "2396d0141fb55fdf202f831e6531ea76",
-    "semantic_hash": "2396d0141fb55fdf202f831e6531ea76"
+    "mtime": 1796291395.6017282,
+    "seen": 1796293889.656018,
+    "ast_hash": "c93c663901d7d519bc1d7fc134243501",
+    "semantic_hash": "c93c663901d7d519bc1d7fc134243501"
   },
   "docs/05-Manuale-Utente/img/academy/22-odontogramma.png": {
-    "mtime": 1793188280.0,
-    "seen": 1793192828.4680734,
-    "ast_hash": "721f8952ead24f29ab15a39e94d32f5f",
-    "semantic_hash": "721f8952ead24f29ab15a39e94d32f5f"
+    "mtime": 1796291395.603728,
+    "seen": 1796293889.656019,
+    "ast_hash": "d24792256a656dce451105015d51825e",
+    "semantic_hash": "d24792256a656dce451105015d51825e"
   },
   "docs/05-Manuale-Utente/img/academy/31-impostazioni-agenda.png": {
-    "mtime": 1793188280.0,
-    "seen": 1793192828.468074,
-    "ast_hash": "a682b83030a0bd0abef9231ce35fb260",
-    "semantic_hash": "a682b83030a0bd0abef9231ce35fb260"
+    "mtime": 1796291395.6047282,
+    "seen": 1796293889.6560197,
+    "ast_hash": "da32fb1250248db14cf2903f8bbd5a3e",
+    "semantic_hash": "da32fb1250248db14cf2903f8bbd5a3e"
   },
   "docs/05-Manuale-Utente/img/academy/32-impostazioni-professionisti.png": {
-    "mtime": 1793188280.0,
-    "seen": 1793192828.4680748,
-    "ast_hash": "57f5669897676a86764e2d2873997bc0",
-    "semantic_hash": "57f5669897676a86764e2d2873997bc0"
+    "mtime": 1796291395.6057281,
+    "seen": 1796293889.6560206,
+    "ast_hash": "ebe99befcbec935f4755cbb4c6354085",
+    "semantic_hash": "ebe99befcbec935f4755cbb4c6354085"
   },
   "docs/05-Manuale-Utente/img/academy/33-prestazioni.png": {
-    "mtime": 1793188280.0,
-    "seen": 1793192828.4680753,
-    "ast_hash": "386d2f64e980071d3dd10bd61173a7ee",
-    "semantic_hash": "386d2f64e980071d3dd10bd61173a7ee"
+    "mtime": 1796291395.606728,
+    "seen": 1796293889.6560216,
+    "ast_hash": "4494a2eb38d1e9d65bc7811e397e358a",
+    "semantic_hash": "4494a2eb38d1e9d65bc7811e397e358a"
   },
   "docs/05-Manuale-Utente/img/academy/34-copilot-clinico.png": {
-    "mtime": 1793188280.0,
-    "seen": 1793192828.4680758,
-    "ast_hash": "0d93d739b842ade3e523475e0ef8587d",
-    "semantic_hash": "0d93d739b842ade3e523475e0ef8587d"
+    "mtime": 1796291395.6087282,
+    "seen": 1796293889.6560228,
+    "ast_hash": "ae4486529200853d6fd48278dc6750d0",
+    "semantic_hash": "ae4486529200853d6fd48278dc6750d0"
   },
   "docs/05-Manuale-Utente/img/academy/35-nuovo-appuntamento.png": {
-    "mtime": 1793188280.0,
-    "seen": 1793192828.4680798,
-    "ast_hash": "e2e27504cb9ae63a72e035ee58b82030",
-    "semantic_hash": "e2e27504cb9ae63a72e035ee58b82030"
+    "mtime": 1796291395.609728,
+    "seen": 1796293889.6560235,
+    "ast_hash": "29fedda1aff5c6fd1706712502d63dc0",
+    "semantic_hash": "29fedda1aff5c6fd1706712502d63dc0"
   },
   "docs/05-Manuale-Utente/img/academy/36-modifica-appuntamento.png": {
-    "mtime": 1793188280.0,
-    "seen": 1793192828.4680803,
-    "ast_hash": "013c3d579ce24ced99bd64daabc1dbe3",
-    "semantic_hash": "013c3d579ce24ced99bd64daabc1dbe3"
+    "mtime": 1796291395.610728,
+    "seen": 1796293889.6560247,
+    "ast_hash": "dc28872fe62c3ea445514c8f3c3ae6af",
+    "semantic_hash": "dc28872fe62c3ea445514c8f3c3ae6af"
+  },
+  "tools/apply_phase4_docs.py": {
+    "mtime": 1796462873.0574024,
+    "seen": 1796464661.3176568,
+    "ast_hash": "c82b1b1c93e7f8f3b4fe82a9471ec703",
+    "semantic_hash": "c82b1b1c93e7f8f3b4fe82a9471ec703"
+  },
+  "docs/03-Product-Roadmap/Progetti/2026-11-12-fase-4-clinical-intelligence.md": {
+    "mtime": 1796291395.5582216,
+    "seen": 1796293889.6559339,
+    "ast_hash": "90b777731431e7bf1118ae7dc949e98c",
+    "semantic_hash": "90b777731431e7bf1118ae7dc949e98c"
+  },
+  "docs/03-Product-Roadmap/Progetti/2026-11-23-136-dck-ricerca-ibrida-e-percorsi-clinici.md": {
+    "mtime": 1796291395.5582216,
+    "seen": 1796293889.655937,
+    "ast_hash": "7e800cca48c36b57dc623bfed7401eb1",
+    "semantic_hash": "7e800cca48c36b57dc623bfed7401eb1"
+  },
+  "docs/03-Product-Roadmap/Progetti/CLIPS-AnalysisFunctionLLM.md": {
+    "mtime": 1796291395.5582216,
+    "seen": 1796293889.6559381,
+    "ast_hash": "af3432efa794adf9d3e8cda195af31bb",
+    "semantic_hash": "af3432efa794adf9d3e8cda195af31bb"
+  },
+  "docs/03-Product-Roadmap/Progetti/README.md": {
+    "mtime": 1796463114.7558672,
+    "seen": 1796464661.3176658,
+    "ast_hash": "7b20c211c587cafaf0aee4a964c9f5be",
+    "semantic_hash": "7b20c211c587cafaf0aee4a964c9f5be"
+  },
+  "docs/04-Architecture-Handbook/15-Docs-Service.md": {
+    "mtime": 1796291395.5597284,
+    "seen": 1796293889.6559556,
+    "ast_hash": "95bd95458926b3679beceb3f371bf554",
+    "semantic_hash": "95bd95458926b3679beceb3f371bf554"
+  },
+  "docs/04-Architecture-Handbook/16-Metodo-Sviluppo-Agenti.md": {
+    "mtime": 1796291395.5597284,
+    "seen": 1796293889.6559565,
+    "ast_hash": "1fbd0f4cbc10947cab45737e3473a740",
+    "semantic_hash": "1fbd0f4cbc10947cab45737e3473a740"
+  },
+  "docs/04-Architecture-Handbook/17-Clinical-Event-Model-and-Predictive-AI.md": {
+    "mtime": 1796291395.5597284,
+    "seen": 1796293889.6559575,
+    "ast_hash": "21ab7f407b361ec47fe4eb8a12067446",
+    "semantic_hash": "21ab7f407b361ec47fe4eb8a12067446"
+  },
+  "docs/06-Compliance/Fase-4-Clinical-Intelligence-DPIA-Addendum.md": {
+    "mtime": 1796291395.6264753,
+    "seen": 1796293889.655964,
+    "ast_hash": "9de040d80e3aa1ca966fa88a97cc6a07",
+    "semantic_hash": "9de040d80e3aa1ca966fa88a97cc6a07"
+  },
+  "docs/06-Compliance/proposta-dpo-126-titolarita-freelance.md": {
+    "mtime": 1796291395.6264753,
+    "seen": 1796293889.655967,
+    "ast_hash": "7da60e45c82a2f917fe740bcbfd39b46",
+    "semantic_hash": "7da60e45c82a2f917fe740bcbfd39b46"
+  },
+  "docs/07-Sottoprogetti/README.md": {
+    "mtime": 1796291395.6269627,
+    "seen": 1796293889.6559706,
+    "ast_hash": "24c3f82219372113dbd2c3a3209123e1",
+    "semantic_hash": "24c3f82219372113dbd2c3a3209123e1"
+  },
+  "docs/07-Sottoprogetti/dentalcare-clinical-knowledge/README.md": {
+    "mtime": 1796409449.6751401,
+    "seen": 1796409612.15477,
+    "ast_hash": "105af5daa0e468f6dcbe0eb8c9414993",
+    "semantic_hash": "105af5daa0e468f6dcbe0eb8c9414993"
+  },
+  "docs/07-Sottoprogetti/dentalcare-clinical-knowledge/storico/2026-12.md": {
+    "mtime": 1796409460.5392387,
+    "seen": 1796409612.1547709,
+    "ast_hash": "92581db5daa7f3756ea8dbc844524507",
+    "semantic_hash": "92581db5daa7f3756ea8dbc844524507"
+  },
+  "docs/07-Sottoprogetti/dentalcare-core/README.md": {
+    "mtime": 1796463066.3602345,
+    "seen": 1796464661.3176727,
+    "ast_hash": "4f87ea7877d35acd48bdcd360ef7b721",
+    "semantic_hash": "4f87ea7877d35acd48bdcd360ef7b721"
+  },
+  "docs/07-Sottoprogetti/dentalcare-core/storico/2026-12.md": {
+    "mtime": 1796463096.024623,
+    "seen": 1796464661.3176742,
+    "ast_hash": "4f7e7fdd9312dbcfd9ecbafbc74482fb",
+    "semantic_hash": "4f7e7fdd9312dbcfd9ecbafbc74482fb"
+  },
+  "docs/07-Sottoprogetti/dentalcare-gaia-chairside/README.md": {
+    "mtime": 1796291395.6279945,
+    "seen": 1796293889.655975,
+    "ast_hash": "13173cd227d7cfb6fe2762f62165330b",
+    "semantic_hash": "13173cd227d7cfb6fe2762f62165330b"
+  },
+  "docs/07-Sottoprogetti/dentalcare-gaia-chairside/storico/2026-12.md": {
+    "mtime": 1796291395.62806,
+    "seen": 1796293889.6559758,
+    "ast_hash": "8f1194f413c971acce66ee2cb8547329",
+    "semantic_hash": "8f1194f413c971acce66ee2cb8547329"
+  },
+  "docs/07-Sottoprogetti/dentalcare-theme/README.md": {
+    "mtime": 1796291395.62806,
+    "seen": 1796293889.6559768,
+    "ast_hash": "64ad3421e44bcf7c6d5921aacd6bd285",
+    "semantic_hash": "64ad3421e44bcf7c6d5921aacd6bd285"
+  },
+  "docs/07-Sottoprogetti/dentalcare-theme/storico/2026-12.md": {
+    "mtime": 1796291395.628122,
+    "seen": 1796293889.6559775,
+    "ast_hash": "a71a49321e91659b772fabc9007674d4",
+    "semantic_hash": "a71a49321e91659b772fabc9007674d4"
+  },
+  "docs/07-Sottoprogetti/llm-ner-gateway/README.md": {
+    "mtime": 1796291395.628122,
+    "seen": 1796293889.6559784,
+    "ast_hash": "d51d40baf1cfcebc6e66c52a2fd22fc9",
+    "semantic_hash": "d51d40baf1cfcebc6e66c52a2fd22fc9"
+  },
+  "docs/07-Sottoprogetti/llm-ner-gateway/storico/2026-12.md": {
+    "mtime": 1796291395.6281657,
+    "seen": 1796293889.6559792,
+    "ast_hash": "b23efe91e64d40ed63b43c01a5c55fc4",
+    "semantic_hash": "b23efe91e64d40ed63b43c01a5c55fc4"
+  },
+  "docs/08-Storico/2026-12.md": {
+    "mtime": 1796463107.7627769,
+    "seen": 1796464661.3176756,
+    "ast_hash": "5eec1efb89dad56df92351a8584dcfd8",
+    "semantic_hash": "5eec1efb89dad56df92351a8584dcfd8"
+  },
+  "docs/08-Storico/README.md": {
+    "mtime": 1796407511.1925488,
+    "seen": 1796409261.6868086,
+    "ast_hash": "536883a3cf4d243b64e014e2fa771d5e",
+    "semantic_hash": "536883a3cf4d243b64e014e2fa771d5e"
+  },
+  "graphify-out/converted/DentalCare_Pro_Executive_Summary_Draft_v1_12f181d3.md": {
+    "mtime": 1796291705.6898584,
+    "seen": 1796293889.655989,
+    "ast_hash": "669283b4734cb1306c3118a316a8cc5b",
+    "semantic_hash": "669283b4734cb1306c3118a316a8cc5b"
+  },
+  "docs/03-Product-Roadmap/Progetti/2026-11-03-123-prescrizioni-seduta-fattibilita.md": {
+    "mtime": 1796294190.8201833,
+    "seen": 1796295940.0761905,
+    "ast_hash": "cebab6837928e6bf1ad5bdaf739af767",
+    "semantic_hash": "cebab6837928e6bf1ad5bdaf739af767"
+  },
+  "docs/03-Product-Roadmap/Progetti/2026-11-03-126-piano-freelance.md": {
+    "mtime": 1796296045.9499872,
+    "seen": 1796297559.2188084,
+    "ast_hash": "24b12aa18ff273bcae4a1b086c5c51f1",
+    "semantic_hash": "24b12aa18ff273bcae4a1b086c5c51f1"
+  },
+  "docs/03-Product-Roadmap/Progetti/2026-11-04-018-blocco-1-valore-probatorio.md": {
+    "mtime": 1796296045.9499872,
+    "seen": 1796297559.2188106,
+    "ast_hash": "4d0a40d2d66dac27fcf6ba4c46b2611b",
+    "semantic_hash": "4d0a40d2d66dac27fcf6ba4c46b2611b"
+  },
+  "graphify-out/converted/Manuale_Utente_Oravelys_3b501922.md": {
+    "mtime": 1796407645.0225575,
+    "seen": 1796409261.6868095,
+    "ast_hash": "59af36021de4c18ed7036d782169fb21",
+    "semantic_hash": ""
   }
 }

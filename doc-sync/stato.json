@@ -1,16 +1,16 @@
 {
   "_nota": "Ultimo commit documentato per ogni sottoprogetto. Lo aggiorna solo doc-sync, nella stessa PR che documenta il delta.",
   "dentalcare-core": {
-    "commit": "b979fcfc130ac9509b1f82924cea23d44d453562",
-    "versione": "0.6.5",
-    "documentato_il": "2026-12-02",
-    "nota": "0.6.4 (confine per medico #24, Anteprima ruolo #25) e 0.6.5 (intestazione responsive, manuale rigenerato)"
+    "commit": "ea6f68e0325433d13cdca73772b356f18a0ddfae",
+    "versione": "0.8.1",
+    "documentato_il": "2026-12-05",
+    "nota": "0.8.1 (6 commit): correzioni della revisione della 0.8.0, nessuna funzione nuova. Riepilogo della cartella parodontale in sezioni (#141, richiesta del committente del 04/12 con parere del medico): Controlli in cima (bloccanti e avvisi distinti; fra gli avvisi «sondaggio + recessione» negativo e i denti discordi dall'odontogramma), poi sezioni Esame, Sanguinamento e placca, Profondità di sondaggio, Attacco/forcazioni/mobilità, Impianti e differenze dall'odontogramma; due colonne quando c'è spazio. «Indice di sanguinamento» → «Sanguinamento al sondaggio (BoP)» in riepilogo, confronto e PDF (nessun valore cambia). Contrasto AA per i numeri dei denti assenti e saltati (barrati e tratteggiati). «Aggiungi utente» del titolare: offriva il ruolo inesistente `doctor`, la creazione falliva; ora ruoli validi con etichette italiane (predefinito Dentista), 400 per i ruoli non assegnabili (fix del 03/12 rimasto fuori dalle 0.7.0-0.8.0). Registro: nuova proposta #197 (fumo e diabete come riferimento dall'anamnesi nella cartella parodontale, parere del medico favorevole all'opzione b, da decidere); #195 (prezzi dei piani in tabella letta dalla landing) Confermata — da fare; ordine di esecuzione aggiornato con la #126 Freelance subito dopo la #141 e la #195. Academy «La cartella parodontale» (paragrafo «Il riepilogo») aggiornata, manuale rigenerato; da sincronizzare in CKM. Nessuna nuova voce di compliance: restano aperte le D-123..D-126 della 0.8.0."
   },
   "dentalcare-clinical-knowledge": {
-    "commit": "042cb54e5a6408411e9e08feba17c52678726259",
+    "commit": "de8aaa96202a6ff93af5fda7089a9960edeae484",
     "versione": null,
-    "documentato_il": "2026-12-02",
-    "nota": "base Guida_DentalCare_Pro allineata alle lezioni di Oravelys 0.6.4 e 0.6.5 (#25)"
+    "documentato_il": "2026-12-05",
+    "nota": "base Guida_DentalCare_Pro allineata alla lezione «La cartella parodontale» di Oravelys 0.8.1 (#141): il paragrafo «Il riepilogo» descrive ora il pannello diviso in sezioni — Controlli in cima (fra gli avvisi i siti con sondaggio+recessione negativo e i denti discordi dall'odontogramma), poi Esame, Sanguinamento e placca (con «sanguinamento al sondaggio (BoP)» al posto di «indice di sanguinamento»), Profondità di sondaggio, Attacco/forcazioni/mobilità, impianti in un riquadro a parte. Copia della stessa lezione rigenerata nel manuale di dentalcare-core, chiude il «da risincronizzare in CKM» della 0.8.1; nessuna modifica del servizio"
   },
   "dentalcare-theme": {
     "commit": "5aee39b042a4fe0f714c69b348864dce749035bb",

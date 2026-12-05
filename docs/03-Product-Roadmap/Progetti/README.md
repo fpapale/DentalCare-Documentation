@@ -8,7 +8,7 @@ Nome dei file: `AAAA-MM-GG-NNN-tema.md` (data del documento, numero della propos
 |---|---|---|
 | #18 Blocco 1 | [Valore probatorio della cartella: registro degli accessi, note firmate, separazione dei ruoli, cancellazione logica](2026-11-04-018-blocco-1-valore-probatorio.md) | 📋 approvato il 04/11/2026 |
 | #123 | [Prescrizioni farmacologiche a fine seduta — fattibilità](2026-11-03-123-prescrizioni-seduta-fattibilita.md) | 📋 confermata; dal 03/12/2026 nel gate di Fase 1 |
-| #126 | [Piano «Freelance»: un professionista, più studi](2026-11-03-126-piano-freelance.md) | 📋 confermata; prezzo e risposta del DPO aperti |
+| #126 | [Piano «Freelance»: un professionista, più studi](2026-11-03-126-piano-freelance.md) | 📋 confermata; prezzo e risposta del DPO aperti; dal 03/12/2026 (sera) in lavoro subito dopo la #141 e la #195 (prezzi dei piani in tabella), per presentare l'offerta ai giovani dentisti |
 | #136 | [DentalCare Clinical Knowledge: lezioni apprese, ricerca ibrida e percorsi clinici strutturati](2026-11-23-136-dck-ricerca-ibrida-e-percorsi-clinici.md) | 📋 proposta (23/11/2026) |
 
 Documenti collegati in `06-Compliance`: [proposta per il DPO sul piano Freelance](../../06-Compliance/proposta-dpo-126-titolarita-freelance.md).

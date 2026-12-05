@@ -1,6 +1,6 @@
 # Oravelys — Guida per il medico e l'igienista
 
-> Versione 4 dicembre 2026. Generato dalle lezioni dell'**Academy**, il manuale ufficiale dentro il programma (`tools/genera_manuale.py`): per correggerlo si corregge la lezione e si rigenera. Le schermate vengono dall'ambiente dimostrativo: nomi e dati dei pazienti sono fittizi.
+> Versione 5 dicembre 2026. Generato dalle lezioni dell'**Academy**, il manuale ufficiale dentro il programma (`tools/genera_manuale.py`): per correggerlo si corregge la lezione e si rigenera. Le schermate vengono dall'ambiente dimostrativo: nomi e dati dei pazienti sono fittizi.
 
 Il percorso dice cosa fare e in che ordine; le lezioni che richiama seguono, nell'ordine in cui compaiono. Il resto è nel [manuale integrale](MANUALE_UTENTE.md).
 
@@ -516,7 +516,14 @@ Un clic sul dente apre il **riquadro del dente**. Qui puoi:
 
 #### Il riepilogo
 
-Nel pannello a destra (sugli schermi stretti, sotto la griglia) il **Riepilogo** mostra siti sondati, indice di sanguinamento, indice di placca, siti con sondaggio profondo, sondaggio massimo, perdita di attacco interdentale massima, suppurazione, forcazione massima e mobilità. Se un valore va rivisto compare la riga **Da verificare**. I **Controlli** dicono cosa manca: quelli che bloccano portano la parola *Blocca*.
+Nel pannello a destra (sugli schermi stretti, sotto la griglia) il **Riepilogo** è diviso in sezioni. In cima i **Controlli** dicono cosa manca: quelli che bloccano portano la parola *Blocca*. Fra gli avvisi compaiono anche i siti in cui sondaggio più recessione dà un valore negativo, da verificare, e i denti su cui l'odontogramma non coincide. Poi le sezioni:
+
+- **Esame:** copertura, siti sondati, denti presenti, gli eventuali denti da dichiarare e i giri di misura;
+- **Sanguinamento e placca:** sanguinamento al sondaggio (BoP), indice di placca, suppurazione;
+- **Profondità di sondaggio:** i siti con sondaggio di almeno le due soglie dell'esame (di norma 4 e 6 mm), quanti dei siti della prima soglia sanguinano, il sondaggio massimo;
+- **Attacco, forcazioni e mobilità:** perdita di attacco interdentale massima, forcazione massima, mobilità.
+
+Gli impianti hanno un riquadro a parte, in numeri.
 
 #### I dati per la classificazione
 

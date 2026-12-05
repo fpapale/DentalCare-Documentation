@@ -1,7 +1,7 @@
 <!-- converted from Manuale_Utente_Oravelys.docx -->
 
 Oravelys — Manuale utente
-Versione 4 dicembre 2026. Generato dalle lezioni dell'Academy, il manuale ufficiale dentro il programma (tools/genera_manuale.py): per correggerlo si corregge la lezione e si rigenera. Le schermate vengono dall'ambiente dimostrativo: nomi e dati dei pazienti sono fittizi.
+Versione 5 dicembre 2026. Generato dalle lezioni dell'Academy, il manuale ufficiale dentro il programma (tools/genera_manuale.py): per correggerlo si corregge la lezione e si rigenera. Le schermate vengono dall'ambiente dimostrativo: nomi e dati dei pazienti sono fittizi.
 ## Indice
 - Primi passi — Com'è fatto l'ambiente di prova, come ci si muove, chi sei e come si entra.
 - 1.1 Benvenuto nella prova
@@ -811,7 +811,12 @@ Un clic sul dente apre il riquadro del dente. Qui puoi:
 - segnare mobilità, forcazioni e placca;
 - usare Svuota i valori del dente…, che prima elenca cosa toglie e chiede conferma.
 Il riepilogo
-Nel pannello a destra (sugli schermi stretti, sotto la griglia) il Riepilogo mostra siti sondati, indice di sanguinamento, indice di placca, siti con sondaggio profondo, sondaggio massimo, perdita di attacco interdentale massima, suppurazione, forcazione massima e mobilità. Se un valore va rivisto compare la riga Da verificare. I Controlli dicono cosa manca: quelli che bloccano portano la parola Blocca.
+Nel pannello a destra (sugli schermi stretti, sotto la griglia) il Riepilogo è diviso in sezioni. In cima i Controlli dicono cosa manca: quelli che bloccano portano la parola Blocca. Fra gli avvisi compaiono anche i siti in cui sondaggio più recessione dà un valore negativo, da verificare, e i denti su cui l'odontogramma non coincide. Poi le sezioni:
+- Esame: copertura, siti sondati, denti presenti, gli eventuali denti da dichiarare e i giri di misura;
+- Sanguinamento e placca: sanguinamento al sondaggio (BoP), indice di placca, suppurazione;
+- Profondità di sondaggio: i siti con sondaggio di almeno le due soglie dell'esame (di norma 4 e 6 mm), quanti dei siti della prima soglia sanguinano, il sondaggio massimo;
+- Attacco, forcazioni e mobilità: perdita di attacco interdentale massima, forcazione massima, mobilità.
+Gli impianti hanno un riquadro a parte, in numeri.
 I dati per la classificazione
 In fondo alla pagina, il riquadro Dati per la classificazione: fumo (con le sigarette al giorno), diabete con HbA1c e la data dell'esame del sangue. Possono scriverli sia l'igienista sia il medico. Sono facoltativi: finché nessuno li scrive restano «non noto», e il programma non li ricava dall'anamnesi. La perdita ossea radiografica e i denti persi per parodontite li scrive solo il dentista.
 La classificazione

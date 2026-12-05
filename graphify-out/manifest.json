@@ -426,28 +426,28 @@
     "semantic_hash": "a88507577bafe8f2ef9181d0fa2ce120"
   },
   "docs/05-Manuale-Utente/01-Guida-Dottoressa.md": {
-    "mtime": 1796407258.1649294,
-    "seen": 1796409261.6868033,
-    "ast_hash": "c42c4ae13ed3d47132cd0f1dfc581ca9",
-    "semantic_hash": "c42c4ae13ed3d47132cd0f1dfc581ca9"
+    "mtime": 1796463051.1250184,
+    "seen": 1796464661.3176677,
+    "ast_hash": "27ca9cd8b38fe2d8a4e8794285958687",
+    "semantic_hash": "27ca9cd8b38fe2d8a4e8794285958687"
   },
   "docs/05-Manuale-Utente/02-Guida-Segretaria.md": {
-    "mtime": 1796386785.1577694,
-    "seen": 1796387121.4264762,
-    "ast_hash": "0c50bdc50f83b3661d8d13cd40d6d651",
-    "semantic_hash": "0c50bdc50f83b3661d8d13cd40d6d651"
+    "mtime": 1796463051.1262212,
+    "seen": 1796464661.3176694,
+    "ast_hash": "05bc8e771531d123d3ec22b22d9988d3",
+    "semantic_hash": "05bc8e771531d123d3ec22b22d9988d3"
   },
   "docs/05-Manuale-Utente/03-Guida-Amministratore.md": {
-    "mtime": 1796409376.8355575,
-    "seen": 1796409612.1547675,
-    "ast_hash": "ec4631052a111f1cd8a3544027b2dd41",
-    "semantic_hash": "ec4631052a111f1cd8a3544027b2dd41"
+    "mtime": 1796463051.1275077,
+    "seen": 1796464661.3176703,
+    "ast_hash": "0d6c6071720c2a23e1fd44ff9d30aef2",
+    "semantic_hash": "0d6c6071720c2a23e1fd44ff9d30aef2"
   },
   "docs/05-Manuale-Utente/Manuale-Completo.md": {
-    "mtime": 1796407258.1676598,
-    "seen": 1796409261.6868045,
-    "ast_hash": "2508a4d946c521ac2e147bd3a7a9e54c",
-    "semantic_hash": "2508a4d946c521ac2e147bd3a7a9e54c"
+    "mtime": 1796463051.127676,
+    "seen": 1796464661.3176715,
+    "ast_hash": "6cd1c68530cbfae629b22fa8d68a7491",
+    "semantic_hash": "6cd1c68530cbfae629b22fa8d68a7491"
   },
   "docs/05-Manuale-Utente/README.md": {
     "mtime": 1796291395.5707283,
@@ -608,7 +608,7 @@
     "mtime": 1796409376.8355575,
     "seen": 1796409612.1547687,
     "ast_hash": "2575e73a659be6e340b54436d91dd1c1",
-    "semantic_hash": "2575e73a659be6e340b54436d91dd1c1"
+    "semantic_hash": ""
   },
   "docs/06-Compliance/AI-Act-Compliance.md": {
     "mtime": 1796291395.625728,
@@ -851,8 +851,8 @@
     "semantic_hash": "26769f29386e3d335bf2f04252ed7c33"
   },
   "tools/genera_manuale.py": {
-    "mtime": 1796409359.1923785,
-    "seen": 1796409612.1547656,
+    "mtime": 1796462873.0583744,
+    "seen": 1796464661.317663,
     "ast_hash": "6d4f566ff00508c36255e2f873dd13c2",
     "semantic_hash": "6d4f566ff00508c36255e2f873dd13c2"
   },
@@ -983,8 +983,8 @@
     "semantic_hash": "dc28872fe62c3ea445514c8f3c3ae6af"
   },
   "tools/apply_phase4_docs.py": {
-    "mtime": 1796409359.1914082,
-    "seen": 1796409612.1547606,
+    "mtime": 1796462873.0574024,
+    "seen": 1796464661.3176568,
     "ast_hash": "c82b1b1c93e7f8f3b4fe82a9471ec703",
     "semantic_hash": "c82b1b1c93e7f8f3b4fe82a9471ec703"
   },
@@ -1007,10 +1007,10 @@
     "semantic_hash": "af3432efa794adf9d3e8cda195af31bb"
   },
   "docs/03-Product-Roadmap/Progetti/README.md": {
-    "mtime": 1796296063.9784307,
-    "seen": 1796297559.218813,
-    "ast_hash": "bc9d66739b069a29b37dc53d151658a6",
-    "semantic_hash": "bc9d66739b069a29b37dc53d151658a6"
+    "mtime": 1796463114.7558672,
+    "seen": 1796464661.3176658,
+    "ast_hash": "7b20c211c587cafaf0aee4a964c9f5be",
+    "semantic_hash": "7b20c211c587cafaf0aee4a964c9f5be"
   },
   "docs/04-Architecture-Handbook/15-Docs-Service.md": {
     "mtime": 1796291395.5597284,
@@ -1061,16 +1061,16 @@
     "semantic_hash": "92581db5daa7f3756ea8dbc844524507"
   },
   "docs/07-Sottoprogetti/dentalcare-core/README.md": {
-    "mtime": 1796407375.958554,
-    "seen": 1796409261.6868055,
-    "ast_hash": "31e80e953361a1a65e4fea21bb7c74c0",
-    "semantic_hash": "31e80e953361a1a65e4fea21bb7c74c0"
+    "mtime": 1796463066.3602345,
+    "seen": 1796464661.3176727,
+    "ast_hash": "4f87ea7877d35acd48bdcd360ef7b721",
+    "semantic_hash": "4f87ea7877d35acd48bdcd360ef7b721"
   },
   "docs/07-Sottoprogetti/dentalcare-core/storico/2026-12.md": {
-    "mtime": 1796407495.7164338,
-    "seen": 1796409261.6868064,
-    "ast_hash": "3ff60fa84afd576acb54c0777fdd9278",
-    "semantic_hash": "3ff60fa84afd576acb54c0777fdd9278"
+    "mtime": 1796463096.024623,
+    "seen": 1796464661.3176742,
+    "ast_hash": "4f7e7fdd9312dbcfd9ecbafbc74482fb",
+    "semantic_hash": "4f7e7fdd9312dbcfd9ecbafbc74482fb"
   },
   "docs/07-Sottoprogetti/dentalcare-gaia-chairside/README.md": {
     "mtime": 1796291395.6279945,
@@ -1109,10 +1109,10 @@
     "semantic_hash": "b23efe91e64d40ed63b43c01a5c55fc4"
   },
   "docs/08-Storico/2026-12.md": {
-    "mtime": 1796409466.543292,
-    "seen": 1796409612.154772,
-    "ast_hash": "7a32093d4afd2cf871404ea66e782778",
-    "semantic_hash": "7a32093d4afd2cf871404ea66e782778"
+    "mtime": 1796463107.7627769,
+    "seen": 1796464661.3176756,
+    "ast_hash": "5eec1efb89dad56df92351a8584dcfd8",
+    "semantic_hash": "5eec1efb89dad56df92351a8584dcfd8"
   },
   "docs/08-Storico/README.md": {
     "mtime": 1796407511.1925488,
@@ -1148,6 +1148,6 @@
     "mtime": 1796407645.0225575,
     "seen": 1796409261.6868095,
     "ast_hash": "59af36021de4c18ed7036d782169fb21",
-    "semantic_hash": "59af36021de4c18ed7036d782169fb21"
+    "semantic_hash": ""
   }
 }

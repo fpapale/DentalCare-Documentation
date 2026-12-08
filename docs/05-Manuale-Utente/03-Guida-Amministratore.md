@@ -1,6 +1,6 @@
 # Oravelys — Guida per il titolare e l'amministratore
 
-> Versione 2 dicembre 2026. Generato dalle lezioni dell'**Academy**, il manuale ufficiale dentro il programma (`tools/genera_manuale.py`): per correggerlo si corregge la lezione e si rigenera. Le schermate vengono dall'ambiente dimostrativo: nomi e dati dei pazienti sono fittizi.
+> Versione 8 dicembre 2026. Generato dalle lezioni dell'**Academy**, il manuale ufficiale dentro il programma (`tools/genera_manuale.py`): per correggerlo si corregge la lezione e si rigenera. Le schermate vengono dall'ambiente dimostrativo: nomi e dati dei pazienti sono fittizi.
 
 Il percorso dice cosa fare e in che ordine; le lezioni che richiama seguono, nell'ordine in cui compaiono. Il resto è nel [manuale integrale](MANUALE_UTENTE.md).
 
@@ -201,9 +201,9 @@ Come **Amministratore**, apri **Impostazioni → Agenda**, porta lo slot a **30 
 
 *Prezzi, durate, denti ammessi, effetto sul dente e default per condizione.*
 
-![Il listino, con categorie, prezzi, durate e default per condizione.](img/academy/33-prestazioni.png)
+![Il listino, con categorie, prezzi, durate e lo stato che ogni prestazione lascia sul dente.](img/academy/33-prestazioni.png)
 
-*Il listino, con categorie, prezzi, durate e default per condizione.*
+*Il listino, con categorie, prezzi, durate e lo stato che ogni prestazione lascia sul dente.*
 
 Il listino è l'elenco delle prestazioni dello studio: nome, prezzo, IVA, durata e regole cliniche. Da lui dipendono piani di cura, preventivi, agenda e odontogramma.
 
@@ -611,7 +611,7 @@ Apri l'elenco, cerca **Rossi** e apri la scheda di *Marco Rossi*: lo ritroverai 
 
 <a id="lezione-diagnosi-prescrizioni-documenti"></a>
 
-## 6.5 Diagnosi, prescrizioni e documenti
+## 6.6 Diagnosi, prescrizioni e documenti
 
 *Il diario clinico con firma e integrazioni, le terapie in corso e i documenti del paziente.*
 
@@ -643,11 +643,13 @@ Su una nota **firmata** puoi fare due cose:
 
 Sulla **propria bozza** l'autore può modificarla, firmarla o eliminarla con **Elimina bozza**: la bozza sparisce dal diario. Una bozza lasciata ferma a lungo, o scritta da un collega non più in servizio, è detta *abbandonata*: la può annullare un altro clinico o il titolare, con un motivo. Una nota **precedente alla firma** non si annulla: si corregge con un'integrazione.
 
-Le tue note ancora da firmare le trovi in **Note da firmare**: un riquadro della dashboard (con il conteggio) e una pagina che si apre da **Vedi l'elenco**. Apri la nota, rivedila e firmala.
+Le tue note ancora da firmare le trovi in **Note da firmare**: un riquadro della dashboard (con il conteggio) e una pagina che si apre da **Vedi l'elenco**. Apri la nota, rivedila e firmala. Se una bozza è su un paziente che non vedi più (ad esempio perché il medico di riferimento è cambiato), resta nell'elenco con l'etichetta «paziente non più visibile» e senza il collegamento alla cartella. La apri dall'elenco e ne leggi il testo; puoi solo firmarla (con **Conferma la firma**) o annullarla con un motivo, anche se non è abbandonata. Dopo la firma non potrai più aprirla né annullarla, e il resto della cartella di quel paziente non si apre.
 
 #### Diagnosi e prescrizioni
 
-Le **diagnosi** registrano cosa hai riscontrato, con il dente quando serve; quelle attive entrano nella fotografia di ogni episodio. Le **prescrizioni** raccolgono farmaci, dosaggi e durata: sono le *terapie in corso* che la scheda di seduta ti mostra fra gli alert.
+Le **diagnosi** registrano cosa hai riscontrato, con il dente quando serve; quelle attive entrano nella fotografia di ogni episodio. Le **prescrizioni** raccolgono farmaco, dosaggio, frequenza e durata: sono le *terapie in corso*, e quelle attive e non scadute entrano anch'esse nella fotografia dell'episodio.
+
+Gli **alert** della scheda di seduta non vengono dalle prescrizioni, ma dall'anamnesi: allergie, terapia anticoagulante o con bisfosfonati, cardiopatia e le voci segnate come gravi. Una terapia che deve comparire fra gli alert va quindi registrata anche nell'anamnesi.
 
 #### I documenti
 
@@ -818,7 +820,8 @@ Il percorso del medico (dentista, chirurgo, ortodontista): dalla prima visita al
 
 | Tappa | Cosa fai | Lezione |
 |---|---|---|
-| Prima visita | anamnesi, odontogramma, radiografie | [L'odontogramma](MANUALE_UTENTE.md#lezione-odontogramma), [Analisi AI delle radiografie](MANUALE_UTENTE.md#lezione-analisi-ai-radiografie) |
+| Prima visita | anamnesi, odontogramma (vista anatomica o schematica), radiografie | [L'odontogramma](MANUALE_UTENTE.md#lezione-odontogramma), [Analisi AI delle radiografie](MANUALE_UTENTE.md#lezione-analisi-ai-radiografie) |
+| Parodontale | rivedi e confermi gli esami parodontali preparati dall'igienista, o li fai tu; la classificazione la scegli tu | [La cartella parodontale](MANUALE_UTENTE.md#lezione-cartella-parodontale) |
 | Diagnosi | diagnosi e prescrizioni | [Diagnosi, prescrizioni e documenti](#lezione-diagnosi-prescrizioni-documenti) |
 | Piano | dal dente al piano di cura | [Genera piano di cura](MANUALE_UTENTE.md#lezione-genera-piano), [Il piano di cura](MANUALE_UTENTE.md#lezione-piano-di-cura) |
 | Preventivo | la segreteria lo prepara dal piano; tu lo verifichi | [Preventivi e avanzamento](#lezione-preventivi) |
@@ -878,6 +881,7 @@ Il percorso dell'igienista: sedute di igiene e mantenimento, visite di controllo
 1. Paziente *Presente* → apri la **scheda di seduta** → **Inizia visita**: [Dal paziente in sala alla visita in corso](MANUALE_UTENTE.md#lezione-inizia-visita).
 2. Registra l'esito delle prestazioni (igiene professionale, levigatura, fluoroprofilassi) e chiudi: [La scheda di seduta](MANUALE_UTENTE.md#lezione-scheda-seduta).
 3. Se trovi qualcosa da segnalare al medico (una carie, una lesione), aggiorna l'odontogramma o scrivi nel diario clinico: [L'odontogramma](MANUALE_UTENTE.md#lezione-odontogramma), [Diagnosi, prescrizioni e documenti](#lezione-diagnosi-prescrizioni-documenti).
+4. Se nella seduta fai il sondaggio parodontale, registralo nella linguetta **Parodontale** e invialo con **Invia al dentista**: lo conferma il dentista. [La cartella parodontale](MANUALE_UTENTE.md#lezione-cartella-parodontale).
 
 #### 3. Il mantenimento
 

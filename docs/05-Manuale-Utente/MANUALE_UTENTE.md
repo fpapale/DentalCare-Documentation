@@ -1,6 +1,6 @@
 # Oravelys — Manuale utente
 
-> Versione 2 dicembre 2026. Generato dalle lezioni dell'**Academy**, il manuale ufficiale dentro il programma (`tools/genera_manuale.py`): per correggerlo si corregge la lezione e si rigenera. Le schermate vengono dall'ambiente dimostrativo: nomi e dati dei pazienti sono fittizi.
+> Versione 8 dicembre 2026. Generato dalle lezioni dell'**Academy**, il manuale ufficiale dentro il programma (`tools/genera_manuale.py`): per correggerlo si corregge la lezione e si rigenera. Le schermate vengono dall'ambiente dimostrativo: nomi e dati dei pazienti sono fittizi.
 
 ## Indice
 
@@ -37,11 +37,12 @@
    - [5.6 I vincoli dell'agenda](#lezione-vincoli-agenda)
 6. [Clinica](#modulo-clinica) — Odontogramma, piani di cura, storico degli episodi, documenti e analisi AI.
    - [6.1 L'odontogramma](#lezione-odontogramma)
-   - [6.2 Dal dente al piano: «Genera piano di cura»](#lezione-genera-piano)
-   - [6.3 Il piano di cura](#lezione-piano-di-cura)
-   - [6.4 Lo storico degli episodi](#lezione-storico-episodi)
-   - [6.5 Diagnosi, prescrizioni e documenti](#lezione-diagnosi-prescrizioni-documenti)
-   - [6.6 Analisi AI delle radiografie](#lezione-analisi-ai-radiografie)
+   - [6.2 La cartella parodontale](#lezione-cartella-parodontale)
+   - [6.3 Dal dente al piano: «Genera piano di cura»](#lezione-genera-piano)
+   - [6.4 Il piano di cura](#lezione-piano-di-cura)
+   - [6.5 Lo storico degli episodi](#lezione-storico-episodi)
+   - [6.6 Diagnosi, prescrizioni e documenti](#lezione-diagnosi-prescrizioni-documenti)
+   - [6.7 Analisi AI delle radiografie](#lezione-analisi-ai-radiografie)
 7. [Amministrazione](#modulo-amministrazione) — Preventivi, fatture, visite di controllo, magazzino, listino e tariffe.
    - [7.1 Preventivi e avanzamento](#lezione-preventivi)
    - [7.2 Fatture, acconti e storni](#lezione-fatturazione)
@@ -431,7 +432,8 @@ Il percorso del medico (dentista, chirurgo, ortodontista): dalla prima visita al
 
 | Tappa | Cosa fai | Lezione |
 |---|---|---|
-| Prima visita | anamnesi, odontogramma, radiografie | [L'odontogramma](#lezione-odontogramma), [Analisi AI delle radiografie](#lezione-analisi-ai-radiografie) |
+| Prima visita | anamnesi, odontogramma (vista anatomica o schematica), radiografie | [L'odontogramma](#lezione-odontogramma), [Analisi AI delle radiografie](#lezione-analisi-ai-radiografie) |
+| Parodontale | rivedi e confermi gli esami parodontali preparati dall'igienista, o li fai tu; la classificazione la scegli tu | [La cartella parodontale](#lezione-cartella-parodontale) |
 | Diagnosi | diagnosi e prescrizioni | [Diagnosi, prescrizioni e documenti](#lezione-diagnosi-prescrizioni-documenti) |
 | Piano | dal dente al piano di cura | [Genera piano di cura](#lezione-genera-piano), [Il piano di cura](#lezione-piano-di-cura) |
 | Preventivo | la segreteria lo prepara dal piano; tu lo verifichi | [Preventivi e avanzamento](#lezione-preventivi) |
@@ -491,6 +493,7 @@ Il percorso dell'igienista: sedute di igiene e mantenimento, visite di controllo
 1. Paziente *Presente* → apri la **scheda di seduta** → **Inizia visita**: [Dal paziente in sala alla visita in corso](#lezione-inizia-visita).
 2. Registra l'esito delle prestazioni (igiene professionale, levigatura, fluoroprofilassi) e chiudi: [La scheda di seduta](#lezione-scheda-seduta).
 3. Se trovi qualcosa da segnalare al medico (una carie, una lesione), aggiorna l'odontogramma o scrivi nel diario clinico: [L'odontogramma](#lezione-odontogramma), [Diagnosi, prescrizioni e documenti](#lezione-diagnosi-prescrizioni-documenti).
+4. Se nella seduta fai il sondaggio parodontale, registralo nella linguetta **Parodontale** e invialo con **Invia al dentista**: lo conferma il dentista. [La cartella parodontale](#lezione-cartella-parodontale).
 
 #### 3. Il mantenimento
 
@@ -693,7 +696,15 @@ La scheda paziente raccoglie tutto ciò che riguarda una persona, diviso in sche
 | **Piani di Cura** | le terapie previste e il loro avanzamento |
 | **Visite di controllo**, **Preventivi**, **Documenti** | ciò che il nome dice |
 
-In testa, accanto al nome, compaiono le **allerte** (per esempio un'allergia) e, quando c'è, l'episodio aperto: *Visita in corso* o *Contatto aperto*.
+Quando apri un paziente, medici, igienisti e il titolare partono dalla **Cartella Clinica**; chi non vede le schede cliniche, come la segreteria, dalla **Panoramica**. Se arrivi da un appuntamento si apre la Panoramica, con l'appuntamento evidenziato.
+
+In testa, accanto al nome, compaiono le **allerte** e, quando c'è, l'episodio aperto: *Visita in corso* o *Contatto aperto*.
+
+Chi vede l'anamnesi trova in testa anche le **allergie**, con colore, icona e testo:
+
+- in rosso, **ogni allergia attiva** dell'anamnesi, con la nota del paziente: *Allergia: Clorexidina (orticaria)*. Prima le allergie più gravi. Se la nota è lunga si accorcia con «…»: per leggerla intera passa col mouse sull'allergia o toccala;
+- in ambra, *Anamnesi non compilata*: il paziente non ha ancora un'anamnesi, e le allergie non si conoscono. Va raccolta prima di anestesie e prescrizioni;
+- in grigio, *Nessuna allergia registrata*: l'anamnesi c'è, senza allergie. Passa col mouse sulla scritta o toccala per vedere la data dell'anamnesi.
 
 #### Gli appuntamenti del paziente
 
@@ -729,6 +740,8 @@ L'anamnesi è la storia medica del paziente. In Oravelys è organizzata per cate
 #### Le allerte
 
 Alcune voci sono marcate come **allerta**: allergie (penicillina, lattice, anestetico), anticoagulanti, bifosfonati, diabete, patologie cardiache. Una voce d'allerta non resta chiusa nell'anamnesi: compare in testa alla scheda paziente, nella dashboard, nell'agenda e soprattutto nella **scheda di seduta**, sopra ogni altra cosa. È il modo per non dimenticarla quando conta.
+
+In testa alla scheda paziente compaiono inoltre **tutte** le allergie attive, anche quelle che non sono allerte, ognuna con la sua nota: lo spiega [La scheda paziente](#lezione-scheda-paziente).
 
 #### Da sapere
 
@@ -972,7 +985,7 @@ La scheda di seduta è la schermata del medico con il paziente in poltrona: dice
 
 #### Cosa mostra
 
-In alto paziente, data, orario, poltrona e medico e, in evidenza, gli **alert clinici**. Il pulsante **Scheda paziente** apre una sintesi sopra la seduta, senza uscire: allerte e anamnesi, odontogramma attuale (con i denti di oggi evidenziati), piani di cura aperti, ultime visite. Si chiude con la ✕ o con Esc.
+In alto paziente, data, orario, poltrona e medico e, in evidenza, gli **alert clinici**. Il pulsante **Scheda paziente** apre una sintesi sopra la seduta, senza uscire: allerte e anamnesi, odontogramma attuale (nella vista che hai scelto, anatomica o schematica, con i denti di oggi evidenziati da un **contorno verde petrolio**, i denti decidui, quando ci sono, e il segno **AI** sui reperti dell'analisi AI non ancora confermati), piani di cura aperti, ultime visite. Si chiude con la ✕ o con Esc.
 
 Sotto, la seduta si legge in **tre passi numerati**. Il passo a cui sei arrivato è evidenziato; gli altri restano usabili.
 
@@ -1288,9 +1301,9 @@ Apri **+ Appuntamento**, scegli un sabato: il programma lo segnala. Poi scegli u
 
 *Superfici, condizioni del dente e legenda.*
 
-![L'odontogramma con la legenda: da curare, già curato, assente.](img/academy/22-odontogramma.png)
+![L'odontogramma nella vista anatomica, con la legenda sopra il disegno.](img/academy/22-odontogramma.png)
 
-*L'odontogramma con la legenda: da curare, già curato, assente.*
+*L'odontogramma nella vista anatomica, con la legenda sopra il disegno.*
 
 L'odontogramma è la mappa dei denti del paziente, in notazione **FDI** (11-18, 21-28, 31-38, 41-48; i decidui con l'apposito interruttore).
 
@@ -1298,20 +1311,40 @@ L'odontogramma è la mappa dei denti del paziente, in notazione **FDI** (11-18, 
 
 #### Due gesti
 
-- **Clic su una superficie** (occlusale, vestibolare, linguale, mesiale, distale) per segnare **carie**, **otturazione** o **sano** su quella superficie.
-- **Clic sul pallino** in alto a destra del dente per le condizioni del **dente intero**: corona, mancante, estratto, impianto, ponte (pilastro o elemento), devitalizzato, da estrarre, incluso.
+- **Clic su una superficie** (occlusale, mesiale, distale, vestibolare, linguale o palatale) per segnare **carie**, **otturazione** o **sano** su quella superficie. Su incisivi e canini la superficie occlusale si chiama **incisale**.
+- **Clic sul pallino** in alto a destra del dente per le condizioni del **dente intero**: corona, mancante, estratto, impianto, **ponte (pilastro)**, **ponte (elemento intermedio)**, **trattamento endodontico**, da estrarre. C'è anche **incluso**, che nella legenda sta fra gli *assenti o non erotti*.
 
-Le modifiche si vedono subito ma diventano definitive solo con **Salva**.
+Nella vista anatomica i gesti sono gli stessi: tocchi la superficie nel disegno, oppure il dente fuori dalle superfici, per esempio sulla radice, per il **dente intero**.
+
+Il pannello che si apre scrive dente e superficie per esteso, per esempio *Dente 36 — Distale*. In alto trovi la riga **Superficie**, con un pulsante per ogni superficie e per il dente intero: sul tablet è il modo più sicuro per scegliere quella giusta, e su un dente assente c'è solo **Dente intero**. Le modifiche si vedono subito ma diventano definitive solo con **Salva**.
+
+#### Due viste
+
+Sopra l'odontogramma l'interruttore **Vista: Anatomica | Schematica** cambia il disegno, non i dati. La scelta resta su quel dispositivo; all'inizio vale *Anatomica*.
+
+- **Schematica** — il disegno a quadratini di sempre.
+- **Anatomica** — per ogni dente la riga **Vestibolare** (il dente visto dal lato vestibolare, con le radici) e la riga **Occlusale**. Gli anteriori, nella riga occlusale, hanno una forma semplice.
+
+Solo nella vista anatomica trovi anche **Mostra: Stato | Piano di cura**:
+
+- **Stato** è la vista normale, quella in cui si modifica.
+- **Piano di cura** contorna a **trattini blu** i denti con voci aperte nei piani; sotto il disegno c'è l'elenco delle voci (prestazione, piano e stato), con **Nell'altra dentatura** e **Senza dente** per le voci che non trovano il dente. In questa modalità il tocco su un dente mostra le sue voci e **non modifica nulla**: per cambiare lo stato torna su *Stato*.
 
 #### La legenda
 
-I colori sono divisi in tre famiglie, che contano per il resto del programma:
+La legenda sta sopra il disegno. I colori sono divisi in tre famiglie, che contano per il resto del programma:
 
-- **da curare** — carie, da estrarre, incluso;
-- **già curato** — otturazione, corona, impianto, ponte, devitalizzato;
-- **assente** — mancante, estratto.
+- **da curare** — carie, da estrarre (nella vista anatomica in rosso: la carie piena sulla superficie, il dente da estrarre con una croce);
+- **già curato** — otturazione o restauro, corona, impianto, ponte, trattamento endodontico (nella vista anatomica in azzurro, tranne l'impianto, che è grigio);
+- **assente o non erotto** — mancante, estratto (in grigio, con righe oblique e la scritta *assente* o *estratto*), più **incluso**, disegnato spostato dentro l'osso.
 
-Il pulsante **Genera piano di cura** parte proprio da qui: propone cure solo per ciò che è *da curare*.
+Nella vista anatomica l'**impianto** è una vite grigia con la sigla *I*; la **corona** ha il contorno azzurro; il **ponte** ha una barra fra il pilastro e l'elemento intermedio; nel **trattamento endodontico** i canali sono azzurri. Le superfici registrate restano visibili anche su un dente con corona o trattamento endodontico.
+
+Il segno **AI** (puntini ambra e sigla *AI*, in entrambe le viste) indica un reperto proposto dall'intelligenza artificiale che nessun medico ha confermato: **non è una diagnosi**, non ha un colore clinico e non cambia il disegno del dente. Controlla il dente sulla radiografia e alla visita. Se il reperto è sbagliato, modificalo o toglilo e salva: il segno sparisce. Se è giusto, il pulsante «Conferma» non c'è ancora: toglilo e salva, poi registra tu la condizione che hai visto, sul dente e sulle superfici giuste, e salva di nuovo. Da lì è a tuo nome. Se lo togli e lo rimetti senza salvare in mezzo, resta AI. Un reperto AI non conta come stato del dente: **Genera piano di cura** non lo propone e lo elenca fra le *Non proposte*. L'analisi delle radiografie non scrive nell'odontogramma: i reperti AI che vedi sono stati scritti prima di questa versione, da analisi precedenti o nei vecchi dati d'esempio dell'ambiente di prova. Anche se cancelli la radiografia, il reperto resta AI finché non lo registri tu. In questi reperti una lesione periapicale può comparire come «trattamento endodontico» e la carie è sempre sulla superficie vestibolare: fidati della radiografia e della visita, non della condizione scritta.
+
+In calce leggi due note: *Dente senza segni: nessun reperto registrato* e *Disegni illustrativi: radici, canali, gengiva e osso non sono quelli del paziente*. Se non c'è nessuna riga compare *Odontogramma non ancora compilato*.
+
+Il pulsante **Genera piano di cura** parte proprio da qui: propone cure per ciò che è *da curare*, carie e da estrarre, e per due assenze, *mancante* e *incluso*: decidi tu cosa tenere.
 
 #### Da sapere
 
@@ -1320,11 +1353,144 @@ Il pulsante **Genera piano di cura** parte proprio da qui: propone cure solo per
 
 #### Prova nel programma
 
-Apri l'odontogramma di *Elena Mancini*, segna una carie sulla superficie occlusale del 36 e salva. Leggi con attenzione la finestra che compare.
+Apri l'odontogramma di *Elena Mancini*, passa alla vista **Anatomica**, segna una carie sulla superficie occlusale del 36 e salva. Leggi con attenzione la finestra che compare.
+
+<a id="lezione-cartella-parodontale"></a>
+
+### 6.2 La cartella parodontale
+
+*Esame parodontale: immissione rapida, griglia, invio al dentista e conferma.*
+
+La cartella parodontale registra l'esame parodontale del paziente: profondità di sondaggio su sei siti per dente, sanguinamento al sondaggio, recessione gengivale e, se servono, mobilità, forcazioni, placca e suppurazione. Si scrive nella scheda del paziente e lì resta nel tempo.
+
+**Per:** dentisti e igienisti; il titolare la legge. Assistenti e segreteria non vedono la linguetta **Parodontale**.
+
+#### Dove si trova
+
+Apri la scheda del paziente e scegli la linguetta **Parodontale**. Vedi l'elenco degli esami già fatti. **Nuovo esame** apre la finestra per crearne uno:
+
+- **Tipo** dell'esame: *Esame iniziale* (prima della terapia), *Rivalutazione dopo terapia*, *Controllo o mantenimento*: il paziente già trattato altrove si registra come «Controllo o mantenimento».
+- **Origine**: *rilevato in seduta* (data di oggi, e scegli chi ha sondato) oppure *trascritto* da una cartella di carta o di un altro programma (indichi la data dell'esame originale, chi aveva sondato e, se vuoi, il documento allegato);
+- **Quadranti**: *Tutti e quattro* oppure *Solo alcuni* (esame parziale);
+- **Note**, se servono.
+
+Se ci sono esami ancora aperti, la finestra te lo dice. Con **Apri l'esame** si parte. Un esame rilevato in seduta è una scrittura clinica: se il paziente non ha una visita in corso, il programma chiede di aprirla.
+
+#### I denti da sondare
+
+All'apertura l'esame copia lo stato dei denti dall'odontogramma. Ogni dente può essere **presente**, **assente**, **impianto** oppure **da dichiarare**. Un dente *da dichiarare* porta un «?»: il programma non sa se in bocca c'è, quindi lo chiede a te. Segnalalo presente, assente o impianto prima di inviare l'esame. Le misure scritte non dichiarano il dente: per i denti da dichiarare che hanno già misure c'è il comando **Dichiara presenti i denti con misure**, che prima li elenca.
+
+Se segni un dente assente solo per questo esame, l'odontogramma **non cambia**: nasce una segnalazione per il dentista, che decide se aggiornarlo.
+
+#### Scrivere i valori: l'immissione rapida
+
+Sotto l'elenco dei denti c'è il campo dell'immissione rapida. Scegli il **Giro** e il **Tratto** (1 vestibolare superiore, 2 palatale superiore, 3 vestibolare inferiore, 4 linguale inferiore) e scrivi.
+
+Il percorso: 1 vestibolare superiore 18 → 28, 2 palatale superiore 28 → 18, 3 vestibolare inferiore 48 → 38, 4 linguale inferiore 38 → 48. In ogni dente i tre valori seguono il verso di marcia: nel tratto 1 sul 16 sono distale, centrale, mesiale; sul 26 mesiale, centrale, distale. Sotto il campo leggi sempre dente e sito attivi.
+
+I giri dell'immissione rapida sono tre: **Sondaggio**, **Sanguinamento** e **Recessione**. Placca, forcazioni e mobilità si segnano invece dalla griglia o dal riquadro del dente (vedi sotto).
+
+Le regole sono poche:
+
+- **un gruppo di tre cifre per dente**, uno per ogni sito (la fila dei denti sopra il campo mostra qual è il dente attivo);
+- i gruppi si separano con uno **spazio**, e lo spazio è l'unico modo per passare al dente successivo: due spazi di fila sono un errore, e il programma si ferma lì;
+- **Invio** chiude il tratto e salva.
+
+Nel giro del sondaggio:
+
+| Scrivi | Significa |
+|---|---|
+| **445** | tre siti, 4, 4 e 5 mm |
+| **3+24** | 3, 12 e 4 mm: «+» e una cifra da 0 a 5 fanno 10-15 mm |
+| **4x5** | sito centrale non sondato (vale anche «/») |
+| **xxx** | dente presente, non sondato |
+| **\*** oppure **m** | dente assente in bocca |
+
+Nel sanguinamento: **010** (valori 0, 1 o 2), **0** come 000, **x** dente non valutato. Nella recessione: **210** in mm, **2-13** per 2, -1 e 3 (il «-» sta davanti alla cifra), **x** non misurata. Il numero positivo è la recessione: il margine gengivale sta sotto la giunzione amelo-cementizia, verso la radice. Il «-» serve solo quando il margine sta sopra la giunzione. 0 = margine sulla giunzione, e ogni 0 si scrive sito per sito (000). Il segno «·» è un sito ancora vuoto: lo scrive il programma, non si digita.
+
+Se scrivi «\*» o «m» il dente diventa assente per l'esame e compare l'avviso con il pulsante **Annulla**, che lo rimette com'era.
+
+Il programma controlla mentre scrivi: un gruppo sbagliato diventa rosso con il messaggio che dice cosa non va, e la lettura si ferma lì. Il salvataggio è automatico: in basso leggi *Salvato alle* e l'ora.
+
+#### La griglia e il riquadro del dente
+
+Sotto il campo c'è la **griglia**: tutti i denti, arcata per arcata, con sondaggio, sanguinamento, recessione, mobilità e placca, e anche perdita di attacco (calcolata dove la recessione è misurata), forcazioni e suppurazione. La legenda sopra la griglia spiega i segni (sito vuoto, sito non sondato, le soglie in mm usate in questo esame, «S» per la suppurazione, «!» per la perdita di attacco da verificare). Nella griglia ci sono anche i **disegni** dei denti con la profondità di sondaggio: sono **illustrativi**, per vedere a colpo d'occhio dove il sondaggio è più profondo; apri **Come leggere i disegni** per la spiegazione.
+
+Un clic sul dente apre il **riquadro del dente**. Qui puoi:
+
+- cambiare lo stato del dente nell'esame e scrivere una nota;
+- segnare mobilità, forcazioni e placca;
+- usare **Svuota i valori del dente…**, che prima elenca cosa toglie e chiede conferma.
+
+#### Il riepilogo
+
+Nel pannello a destra (sugli schermi stretti, sotto la griglia) il **Riepilogo** è diviso in sezioni. In cima i **Controlli** dicono cosa manca: quelli che bloccano portano la parola *Blocca*. Fra gli avvisi compaiono anche i siti in cui sondaggio più recessione dà un valore negativo, da verificare, e i denti su cui l'odontogramma non coincide. Poi le sezioni:
+
+- **Esame:** copertura, siti sondati, denti presenti, gli eventuali denti da dichiarare e i giri di misura;
+- **Sanguinamento e placca:** sanguinamento al sondaggio (BoP), indice di placca, suppurazione;
+- **Profondità di sondaggio:** i siti con sondaggio di almeno le due soglie dell'esame (di norma 4 e 6 mm), quanti dei siti della prima soglia sanguinano, il sondaggio massimo;
+- **Attacco, forcazioni e mobilità:** perdita di attacco interdentale massima, forcazione massima, mobilità.
+
+Gli impianti hanno un riquadro a parte, in numeri.
+
+#### I dati per la classificazione
+
+In fondo alla pagina, il riquadro **Dati per la classificazione**: **fumo** (con le sigarette al giorno), **diabete** con **HbA1c** e la data dell'esame del sangue. Possono scriverli sia l'igienista sia il medico. Sono facoltativi: finché nessuno li scrive restano «non noto». La perdita ossea radiografica e i denti persi per parodontite li scrive solo il dentista.
+
+Sotto **Fumo** e **Diabete** vedi che cosa dice l'anamnesi in vigore: la voce e la data in cui è stata registrata. Se l'anamnesi non ha la voce leggi «In anamnesi nessuna voce sul fumo» (o di diabete): non vuol dire «mai» né «no», perché l'anamnesi non ha una voce per chi non fuma o non è diabetico.
+
+Il programma non riporta nulla da solo. Il pulsante **Riporta dall'anamnesi** mette nel campo il valore della voce: *Fumatore attivo* → «attuale», *Ex fumatore* → «ex», *Diabete tipo 1*, *tipo 2* o *non specificato* → «sì». Il valore si registra con **Salva i dati**, insieme a chi l'ha riportato, quando e da quale versione dell'anamnesi. Se poi cambi il campo a mano, il dato torna scritto da te. Se nel frattempo l'anamnesi è cambiata, il programma non salva e te lo dice: controlla e riporta di nuovo.
+
+Sigarette al giorno e HbA1c si scrivono sempre a mano: l'anamnesi non le ha. Con «ex» le sigarette al giorno vanno cancellate.
+
+Non si riportano: la sigaretta elettronica, perché la classificazione conta le sigarette; gli antidiabetici senza una voce di diabete (chiedi al paziente perché li assume); *Fumatore attivo* ed *Ex fumatore* segnati insieme (chiarisci con il paziente e aggiorna l'anamnesi). Se la voce è stata registrata dopo la data dell'esame, il programma te lo segnala: riportala solo se valeva già allora. Su un esame già confermato quell'avviso compare sotto il campo, non fra i Controlli.
+
+Se l'esame e l'anamnesi non coincidono, per esempio «mai» nell'esame e *Fumatore attivo* in anamnesi, fra i **Controlli** del riepilogo compare un avviso con i due valori e le date. «Non noto», un campo vuoto o una voce assente non sono differenze. L'avviso non blocca e non corregge nulla: chiarisci con il paziente, poi correggi l'esame o aggiorna l'anamnesi dalla sua scheda. L'esame non cambia mai l'anamnesi.
+
+#### La classificazione
+
+La classificazione (EFP/AAP 2017) la sceglie solo il dentista, a mano: prima la diagnosi principale (salute parodontale, gengivite indotta da placca, parodontite, malattia parodontale necrotizzante, parodontite come manifestazione di malattia sistemica, altra diagnosi); per la parodontite anche stadio, grado ed estensione, ognuno scelto oppure «non determinato»; negli esami di rivalutazione e di controllo anche lo stato (stabile, in remissione, instabile). Il programma non propone e non preseleziona nulla. Si può fare quando si conferma l'esame o anche dopo, con **Scrivi la classificazione**; se non la esprimi, l'esame resta «classificazione non espressa».
+
+#### Dall'igienista al medico
+
+1. L'igienista prepara l'esame e preme **Invia al dentista**, con una nota se vuole. Se ci sono controlli che bloccano (denti da dichiarare, siti senza sondaggio) l'invio non parte e la finestra li elenca. Prima di confermare il dentista può correggere un valore nella griglia: il programma tiene chi l'ha cambiato e il valore di prima, e lo storico si vede in fondo alla pagina. Fino alla conferma l'esame resta *non confermato*. Finché l'esame è in attesa l'igienista può **Ritirarlo**: torna in bozza. Una bozza si può **Scartare**: lo scarto non cancella nulla, l'esame resta in archivio come «scartato».
+2. Il medico apre l'esame (ne trova l'elenco nella pagina **Da confermare**: dalla dashboard, il riquadro *Da confermare* ha il collegamento **Vedi l'elenco**) e preme **Conferma l'esame**. È una conferma in due passi.
+   - **Passo 1, riepilogo e controlli.** Leggi il riepilogo e la nota dell'igienista. Se ci sono controlli che bloccano (denti da dichiarare, siti senza sondaggio) non si va avanti. Gli altri controlli sono avvisi: sanguinamento non valutato, giri di recessione, forcazioni, placca o mobilità non chiusi, mobilità degli impianti non valutata, fumo o diabete diversi dall'anamnesi. Premi **Ho controllato: avanti**.
+   - **Passo 2, classificazione.** Puoi premere **Esprimi ora la classificazione** o lasciarla per dopo. Poi **Conferma l'esame**.
+3. Se qualcosa non torna, il medico preme **Restituisci** e scrive il motivo: l'esame torna all'igienista con quel motivo.
+
+Il medico che ha preparato lui stesso l'esame può confermarlo direttamente, senza inviarlo.
+
+Un esame **confermato non si modifica**. Se hai trovato un errore di quel giorno, **Correggi** apre una versione nuova con il motivo: la versione confermata resta valida finché la nuova non è confermata. Se invece le misure sono nuove, si fa un esame nuovo.
+
+#### Confronto e PDF
+
+Quando l'esame è confermato, il riquadro **Confronto** lo mette accanto a un esame precedente (scegli **Esame con cui confrontare**): vedi le variazioni del sondaggio sui denti e gli indici a confronto. Gli indici si mettono accanto solo a pari copertura. **Scarica il PDF** salva l'esame in un file. Il confronto elenca i siti che cambiano di almeno 2 mm, con il segno: +2 = tasca più profonda, −3 = migliorata; prima i peggioramenti, solo sui siti sondati in tutti e due gli esami. Gli impianti stanno in una sezione a parte. Una bozza esce in PDF con la filigrana «Bozza non confermata».
+
+#### I pazienti giovani
+
+Sotto una certa età la cartella parodontale non si apre: il programma scrive «Cartella parodontale dai 12 anni: alla data dell'esame il paziente ne ha ...» e invita a scrivere le misure nelle note della seduta. L'età minima (12 anni) è un parametro del programma.
+
+Per gli adolescenti (fino a 17 anni) la cartella si apre, ma compare l'avviso: «Paziente di ... anni: attorno ai denti in eruzione le tasche possono essere pseudotasche.». Senza data di nascita l'avviso è «Età non nota: data di nascita mancante, controlli per l'età non applicati».
+
+#### Il segno «P» nell'odontogramma
+
+Nell'**odontogramma anatomico** compare una **P** viola sul dente che, nell'**ultimo esame parodontale confermato** che l'ha valutato, ha un sondaggio di almeno 6 mm o una mobilità di grado 2 o più (soglie di sistema, salvate nell'esame). Se l'esame più recente non ha sondato quel dente, la P resta con la data dell'esame precedente, e il titolo lo dice; una mobilità più recente sotto soglia la toglie. Sugli impianti conta il sondaggio di almeno 6 mm o l'impianto segnato mobile. Il segno ha un titolo che dice dove, quanto e di quale esame. Se il dente è assente nell'odontogramma, il segno non c'è. Un esame non confermato non produce nessun segno.
+
+#### Da sapere
+
+- Il **sanguinamento 0-1-2**: il significato dei tre valori è **in attesa di conferma** (lo dice la legenda della griglia). Nell'indice contano sia l'1 sia il 2.
+- I **disegni** dei denti sono illustrativi: non sono la radice del paziente.
+- In questa versione non c'è intelligenza artificiale nella cartella parodontale. Misure e classificazione le scrivi tu; il programma fa solo i conti (indici, perdita di attacco), i controlli di completezza e il confronto di fumo e diabete con l'anamnesi, e non propone diagnosi, stadio o grado.
+- L'odontogramma non cambia da solo: se il tuo esame mostra differenze, il riepilogo le elenca (**Differenze dall'odontogramma**) e ti porta alla linguetta **Odontogramma**.
+
+#### Prova nel programma
+
+Apri la scheda di *Roberto De Luca* (paziente adulto dei dati d'esempio), linguetta **Parodontale**. Premi **Nuovo esame**: tipo *Esame iniziale*, origine *Rilevato in seduta*, in *Chi ha sondato* scegli te stesso, *Tutti e quattro* i quadranti; poi **Apri l'esame** (se il programma chiede di aprire la visita, aprila). Nel giro **Sondaggio**, tratto **1**, guarda la fila dei denti sopra il campo e scrivi un gruppo per dente, per esempio **445 334 xxx**: sotto il campo controlla dente e sito attivi. Premi Invio e controlla che in basso compaia *Salvato alle…*. Poi premi **Invia al dentista** (se hai il ruolo di medico, **Conferma l'esame**) e leggi i controlli del passo 1: vedrai quali denti sono ancora da dichiarare e quali siti sono senza sondaggio. Per finire chiudi la finestra e premi **Scarta**, con il motivo «prova dell'Academy»: lo scarto non cancella nulla.
 
 <a id="lezione-genera-piano"></a>
 
-### 6.2 Dal dente al piano: «Genera piano di cura»
+### 6.3 Dal dente al piano: «Genera piano di cura»
 
 *Cosa viene proposto, cosa no e perché.*
 
@@ -1334,9 +1500,9 @@ Dall'odontogramma salvato il programma può **proporre** un piano di cura: tu sc
 
 #### Come ragiona
 
-1. Solo le condizioni **da curare** generano una proposta: carie, da estrarre, mancante, incluso. Corone, impianti e devitalizzazioni sono cure già fatte e non vengono riproposte.
+1. Generano una proposta le condizioni **da curare**, carie e da estrarre, e due assenze, mancante e incluso (che nell'odontogramma stanno fra gli *assenti o non erotti*, ma si possono ancora proporre). Corone, ponti, impianti e trattamenti endodontici sono cure già fatte e non vengono riproposte.
 2. Le carie di uno stesso dente si raggruppano con le loro superfici: la prestazione proposta (otturazione mono, bi o trifacciale) dipende da quante sono. Le superfici arrivano nel piano e da lì nella scheda di seduta.
-3. Una carie su un dente mancante, estratto o da estrarre **non** viene proposta: compare fra le **Non proposte**, con il motivo.
+3. Una carie su un dente mancante, estratto, da estrarre o sostituito da un impianto o da un elemento di ponte **non** viene proposta: compare fra le **Non proposte**, con il motivo.
 4. Se la stessa prestazione è già aperta sullo stesso dente in un altro piano, la riga è **esclusa** e dice in quale piano si trova. Puoi comunque riprenderla con **Aggiungi comunque**.
 5. Per ogni dente le tendine offrono solo le prestazioni ammesse: niente otturazioni su un impianto.
 
@@ -1344,15 +1510,17 @@ Alla fine scegli **Nuovo piano** o **Aggiungi a piano esistente** e confermi.
 
 #### Da sapere
 
-Il pulsante è disattivato se ci sono modifiche non salvate: il piano parte sempre da ciò che è registrato, non da ciò che stai ancora disegnando. Le proposte seguono i **Default per condizione** del listino, che trovi in **Prestazioni**.
+Il funzionamento è lo stesso in entrambe le viste dell'odontogramma, anatomica e schematica: decidi sempre tu cosa tenere. Il pulsante è disattivato se ci sono modifiche non salvate: il piano parte sempre da ciò che è registrato, non da ciò che stai ancora disegnando. Le proposte seguono i **Default per condizione** del listino, che trovi in **Prestazioni**.
+
+I reperti dell'analisi AI non ancora confermati (segno *AI* nell'odontogramma) **non** generano proposte: compaiono fra le **Non proposte**, con il motivo. Se dopo la visita il reperto è giusto, registralo a tuo nome nell'odontogramma (come spiega [L'odontogramma](#lezione-odontogramma)) e genera di nuovo il piano.
 
 #### Prova nel programma
 
-Apri l'odontogramma di *Alessandro Neri*: ha carie, un dente mancante, un incluso e una corona. Premi **Genera piano di cura** e osserva cosa viene proposto, cosa no e perché.
+Apri l'odontogramma di *Alessandro Neri*: ha carie su una, due e tre superfici, alcune già in un altro piano, un dente mancante, uno da estrarre, un incluso, un devitalizzato e due corone. Premi **Genera piano di cura** e osserva cosa viene proposto, cosa no e perché.
 
 <a id="lezione-piano-di-cura"></a>
 
-### 6.3 Il piano di cura
+### 6.4 Il piano di cura
 
 *Stati, prestazioni, Pianifica appuntamento e prestazioni in sospeso.*
 
@@ -1391,13 +1559,13 @@ Apri il piano di *Silvia Conti* e prenota una delle prestazioni da fare. Poi tor
 
 <a id="lezione-storico-episodi"></a>
 
-### 6.4 Lo storico degli episodi
+### 6.5 Lo storico degli episodi
 
 *Com'era il paziente prima di una visita, e cosa è cambiato.*
 
-![Un episodio: odontogramma prima e dopo, cambiamenti e riepilogo.](img/academy/21-storico-episodi.png)
+![Un episodio: odontogramma prima e dopo e cambiamenti.](img/academy/21-storico-episodi.png)
 
-*Un episodio: odontogramma prima e dopo, cambiamenti e riepilogo.*
+*Un episodio: odontogramma prima e dopo e cambiamenti.*
 
 Lo **storico degli episodi** risponde a una domanda che la cartella da sola non sa rispondere: *com'era il paziente prima di quella visita, e cosa è cambiato?*
 
@@ -1417,7 +1585,7 @@ All'apertura il programma salva la **situazione d'ingresso** (anamnesi e allerte
 #### Cosa vedi
 
 - l'elenco degli episodi, filtrabile per visite o contatti, con il numero di cambiamenti;
-- per l'episodio scelto, **cosa è cambiato** area per area e l'**odontogramma prima e dopo** affiancati;
+- per l'episodio scelto, **cosa è cambiato** area per area e l'**odontogramma prima e dopo** nella vista (anatomica o schematica) che hai scelto, affiancati nella schematica e uno sotto l'altro nell'anatomica, che è più larga: compaiono anche i denti decidui, quando ci sono, i denti cambiati hanno un **contorno verde petrolio** e i reperti dell'analisi AI non ancora confermati il segno **AI**;
 - il **riepilogo**, una riga per cambiamento (per esempio *36 O, M, D: carie → otturazione*), composto dal programma a partire dai dati;
 - **Confronta**, quando gli episodi sono almeno due, per metterne a confronto due qualsiasi.
 
@@ -1431,7 +1599,7 @@ Apri lo storico di *Martina Giordano* e seleziona la visita: guarda il 36 prima 
 
 <a id="lezione-diagnosi-prescrizioni-documenti"></a>
 
-### 6.5 Diagnosi, prescrizioni e documenti
+### 6.6 Diagnosi, prescrizioni e documenti
 
 *Il diario clinico con firma e integrazioni, le terapie in corso e i documenti del paziente.*
 
@@ -1463,11 +1631,13 @@ Su una nota **firmata** puoi fare due cose:
 
 Sulla **propria bozza** l'autore può modificarla, firmarla o eliminarla con **Elimina bozza**: la bozza sparisce dal diario. Una bozza lasciata ferma a lungo, o scritta da un collega non più in servizio, è detta *abbandonata*: la può annullare un altro clinico o il titolare, con un motivo. Una nota **precedente alla firma** non si annulla: si corregge con un'integrazione.
 
-Le tue note ancora da firmare le trovi in **Note da firmare**: un riquadro della dashboard (con il conteggio) e una pagina che si apre da **Vedi l'elenco**. Apri la nota, rivedila e firmala.
+Le tue note ancora da firmare le trovi in **Note da firmare**: un riquadro della dashboard (con il conteggio) e una pagina che si apre da **Vedi l'elenco**. Apri la nota, rivedila e firmala. Se una bozza è su un paziente che non vedi più (ad esempio perché il medico di riferimento è cambiato), resta nell'elenco con l'etichetta «paziente non più visibile» e senza il collegamento alla cartella. La apri dall'elenco e ne leggi il testo; puoi solo firmarla (con **Conferma la firma**) o annullarla con un motivo, anche se non è abbandonata. Dopo la firma non potrai più aprirla né annullarla, e il resto della cartella di quel paziente non si apre.
 
 #### Diagnosi e prescrizioni
 
-Le **diagnosi** registrano cosa hai riscontrato, con il dente quando serve; quelle attive entrano nella fotografia di ogni episodio. Le **prescrizioni** raccolgono farmaci, dosaggi e durata: sono le *terapie in corso* che la scheda di seduta ti mostra fra gli alert.
+Le **diagnosi** registrano cosa hai riscontrato, con il dente quando serve; quelle attive entrano nella fotografia di ogni episodio. Le **prescrizioni** raccolgono farmaco, dosaggio, frequenza e durata: sono le *terapie in corso*, e quelle attive e non scadute entrano anch'esse nella fotografia dell'episodio.
+
+Gli **alert** della scheda di seduta non vengono dalle prescrizioni, ma dall'anamnesi: allergie, terapia anticoagulante o con bisfosfonati, cardiopatia e le voci segnate come gravi. Una terapia che deve comparire fra gli alert va quindi registrata anche nell'anamnesi.
 
 #### I documenti
 
@@ -1487,7 +1657,7 @@ Apri i documenti di *Marco Rossi*, aprine uno, poi carica un file qualsiasi come
 
 <a id="lezione-analisi-ai-radiografie"></a>
 
-### 6.6 Analisi AI delle radiografie
+### 6.7 Analisi AI delle radiografie
 
 *Lanciare l'analisi di un'ortopanoramica e rivederla da medico.*
 
@@ -1724,9 +1894,9 @@ Apri il magazzino, trova un prodotto in rosso e registra un **carico** che lo ri
 
 *Prezzi, durate, denti ammessi, effetto sul dente e default per condizione.*
 
-![Il listino, con categorie, prezzi, durate e default per condizione.](img/academy/33-prestazioni.png)
+![Il listino, con categorie, prezzi, durate e lo stato che ogni prestazione lascia sul dente.](img/academy/33-prestazioni.png)
 
-*Il listino, con categorie, prezzi, durate e default per condizione.*
+*Il listino, con categorie, prezzi, durate e lo stato che ogni prestazione lascia sul dente.*
 
 Il listino è l'elenco delle prestazioni dello studio: nome, prezzo, IVA, durata e regole cliniche. Da lui dipendono piani di cura, preventivi, agenda e odontogramma.
 
@@ -1883,7 +2053,7 @@ Se manca una delle tre il Copilot resta amministrativo, e il messaggio di apertu
 
 - *Quali appuntamenti ho oggi? Segnalami le allerte cliniche.*
 - *Riassumimi anamnesi, diagnosi aperte e piano di cura di Luca Romano.*
-- *Quali denti di Elena Mancini hanno carie in odontogramma?*
+- *Quali denti di Alessandro Neri hanno carie in odontogramma?*
 - *Luca Romano prende anticoagulanti e deve fare un impianto sul 36: cosa devo verificare prima?*
 
 Le risposte citano i dati della cartella. Quando un dato manca (per esempio il nome dell'anticoagulante) il Copilot lo dice e lo chiede, invece di inventarlo.

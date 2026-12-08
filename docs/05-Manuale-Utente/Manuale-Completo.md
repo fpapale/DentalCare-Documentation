@@ -1,6 +1,6 @@
 # Oravelys — Sintesi del manuale
 
-> Versione 2 dicembre 2026. Generato dalle lezioni dell'**Academy**, il manuale ufficiale dentro il programma (`tools/genera_manuale.py`): per correggerlo si corregge la lezione e si rigenera. Le schermate vengono dall'ambiente dimostrativo: nomi e dati dei pazienti sono fittizi.
+> Versione 8 dicembre 2026. Generato dalle lezioni dell'**Academy**, il manuale ufficiale dentro il programma (`tools/genera_manuale.py`): per correggerlo si corregge la lezione e si rigenera. Le schermate vengono dall'ambiente dimostrativo: nomi e dati dei pazienti sono fittizi.
 
 Ogni modulo con le sue lezioni in una riga e le schermate principali. Il testo completo è nel [manuale integrale](MANUALE_UTENTE.md).
 
@@ -104,23 +104,24 @@ Ogni modulo con le sue lezioni in una riga e le schermate principali. Il testo c
 *Odontogramma, piani di cura, storico degli episodi, documenti e analisi AI.*
 
 - **[L'odontogramma](MANUALE_UTENTE.md#lezione-odontogramma)** — Superfici, condizioni del dente e legenda.
+- **[La cartella parodontale](MANUALE_UTENTE.md#lezione-cartella-parodontale)** — Esame parodontale: immissione rapida, griglia, invio al dentista e conferma.
 - **[Dal dente al piano: «Genera piano di cura»](MANUALE_UTENTE.md#lezione-genera-piano)** — Cosa viene proposto, cosa no e perché.
 - **[Il piano di cura](MANUALE_UTENTE.md#lezione-piano-di-cura)** — Stati, prestazioni, Pianifica appuntamento e prestazioni in sospeso.
 - **[Lo storico degli episodi](MANUALE_UTENTE.md#lezione-storico-episodi)** — Com'era il paziente prima di una visita, e cosa è cambiato.
 - **[Diagnosi, prescrizioni e documenti](MANUALE_UTENTE.md#lezione-diagnosi-prescrizioni-documenti)** — Il diario clinico con firma e integrazioni, le terapie in corso e i documenti del paziente.
 - **[Analisi AI delle radiografie](MANUALE_UTENTE.md#lezione-analisi-ai-radiografie)** — Lanciare l'analisi di un'ortopanoramica e rivederla da medico.
 
-![L'odontogramma con la legenda: da curare, già curato, assente.](img/academy/22-odontogramma.png)
+![L'odontogramma nella vista anatomica, con la legenda sopra il disegno.](img/academy/22-odontogramma.png)
 
-*L'odontogramma con la legenda: da curare, già curato, assente.*
+*L'odontogramma nella vista anatomica, con la legenda sopra il disegno.*
 
 ![Un piano con prestazioni in sospeso.](img/academy/09-piano-cura-in-sospeso.png)
 
 *Un piano con prestazioni in sospeso.*
 
-![Un episodio: odontogramma prima e dopo, cambiamenti e riepilogo.](img/academy/21-storico-episodi.png)
+![Un episodio: odontogramma prima e dopo e cambiamenti.](img/academy/21-storico-episodi.png)
 
-*Un episodio: odontogramma prima e dopo, cambiamenti e riepilogo.*
+*Un episodio: odontogramma prima e dopo e cambiamenti.*
 
 ## 7. Amministrazione
 
@@ -145,9 +146,9 @@ Ogni modulo con le sue lezioni in una riga e le schermate principali. Il testo c
 
 *Registra contatto: il testo del promemoria, da copiare o da inviare per e-mail o WhatsApp.*
 
-![Il listino, con categorie, prezzi, durate e default per condizione.](img/academy/33-prestazioni.png)
+![Il listino, con categorie, prezzi, durate e lo stato che ogni prestazione lascia sul dente.](img/academy/33-prestazioni.png)
 
-*Il listino, con categorie, prezzi, durate e default per condizione.*
+*Il listino, con categorie, prezzi, durate e lo stato che ogni prestazione lascia sul dente.*
 
 ## 8. Copilot AI
 

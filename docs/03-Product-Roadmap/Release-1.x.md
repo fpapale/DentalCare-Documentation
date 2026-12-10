@@ -71,7 +71,7 @@ DentalCare non può. Al termine di Release 1.x, sì.
 ### Identità, accessi e usabilità operativa
 - **MFA** per professionisti e amministratori.
 - **Segregazione dei ruoli verificata lato server** — ✅ **Fatta (dev, #42, #44, #62)**: `AccessScopeService` per visibilità pazienti e `/api/appointments/*/session/**` protetto da `CLINICAL_WRITE_ROLES` (la segreteria non può firmare atti clinici).
-- **Relazione di cura** come criterio di autorizzazione.
+- **Relazione di cura** come criterio di autorizzazione — ✅ **in collaudo (#24, 0.6.4)**: con la visibilità «per medico» il confine sui dati clinici (cartella, odontogramma, anamnesi, episodi, diagnosi, prescrizioni, documenti, piani, seduta) è deciso dal server, con 404 per il medico che non è di riferimento e non ha un appuntamento con il paziente; l'igienista vede chi tratta. Il menu «Anteprima ruolo» non cambia l'autore di un atto (#25). Restano aperte tre vie (#181–#183). Dettaglio in [07-Security](../04-Architecture-Handbook/07-Security.md).
 - **Merge dei duplicati** paziente con approvazione e audit.
 - **Layout tablet 10" e mobile** — ✅ **Fatta (dev, #72)**: menu con etichette da `md`, logout sempre visibile,
   target touch; menu riducibile alle icone e pannello destro nascondibile.

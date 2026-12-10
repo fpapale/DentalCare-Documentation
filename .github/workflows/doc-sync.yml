@@ -1,0 +1,137 @@
+# Allineamento automatico della documentazione ai rilasci in collaudo dei sottoprogetti dentalcare-*.
+# Come funziona, impostazione una tantum e come aggiungere un sottoprogetto: doc-sync/README.md.
+#
+# Il repo è PUBBLICO: questo workflow non stampa nel log né output del modello né output di graphify sul codice,
+# non ha trigger da pull request (i secret non sono raggiungibili da fork) e non fa commit su main: apre una PR.
+name: Allineamento documentazione (doc-sync)
+
+on:
+  # Inviato dai workflow di rilascio dei sottoprogetti (passo «Notifica alla documentazione»).
+  repository_dispatch:
+    types: [rilascio-collaudo]
+  # Primo giorno del mese, 05:30 UTC: chiude lo storico del mese precedente (e recupera rilasci non documentati).
+  schedule:
+    - cron: '30 5 1 * *'
+  workflow_dispatch:
+    inputs:
+      modalita:
+        description: 'rilascio = documenta i rilasci non ancora documentati; chiusura-mese = sintesi del mese'
+        type: choice
+        options: [rilascio, chiusura-mese]
+        default: rilascio
+      sottoprogetto:
+        description: 'Facoltativo: solo questo sottoprogetto (es. dentalcare-core)'
+        required: false
+      da_commit:
+        description: 'Facoltativo, con sottoprogetto: documenta da questo commit invece che da doc-sync/stato.json'
+        required: false
+      mese:
+        description: 'Facoltativo, per chiusura-mese: AAAA-MM (predefinito: il mese precedente)'
+        required: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+# Un giro alla volta: ogni giro documenta TUTTI i sottoprogetti con un delta, quindi un evento saltato
+# perché un altro era in coda viene recuperato dal giro successivo.
+concurrency:
+  group: doc-sync
+  cancel-in-progress: false
+
+env:
+  RAMO_PR: doc-sync/automatico
+  GRAPHIFY_VERSION: '0.9.121'
+
+jobs:
+  doc-sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          # Nessuna credenziale salvata nel clone: il modello non può fare push. Il push lo fa solo apri-pr.sh.
+          persist-credentials: false
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Strumenti (Claude Code, Graphify, python-docx)
+        run: |
+          npm install -g @anthropic-ai/claude-code >/dev/null
+          pip install --quiet "graphifyy[anthropic,sql]==${GRAPHIFY_VERSION}" python-docx
+          claude --version
+          graphify --version
+
+      - name: Modalità
+        id: modo
+        env:
+          EVENTO: ${{ github.event_name }}
+          SCELTA: ${{ github.event.inputs.modalita }}
+        run: |
+          if [ "$EVENTO" = "schedule" ]; then m=chiusura-mese; else m="${SCELTA:-rilascio}"; fi
+          echo "modalita=$m" >> "$GITHUB_OUTPUT"
+          echo "Modalità: $m"
+
+      - name: Ramo della PR
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash doc-sync/scripts/ramo.sh
+
+      - name: Delta dei sottoprogetti
+        id: prep
+        env:
+          SYNC_TOKEN: ${{ secrets.DOCS_SYNC_TOKEN }}
+          MODALITA: ${{ steps.modo.outputs.modalita }}
+          SOTTOPROGETTO: ${{ github.event.inputs.sottoprogetto || github.event.client_payload.solo }}
+          DA_COMMIT: ${{ github.event.inputs.da_commit }}
+          MESE: ${{ github.event.inputs.mese }}
+        run: python3 doc-sync/scripts/prepara.py
+
+      - name: Skill doc-sync (Claude Code)
+        if: steps.prep.outputs.da_fare == 'true'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          MODELLO: ${{ vars.DOC_SYNC_MODEL }}
+          MODALITA: ${{ steps.modo.outputs.modalita }}
+        run: |
+          modello=()
+          [ -n "$MODELLO" ] && modello=(--model "$MODELLO")
+          prompt="Esegui la skill doc-sync (.claude/skills/doc-sync/SKILL.md) in modalità ${MODALITA}, con il lavoro descritto in .doc-sync-run/lavoro.json. Lavori senza nessuno che possa rispondere: non fare domande, decidi seguendo la skill e il README, e scrivi ogni dubbio nel riepilogo .doc-sync-run/riepilogo.md."
+          # L'output del modello può citare codice privato: va in un file, non nel log pubblico.
+          claude -p "$prompt" "${modello[@]}" \
+            --permission-mode acceptEdits \
+            --allowedTools "Read,Write,Edit,Glob,Grep,Bash(git -C:*),Bash(git log:*),Bash(git diff:*),Bash(git show:*),Bash(python3 tools/genera_manuale.py:*),Bash(ls:*),Bash(date:*)" \
+            --disallowedTools "WebFetch,WebSearch,Bash(git push:*),Bash(git commit:*),Bash(curl:*),Bash(gh:*)" \
+            --max-turns 300 \
+            --output-format json > .doc-sync-run/claude.json || { echo "Claude Code non ha finito il lavoro."; }
+          python3 -c "import json;d=json.load(open('.doc-sync-run/claude.json'));print('turni:',d.get('num_turns'),'costo USD:',d.get('total_cost_usd'),'errore:',d.get('is_error'))" || true
+
+      - name: Grafo della documentazione (Graphify)
+        if: steps.prep.outputs.da_fare == 'true'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GRAPHIFY_MODEL: ${{ vars.GRAPHIFY_MODEL }}
+        run: bash doc-sync/scripts/grafo-documentazione.sh
+
+      - name: Grafi del codice (privati, nel repo del grafo)
+        if: steps.prep.outputs.sottoprogetti != ''
+        env:
+          SYNC_TOKEN: ${{ secrets.DOCS_SYNC_TOKEN }}
+        run: bash doc-sync/scripts/grafo-codice.sh "${{ steps.prep.outputs.sottoprogetti }}"
+
+      - name: PR
+        if: steps.prep.outputs.da_fare == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MODALITA: ${{ steps.modo.outputs.modalita }}
+          SOTTOPROGETTI: ${{ steps.prep.outputs.sottoprogetti }}
+        run: |
+          export MESE_CHIUSO=$(python3 -c "import json;print(json.load(open('.doc-sync-run/lavoro.json'))['mese'])")
+          bash doc-sync/scripts/apri-pr.sh

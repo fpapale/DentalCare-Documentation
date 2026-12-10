@@ -1,0 +1,116 @@
+{
+  "_nota": "Sottoprogetti allineati da doc-sync. Per aggiungerne uno: una voce qui, una riga in stato.json, il passo di notifica nel suo workflow di rilascio (doc-sync/README.md).",
+  "sottoprogetti": {
+    "dentalcare-core": {
+      "repo": "fpapale/dentalcare",
+      "ramo": "staging",
+      "nome": "Oravelys (DentalCare Pro), gestionale e cartella clinica",
+      "rilascio": "Deploy Collaudo (COLL), .github/workflows/deploy-coll.yml",
+      "fonti_di_verita": [
+        "directives/versioni.md",
+        "directives/proposte-modifiche.md",
+        "backend/src/main/resources/academy/v1"
+      ],
+      "manuale_generato": true,
+      "sezioni_consolidate": [
+        "docs/03-Product-Roadmap",
+        "docs/04-Architecture-Handbook",
+        "docs/05-Manuale-Utente",
+        "docs/06-Compliance"
+      ]
+    },
+    "dentalcare-clinical-knowledge": {
+      "repo": "fpapale/dentalcare-clinical-knowledge",
+      "ramo": "staging",
+      "nome": "DentalCare Clinical Knowledge (DCK/CKM), componente Clinical Knowledge di CLIPS",
+      "rilascio": "Deploy Collaudo CKM (COLL), .github/workflows/deploy-coll.yml",
+      "fonti_di_verita": [
+        "AnalysisFunctionLLM/README.md",
+        "AnalysisFunctionLLM/docs/analisi-funzionale.md",
+        "AnalysisFunctionLLM/docs/progettazione-tecnica.md",
+        "AnalysisFunctionLLM/docs/deploy-ci-cd.md"
+      ],
+      "manuale_generato": false,
+      "sezioni_consolidate": [
+        "docs/03-Product-Roadmap/Progetti/CLIPS-AnalysisFunctionLLM.md",
+        "docs/03-Product-Roadmap/Progetti/2026-11-12-fase-4-clinical-intelligence.md",
+        "docs/04-Architecture-Handbook/17-Clinical-Event-Model-and-Predictive-AI.md",
+        "docs/06-Compliance"
+      ]
+    },
+    "dentalcare-theme": {
+      "repo": "fpapale/dentalcare-theme",
+      "ramo": "main",
+      "nome": "Tema grafico Oravelys condiviso",
+      "rilascio": "push su main (non ha un collaudo)",
+      "fonti_di_verita": [
+        "README.md",
+        "CHANGELOG.md"
+      ],
+      "manuale_generato": false,
+      "sezioni_consolidate": [
+        "docs/04-Architecture-Handbook/03-Frontend.md"
+      ]
+    },
+    "dentalcare-gaia-chairside": {
+      "repo": "fpapale/dentalcare-gaia-chairside",
+      "ramo": "main",
+      "nome": "Gaia, assistente vocale alla poltrona (Chairside Voice Agent)",
+      "rilascio": "push su main: Build Gaia LAN image, .github/workflows/images.yaml (non ha un collaudo separato)",
+      "fonti_di_verita": [
+        "README.md",
+        "docs/IMPLEMENTAZIONE_STATO.md",
+        "docs/PIANO_IMPLEMENTAZIONE.md",
+        "docs/ASO_E_GAIA_IN_DENTALCARE.md",
+        "docs/spec"
+      ],
+      "manuale_generato": false,
+      "sezioni_consolidate": [
+        "docs/03-Product-Roadmap/Chairside-Voice-Agent-Spec.md",
+        "docs/04-Architecture-Handbook/04-AI.md",
+        "docs/06-Compliance/inventario-flussi-ai-per-dpo.md"
+      ]
+    },
+    "llm-ner-gateway": {
+      "repo": "fpapale/llm-ner-gateway",
+      "ramo": "main",
+      "nome": "LLM NER Gateway, confine di privacy verso i modelli linguistici",
+      "rilascio": "push su main (aggiornamento del server con scripts/update-llm-gateway.sh; nessun workflow di rilascio)",
+      "fonti_di_verita": [
+        "README.md",
+        "PROGETTAZIONE_ESECUTIVA.md",
+        "RELAZIONE_MODELLO_DENTALCARE.md",
+        "direttiva-llm-ner-gateway-e-demo.md"
+      ],
+      "manuale_generato": false,
+      "sezioni_consolidate": [
+        "docs/04-Architecture-Handbook/14-LLM-NER-Gateway.md",
+        "docs/04-Architecture-Handbook/04-AI.md",
+        "docs/06-Compliance/inventario-flussi-ai-per-dpo.md"
+      ]
+    },
+    "dentalcare-skedul-ai": {
+      "repo": "fpapale/dentalcare-skedul-ai",
+      "ramo": "staging",
+      "nome": "SkedulAI, ottimizzatore dell'agenda (servizio OR-Tools)",
+      "rilascio": "push su staging: Notifica alla documentazione, .github/workflows/notifica-documentazione.yml (il deploy del container in collaudo arriva con la fase 2)",
+      "fonti_di_verita": [
+        "optimizer/README.md",
+        "optimizer/CHANGELOG.md",
+        "optimizer/docs/contratto-v1.md",
+        "docs/superpowers/specs/2026-12-09-ottimizzatore-agenda-design.md"
+      ],
+      "manuale_generato": false,
+      "sezioni_consolidate": [
+        "docs/03-Product-Roadmap",
+        "docs/04-Architecture-Handbook/02-Backend.md",
+        "docs/04-Architecture-Handbook/09-Deployment.md"
+      ]
+    }
+  },
+  "grafo_codice": {
+    "_nota": "I grafi del codice sono privati: stanno nel ramo graphify del repo privato, mai in questo repo pubblico.",
+    "repo": "fpapale/dentalcare",
+    "ramo": "graphify"
+  }
+}

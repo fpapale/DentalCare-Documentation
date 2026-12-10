@@ -1,0 +1,39 @@
+{
+  "_nota": "Ultimo commit documentato per ogni sottoprogetto. Lo aggiorna solo doc-sync, nella stessa PR che documenta il delta.",
+  "dentalcare-core": {
+    "commit": "b979fcfc130ac9509b1f82924cea23d44d453562",
+    "versione": "0.6.5",
+    "documentato_il": "2026-12-02",
+    "nota": "0.6.4 (confine per medico #24, Anteprima ruolo #25) e 0.6.5 (intestazione responsive, manuale rigenerato)"
+  },
+  "dentalcare-clinical-knowledge": {
+    "commit": "042cb54e5a6408411e9e08feba17c52678726259",
+    "versione": null,
+    "documentato_il": "2026-12-02",
+    "nota": "base Guida_DentalCare_Pro allineata alle lezioni di Oravelys 0.6.4 e 0.6.5 (#25)"
+  },
+  "dentalcare-theme": {
+    "commit": "5aee39b042a4fe0f714c69b348864dce749035bb",
+    "versione": "1.0.0",
+    "documentato_il": "2026-12-02",
+    "nota": "solo l'avviso doc-sync dopo il rilascio; nessun impatto sulla documentazione"
+  },
+  "dentalcare-gaia-chairside": {
+    "commit": "342b224915118e003953cc0cbdbedbb4f68de58a",
+    "versione": "0.1.0",
+    "documentato_il": "2026-12-02",
+    "nota": "solo l'avviso doc-sync a ogni rilascio; nessun impatto sulla documentazione"
+  },
+  "llm-ner-gateway": {
+    "commit": "621b06de729945a455b77d67b6358f2e89d74ed1",
+    "versione": "0.1.0-SNAPSHOT",
+    "documentato_il": "2026-12-02",
+    "nota": "solo l'avviso doc-sync a ogni rilascio; nessun impatto sulla documentazione"
+  },
+  "dentalcare-skedul-ai": {
+    "commit": "ea1102b0daa3fea837c9b41c9a0ee7048d224fc2",
+    "versione": "0.1.0",
+    "documentato_il": "2026-12-10",
+    "nota": "punto di partenza: la scheda documenta la fase 1 (il motore) come unita in main"
+  }
+}

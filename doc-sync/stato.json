@@ -29,5 +29,11 @@
     "versione": "0.1.0-SNAPSHOT",
     "documentato_il": "2026-12-02",
     "nota": "solo l'avviso doc-sync a ogni rilascio; nessun impatto sulla documentazione"
+  },
+  "dentalcare-skedul-ai": {
+    "commit": "ea1102b0daa3fea837c9b41c9a0ee7048d224fc2",
+    "versione": "0.1.0",
+    "documentato_il": "2026-12-10",
+    "nota": "punto di partenza: la scheda documenta la fase 1 (il motore) come unita in main"
   }
 }

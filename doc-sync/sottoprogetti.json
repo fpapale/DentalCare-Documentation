@@ -88,6 +88,24 @@
         "docs/04-Architecture-Handbook/04-AI.md",
         "docs/06-Compliance/inventario-flussi-ai-per-dpo.md"
       ]
+    },
+    "dentalcare-skedul-ai": {
+      "repo": "fpapale/dentalcare-skedul-ai",
+      "ramo": "staging",
+      "nome": "SkedulAI, ottimizzatore dell'agenda (servizio OR-Tools)",
+      "rilascio": "push su staging: Notifica alla documentazione, .github/workflows/notifica-documentazione.yml (il deploy del container in collaudo arriva con la fase 2)",
+      "fonti_di_verita": [
+        "optimizer/README.md",
+        "optimizer/CHANGELOG.md",
+        "optimizer/docs/contratto-v1.md",
+        "docs/superpowers/specs/2026-12-09-ottimizzatore-agenda-design.md"
+      ],
+      "manuale_generato": false,
+      "sezioni_consolidate": [
+        "docs/03-Product-Roadmap",
+        "docs/04-Architecture-Handbook/02-Backend.md",
+        "docs/04-Architecture-Handbook/09-Deployment.md"
+      ]
     }
   },
   "grafo_codice": {

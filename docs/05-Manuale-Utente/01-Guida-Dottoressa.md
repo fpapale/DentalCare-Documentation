@@ -1,6 +1,6 @@
 # Oravelys — Guida per il medico e l'igienista
 
-> Versione 5 dicembre 2026. Generato dalle lezioni dell'**Academy**, il manuale ufficiale dentro il programma (`tools/genera_manuale.py`): per correggerlo si corregge la lezione e si rigenera. Le schermate vengono dall'ambiente dimostrativo: nomi e dati dei pazienti sono fittizi.
+> Versione 9 dicembre 2026. Generato dalle lezioni dell'**Academy**, il manuale ufficiale dentro il programma (`tools/genera_manuale.py`): per correggerlo si corregge la lezione e si rigenera. Le schermate vengono dall'ambiente dimostrativo: nomi e dati dei pazienti sono fittizi.
 
 Il percorso dice cosa fare e in che ordine; le lezioni che richiama seguono, nell'ordine in cui compaiono. Il resto è nel [manuale integrale](MANUALE_UTENTE.md).
 
@@ -219,6 +219,16 @@ La dashboard è la prima schermata dopo l'accesso: in un colpo d'occhio dice com
 
 Compare solo quando c'è qualcosa da fare: i pazienti a cui va comunicata una **prenotazione**, uno **spostamento** o una **cancellazione** e che nessuno ha ancora avvisato. Ci finiscono le operazioni fatte da **Giulia** al telefono (l'e-mail l'ha già mandata lei: resta da decidere WhatsApp) e quelle per cui qualcuno ha scelto «Più tardi». **Avvisa** apre la finestra [Avvisa il paziente](MANUALE_UTENTE.md#lezione-gestire-appuntamenti); se gli avvisi sono più d'uno, **Avvisa uno dopo l'altro** li propone in fila.
 
+#### Note da firmare, Da confermare, Restituite
+
+Medici, igienisti e titolare trovano, sotto *Da avvisare* e prima degli indicatori, fino a tre riquadri. Ognuno compare solo quando c'è qualcosa dentro, con il conteggio, e **Vedi l'elenco** apre la pagina con l'elenco:
+
+- **Note da firmare**: le tue note cliniche ancora in bozza. Il riquadro dice anche quante sono *abbandonate* e quante sono su pazienti che non vedi più. Firmarle resta sempre un tuo gesto: [Diagnosi, prescrizioni e documenti](#lezione-diagnosi-prescrizioni-documenti).
+- **Da confermare**: gli atti inviati per la conferma; oggi sono gli esami parodontali, di solito inviati dall'igienista. Nell'elenco vedi paziente, seduta, chi l'ha preparato e da quanti giorni aspetta; il clic apre la linguetta *Parodontale* del paziente. Finché non lo confermi l'esame resta *non confermato*: [La cartella parodontale](#lezione-cartella-parodontale).
+- **Restituite**: gli atti che hai preparato e che ti sono stati restituiti, con chi li ha restituiti, quando e il motivo. Se non vedi più la cartella di quel paziente, l'atto non si apre da qui.
+
+Se il programma non riesce a controllarli, al posto del riquadro compare un avviso ambra («Impossibile controllare…») con **Vedi l'elenco**.
+
 #### Prossimi appuntamenti
 
 L'elenco degli appuntamenti da ora in poi, con orario, paziente, prestazione, poltrona e stato. Le icone avvisano di un'**allerta clinica** (⚠; la segreteria vede solo l'icona neutra *Allerta clinica*, senza dettagli), di una terapia in corso o di una **visita di controllo scaduta**. I pulsanti *Programmato*, *Confermato*, *Presente* filtrano l'elenco per stato.
@@ -297,7 +307,13 @@ La scheda paziente raccoglie tutto ciò che riguarda una persona, diviso in sche
 
 Quando apri un paziente, medici, igienisti e il titolare partono dalla **Cartella Clinica**; chi non vede le schede cliniche, come la segreteria, dalla **Panoramica**. Se arrivi da un appuntamento si apre la Panoramica, con l'appuntamento evidenziato.
 
-In testa, accanto al nome, compaiono le **allerte** (per esempio un'allergia) e, quando c'è, l'episodio aperto: *Visita in corso* o *Contatto aperto*.
+In testa, accanto al nome, compaiono le **allerte** e, quando c'è, l'episodio aperto: *Visita in corso* o *Contatto aperto*.
+
+Chi vede l'anamnesi trova in testa anche le **allergie**, con colore, icona e testo:
+
+- in rosso, **ogni allergia attiva** dell'anamnesi, con la nota del paziente: *Allergia: Clorexidina (orticaria)*. Prima le allergie più gravi. Se la nota è lunga si accorcia con «…» (oltre 40 caratteri; il limite lo cambia il titolare o l'amministratore in Impostazioni → Sistema, e vale sul dispositivo su cui lo salva): per leggerla intera passa col mouse sull'allergia o toccala;
+- in ambra, *Anamnesi non compilata*: il paziente non ha ancora un'anamnesi, e le allergie non si conoscono. Va raccolta prima di anestesie e prescrizioni;
+- in grigio, *Nessuna allergia registrata*: l'anamnesi c'è, senza allergie. Passa col mouse sulla scritta o toccala per vedere la data dell'anamnesi.
 
 #### Gli appuntamenti del paziente
 
@@ -334,6 +350,8 @@ L'anamnesi è la storia medica del paziente. In Oravelys è organizzata per cate
 
 Alcune voci sono marcate come **allerta**: allergie (penicillina, lattice, anestetico), anticoagulanti, bifosfonati, diabete, patologie cardiache. Una voce d'allerta non resta chiusa nell'anamnesi: compare in testa alla scheda paziente, nella dashboard, nell'agenda e soprattutto nella **scheda di seduta**, sopra ogni altra cosa. È il modo per non dimenticarla quando conta.
 
+In testa alla scheda paziente compaiono inoltre **tutte** le allergie attive, anche quelle che non sono allerte, ognuna con la sua nota: lo spiega [La scheda paziente](#lezione-scheda-paziente).
+
 #### Da sapere
 
 - Ogni salvataggio conserva la versione precedente: l'anamnesi ha una sua storia.
@@ -349,9 +367,9 @@ Apri l'anamnesi di *Marco Rossi*, aggiungi un'allergia al lattice e salva. Poi g
 
 *Superfici, condizioni del dente e legenda.*
 
-![L'odontogramma con la legenda: da curare, già curato, assente.](img/academy/22-odontogramma.png)
+![L'odontogramma nella vista anatomica, con la legenda sopra il disegno.](img/academy/22-odontogramma.png)
 
-*L'odontogramma con la legenda: da curare, già curato, assente.*
+*L'odontogramma nella vista anatomica, con la legenda sopra il disegno.*
 
 L'odontogramma è la mappa dei denti del paziente, in notazione **FDI** (11-18, 21-28, 31-38, 41-48; i decidui con l'apposito interruttore).
 
@@ -360,7 +378,7 @@ L'odontogramma è la mappa dei denti del paziente, in notazione **FDI** (11-18, 
 #### Due gesti
 
 - **Clic su una superficie** (occlusale, mesiale, distale, vestibolare, linguale o palatale) per segnare **carie**, **otturazione** o **sano** su quella superficie. Su incisivi e canini la superficie occlusale si chiama **incisale**.
-- **Clic sul pallino** in alto a destra del dente per le condizioni del **dente intero**: corona, mancante, estratto, impianto, **ponte (pilastro)**, **ponte (elemento intermedio)**, **trattamento endodontico**, da estrarre. **Incluso** sta nel gruppo *Assente o non erotto*.
+- **Clic sul pallino** in alto a destra del dente per le condizioni del **dente intero**: corona, mancante, estratto, impianto, **ponte (pilastro)**, **ponte (elemento intermedio)**, **trattamento endodontico**, da estrarre. C'è anche **incluso**, che nella legenda sta fra gli *assenti o non erotti*.
 
 Nella vista anatomica i gesti sono gli stessi: tocchi la superficie nel disegno, oppure il dente fuori dalle superfici, per esempio sulla radice, per il **dente intero**.
 
@@ -527,7 +545,17 @@ Gli impianti hanno un riquadro a parte, in numeri.
 
 #### I dati per la classificazione
 
-In fondo alla pagina, il riquadro **Dati per la classificazione**: **fumo** (con le sigarette al giorno), **diabete** con **HbA1c** e la data dell'esame del sangue. Possono scriverli sia l'igienista sia il medico. Sono facoltativi: finché nessuno li scrive restano «non noto», e il programma non li ricava dall'anamnesi. La perdita ossea radiografica e i denti persi per parodontite li scrive solo il dentista.
+In fondo alla pagina, il riquadro **Dati per la classificazione**: **fumo** (con le sigarette al giorno), **diabete** con **HbA1c** e la data dell'esame del sangue. Possono scriverli sia l'igienista sia il medico. Sono facoltativi: finché nessuno li scrive restano «non noto». La perdita ossea radiografica e i denti persi per parodontite li scrive solo il dentista.
+
+Sotto **Fumo** e **Diabete** vedi che cosa dice l'anamnesi in vigore: la voce e la data in cui è stata registrata. Se l'anamnesi non ha la voce leggi «In anamnesi nessuna voce sul fumo» (o di diabete): non vuol dire «mai» né «no», perché l'anamnesi non ha una voce per chi non fuma o non è diabetico.
+
+Il programma non riporta nulla da solo. Il pulsante **Riporta dall'anamnesi** mette nel campo il valore della voce: *Fumatore attivo* → «attuale», *Ex fumatore* → «ex», *Diabete tipo 1*, *tipo 2* o *non specificato* → «sì». Il valore si registra con **Salva i dati**, insieme a chi l'ha riportato, quando e da quale versione dell'anamnesi. Se poi cambi il campo a mano, il dato torna scritto da te. Se nel frattempo l'anamnesi è cambiata, il programma non salva e te lo dice: controlla e riporta di nuovo.
+
+Sigarette al giorno e HbA1c si scrivono sempre a mano: l'anamnesi non le ha. Con «ex» le sigarette al giorno vanno cancellate.
+
+Non si riportano: la sigaretta elettronica, perché la classificazione conta le sigarette; gli antidiabetici senza una voce di diabete (chiedi al paziente perché li assume); *Fumatore attivo* ed *Ex fumatore* segnati insieme (chiarisci con il paziente e aggiorna l'anamnesi). Se la voce è stata registrata dopo la data dell'esame, il programma te lo segnala: riportala solo se valeva già allora. Su un esame già confermato quell'avviso compare sotto il campo, non fra i Controlli.
+
+Se l'esame e l'anamnesi non coincidono, per esempio «mai» nell'esame e *Fumatore attivo* in anamnesi, fra i **Controlli** del riepilogo compare un avviso con i due valori e le date. «Non noto», un campo vuoto o una voce assente non sono differenze. L'avviso non blocca e non corregge nulla: chiarisci con il paziente, poi correggi l'esame o aggiorna l'anamnesi dalla sua scheda. L'esame non cambia mai l'anamnesi.
 
 #### La classificazione
 
@@ -536,8 +564,8 @@ La classificazione (EFP/AAP 2017) la sceglie solo il dentista, a mano: prima la 
 #### Dall'igienista al medico
 
 1. L'igienista prepara l'esame e preme **Invia al dentista**, con una nota se vuole. Se ci sono controlli che bloccano (denti da dichiarare, siti senza sondaggio) l'invio non parte e la finestra li elenca. Prima di confermare il dentista può correggere un valore nella griglia: il programma tiene chi l'ha cambiato e il valore di prima, e lo storico si vede in fondo alla pagina. Fino alla conferma l'esame resta *non confermato*. Finché l'esame è in attesa l'igienista può **Ritirarlo**: torna in bozza. Una bozza si può **Scartare**: lo scarto non cancella nulla, l'esame resta in archivio come «scartato».
-2. Il medico apre l'esame (ne trova l'elenco nella pagina **Da confermare**: dal cruscotto, il riquadro *Da confermare* ha il collegamento **Vedi l'elenco**) e preme **Conferma l'esame**. È una conferma in due passi.
-   - **Passo 1, riepilogo e controlli.** Leggi il riepilogo e la nota dell'igienista. Se ci sono controlli che bloccano (denti da dichiarare, siti senza sondaggio) non si va avanti. Gli altri controlli sono avvisi: sanguinamento non valutato, giri di recessione, forcazioni, placca o mobilità non chiusi, mobilità degli impianti non valutata. Premi **Ho controllato: avanti**.
+2. Il medico apre l'esame (ne trova l'elenco nella pagina **Da confermare**: dalla dashboard, il riquadro *Da confermare* ha il collegamento **Vedi l'elenco**) e preme **Conferma l'esame**. È una conferma in due passi.
+   - **Passo 1, riepilogo e controlli.** Leggi il riepilogo e la nota dell'igienista. Se ci sono controlli che bloccano (denti da dichiarare, siti senza sondaggio) non si va avanti. Gli altri controlli sono avvisi: sanguinamento non valutato, giri di recessione, forcazioni, placca o mobilità non chiusi, mobilità degli impianti non valutata, fumo o diabete diversi dall'anamnesi. Premi **Ho controllato: avanti**.
    - **Passo 2, classificazione.** Puoi premere **Esprimi ora la classificazione** o lasciarla per dopo. Poi **Conferma l'esame**.
 3. Se qualcosa non torna, il medico preme **Restituisci** e scrive il motivo: l'esame torna all'igienista con quel motivo.
 
@@ -563,7 +591,7 @@ Nell'**odontogramma anatomico** compare una **P** viola sul dente che, nell'**ul
 
 - Il **sanguinamento 0-1-2**: il significato dei tre valori è **in attesa di conferma** (lo dice la legenda della griglia). Nell'indice contano sia l'1 sia il 2.
 - I **disegni** dei denti sono illustrativi: non sono la radice del paziente.
-- In questa versione non c'è intelligenza artificiale nella cartella parodontale. Misure e classificazione le scrivi tu; il programma fa solo i conti (indici, perdita di attacco) e i controlli di completezza, e non propone diagnosi, stadio o grado.
+- In questa versione non c'è intelligenza artificiale nella cartella parodontale. Misure e classificazione le scrivi tu; il programma fa solo i conti (indici, perdita di attacco), i controlli di completezza e il confronto di fumo e diabete con l'anamnesi, e non propone diagnosi, stadio o grado.
 - L'odontogramma non cambia da solo: se il tuo esame mostra differenze, il riepilogo le elenca (**Differenze dall'odontogramma**) e ti porta alla linguetta **Odontogramma**.
 
 #### Prova nel programma
@@ -851,9 +879,9 @@ Apri la seduta di *Silvia Conti*. Non ci sono prestazioni previste: aggiungine u
 
 *Com'era il paziente prima di una visita, e cosa è cambiato.*
 
-![Un episodio: odontogramma prima e dopo, cambiamenti e riepilogo.](img/academy/21-storico-episodi.png)
+![Un episodio: odontogramma prima e dopo e cambiamenti.](img/academy/21-storico-episodi.png)
 
-*Un episodio: odontogramma prima e dopo, cambiamenti e riepilogo.*
+*Un episodio: odontogramma prima e dopo e cambiamenti.*
 
 Lo **storico degli episodi** risponde a una domanda che la cartella da sola non sa rispondere: *com'era il paziente prima di quella visita, e cosa è cambiato?*
 
@@ -1201,7 +1229,7 @@ Se manca una delle tre il Copilot resta amministrativo, e il messaggio di apertu
 
 - *Quali appuntamenti ho oggi? Segnalami le allerte cliniche.*
 - *Riassumimi anamnesi, diagnosi aperte e piano di cura di Luca Romano.*
-- *Quali denti di Elena Mancini hanno carie in odontogramma?*
+- *Quali denti di Alessandro Neri hanno carie in odontogramma?*
 - *Luca Romano prende anticoagulanti e deve fare un impianto sul 36: cosa devo verificare prima?*
 
 Le risposte citano i dati della cartella. Quando un dato manca (per esempio il nome dell'anticoagulante) il Copilot lo dice e lo chiede, invece di inventarlo.

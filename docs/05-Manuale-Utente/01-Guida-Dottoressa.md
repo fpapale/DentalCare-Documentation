@@ -1,6 +1,6 @@
 # Oravelys — Guida per il medico e l'igienista
 
-> Versione 9 dicembre 2026. Generato dalle lezioni dell'**Academy**, il manuale ufficiale dentro il programma (`tools/genera_manuale.py`): per correggerlo si corregge la lezione e si rigenera. Le schermate vengono dall'ambiente dimostrativo: nomi e dati dei pazienti sono fittizi.
+> Versione 10 dicembre 2026. Generato dalle lezioni dell'**Academy**, il manuale ufficiale dentro il programma (`tools/genera_manuale.py`): per correggerlo si corregge la lezione e si rigenera. Le schermate vengono dall'ambiente dimostrativo: nomi e dati dei pazienti sono fittizi.
 
 Il percorso dice cosa fare e in che ordine; le lezioni che richiama seguono, nell'ordine in cui compaiono. Il resto è nel [manuale integrale](MANUALE_UTENTE.md).
 
@@ -221,7 +221,7 @@ Compare solo quando c'è qualcosa da fare: i pazienti a cui va comunicata una **
 
 #### Note da firmare, Da confermare, Restituite
 
-Medici, igienisti e titolare trovano, sotto *Da avvisare* e prima degli indicatori, fino a tre riquadri. Ognuno compare solo quando c'è qualcosa dentro, con il conteggio, e **Vedi l'elenco** apre la pagina con l'elenco:
+Medici, igienisti e il titolare che è anche un professionista trovano, sotto *Da avvisare* e prima degli indicatori, fino a tre riquadri. Ognuno compare solo quando c'è qualcosa dentro, con il conteggio, e **Vedi l'elenco** apre la pagina con l'elenco:
 
 - **Note da firmare**: le tue note cliniche ancora in bozza. Il riquadro dice anche quante sono *abbandonate* e quante sono su pazienti che non vedi più. Firmarle resta sempre un tuo gesto: [Diagnosi, prescrizioni e documenti](#lezione-diagnosi-prescrizioni-documenti).
 - **Da confermare**: gli atti inviati per la conferma; oggi sono gli esami parodontali, di solito inviati dall'igienista. Nell'elenco vedi paziente, seduta, chi l'ha preparato e da quanti giorni aspetta; il clic apre la linguetta *Parodontale* del paziente. Finché non lo confermi l'esame resta *non confermato*: [La cartella parodontale](#lezione-cartella-parodontale).
@@ -275,7 +275,7 @@ Quando scegli una persona diversa da te, sotto la tendina compare un avviso con 
 
 #### Da sapere
 
-La persona cambia l'interfaccia, **non i permessi**: fuori dalla chat del Copilot l'account di prova vede tutti i dati come il titolare, anche scegliendo *Segreteria*. In uno studio vero i limiti del ruolo (per esempio niente cartella clinica per la segreteria e l'assistente) li applica il server.
+La persona cambia l'interfaccia, **non i permessi**: fuori dalla chat del Copilot l'account di prova vede tutti i dati, cartella clinica compresa, anche scegliendo *Segreteria*. In uno studio vero i limiti del ruolo (per esempio niente cartella clinica per la segreteria e l'assistente) li applica il server.
 
 L'anteprima cambia **cosa vedi e come risponde il Copilot**, non **chi firma**: ciò che registri (una seduta, una nota) resta a tuo nome, come ricorda l'avviso **Le registrazioni vanno a nome di …**. In uno studio vero ognuno entra con le proprie credenziali.
 
@@ -291,7 +291,7 @@ Apri l'agenda, apri **Anteprima ruolo**, scegli **Segreteria** e guarda come cam
 
 La scheda paziente raccoglie tutto ciò che riguarda una persona, diviso in schede.
 
-**Per:** tutti. Alla segreteria non compaiono le schede cliniche: Cartella Clinica, Storico episodi, Anamnesi e Odontogramma.
+**Per:** tutti. Alla segreteria e al titolare che non è un professionista non compaiono le schede cliniche: Cartella Clinica, Storico episodi, Anamnesi, Odontogramma e Parodontale.
 
 #### Le schede
 
@@ -305,7 +305,7 @@ La scheda paziente raccoglie tutto ciò che riguarda una persona, diviso in sche
 | **Piani di Cura** | le terapie previste e il loro avanzamento |
 | **Visite di controllo**, **Preventivi**, **Documenti** | ciò che il nome dice |
 
-Quando apri un paziente, medici, igienisti e il titolare partono dalla **Cartella Clinica**; chi non vede le schede cliniche, come la segreteria, dalla **Panoramica**. Se arrivi da un appuntamento si apre la Panoramica, con l'appuntamento evidenziato.
+Quando apri un paziente, medici e igienisti (anche il titolare, se è un professionista) partono dalla **Cartella Clinica**; chi non vede le schede cliniche, come la segreteria e il titolare che non è un professionista, dalla **Panoramica**. Se arrivi da un appuntamento si apre la Panoramica, con l'appuntamento evidenziato.
 
 In testa, accanto al nome, compaiono le **allerte** e, quando c'è, l'episodio aperto: *Visita in corso* o *Contatto aperto*.
 
@@ -473,7 +473,7 @@ Apri i documenti di *Luca Romano*, carica un'ortopanoramica di esempio come **Ra
 
 La cartella parodontale registra l'esame parodontale del paziente: profondità di sondaggio su sei siti per dente, sanguinamento al sondaggio, recessione gengivale e, se servono, mobilità, forcazioni, placca e suppurazione. Si scrive nella scheda del paziente e lì resta nel tempo.
 
-**Per:** dentisti e igienisti; il titolare la legge. Assistenti e segreteria non vedono la linguetta **Parodontale**.
+**Per:** dentisti e igienisti, anche quando sono titolari dello studio. Assistenti, segreteria e titolare che non è un professionista non vedono la linguetta **Parodontale**.
 
 #### Dove si trova
 
@@ -630,7 +630,7 @@ Su una nota **firmata** puoi fare due cose:
 - **Aggiungi integrazione** (nel riquadro *Integrazioni*): una correzione o un'aggiunta, con **Motivo**, **Testo** e, se vuoi, **Impatto (facoltativo)**. L'integrazione si legge sotto la nota, con data e autore; la nota resta com'era. La può fare qualunque clinico;
 - **Annulla nota**: solo l'autore della nota firmata. Chiede il **Motivo dell'annullamento** e poi **Conferma annullamento**. L'operazione non si può disfare. La nota resta leggibile, con l'avviso «Annullata il … da …» e il motivo.
 
-Sulla **propria bozza** l'autore può modificarla, firmarla o eliminarla con **Elimina bozza**: la bozza sparisce dal diario. Una bozza lasciata ferma a lungo, o scritta da un collega non più in servizio, è detta *abbandonata*: la può annullare un altro clinico o il titolare, con un motivo. Una nota **precedente alla firma** non si annulla: si corregge con un'integrazione.
+Sulla **propria bozza** l'autore può modificarla, firmarla o eliminarla con **Elimina bozza**: la bozza sparisce dal diario. Una bozza lasciata ferma a lungo, o scritta da un collega non più in servizio, è detta *abbandonata*: la può annullare un altro clinico (anche il titolare, se è un professionista), con un motivo. Una nota **precedente alla firma** non si annulla: si corregge con un'integrazione.
 
 Le tue note ancora da firmare le trovi in **Note da firmare**: un riquadro della dashboard (con il conteggio) e una pagina che si apre da **Vedi l'elenco**. Apri la nota, rivedila e firmala. Se una bozza è su un paziente che non vedi più (ad esempio perché il medico di riferimento è cambiato), resta nell'elenco con l'etichetta «paziente non più visibile» e senza il collegamento alla cartella. La apri dall'elenco e ne leggi il testo; puoi solo firmarla (con **Conferma la firma**) o annullarla con un motivo, anche se non è abbandonata. Dopo la firma non potrai più aprirla né annullarla, e il resto della cartella di quel paziente non si apre.
 

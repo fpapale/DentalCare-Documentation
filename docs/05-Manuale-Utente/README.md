@@ -3,10 +3,10 @@
 Guida all'uso di **Oravelys** per i ruoli di una clinica: **medico e igienista**, **segreteria**,
 **titolare e amministratore**. Gli esempi usano l'ambiente dimostrativo e sono riproducibili.
 
-> **Fonte unica: l'Academy.** Dal 22/10/2026 il manuale ufficiale è l'Academy dentro il programma (48 lezioni in
+> **Fonte unica: l'Academy.** Dal 22/10/2026 il manuale ufficiale è l'Academy dentro il programma (49 lezioni in
 > 10 moduli). I documenti di questa cartella si **generano** dalle lezioni con
 > `python tools/genera_manuale.py <repo dentalcare>`: per correggerli si corregge la lezione e si rigenera.
-> Ultima generazione: 2 dicembre 2026 (versione 0.6.3 del programma).
+> Ultima generazione: 10 dicembre 2026 (versione 0.10.0 del programma).
 
 ## Indice
 
@@ -78,6 +78,12 @@ Legenda: ✅ accesso pieno · 🔎 solo lettura/consultazione · — nessun acce
 | Tema per sé (dal proprio nome, in alto a destra) | ✅ | ✅ | ✅ |
 | Impostazioni personali (Le mie tariffe, Le mie visite di controllo, La mia fatturazione, Il mio calendario) | ✅ | — | ✅ (per professionista) |
 | Amministrazione account (cliniche, utenti, esportazione, chiusura) | — | — | solo il **titolare** |
+
+> **Il titolare.** Negli studi veri, al primo accesso, il titolare risponde a «Sei anche un professionista?».
+> Con «No, solo amministratore» non apre la cartella clinica: per i dati clinici vale come la segreteria, e in più
+> ha *Amministrazione account* e le impostazioni della clinica. Con «Dentista» o «Igienista» ha la colonna del suo
+> ruolo e, in più, quella dell'amministratore. Nella demo e nell'ambiente di prova la domanda non compare: lì
+> l'amministratore è quello della colonna *Amministratore*. Dettagli nella lezione *Percorso del titolare*.
 
 > **Perché il medico NON crea l'anagrafica paziente?** Per separazione dei
 > compiti: la registrazione anagrafica è della segreteria; il medico lavora sulla

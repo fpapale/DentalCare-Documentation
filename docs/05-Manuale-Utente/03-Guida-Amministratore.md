@@ -1,6 +1,6 @@
 # Oravelys — Guida per il titolare e l'amministratore
 
-> Versione 9 dicembre 2026. Generato dalle lezioni dell'**Academy**, il manuale ufficiale dentro il programma (`tools/genera_manuale.py`): per correggerlo si corregge la lezione e si rigenera. Le schermate vengono dall'ambiente dimostrativo: nomi e dati dei pazienti sono fittizi.
+> Versione 10 dicembre 2026. Generato dalle lezioni dell'**Academy**, il manuale ufficiale dentro il programma (`tools/genera_manuale.py`): per correggerlo si corregge la lezione e si rigenera. Le schermate vengono dall'ambiente dimostrativo: nomi e dati dei pazienti sono fittizi.
 
 Il percorso dice cosa fare e in che ordine; le lezioni che richiama seguono, nell'ordine in cui compaiono. Il resto è nel [manuale integrale](MANUALE_UTENTE.md).
 
@@ -37,6 +37,15 @@ Il percorso di chi è responsabile dello studio: avvio, configurazione, controll
 
 **Per:** titolare e amministratore dello studio. Nell'ambiente di prova scegli **il tuo nome — Amministratore** nel menu in alto.
 
+#### Titolare e professionista
+
+Negli studi veri, al primo accesso, il programma chiede al titolare **Sei anche un professionista?**, con tre risposte: **Dentista**, **Igienista** oppure **No, solo amministratore**. La finestra non si chiude senza scegliere e la risposta si dà una volta sola: decide l'accesso alla cartella clinica.
+
+- **Dentista** o **Igienista**: lavori sui pazienti con quella qualifica, compari in agenda e resti amministratore dell'account. Il menu è quello del tuo ruolo, con in più **Amministrazione**; in **Impostazioni** trovi le schede dell'amministratore e, in più, le tue (*Le mie visite di controllo*, *La mia fatturazione*, *Il mio calendario*). Dopo l'accesso parti dalla dashboard.
+- **No, solo amministratore**: gestisci agenda, anagrafica, preventivi, fatture, impostazioni e utenti, ma non apri la cartella clinica: per i dati clinici vali come la segreteria. Il menu ha Dashboard, Agenda, Pazienti, Preventivi, Fatturazione, Visite di controllo, Magazzino, Prestazioni, Impostazioni e Amministrazione, più l'Academy dove è attiva. Dopo l'accesso parti da **Amministrazione account**.
+
+Finché non hai risposto, la cartella clinica resta chiusa. Nella demo e nell'ambiente di prova la domanda non compare e la persona **Amministratore** resta com'era.
+
 #### 1. Avvio dello studio (una volta)
 
 | Tappa | Cosa fai | Lezione |
@@ -59,7 +68,7 @@ Il percorso di chi è responsabile dello studio: avvio, configurazione, controll
 - Chi vede quali pazienti (per medico o condivisi): [Agenda e visibilità](#lezione-impostazioni-agenda).
 - **Sicurezza**: ogni consultazione dei dati clinici è scritta nel **registro degli accessi**. In **Impostazioni → Sicurezza** regoli le soglie degli avvisi, leggi gli avvisi del registro e verifichi l'integrità: [Preventivi, fatture, visite di controllo e sistema](#lezione-impostazioni-documenti).
 - **Pazienti cancellati**: in **Pazienti**, solo il titolare vede **Pazienti cancellati** e può ripristinare un paziente eliminato con **Ripristina**: [Trovare un paziente](#lezione-cercare-paziente).
-- **Note da firmare**: l'elenco delle tue bozze. Una bozza lasciata ferma a lungo diventa *abbandonata*, e un altro clinico o il titolare può annullarla dalla scheda del paziente: [Diagnosi, prescrizioni e documenti](#lezione-diagnosi-prescrizioni-documenti).
+- **Note da firmare** (se sei anche un professionista): l'elenco delle tue bozze. Una bozza lasciata ferma a lungo diventa *abbandonata*, e un altro clinico la può annullare dalla scheda del paziente; il titolare che non è un professionista no, perché non apre la cartella clinica: [Diagnosi, prescrizioni e documenti](#lezione-diagnosi-prescrizioni-documenti).
 - Il Copilot clinico e la riservatezza delle conversazioni: [Copilot e AI](#lezione-impostazioni-ai), [Cosa fa il Copilot e cosa no](#lezione-copilot-limiti).
 - Ambiente di prova, **cliniche dell'account** (si creano solo dalla pagina del titolare), esportazione dei dati e chiusura dell'account: [Ambiente di prova e amministrazione dell'account](#lezione-ambiente-prova-studio).
 
@@ -379,7 +388,7 @@ Compare solo quando c'è qualcosa da fare: i pazienti a cui va comunicata una **
 
 #### Note da firmare, Da confermare, Restituite
 
-Medici, igienisti e titolare trovano, sotto *Da avvisare* e prima degli indicatori, fino a tre riquadri. Ognuno compare solo quando c'è qualcosa dentro, con il conteggio, e **Vedi l'elenco** apre la pagina con l'elenco:
+Medici, igienisti e il titolare che è anche un professionista trovano, sotto *Da avvisare* e prima degli indicatori, fino a tre riquadri. Ognuno compare solo quando c'è qualcosa dentro, con il conteggio, e **Vedi l'elenco** apre la pagina con l'elenco:
 
 - **Note da firmare**: le tue note cliniche ancora in bozza. Il riquadro dice anche quante sono *abbandonate* e quante sono su pazienti che non vedi più. Firmarle resta sempre un tuo gesto: [Diagnosi, prescrizioni e documenti](#lezione-diagnosi-prescrizioni-documenti).
 - **Da confermare**: gli atti inviati per la conferma; oggi sono gli esami parodontali, di solito inviati dall'igienista. Nell'elenco vedi paziente, seduta, chi l'ha preparato e da quanti giorni aspetta; il clic apre la linguetta *Parodontale* del paziente. Finché non lo confermi l'esame resta *non confermato*: [La cartella parodontale](MANUALE_UTENTE.md#lezione-cartella-parodontale).
@@ -608,7 +617,7 @@ L'elenco mostra i pazienti in uso. Spunta **Mostra archiviati** per vedere anche
 Per più pazienti insieme spunta la **casella** in alto a destra di ogni scheda e usa **Archivia selezionati**: il programma chiede conferma nella stessa pagina. Con **Mostra archiviati** attivo le caselle servono a **Ripristina selezionati**. Archiviati e cancellati restano due cose distinte.
 
 - L'icona **Archivia paziente** toglie il paziente dall'elenco senza perdere nulla;
-- L'icona **Elimina paziente** è la cancellazione logica: il paziente sparisce da elenchi, agenda e visite di controllo, ma resta registrato e il titolare può ripristinarlo; i dati clinici già cancellati prima restano cancellati. Se il paziente ha dati clinici, solo un clinico o il titolare può eliminarlo (la segreteria no), e serve un motivo. Se il paziente ha appuntamenti futuri, il programma non lo elimina: prima vanno **cancellati**, spostarli non basta.
+- L'icona **Elimina paziente** è la cancellazione logica: il paziente sparisce da elenchi, agenda e visite di controllo, ma resta registrato e il titolare può ripristinarlo; i dati clinici già cancellati prima restano cancellati. Se il paziente ha dati clinici, solo un clinico può eliminarlo, anche il titolare se è un professionista (la segreteria e il titolare che non lo è no), e serve un motivo. Se il paziente ha appuntamenti futuri, il programma non lo elimina: prima vanno **cancellati**, spostarli non basta.
 
 Solo il **titolare** vede **Pazienti cancellati**, l'elenco dei pazienti eliminati, con **Ripristina** per riportarli negli elenchi.
 
@@ -652,7 +661,7 @@ Su una nota **firmata** puoi fare due cose:
 - **Aggiungi integrazione** (nel riquadro *Integrazioni*): una correzione o un'aggiunta, con **Motivo**, **Testo** e, se vuoi, **Impatto (facoltativo)**. L'integrazione si legge sotto la nota, con data e autore; la nota resta com'era. La può fare qualunque clinico;
 - **Annulla nota**: solo l'autore della nota firmata. Chiede il **Motivo dell'annullamento** e poi **Conferma annullamento**. L'operazione non si può disfare. La nota resta leggibile, con l'avviso «Annullata il … da …» e il motivo.
 
-Sulla **propria bozza** l'autore può modificarla, firmarla o eliminarla con **Elimina bozza**: la bozza sparisce dal diario. Una bozza lasciata ferma a lungo, o scritta da un collega non più in servizio, è detta *abbandonata*: la può annullare un altro clinico o il titolare, con un motivo. Una nota **precedente alla firma** non si annulla: si corregge con un'integrazione.
+Sulla **propria bozza** l'autore può modificarla, firmarla o eliminarla con **Elimina bozza**: la bozza sparisce dal diario. Una bozza lasciata ferma a lungo, o scritta da un collega non più in servizio, è detta *abbandonata*: la può annullare un altro clinico (anche il titolare, se è un professionista), con un motivo. Una nota **precedente alla firma** non si annulla: si corregge con un'integrazione.
 
 Le tue note ancora da firmare le trovi in **Note da firmare**: un riquadro della dashboard (con il conteggio) e una pagina che si apre da **Vedi l'elenco**. Apri la nota, rivedila e firmala. Se una bozza è su un paziente che non vedi più (ad esempio perché il medico di riferimento è cambiato), resta nell'elenco con l'etichetta «paziente non più visibile» e senza il collegamento alla cartella. La apri dall'elenco e ne leggi il testo; puoi solo firmarla (con **Conferma la firma**) o annullarla con un motivo, anche se non è abbandonata. Dopo la firma non potrai più aprirla né annullarla, e il resto della cartella di quel paziente non si apre.
 
@@ -733,10 +742,12 @@ L'Academy funziona anche lì: le lezioni con **Prova ora** ti portano nell'ambie
 
 Il titolare ha una pagina in più, **Amministrazione account**, per l'account nel suo insieme:
 
-- **Cliniche** — crea, modifica o elimina una clinica (*Nuova clinica*, *Modifica dati della clinica*, *Elimina clinica*), ed entra in una clinica per completarne le impostazioni (orari, poltrone, documenti…). È l'unico posto in cui si creano cliniche;
-- **Utenti** — aggiunge gli utenti di una sede: ricevono per e-mail una password temporanea;
+- **Cliniche** — crea, modifica o elimina una clinica (*Nuova clinica*, *Modifica dati della clinica*, *Elimina clinica*), ed entra in una clinica per completarne le impostazioni (orari, poltrone, documenti…). È l'unico posto in cui si creano cliniche. Con **Entra** si entra sempre da titolare, anche se sei un professionista: in quella sede non compari in agenda e non apri la cartella clinica. Se lavori anche lì, aggiungiti come dentista o igienista da **Utenti**: è un utente a parte, con una sua password temporanea, e in quella sede compare come *Dentista* o *Igienista*. Nella sede in cui stai già lavorando, al posto di **Entra** c'è **Sei qui**. **Aggiungiti come admin** aggiunge il titolare a una sede in cui non c'è ancora, sempre da titolare; **Rimuoviti come admin** lo toglie e, quando non si può, è spento e, passandoci sopra, dice perché;
+- **Utenti** — aggiunge gli utenti di una sede: ricevono per e-mail una password temporanea. Nella sua sede il titolare che è anche un professionista compare come *Titolare · Dentista* (o *Titolare · Igienista*);
 - **Esportazione dei dati** — una copia completa dei dati, in un archivio protetto da una **password monouso** che compare una sola volta: va salvata subito;
 - **Chiusura dell'account** — richiede prima di scaricare la copia dei dati, poi una conferma. La cancellazione definitiva avviene dopo un periodo di ripensamento, durante il quale si può annullare.
+
+**Torna al lavoro**, in alto, porta alla dashboard della sede in cui sei. Dopo **Entra** in un'altra sede ci sei da titolare: per tornare a lavorare da professionista esci e rientra nella tua sede.
 
 #### Da sapere
 

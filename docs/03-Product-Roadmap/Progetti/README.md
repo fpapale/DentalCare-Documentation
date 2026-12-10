@@ -10,6 +10,7 @@ Nome dei file: `AAAA-MM-GG-NNN-tema.md` (data del documento, numero della propos
 | #123 | [Prescrizioni farmacologiche a fine seduta — fattibilità](2026-11-03-123-prescrizioni-seduta-fattibilita.md) | 📋 confermata; dal 03/12/2026 nel gate di Fase 1 |
 | #126 | [Piano «Freelance»: un professionista, più studi](2026-11-03-126-piano-freelance.md) | 📋 confermata; prezzo e risposta del DPO aperti; dal 03/12/2026 (sera) in lavoro subito dopo la #141 e la #195 (prezzi dei piani in tabella), per presentare l'offerta ai giovani dentisti |
 | #136 | [DentalCare Clinical Knowledge: lezioni apprese, ricerca ibrida e percorsi clinici strutturati](2026-11-23-136-dck-ricerca-ibrida-e-percorsi-clinici.md) | 📋 proposta (23/11/2026) |
+| #141 | [Cartella parodontale, prima versione (Fase 1, senza AI)](2026-12-03-141-cartella-parodontale.md) | 📋 approvato il 03/12/2026; in collaudo con la versione 0.8.0 |
 
 Documenti collegati in `06-Compliance`: [proposta per il DPO sul piano Freelance](../../06-Compliance/proposta-dpo-126-titolarita-freelance.md).
 

@@ -48,11 +48,16 @@ Un *fine-grained personal access token* di `fpapale` ([crealo qui](https://githu
 
 Salvalo come secret **`DOCS_SYNC_TOKEN`** (Settings → Secrets and variables → Actions) in **tutti** questi repo: qui lo usa doc-sync per leggere i sorgenti e scrivere i grafi, nei sottoprogetti lo usa il passo di notifica.
 
-### 2. Chiave `ANTHROPIC_API_KEY`
+### 2. Abbonamento Claude (`CLAUDE_CODE_OAUTH_TOKEN`) e chiave API
 
-Secret **`ANTHROPIC_API_KEY`** in questo repo: la usano Claude Code (la skill) e Graphify (estrazione dei documenti). Facoltative, come *variables* del repo: `DOC_SYNC_MODEL` (modello di Claude Code, altrimenti quello predefinito) e `GRAPHIFY_MODEL`.
+Claude Code (la skill) usa l'**abbonamento Claude** di chi genera il token, senza costi a consumo:
 
-Costi indicativi: un rilascio normale qualche decina di centesimi; il **primo** giro del grafo della documentazione rilegge tutti i documenti (circa 0,8 milioni di token in ingresso, pochi dollari), poi solo quelli cambiati.
+1. Sul PC, con Claude Code installato: `claude setup-token`. Si apre il browser per l'accesso all'account Claude; alla fine il terminale mostra un token che inizia con `sk-ant-oat01-` e vale un anno.
+2. Salvalo come secret **`CLAUDE_CODE_OAUTH_TOKEN`** in questo repo.
+
+Il secret **`ANTHROPIC_API_KEY`** (chiave a consumo) resta facoltativo e serve a due cose: è la riserva di Claude Code se il token manca, e lo usa Graphify per il grafo della documentazione (Graphify chiama l'API direttamente; senza la chiave il grafo non si aggiorna e il workflow lo segnala con un avviso). Facoltative, come *variables* del repo: `DOC_SYNC_MODEL` (modello di Claude Code, altrimenti quello predefinito) e `GRAPHIFY_MODEL`.
+
+Se Claude non riesce a lavorare (token scaduto, credito finito, limite dell'abbonamento) il workflow **fallisce** con il motivo nel log e GitHub ti avvisa per email; non aggiunge commit vuoti alla PR. Il giro successivo recupera tutto.
 
 ### 3. Permesso di aprire PR
 

@@ -97,12 +97,24 @@ jobs:
       - name: Skill doc-sync (Claude Code)
         if: steps.prep.outputs.da_fare == 'true'
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          # Abbonamento Claude (token di `claude setup-token`); la chiave API a consumo è solo la riserva.
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          CHIAVE_API: ${{ secrets.ANTHROPIC_API_KEY }}
           MODELLO: ${{ vars.DOC_SYNC_MODEL }}
           MODALITA: ${{ steps.modo.outputs.modalita }}
         run: |
           modello=()
           [ -n "$MODELLO" ] && modello=(--model "$MODELLO")
+          # Se c'è il token dell'abbonamento si usa quello: con ANTHROPIC_API_KEY presente Claude Code userebbe la chiave.
+          if [ -n "$CLAUDE_CODE_OAUTH_TOKEN" ]; then
+            echo "Claude Code: abbonamento Claude (CLAUDE_CODE_OAUTH_TOKEN)."
+          elif [ -n "$CHIAVE_API" ]; then
+            echo "Claude Code: chiave API a consumo (ANTHROPIC_API_KEY)."
+            export ANTHROPIC_API_KEY="$CHIAVE_API"
+          else
+            echo "::error::Manca sia CLAUDE_CODE_OAUTH_TOKEN sia ANTHROPIC_API_KEY."
+            exit 1
+          fi
           prompt="Esegui la skill doc-sync (.claude/skills/doc-sync/SKILL.md) in modalità ${MODALITA}, con il lavoro descritto in .doc-sync-run/lavoro.json. Lavori senza nessuno che possa rispondere: non fare domande, decidi seguendo la skill e il README, e scrivi ogni dubbio nel riepilogo .doc-sync-run/riepilogo.md."
           # L'output del modello può citare codice privato: va in un file, non nel log pubblico.
           claude -p "$prompt" "${modello[@]}" \
@@ -112,13 +124,29 @@ jobs:
             --max-turns 300 \
             --output-format json > .doc-sync-run/claude.json || { echo "Claude Code non ha finito il lavoro."; }
           python3 -c "import json;d=json.load(open('.doc-sync-run/claude.json'));print('turni:',d.get('num_turns'),'costo USD:',d.get('total_cost_usd'),'errore:',d.get('is_error'))" || true
+          # Fallimento visibile (e email di GitHub) se Claude non ha lavorato: niente commit vuoti nella PR.
+          # Il messaggio d'errore dell'API (credito, token scaduto) si può stampare: non contiene codice.
+          python3 - <<'PY'
+          import json, os, sys
+          try:
+              d = json.load(open('.doc-sync-run/claude.json'))
+          except Exception:
+              d = {'is_error': True, 'result': 'nessun output da Claude Code'}
+          if d.get('is_error') or not os.path.exists('.doc-sync-run/riepilogo.md'):
+              motivo = str(d.get('result') or 'riepilogo non scritto')[:300] if d.get('is_error') else 'riepilogo non scritto'
+              print(f"::error::Claude non ha documentato i rilasci: {motivo}")
+              sys.exit(1)
+          PY
 
       - name: Grafo della documentazione (Graphify)
         if: steps.prep.outputs.da_fare == 'true'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GRAPHIFY_MODEL: ${{ vars.GRAPHIFY_MODEL }}
-        run: bash doc-sync/scripts/grafo-documentazione.sh
+        # Graphify chiama l'API direttamente: solo con la chiave a consumo, altrimenti il grafo resta com'è.
+        run: |
+          if [ -z "$ANTHROPIC_API_KEY" ]; then echo "::warning::Senza ANTHROPIC_API_KEY il grafo della documentazione non si aggiorna."; exit 0; fi
+          bash doc-sync/scripts/grafo-documentazione.sh
 
       - name: Grafi del codice (privati, nel repo del grafo)
         if: steps.prep.outputs.sottoprogetti != ''

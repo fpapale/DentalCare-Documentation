@@ -188,6 +188,12 @@ e `owner-confirm` (se acceso, anche il titolare del tenant conferma un esame, di
 numero). Ogni esame salva le soglie con cui è nato: cambiarle vale per gli esami nuovi. In
 collaudo e in vetrina `APP_PERIODONTAL_OWNERCONFIRM=true` nei `docker-compose`.
 
+Prezzi dei piani (#195, 0.10.0): tabella `dentalcare.plan_prices`, creata all'avvio da
+`PlatformSchemaInitializer` con i valori iniziali (le modifiche fatte nel database restano), ed
+endpoint pubblico in sola lettura `GET /api/public/plans` (piani e add-on visibili, cache pubblica di
+5 minuti). Landing e registrazione leggono da lì gli importi, IVA esclusa; se la lettura non riesce
+mostrano i valori iniziali. La modifica dei prezzi dall'amministrazione della piattaforma verrà dopo.
+
 I segreti reali stanno in file esterni gitignored (`backend/config/` in dev,
 `config/application-prod.properties` montata in prod), che sovrascrivono i default
 del classpath. Vedi [08-DevOps](08-DevOps.md) e [09-Deployment](09-Deployment.md).

@@ -42,6 +42,7 @@ Autenticazione con token JWT, ottenuto con un login. Le fonti visibili dipendono
 | `GET /api/sources` | Fonti consultabili dall'utente |
 | `POST /api/chat/ask` | Domanda: testo, fonti, sessione opzionale, modalità di ricerca. Risposta con testo, motore usato, fonti, citazioni (al massimo 12) e sessione |
 | `GET /api/chat/sessions` · `GET/DELETE /api/chat/sessions/{id}` | Cronologia dell'utente |
+| `GET /api/llm/status` | Stato dei fornitori dei modelli (pronto, limitato o spento, ora di ripresa a fine quota) e stato complessivo `overall`, senza chiamarli; il motivo tecnico solo agli amministratori. Dal 08/12/2026; servirà all'indicatore della chat dell'Academy (#201, proposta) |
 | `/api/admin/*` | Utenti e assegnazione delle fonti, solo amministratori |
 
 Il servizio rifiuta una fonte non assegnata all'utente (403) e una sessione altrui o inesistente (404).

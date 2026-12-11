@@ -1,6 +1,6 @@
 # dentalcare-clinical-knowledge — DentalCare Clinical Knowledge (DCK/CKM)
 
-**Ultimo allineamento:** 05/12/2026 · in collaudo · commit `de8aaa9`
+**Ultimo allineamento:** 11/12/2026 · in collaudo · commit `dcab97a`
 
 ## Cos'è
 
@@ -8,11 +8,11 @@ Il sistema che costruisce la base di conoscenza clinica di Oravelys: trasforma g
 
 ## Architettura
 
-Servizio FastAPI in un solo processo, con interfaccia web, motore di ricerca «classico» (parole chiave, regole apprese, sezioni) e logica RAG per fonte; SQLite per utenti, chat e proposte; Redis per i riepiloghi; fonti e indici su file system; modelli Claude o OpenAI per le risposte. Oravelys lo chiama lato server con un utente di servizio. Dettagli in [CLIPS — Clinical Knowledge](../../03-Product-Roadmap/Progetti/CLIPS-AnalysisFunctionLLM.md) e nell'[Handbook 17](../../04-Architecture-Handbook/17-Clinical-Event-Model-and-Predictive-AI.md).
+Servizio FastAPI in un solo processo, con interfaccia web, motore di ricerca «classico» (parole chiave, regole apprese, sezioni) e logica RAG per fonte; SQLite per utenti, chat e proposte; Redis per i riepiloghi; fonti e indici su file system; modelli Claude o OpenAI per le risposte. Oravelys lo chiama lato server con un utente di servizio. Dal 08/12/2026 l'endpoint `GET /api/llm/status` dice lo stato dei due fornitori (pronto, limitato o spento, con l'ora di ripresa a fine quota) senza chiamarli: unisce la configurazione e l'esito delle ultime risposte, tenuto in memoria e azzerato al riavvio; il campo `overall` riassume i fornitori che la chat proverebbe, per l'indicatore che Oravelys mostrerà nella chat dell'Academy (#201). Dettagli in [CLIPS — Clinical Knowledge](../../03-Product-Roadmap/Progetti/CLIPS-AnalysisFunctionLLM.md) e nell'[Handbook 17](../../04-Architecture-Handbook/17-Clinical-Event-Model-and-Predictive-AI.md).
 
 ## Funzioni
 
-Consultazione con citazioni, importazione di fonti (anche da PDF), apprendimento e pilota automatico, taratura e verifica, raccolta delle proposte degli utenti dalla chat, visualizzatore dei grafi per gli amministratori. Roadmap in [Release 3.x](../../03-Product-Roadmap/Release-3.x.md) e nel [progetto CLIPS](../../03-Product-Roadmap/Progetti/2026-11-12-fase-4-clinical-intelligence.md); direzione proposta in [#136](../../03-Product-Roadmap/Progetti/2026-11-23-136-dck-ricerca-ibrida-e-percorsi-clinici.md).
+Consultazione con citazioni, importazione di fonti (anche da PDF), apprendimento e pilota automatico, taratura e verifica, raccolta delle proposte degli utenti dalla chat, visualizzatore dei grafi per gli amministratori, **spie dei fornitori** «Claude» e «OpenAI» in testata (verde, giallo, rosso; il motivo tecnico solo all'amministratore). Roadmap in [Release 3.x](../../03-Product-Roadmap/Release-3.x.md) e nel [progetto CLIPS](../../03-Product-Roadmap/Progetti/2026-11-12-fase-4-clinical-intelligence.md); direzione proposta in [#136](../../03-Product-Roadmap/Progetti/2026-11-23-136-dck-ricerca-ibrida-e-percorsi-clinici.md).
 
 ## Versione e configurazione
 

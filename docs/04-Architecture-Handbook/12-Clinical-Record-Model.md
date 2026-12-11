@@ -167,7 +167,9 @@ fra fotografie.
 
 La **cartella parodontale** (0.8.0, #141, Fase 1, **senza AI**) è un modulo clinico che
 registra l'esame parodontale del paziente nella sua scheda. È visibile a medici e igienisti;
-il titolare la legge, la segreteria non la vede. Le sue tabelle nascono in ogni schema tenant
+il titolare la legge, la segreteria non la vede (dalla 0.10.0 la legge solo il titolare che è anche
+dentista o igienista: quello non professionista vale come la segreteria, #126 S1, vedi
+[07-Security](07-Security.md)). Le sue tabelle nascono in ogni schema tenant
 **all'avvio**, senza una patch del database.
 
 **Modello dell'esame:**
@@ -200,6 +202,17 @@ periodontal_exam             (per sede, nello schema del tenant)
   **Correggi** apre una versione nuova con il motivo (`supersedes_id`), e quella confermata
   resta valida finché la nuova non è confermata. Il **titolare** conferma solo con l'interruttore
   `app.periodontal.owner-confirm` acceso e dichiarando albo e numero di iscrizione.
+- **Fumo e diabete dall'anamnesi** (0.9.0, #197, ✅ in collaudo). Accanto ai dati di rischio
+  l'esame mostra le voci **attive** dell'anamnesi in vigore della sede (non i campi riassuntivi
+  della scheda clinica), con la data della voce e la versione dell'anamnesi, lette da
+  `GET /api/patients/{id}/anamnesis/periodontal-reference` con le regole di ruolo dell'anamnesi e
+  un evento nel registro clinico. Il dato si copia **solo al clic** («Riporta dall'anamnesi») e si
+  registra con il salvataggio: sei colonne di `periodontal_exam_risk_data` ricordano versione
+  dell'anamnesi, data della voce, chi e quando, per fumo e diabete, con vincoli tutto-o-niente e
+  chiavi esterne verso i professionisti della stessa sede. Un cambio a mano toglie l'origine; se
+  l'anamnesi cambia fra il clic e il salvataggio il server non salva. Le differenze fra esame e
+  anamnesi sono **avvisi** nei Controlli, che non bloccano e non correggono. L'esame **non scrive
+  mai** nell'anamnesi. Sigarette al giorno e HbA1c restano a mano.
 - **Soglie, età e interruttore del titolare** sono proprietà `app.periodontal.*` (vedi
   [02-Backend](02-Backend.md)): ogni esame salva le soglie con cui è nato. Sotto i 12 anni
   la cartella non si apre; fino ai 17 compare l'avviso sulle pseudotasche.

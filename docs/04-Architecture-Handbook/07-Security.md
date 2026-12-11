@@ -119,6 +119,21 @@ registrazione.
 > service-token n8n). Terminologia completa in
 > [06-Multitenancy §1.1](06-Multitenancy.md).
 
+**Titolare che è anche professionista (#126 S1, 0.10.0, ✅ in collaudo).** La qualifica clinica
+del titolare resta una sola; la capacità di amministrare l'account è a parte, nella colonna
+`is_tenant_admin` dei professionisti di ogni tenant (`true` per le righe `tenant_admin`), con
+`clinical_role_answered_at` per la risposta alla domanda del primo accesso. Negli studi veri il
+titolare risponde una volta sola a «Sei anche un professionista?»: con *Dentista* o *Igienista*
+lavora con quella qualifica e ha in più l'amministrazione; con *No*, o finché non risponde, **non è
+mai clinico** (decisione D3), né in lettura né in scrittura, e per i dati clinici vale come la
+segreteria. Il blocco dello schermo segue la qualifica (D4). **Entra** in una sede e **Aggiungiti
+come admin** lo fanno entrare sempre da titolare, non prenotabile; le righe «admin» create prima
+da *Entra* si riallineano all'avvio, al login, al rinnovo e allo sblocco, con una voce nel registro
+degli accessi. Nelle prove gratuite, nella demo condivisa e negli ambienti di prova il titolare non
+ha `ROLE_TENANT_ADMIN` (0.10.1, #204). Restano da decidere, nel registro della #126: utenti `admin`
+negli studi veri, export completi per il titolare non professionista, ambito del titolare dentista
+in una sede «per medico».
+
 ### Autorizzazione atti clinici server-side (#62)
 
 La compilazione della Scheda di seduta costituisce un **atto clinico formale** con valenza probatoria.

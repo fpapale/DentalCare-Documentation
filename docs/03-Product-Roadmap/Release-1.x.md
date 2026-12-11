@@ -166,6 +166,10 @@ DentalCare non può. Al termine di Release 1.x, sì.
 Dal 03/12/2026 l'assistente alla poltrona si chiama **Gaia** e la hotword è «Ehi Gaia»
 (#39, decisione del committente); **Giulia** resta la segretaria al telefono e online.
 
+⏸️ **Fuori dal rilascio di marzo 2027** (#39, #184; decisione del committente del 09/12/2026): Gaia
+diventa una funzione futura. Progettazione e piano restano approvati, lo sviluppo nel prodotto non è
+avviato; dalla 0.10.0 la landing la elenca fra le funzioni future.
+
 Canale vocale hands-free del **Copilot esistente**, disponibile dalla postazione di
 poltrona. La richiesta pronunciata viene trascritta nella stessa chat e sessione del
 Copilot; la sintesi vocale è abilitabile dal pannello e configurabile nelle impostazioni
@@ -275,7 +279,7 @@ non sulle funzioni.
 |---|---|
 | **Copilot conversazionale** | ✅ modalità amministrativa, con conferma umana obbligatoria per ogni scrittura; modalità clinica spenta in Fase 1 (#114) |
 | **Giulia, segreteria telefonica** (prenotazioni, spostamenti, cancellazioni) | ✅ inclusa, con disclosure e fallback umano — un agente e un numero per tutte le cliniche (#100); limite nelle prove (#109) |
-| **Chairside Agent “Ehi Gaia”** (Gaia, Copilot hands-free in poltrona) | 📋 incluso nello scope; attivazione subordinata a doppio gate, DPIA e pilota |
+| **Chairside Agent “Ehi Gaia”** (Gaia, Copilot hands-free in poltrona) | ⏸️ fuori dal rilascio di marzo 2027, funzione futura (decisione del committente del 09/12/2026); attivazione subordinata a doppio gate, DPIA e pilota |
 | **Analisi radiologica** | 🔒 **disattivato** in produzione clinica → Release 2.x |
 
 Vedi [AI-Roadmap](AI-Roadmap.md) per la classificazione regolatoria di ciascuno.

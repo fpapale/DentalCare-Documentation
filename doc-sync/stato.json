@@ -1,16 +1,16 @@
 {
   "_nota": "Ultimo commit documentato per ogni sottoprogetto. Lo aggiorna solo doc-sync, nella stessa PR che documenta il delta.",
   "dentalcare-core": {
-    "commit": "b979fcfc130ac9509b1f82924cea23d44d453562",
-    "versione": "0.6.5",
-    "documentato_il": "2026-12-02",
-    "nota": "0.6.4 (confine per medico #24, Anteprima ruolo #25) e 0.6.5 (intestazione responsive, manuale rigenerato)"
+    "commit": "40484d0b6228610a3e2fee48a1ed5f4c66818864",
+    "versione": "0.10.1",
+    "documentato_il": "2026-12-11",
+    "nota": "0.9.0-0.10.1 (35 commit, sette versioni): #197 fumo e diabete dall'anamnesi nella cartella parodontale (0.9.0); #198 campi riassuntivi dell'anamnesi, patch dei dati da lanciare a mano (0.9.1); #199 a dati demo coerenti (0.9.2); #200 tutte le allergie nell'intestazione (0.9.3); 0.9.4 sola documentazione; #126 S1 titolare che è anche professionista e #195 prezzi dei piani in tabella (0.10.0); #204 titolare delle prove senza amministrazione (0.10.1). Decisioni del 09/12: Gaia fuori dal rilascio di marzo, #194 superata, #178 campanella tolta, #202 confermata. Nuove proposte #201, #202, #204, #205. Manuale rigenerato. D-91 annotata come in collaudo; D-xx per #197 da valutare."
   },
   "dentalcare-clinical-knowledge": {
-    "commit": "042cb54e5a6408411e9e08feba17c52678726259",
+    "commit": "8db40e1d372c25d7f3607c7e39b0f0100c3d3b7a",
     "versione": null,
-    "documentato_il": "2026-12-02",
-    "nota": "base Guida_DentalCare_Pro allineata alle lezioni di Oravelys 0.6.4 e 0.6.5 (#25)"
+    "documentato_il": "2026-12-11",
+    "nota": "1 commit: copia del documento 17 v2.0 (DCK nell'architettura di CLIPS) nella guida Guida_01, nessuna modifica del servizio. Prima, 10 commit: spie dei fornitori Claude e OpenAI in testata e GET /api/llm/status con overall e resumes_at per la #201 di Oravelys (nessuna chiamata di prova ai fornitori); verifica delle citazioni con il nome della fonte davanti; base Guida_DentalCare_Pro allineata alle lezioni di Oravelys 0.9.0, 0.9.3, 0.9.4, 0.10.0 e 0.10.1"
   },
   "dentalcare-theme": {
     "commit": "5aee39b042a4fe0f714c69b348864dce749035bb",
@@ -31,9 +31,9 @@
     "nota": "solo l'avviso doc-sync a ogni rilascio; nessun impatto sulla documentazione"
   },
   "dentalcare-skedul-ai": {
-    "commit": "ea1102b0daa3fea837c9b41c9a0ee7048d224fc2",
-    "versione": "0.1.0",
-    "documentato_il": "2026-12-10",
-    "nota": "punto di partenza: la scheda documenta la fase 1 (il motore) come unita in main"
+    "commit": "f7de1e6ad6ced1de748996917b1467dbd0b83d6e",
+    "versione": "0.3.2",
+    "documentato_il": "2026-12-11",
+    "nota": "0.2.0-0.3.2 (32 commit): rilascio automatico in collaudo (Oravelys non lo usa ancora), Aggiunte 1.1 al contratto (campi facoltativi; lockReason e reason solo codici brevi), scenario descritto a parole con un modello AI nella console, scenari della sede grande, legenda dei pesi, prove di carico, CLI di Claude nell'immagine"
   }
 }

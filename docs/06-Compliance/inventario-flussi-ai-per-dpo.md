@@ -92,7 +92,7 @@ conversazione.
 |---|---|:-:|
 | Anagrafica paziente (senza dati clinici) | *"Get the personal and contact data of a specific patient"* | — |
 | **Allergie, terapie in corso** (anticoagulanti, bifosfonati) | *"Get anamnesis alerts for a patient"* | **Sì** |
-| Odontogramma, incluse condizioni rilevate dall'AI radiologica | *"Get the odontogram (tooth conditions)"* | **Sì** |
+| Odontogramma; dalla 0.7.1 un reperto dell'AI radiologica non confermato esce come reperto a parte («non è una diagnosi, da confermare dal medico»), non fra le condizioni del dente | *"Get the odontogram (tooth conditions)"* | **Sì** |
 | Diagnosi | *"Prepare adding a diagnosis (diagnosi)"* | **Sì** |
 | Prescrizioni | *"Prepare adding a prescription (prescrizione)"* | **Sì** |
 | Diario clinico | *"Prepare adding a clinical diary entry"* | **Sì** |

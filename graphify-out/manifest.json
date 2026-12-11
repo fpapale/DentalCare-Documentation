@@ -851,8 +851,8 @@
     "semantic_hash": "26769f29386e3d335bf2f04252ed7c33"
   },
   "tools/genera_manuale.py": {
-    "mtime": 1796997231.2244813,
-    "seen": 1796999657.3817942,
+    "mtime": 1797002384.7954972,
+    "seen": 1797003723.5717273,
     "ast_hash": "6d4f566ff00508c36255e2f873dd13c2",
     "semantic_hash": "6d4f566ff00508c36255e2f873dd13c2"
   },
@@ -983,8 +983,8 @@
     "semantic_hash": "dc28872fe62c3ea445514c8f3c3ae6af"
   },
   "tools/apply_phase4_docs.py": {
-    "mtime": 1796997231.2232378,
-    "seen": 1796999657.3817883,
+    "mtime": 1797002384.794753,
+    "seen": 1797003723.571722,
     "ast_hash": "c82b1b1c93e7f8f3b4fe82a9471ec703",
     "semantic_hash": "c82b1b1c93e7f8f3b4fe82a9471ec703"
   },
@@ -1052,7 +1052,7 @@
     "mtime": 1796997480.7519038,
     "seen": 1796999657.3818247,
     "ast_hash": "96ae889bb917aad99b87e7bb44305569",
-    "semantic_hash": "96ae889bb917aad99b87e7bb44305569"
+    "semantic_hash": ""
   },
   "docs/07-Sottoprogetti/dentalcare-clinical-knowledge/storico/2026-12.md": {
     "mtime": 1796409460.5392387,
@@ -1109,10 +1109,10 @@
     "semantic_hash": "b23efe91e64d40ed63b43c01a5c55fc4"
   },
   "docs/08-Storico/2026-12.md": {
-    "mtime": 1796997557.5473201,
-    "seen": 1796999657.3818297,
-    "ast_hash": "b5351e6279903a4ae6a75b82bbf82340",
-    "semantic_hash": "b5351e6279903a4ae6a75b82bbf82340"
+    "mtime": 1797002446.0814197,
+    "seen": 1797003723.5717297,
+    "ast_hash": "8a372dfa696b24bbffdb0cbc4a96f7f1",
+    "semantic_hash": "8a372dfa696b24bbffdb0cbc4a96f7f1"
   },
   "docs/08-Storico/README.md": {
     "mtime": 1796997560.0993342,
@@ -1145,10 +1145,10 @@
     "semantic_hash": "4d0a40d2d66dac27fcf6ba4c46b2611b"
   },
   "graphify-out/converted/Manuale_Utente_Oravelys_3b501922.md": {
-    "mtime": 1796407645.0225575,
-    "seen": 1796409261.6868095,
-    "ast_hash": "59af36021de4c18ed7036d782169fb21",
-    "semantic_hash": ""
+    "mtime": 1797002409.4590638,
+    "seen": 1797003723.571731,
+    "ast_hash": "388ecba572da15bd3fc885b6a86c9706",
+    "semantic_hash": "388ecba572da15bd3fc885b6a86c9706"
   },
   "docs/03-Product-Roadmap/Progetti/2026-12-03-141-cartella-parodontale.md": {
     "mtime": 1796997231.1106684,

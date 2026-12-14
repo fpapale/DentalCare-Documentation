@@ -92,7 +92,7 @@ flowchart TB
 | Core e Clinical Event API | Spring Boot + SQL-first | Verifica identità, autorizzazione, lettura/scrittura dei dati autorevoli |
 | Proiezioni temporali | PostgreSQL, transactional outbox, worker | Ricostruzione degli eventi senza alterare la fonte, replay e idempotenza |
 | Corpus/RAG | pgvector + full-text PostgreSQL | Retrieval di testi con filtri server-side e citazioni |
-| Clinical Knowledge | [AnalysisFunctionLLM](CLIPS-AnalysisFunctionLLM.md) (servizio «DentalCare Support») | Consultazione di guide e **Clinical Pathway** con citazioni, a supporto del RAG (Stadio 2 di CLIPS). La parte di gestione semantica dei documenti è già in uso per l'Academy |
+| Clinical Knowledge | [DentalCare Clinical Knowledge (DCK)](CLIPS-AnalysisFunctionLLM.md) (repository `AnalysisFunctionLLM`) | Consultazione di guide e **Clinical Pathway** con citazioni, chiamato dal Clinical RAG Service (Stadio 2 di CLIPS). Già in uso in collaudo per l'Academy |
 | Originali | MinIO | Documenti, ortopanoramiche e file clinici |
 | ML | Python, scikit-learn / boosting / survival | Training, stime e controllo scientifico del modello |
 | Clinical Orchestrator | Python FastAPI o Spring Boot (scelta al design review) | Compone risultati ML, contesto paziente ed evidenze RAG |
@@ -136,7 +136,7 @@ Si mantengono due domini logici separati:
 1. **Corpus scientifico:** linee guida, protocolli e letteratura con licenza, fonte, versione, data, validità e specialità; **senza dati identificativi del paziente**.
 2. **Corpus documentale clinico autorizzato:** note/referti/documenti con scope di account, clinica, paziente, ruolo e stato della cartella.
 
-**Clinical Knowledge.** La consultazione dei Clinical Pathway ha un servizio proprio, [AnalysisFunctionLLM](CLIPS-AnalysisFunctionLLM.md). Già oggi risponde alle domande sulla guida del prodotto. In CLIPS diventerà il punto di accesso al corpus scientifico governato, con fonti e versioni dichiarate. Non riceve dati dei pazienti.
+**Clinical Knowledge.** La consultazione dei Clinical Pathway ha un servizio proprio, [DentalCare Clinical Knowledge (DCK)](CLIPS-AnalysisFunctionLLM.md). Già oggi risponde sulla guida del prodotto per la chat dell'Academy e lavora anche su fonti cliniche, nessuna ancora validata. In CLIPS diventerà il punto di accesso al corpus scientifico governato, con fonti e versioni dichiarate: lo interroga il Clinical RAG Service con una lista chiusa dei campi, senza dati dei pazienti ([17 §4.3](../../04-Architecture-Handbook/17-Clinical-Event-Model-and-Predictive-AI.md#43-richiesta-di-evidenze-da-clips-a-dck)).
 
 Per dati quantitativi/eventi utilizzare SQL e Clinical Event API deterministiche; per i testi utilizzare ricerca full-text + similarity vettoriale. I risultati per il Copilot devono indicare **provenienza, data, incertezza e citazione**. Gli embedding non sostituiscono diagnosi o outcome strutturati.
 

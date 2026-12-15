@@ -1,6 +1,9 @@
 # Release 2.x — AI radiologica certificata (percorso MDR)
 
-**Fase 2** · **Target: 2029** · **Stato: non aperta** · **Versione doc:** 1.0 (17 luglio 2026)
+**Fase 2** · **Target: 2028** · **Stato: non aperta** · **Versione doc:** 1.0 (17 luglio 2026)
+
+
+> Date aggiornate il 15/12/2026 su indicazione del committente: Fase 1 a marzo 2027, Fase 2 con la certificazione come dispositivo medico nel 2028.
 
 ---
 
@@ -182,8 +185,8 @@ validazione prima del deploy, monitoraggio del drift, isolamento degli ambienti.
 | **AI Act — high-risk (Annex I)** | non applicabile | ✅ **obbligatorio dal 2 agosto 2028** |
 | **MDR** | non applicabile | ✅ **marcatura CE** |
 
-Le due scadenze convergono: se il CE arriva nel 2029, gli obblighi AI Act high-risk
-(2 agosto 2028) sono già maturati e vanno soddisfatti insieme.
+Le due scadenze convergono: con il CE nel 2028, gli obblighi AI Act high-risk
+(2 agosto 2028) maturano nello stesso anno e vanno soddisfatti insieme.
 
 ## 22-25. Scalabilità / Performance / DevOps / AI Infrastructure
 
@@ -217,13 +220,15 @@ etico, consenso ove richiesto, autorizzazioni e assicurazione.
 | Periodo | Attività |
 |---|---|
 | **2027 H1** | decisione + budget · ingaggio Regulatory Affairs · intended purpose · qualification + classification memo · **scelta organismo notificato** (code di 6-12 mesi: ci si mette in fila presto) |
-| **2027 H2 – 2028 H1** | QMS ISO 13485 · risk file ISO 14971 · lifecycle IEC 62304 · usability IEC 62366 · cybersecurity IEC 81001-5-1 · data governance |
-| **2028** | validazione interna ed esterna multi-centro · CEP/CER |
+| **2027 H2** | QMS ISO 13485 · risk file ISO 14971 · lifecycle IEC 62304 · usability IEC 62366 · cybersecurity IEC 81001-5-1 · data governance |
+| **2028 H1** | validazione interna ed esterna multi-centro · CEP/CER |
 | **2 agosto 2028** | obblighi AI Act high-risk (Annex I) |
-| **2028 H2 – 2029** | conformity assessment · audit organismo notificato · remediation · **marcatura CE** |
+| **2028 H2** | conformity assessment · audit organismo notificato · remediation · **marcatura CE** |
 
-**CE realistica: 2029.** Chi promette il 2028 partendo da zero nel 2027 non ha
-considerato le code degli organismi notificati.
+**Obiettivo: marcatura CE nel 2028** (decisione del committente, 15/12/2026). È un piano compresso:
+la stima precedente era il 2029, per le code degli organismi notificati (6-12 mesi). Per tenere il 2028
+bisogna mettersi in fila presso l'organismo notificato nel primo semestre 2027 e svolgere QMS e
+validazione in parallelo, senza margini: ogni ritardo della coda sposta il CE al 2029.
 
 ---
 

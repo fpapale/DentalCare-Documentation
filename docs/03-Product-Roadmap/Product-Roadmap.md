@@ -1,6 +1,8 @@
 # Product Roadmap — DentalCare Pro
 
-**Versione:** 1.2 · **Data:** 28 ottobre 2026 (allineata alle proposte fino a #117) · **Orizzonte:** 2026-2029
+**Versione:** 1.2 · **Data:** 28 ottobre 2026 (allineata alle proposte fino a #117) · **Orizzonte:** 2026-2028
+
+> Date aggiornate il 15/12/2026 su indicazione del committente: Fase 1 a marzo 2027, Fase 2 con la certificazione come dispositivo medico nel 2028.
 **Base:** stato dell'arte verificato su codice e database reali, non su documentazione.
 
 ---
@@ -19,7 +21,7 @@ data:
 | **Cosa** | gestionale + AI **amministrativa** | AI **clinica**, con la radiologica **certificata CE** |
 | **AI inclusa** | Copilot amministrativo, Giulia (segreteria telefonica) | Copilot clinico (#114), sintesi del percorso clinico, analisi ortopanoramiche (MDSW) |
 | **Regime** | AI Act (non high-risk) + GDPR | AI Act high-risk + **MDR** |
-| **Fine prevista** | **gennaio 2027** | **2029** |
+| **Fine prevista** | **marzo 2027** | **2028** (certificazione come dispositivo medico) |
 | **Vincolo dominante** | disponibilità di un DPO | organismo notificato + evidenza clinica |
 
 Dopo la Fase 2 viene la **Fase 3 (Release 3.x), CLIPS**: l'AI clinica predittiva descritta nel [progetto CLIPS](Progetti/2026-11-12-fase-4-clinical-intelligence.md). Non è pianificata e resta soggetta ai gate regolatori.
@@ -216,8 +218,8 @@ scala: la scala funziona.
 
 | Release | Contenuto | Data |
 |---|---|---|
-| **1.x** | Fase 1 — gestionale + AI amministrativa, conforme e vendibile | gennaio 2027 |
-| **2.x** | Fase 2 — AI radiologica CE + DICOM | 2029 |
+| **1.x** | Fase 1 — gestionale + AI amministrativa, conforme e vendibile | marzo 2027 |
+| **2.x** | Fase 2 — AI radiologica CE + DICOM | 2028 |
 | **3.x** | Fase 3 — CLIPS, AI clinica predittiva (dopo la Fase 2); già in uso la gestione semantica dei documenti per l'Academy | non pianificata |
 | 4.x-5.x | visione a lungo termine | non pianificate |
 
@@ -249,25 +251,26 @@ finalizzazione e addendum, consensi, MFA (#73), export art. 15, integrità dei d
 
 | Periodo | Milestone |
 |---|---|
-| **Gennaio** | **GATE 1 — go-live: primo studio pagante** |
+| **Marzo** | **GATE 1 — go-live: primo studio pagante** |
 | H1 | consolidamento, feedback pilota · conservazione a norma · politica documentale |
 | H1 | WhatsApp automatico (API Meta, numero della clinica collegato come Tech Provider, promemoria del giorno prima) e prenotazioni o disdette via WhatsApp per i pazienti registrati (#111 fasi B-D, #112) · manuale consultabile dai clienti dal proprio ChatGPT o Claude (`dentalcare-docs-service`, fonte Academy) |
 | H1-H2 | interfaccia nelle lingue dell'UE con traduzione assistita (#71) |
-| H1-H2 | *(se Gate 2)* decisione MDR, ingaggio Regulatory Affairs, scelta organismo notificato |
+| H1 | *(se Gate 2)* decisione MDR, ingaggio Regulatory Affairs, scelta organismo notificato |
+| H2 | QMS ISO 13485 · risk file ISO 14971 · lifecycle IEC 62304 |
 | H2 | interoperabilità: DICOMweb · FHIR adapter · terminology service |
 
 ## 24. Roadmap 2028
 
-- QMS ISO 13485 operativo · risk file ISO 14971 · lifecycle IEC 62304
+- QMS ISO 13485 operativo
 - Validazione interna ed esterna multi-centro del modulo radiologico
 - Clinical Evaluation Plan / Report
 - **2 agosto 2028**: obblighi AI Act high-risk per prodotti Annex I
+- Conformity assessment, audit dell'organismo notificato, **marcatura CE**: Release 2.x
 - Connettore FSE (proof of concept → accreditamento)
 
 ## 25. Roadmap 2029-2035
 
-- **2029**: conformity assessment, marcatura CE, Release 2.x
-- Oltre: portale paziente, EHDS readiness, federazione multi-sede. Le Release 3.x-5.x
+- Dal 2029: portale paziente, EHDS readiness, federazione multi-sede. Le Release 3.x-5.x
   restano visione.
 
 ---
@@ -298,7 +301,7 @@ finalizzazione e addendum, consensi, MFA (#73), export art. 15, integrità dei d
 
 ## 28. Commercial Milestones
 
-- [ ] **Primo studio pagante — gennaio 2027**
+- [ ] **Primo studio pagante — marzo 2027**
 - [ ] Registro claim approvato (nessun claim medico senza CE)
 - [ ] Contratto studio con clausole deployer
 - [ ] *(Gate 2)* domanda dimostrata per l'AI clinica

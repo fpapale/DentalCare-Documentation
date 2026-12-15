@@ -6,7 +6,7 @@ Costruire un piano economico 2027-2029 basato su ricavi SaaS ricorrenti, costi c
 
 ## Assunzioni di base
 
-- Primo studio pagante: gennaio 2027.
+- Primo studio pagante: marzo 2027.
 - Vendita iniziale: Essential e Professional.
 - Clinic dal secondo semestre 2027.
 - Enterprise dal 2028.

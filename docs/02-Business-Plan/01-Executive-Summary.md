@@ -11,7 +11,7 @@ Questa separazione evita di bloccare il go-to-market del prodotto principale die
 
 ## Obiettivo 2027
 
-L'obiettivo operativo è arrivare al primo studio pagante a gennaio 2027 con un'offerta limitata ma solida:
+L'obiettivo operativo è arrivare al primo studio pagante a marzo 2027 con un'offerta limitata ma solida:
 
 - piano Essential;
 - piano Professional;
@@ -31,8 +31,8 @@ DentalCare Pro non deve competere solo come "gestionale per dentisti". Il posizi
 
 | Piano | Target | Prezzo indicativo | Disponibilità |
 | --- | --- | ---: | --- |
-| Essential | giovane odontoiatra, studio monoprofessionale | 59 euro/mese | gennaio 2027 |
-| Professional | studio con più professionisti e segreteria | 149 euro/mese per sede | gennaio 2027 |
+| Essential | giovane odontoiatra, studio monoprofessionale | 59 euro/mese | marzo 2027 |
+| Professional | studio con più professionisti e segreteria | 149 euro/mese per sede | marzo 2027 |
 | Clinic | cliniche e studi multi-sede | 399 euro/mese per sede | secondo semestre 2027 |
 | Enterprise / Network | catene, università, ospedali | personalizzato | 2028 |
 
@@ -48,5 +48,4 @@ La strategia sostenibile è:
 
 - **2026:** compliance, cartella clinica, sicurezza e preparazione al go-live.
 - **2027:** vendita controllata di Essential e Professional, validazione commerciale, avvio Clinic.
-- **2028:** interoperabilità, reti, Enterprise e prime integrazioni sanitarie avanzate.
-- **2029:** eventuale Imaging AI certificato, se finanziato da ricavi, partnership o investimento dedicato.
+- **2028:** interoperabilità, reti, Enterprise e prime integrazioni sanitarie avanzate; Imaging AI certificato come dispositivo medico (Fase 2), se finanziato da ricavi, partnership o investimento dedicato.

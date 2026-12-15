@@ -137,7 +137,7 @@ distinguibile dall'osservazione manuale, con collegamento all'analisi che l'ha p
 Sono le fondamenta della supervisione umana richiesta dal MDR: vanno documentate, non
 riscritte.
 
-**Percorso:** [Release 2.x](Release-2.x.md) → CE 2029.
+**Percorso:** [Release 2.x](Release-2.x.md) → CE 2028.
 
 ## 10. AI Knowledge
 

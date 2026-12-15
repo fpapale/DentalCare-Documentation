@@ -1,6 +1,6 @@
 # Oravelys — Sintesi del manuale
 
-> Versione 10 dicembre 2026. Generato dalle lezioni dell'**Academy**, il manuale ufficiale dentro il programma (`tools/genera_manuale.py`): per correggerlo si corregge la lezione e si rigenera. Le schermate vengono dall'ambiente dimostrativo: nomi e dati dei pazienti sono fittizi.
+> Versione 15 dicembre 2026. Generato dalle lezioni dell'**Academy**, il manuale ufficiale dentro il programma (`tools/genera_manuale.py`): per correggerlo si corregge la lezione e si rigenera. Le schermate vengono dall'ambiente dimostrativo: nomi e dati dei pazienti sono fittizi.
 
 Ogni modulo con le sue lezioni in una riga e le schermate principali. Il testo completo è nel [manuale integrale](MANUALE_UTENTE.md).
 
@@ -55,6 +55,7 @@ Ogni modulo con le sue lezioni in una riga e le schermate principali. Il testo c
 - **[Gestire gli appuntamenti](MANUALE_UTENTE.md#lezione-gestire-appuntamenti)** — Stati, spostamenti, cancellazioni e cosa succede al piano di cura.
 - **[Dal paziente in sala alla visita in corso](MANUALE_UTENTE.md#lezione-inizia-visita)** — Presente, In corso, Inizia visita e la fotografia d'ingresso.
 - **[La scheda di seduta](MANUALE_UTENTE.md#lezione-scheda-seduta)** — Registrare gli esiti e chiudere la seduta.
+- **[Ottimizzazione dell'agenda](MANUALE_UTENTE.md#lezione-ottimizzazione-agenda)** — Proposte per riempire i posti liberati: chi le accende, come si confermano nel Copilot e cosa non fanno.
 
 ![La vista Giorno: una colonna per poltrona, i pulsanti per scegliere le poltrone mostrate, una riga tratteggiata per ogni slot.](img/academy/03-segreteria-agenda.png)
 
@@ -75,6 +76,10 @@ Ogni modulo con le sue lezioni in una riga e le schermate principali. Il testo c
 ![Gli esiti di una seduta prima della registrazione.](img/academy/13-scheda-seduta-esiti.png)
 
 *Gli esiti di una seduta prima della registrazione.*
+
+![Le impostazioni dell'ottimizzazione e, a destra, la guida «Come funziona l'ottimizzazione».](img/academy/37-impostazioni-ottimizzazione-agenda.png)
+
+*Le impostazioni dell'ottimizzazione e, a destra, la guida «Come funziona l'ottimizzazione».*
 
 ## 5. Sedute: casi particolari
 
@@ -177,9 +182,9 @@ Ogni modulo con le sue lezioni in una riga e le schermate principali. Il testo c
 
 *Un professionista: profilo, ruolo, dati di fatturazione e azioni.*
 
-![Durata dello slot, orario di lavoro, giorni lavorativi.](img/academy/31-impostazioni-agenda.png)
+![Durata dello slot, orario e giorni di lavoro, chi vede quali pazienti.](img/academy/31-impostazioni-agenda.png)
 
-*Durata dello slot, orario di lavoro, giorni lavorativi.*
+*Durata dello slot, orario e giorni di lavoro, chi vede quali pazienti.*
 
 ## 10. Riferimento
 

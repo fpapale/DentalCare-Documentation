@@ -3,10 +3,10 @@
 Guida all'uso di **Oravelys** per i ruoli di una clinica: **medico e igienista**, **segreteria**,
 **titolare e amministratore**. Gli esempi usano l'ambiente dimostrativo e sono riproducibili.
 
-> **Fonte unica: l'Academy.** Dal 22/10/2026 il manuale ufficiale è l'Academy dentro il programma (49 lezioni in
+> **Fonte unica: l'Academy.** Dal 22/10/2026 il manuale ufficiale è l'Academy dentro il programma (50 lezioni in
 > 10 moduli). I documenti di questa cartella si **generano** dalle lezioni con
 > `python tools/genera_manuale.py <repo dentalcare>`: per correggerli si corregge la lezione e si rigenera.
-> Ultima generazione: 10 dicembre 2026 (versione 0.10.0 del programma).
+> Ultima generazione: 15 dicembre 2026 (versione 0.13.1 del programma).
 
 ## Indice
 
@@ -14,7 +14,7 @@ Guida all'uso di **Oravelys** per i ruoli di una clinica: **medico e igienista**
 |---|-----------|---------|-----------|
 | 1 | [Guida per il medico e l'igienista](01-Guida-Dottoressa.md) | Dentisti, ortodontisti, chirurghi, igienisti | Percorsi del medico e dell'igienista e le lezioni che richiamano: agenda, presenze, scheda di seduta in tre passi, odontogramma, piani di cura, storico episodi, casi particolari, tariffe e impostazioni personali, Copilot |
 | 2 | [Guida per la segreteria](02-Guida-Segretaria.md) | Segreteria, front-office | Percorso della segreteria: appuntamenti e stati (anche automatici), avvisi ai pazienti per WhatsApp o e-mail, pazienti, preventivi, fatture con acconto e saldo, PDF via e-mail, visite di controllo, magazzino, Copilot |
-| 3 | [Guida per il titolare e l'amministratore](03-Guida-Amministratore.md) | Titolare dell'account, amministratore della clinica | Percorso del titolare: cliniche dell'account, impostazioni della clinica (dati, poltrone, orari, presenze, documenti, WhatsApp, AI), professionisti, listino, esportazione e chiusura dell'account |
+| 3 | [Guida per il titolare e l'amministratore](03-Guida-Amministratore.md) | Titolare dell'account, amministratore della clinica | Percorso del titolare: cliniche dell'account, impostazioni della clinica (dati, poltrone, orari, presenze, documenti, WhatsApp, AI, ottimizzazione dell'agenda), professionisti, listino, esportazione e chiusura dell'account |
 | 4 | [**Manuale integrale**](MANUALE_UTENTE.md) | Tutti | Tutti i moduli e le lezioni dell'Academy, con le schermate |
 | 5 | [Sintesi del manuale](Manuale-Completo.md) | Tutti | Una riga per lezione e le schermate principali: per una presentazione |
 | 6 | [Versione Word](Manuale_Utente_Oravelys.docx) | Tutti | Il manuale integrale in .docx, da stampare o inviare |

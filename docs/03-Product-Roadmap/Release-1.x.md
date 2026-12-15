@@ -1,6 +1,9 @@
 # Release 1.x — Gestionale odontoiatrico con AI amministrativa
 
-**Fase 1** · **Target: gennaio 2027** · **Versione doc:** 1.2 (28 ottobre 2026, allineata alle proposte fino a #117)
+**Fase 1** · **Target: marzo 2027** · **Versione doc:** 1.2 (28 ottobre 2026, allineata alle proposte fino a #117)
+
+
+> Date aggiornate il 15/12/2026 su indicazione del committente: Fase 1 a marzo 2027, Fase 2 con la certificazione come dispositivo medico nel 2028.
 
 ---
 
@@ -185,7 +188,7 @@ Giulia si presenta come segreteria AI (AI Act art. 50) e riconosce la clinica da
 da tastiera), dal numero chiamante con il cognome, o da nome e città, con conferma a voce. Il riconoscimento rilascia
 un **biglietto firmato** (30 minuti, una chiamata) con cui si ottiene un token di servizio ristretto alla clinica
 (`VoiceAgentScope`); un modello linguistico non può scegliere la clinica. Le e-mail di conferma partono dal server
-di posta di DentalCare (D-26). Stato: in collaudo; go-live con la vera produzione (gennaio 2027). Il
+di posta di DentalCare (D-26). Stato: in collaudo; go-live con la vera produzione (marzo 2027). Il
 `retell-provisioner` per-tenant è **in dismissione**.
 
 ### LLM Gateway (`dentalcare-llm-gateway`)

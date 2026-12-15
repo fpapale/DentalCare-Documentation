@@ -24,8 +24,8 @@ Il prodotto core deve generare mercato, ricavi e fiducia. Solo dopo questa valid
 
 | Piano | Disponibilità | Ruolo |
 | --- | --- | --- |
-| Essential | gennaio 2027 | piano di ingresso per studi piccoli |
-| Professional | gennaio 2027 | piano principale per studi strutturati |
+| Essential | marzo 2027 | piano di ingresso per studi piccoli |
+| Professional | marzo 2027 | piano principale per studi strutturati |
 | Clinic | H2 2027 | crescita multi-sede e governance |
 | Enterprise / Network | 2028 | reti, integrazioni, SLA e progetti custom |
 
@@ -57,8 +57,7 @@ Enterprise deve vendere integrazione, SLA, sicurezza avanzata e progetto.
 - **Q1 2027:** Design Partner Program.
 - **Q2 2027:** vendita controllata.
 - **H2 2027:** espansione e piano Clinic.
-- **2028:** Enterprise, interoperabilità e reti.
-- **2029:** eventuale Imaging AI certificato.
+- **2028:** Enterprise, interoperabilità e reti; Imaging AI certificato come dispositivo medico (Fase 2).
 
 ## Prossimo lavoro
 

@@ -18,7 +18,7 @@ livelli con separazione netta UI / API / persistenza.
 | Persistenza | PostgreSQL 15, accesso via `JdbcTemplate`/`NamedParameterJdbcTemplate` (JPA/Hibernate solo per 6 entity) |
 | AI Copilot | Spring AI + OpenAI GPT-4.1 (function calling) |
 | AI Radiologia | Servizio Python FastAPI + ONNX Runtime (modelli YOLO) |
-| Object storage | MinIO (S3-compatible) per documenti paziente |
+| Object storage | MinIO (S3-compatible) per documenti paziente, cifrati per account dalla 0.20.0 (#78); 📋 sostituzione prima dei dati reali (#226) |
 | Automazione | n8n (Giulia: webhook da Retell verso le API, #100) |
 | Deploy | Docker Compose (macchina <app-server-lan>), DB `dentalcare_prod` su <db-host-lan> |
 
@@ -76,6 +76,7 @@ workspace demo per medico, ambiente di prova per ogni studio cliente e Academy e
 | Copilot AI + chat | Implementato |
 | Analisi immagini radiologiche (ONNX/YOLO) | Implementato (immagini standard) |
 | Cifratura GDPR (birth_date, fiscal_code) | Implementato (#7, Slice 1 + 2a) |
+| Cifratura dei documenti | ✅ in collaudo (#78, 0.20.0) |
 | Ciclo della seduta + odontogramma aggiornato su conferma | Implementato (#56-#62, #65) |
 | Storico episodi clinici (fotografie prima/dopo, senza AI) | Implementato (#67, Fase 1) |
 | Prova gratuita, ambiente di prova degli studi, Academy | Implementato in dev (#69, #70, #84-#87) |
@@ -84,7 +85,9 @@ workspace demo per medico, ambiente di prova per ogni studio cliente e Academy e
 | Giulia centralizzata | In collaudo (#100, #109) |
 | LLM Gateway (pseudonimizzazione) | Implementato in dev (#74) — vedi [14-LLM-NER-Gateway](14-LLM-NER-Gateway.md) |
 | Copilot clinico | Spento in Fase 1 (#114), passa alla Fase 2 |
-| DICOM nativo | **Non implementato** (roadmap) — vedi [05-DICOM](05-DICOM.md) |
+| Documenti, foto e modelli 3D nell'applicazione | ✅ in collaudo (#228 A-C, 0.19.0 e 0.20.0) |
+| Ottimizzazione dell'agenda con SkedulAI | ✅ in collaudo (#203, 0.11.0) |
+| DICOM | File conservati con la scheda dell'esame (✅ in collaudo, 0.19.0); **visore non implementato** — vedi [05-DICOM](05-DICOM.md) |
 | Secret store esterno (Vault) | Predisposto (seam), non ancora attivo |
 
 Dettaglio nelle sezioni successive (02–10).

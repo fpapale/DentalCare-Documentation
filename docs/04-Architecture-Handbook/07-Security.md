@@ -208,8 +208,7 @@ pazienti con cui ha un rapporto di cura o un appuntamento, e su quello senza rap
 episodi rispondono 404, con gli appuntamenti filtrati dal server.
 
 I seguiti della revisione finale della 0.6.4 sono stati in parte chiusi nella 0.6.9 (#182, #183, sotto);
-restano aperte la #181 (prenotazione, preventivi e assistente fuori dal confine) e la nuova #186
-(messaggio del 404 e autore dei preventivi fuori dal Copilot), 🔨 in lavorazione.
+restano aperte la #181 e la #186, 🔨 in lavorazione.
 
 ### Confine «per medico»: registro degli accessi, autore e bozze orfane (#182, #183) — 0.6.9
 
@@ -301,8 +300,18 @@ file versionati → fail-fast finché non impostata). **Chiave prod diversa da
 dev.** Perdita della chiave = dati cifrati **irrecuperabili**. Generazione:
 `openssl rand -hex 32`.
 
+### Documenti dell'archivio (#78, 0.20.0, ✅ in collaudo)
+Ogni file scritto nell'archivio è cifrato con una chiave derivata per account (AES-256-GCM a segmenti); i file già
+presenti si cifrano con un lavoro notturno. Motivazioni e formato in [11 §3.1](11-Data-Encryption.md).
+
 ## 4. Altre misure
 
+- **Tipo dei file riconosciuto dal contenuto** (#214, 0.19.0, ✅ in collaudo) per documenti e foto dei profili; dalla
+  0.20.0 gli ZIP che contengono programmi sono rifiutati.
+- **Professionisti:** profilo e ruolo li modificano titolare e amministratore, con il controllo sul server; le altre
+  figure hanno la scheda in sola lettura (0.13.3).
+- **Correzioni di sicurezza** #210, #216 e, in parte, #211 (0.13.3, ✅ in collaudo); seguiti in #211, #212, #213 e #215,
+  🔨 in lavorazione.
 - **CORS** controllato; **HTTPS** in produzione.
 - Segreti fuori dal repo (config esterne gitignored) e fuori dall'immagine
   Docker (montati a runtime).
@@ -365,7 +374,8 @@ e osservazione umana) è in [04-AI](04-AI.md).
   [12-Clinical-Record-Model §4](12-Clinical-Record-Model.md#4-audit-trail);
 - **MFA** per professionisti e amministratori;
 - verifica end-to-end della segregazione dei ruoli, con test automatici;
-- **integrità dei documenti**: impronta SHA-256, verifica MIME, scansione malware;
+- **integrità dei documenti**: verifica del tipo reale ✅ in collaudo (#214, 0.19.0), file doppi riconosciuti
+  dall'impronta (0.20.0); scansione malware da fare;
 - test cross-tenant automatici;
 - **pen test** e restore test documentati.
 

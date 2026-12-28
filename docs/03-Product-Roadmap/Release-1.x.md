@@ -49,14 +49,19 @@ DentalCare non può. Al termine di Release 1.x, sì.
 - **Encounter / Ciclo della seduta** — ✅ **Fatta (dev, #56-#62)**: perno relazionale tra appuntamento e piano di cura (`appointment_treatment_items`), firma reale dell'atto (`performed_by_provider_id`), chiusura autonoma seduta (#60), gestione prestazioni in sospeso con riprogrammazione o rimozione motivata (#61).
 - **Odontogramma temporale**: storia dei reperti, non snapshot corrente; confronto tra date.
   Il confronto tra date è coperto dallo **storico degli episodi (#67)**, che fotografa
-  l'odontogramma all'ingresso e all'uscita di ogni episodio; la storia per singolo reperto
-  (`supersedes_id`, certezza) resta da fare.
+  l'odontogramma all'ingresso e all'uscita di ogni episodio; la **storia per singolo dente**, senza
+  cancellazioni e con autore e motivo, è ✅ **in collaudo (#139 B1, 0.14.0)**. Resta da fare la certezza
+  del reperto. In collaudo anche più voci sullo stesso dente (B2a, 0.15.0), più superfici e denti da latte
+  (B2b, 0.18.0).
 - **Storico degli episodi clinici** — ✅ **Fatta (dev, #67, Fase 1)**: ogni visita e ogni
   contatto fuori visita è un episodio con la situazione del paziente **prima e dopo**
   (anamnesi, diagnosi, terapie, odontogramma, piani di cura) in fotografie **append-only con
   hash**; differenze e riepilogo testuale composti dai dati, senza AI; richiesta di apertura
   prima di un salvataggio clinico fuori episodio. Il riepilogo scritto dall'AI è Fase 2.
 - **Anamnesi tri-stato**: presente / assente / non noto, con fonte e data.
+- **Documenti, foto e modelli 3D del paziente** — ✅ **in collaudo (#228 A-C, 0.19.0 e 0.20.0)**: apertura
+  nell'applicazione, annullamento con motivo, esami e foto in seduta, note, documenti «Da verificare», CBCT in ZIP.
+- **Diagnosi** da attiva a risolta (#222) e **anamnesi senza perdite** (#199 b) — ✅ **in collaudo (0.16.1, 0.17.0)**.
 - **Soft delete & export con password monouso**: ✅ **Fatta (dev, #47)**: archivio ZIP AES-256 e grace period con congelamento JWT.
 - **Odontogramma da seduta clinica** — ✅ **Fatta (dev, #65)**: il listino dichiara lo stato che
   ogni prestazione lascia sul dente; in seduta è una **proposta** che il medico applica, cambia o
@@ -86,6 +91,12 @@ DentalCare non può. Al termine di Release 1.x, sì.
   poltrone attive (`422 CHAIR_UNKNOWN`); rinomina propagata agli appuntamenti; una poltrona con appuntamenti si
   disattiva, non si elimina. Agenda, disponibilità, Giulia e Copilot usano l'anagrafica. Vista Giorno con orari
   fissi a sinistra, colori per posizione e filtro delle poltrone; avviso oltre 8 poltrone attive.
+- **Luogo sulla poltrona** — ✅ **in collaudo (#126 S2, 0.11.0)**: indirizzo facoltativo per ogni poltrona, indicato al
+  paziente in e-mail e WhatsApp.
+- **Ottimizzazione dell'agenda con SkedulAI** — ✅ **in collaudo (#203 S1-S2, 0.11.0)**: proposte per riempire i posti
+  liberati, applicate solo con conferma umana; spenta per predefinito. Assenze, calcolo notturno, pannello e lista
+  d'attesa dopo il go-live.
+- **Dashboard «Quadrante»** — ✅ **in collaudo (#219, 0.16.0)**, con la classica selezionabile.
 - **Calendario delle presenze** — ✅ **Fatta (dev, #99)**: fasce orarie e assenze per professionista; fuori presenza
   l'appuntamento è rifiutato con alternative (`422 PROVIDER_NOT_PRESENT`), anche da Copilot e Giulia.
 - **Appuntamenti a passi di slot** — ✅ **Fatta (dev, #90)**: orari e durate a multipli dello slot della clinica;
@@ -139,8 +150,8 @@ DentalCare non può. Al termine di Release 1.x, sì.
   utente in `05-Manuale-Utente` si generano dalle lezioni (`tools/genera_manuale.py`).
 
 ### Integrità dei documenti
-- Impronta **SHA-256**, verifica del MIME reale, scansione malware, controllo di coerenza
-  paziente↔immagine sugli upload.
+- **Cifratura dei documenti** per account — ✅ **in collaudo (#78, 0.20.0)**.
+- Verifica del tipo reale (#214) e confronto fra DICOM e paziente — ✅ **in collaudo (0.19.0)**; scansione malware da fare.
 
 ### Diritti dell'interessato
 - **Export completo per paziente** (art. 15 GDPR) e report degli accessi.
@@ -219,7 +230,7 @@ Rimandati consapevolmente al post-Release 1.x:
 
 - conservazione a norma dei documenti (backup ≠ conservazione);
 - firma elettronica avanzata/qualificata e PAdES;
-- DICOM / DICOMweb / PACS;
+- **visore** DICOM / DICOMweb / PACS (i file DICOM si conservano già con la loro scheda, #228 A);
 - FHIR API;
 - connettore FSE 2.0;
 - portale paziente;
@@ -304,8 +315,8 @@ integrità dei documenti, pen test.
 
 ## 15. DICOM
 
-Fuori scope. Le immagini sono gestite in formati standard (JPEG/PNG/PDF). Il supporto
-DICOM nativo è prerequisito pratico della Release 2.x.
+Visore fuori scope. I file DICOM si conservano con la scheda dell'esame (✅ in collaudo, 0.19.0); le immagini si
+aprono in formati standard (JPEG/PNG/PDF). Il visore è prerequisito pratico della Release 2.x e aspetta il parere MDR.
 
 ## 16. Clinical Workflow
 

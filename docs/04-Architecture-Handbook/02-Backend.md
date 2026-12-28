@@ -126,6 +126,10 @@ Contengono la logica e le transazioni. Pattern ricorrenti:
 - **DDL transazionale e zero-downtime (#64)**: per prevenire risposte HTTP 500 durante il riavvio del backend, `EstimateSchemaInitializer` esegue l'aggiornamento delle viste (`v_agenda_daily`, `v_patient_dashboard`, etc.) in modalità DDL transazionale atomica (`replaceView()` in singola transazione PostgreSQL), garantendo che i client in volo non vedano mai oggetti mancanti.
 - **Tabelle della cartella parodontale (#141, 0.8.0)**: create in ogni schema tenant **all'avvio** dalla stessa patch idempotente (`EstimateSchemaInitializer`, `PeriodontalSchema`), senza una patch del database a mano; i dati dimostrativi (D10) arrivano al primo avvio in sviluppo.
 
+- **Documenti a flusso (#228, #78)**: i file passano dall'archivio al browser a pezzi, senza stare in memoria. Quelli grandi
+  si caricano **a blocchi con ripresa** (protocollo tus 1.0.0): ogni blocco è cifrato prima di arrivare nell'archivio, senza
+  copie in chiaro su disco. La cifratura è in [11-Data-Encryption](11-Data-Encryption.md).
+
 ## 7. DTO e validazione
 
 - Request/response sono `record` Java. Nessuna entity JPA esposta.
@@ -164,7 +168,14 @@ le risposte di errore nel contratto `{ code, message, fieldErrors? }`:
   e conferme di Giulia; le risposte vanno all'e-mail della clinica.
 - **WhatsApp** (#111, modalità manuale): solo link `wa.me` aperti dal browser della clinica; nessuna chiamata a Meta.
 - **Servizio AI Python**: chiamate outbound + callback firmati HMAC
-  (`HmacVerifier`) per l'esito delle analisi immagini.
+  (`HmacVerifier`) per l'esito delle analisi immagini. Dalla 0.20.0 l'immagine viaggia nella richiesta.
+- **SkedulAI** (#203, S1 e S2, 0.11.0, ✅ in collaudo): dopo un annullamento o uno spostamento il backend manda
+  all'ottimizzatore una fotografia **pseudonimizzata** dell'agenda della sede, con codici nuovi a ogni chiamata e firma
+  HMAC, e salva le proposte ricevute. Prima di ogni anteprima e di ogni conferma ricontrolla agenda, regole cliniche e
+  impostazioni; se qualcosa è cambiato la proposta è superata. L'applicazione passa dai controlli abituali
+  dell'agenda e da una conferma nel Copilot, mai automatica. Spento per predefinito, si accende per sede. Il servizio è in
+  [dentalcare-skedul-ai](../07-Sottoprogetti/dentalcare-skedul-ai/README.md); privacy in D-127…D-130 del
+  [registro DPIA](../06-Compliance/dichiarazioni-dpia.md).
 - **SSE**: streaming eventi (suggerimenti copilot, analisi documenti,
   eventi agenda) via `SseEmitterRegistry`.
 
@@ -193,6 +204,15 @@ Prezzi dei piani (#195, 0.10.0): tabella `dentalcare.plan_prices`, creata all'av
 endpoint pubblico in sola lettura `GET /api/public/plans` (piani e add-on visibili, cache pubblica di
 5 minuti). Landing e registrazione leggono da lì gli importi, IVA esclusa; se la lettura non riesce
 mostrano i valori iniziali. La modifica dei prezzi dall'amministrazione della piattaforma verrà dopo.
+
+Documenti (#228, 0.19.0 e 0.20.0): `app.documents.*` — dimensione dei file e delle parti, limiti di lettura dei DICOM,
+blocchi e giorni per riprendere un caricamento, spazio per account, cifratura dei file già presenti; `app.photos.max-kb`
+per le foto dei profili. Limiti per tipo e scadenza dei caricamenti si cambiano anche da Impostazioni → Sistema → File e
+spazio, entro i tetti dell'installazione.
+
+Odontogramma e dashboard: `app.odontogram.removal-reason-required` (motivo obbligatorio per togliere un segno, 0.14.0),
+`app.odontogram.mixed-under-age-years` (dentatura mista, 0.18.0), `app.periodontal.implant-pocket-mm` e
+`app.periodontal.marker-stale-months` (segno «P», 0.18.0), `app.dashboard.stale-estimate-days` (preventivi fermi, 0.16.0).
 
 I segreti reali stanno in file esterni gitignored (`backend/config/` in dev,
 `config/application-prod.properties` montata in prod), che sovrascrivono i default

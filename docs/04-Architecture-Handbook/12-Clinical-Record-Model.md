@@ -82,12 +82,17 @@ TreatmentPlanItem (piano di cura del paziente)
 
 ### 2.2 Reperto dentale: da snapshot a storia
 
-L'odontogramma è oggi la **fotografia dello stato corrente**: la condizione di un
-dente/superficie viene aggiornata in luogo, con la sua origine (`manual` | `ai` |
-`session`) e il riferimento all'analisi o alla seduta che l'ha prodotta (#65). La
-provenienza è modellata bene; la **storia per singolo reperto** no. Il confronto fra date
-oggi lo danno gli **episodi clinici** (§2.3), che congelano l'odontogramma all'ingresso e
-all'uscita di ogni visita.
+Dalla 0.14.0 (#139 B1, ✅ in collaudo) **nessun segno dell'odontogramma si cancella**: una riga tolta o cambiata
+si chiude con data, autore e motivo, e la nuova ricorda quella che sostituisce. Ogni segno conserva l'origine
+(`manual` | `ai` | `session`) e il riferimento all'analisi o alla seduta (#65), la data clinica e quella di
+registrazione. Il pannello del dente mostra la **storia per singolo dente**; le righe precedenti alla 0.14.0
+risultano senza autore. Il disegno dell'odontogramma a una data lo danno ancora gli **episodi clinici** (§2.3).
+
+- **Livelli** (0.15.0, #139 B2a): stato, corona, endodonzia, da estrarre e superfici convivono sullo stesso dente,
+  con una voce attiva per livello; con l'estrazione si chiudono insieme al dente. La 0.18.0 (B2b) aggiunge il
+  livello dei reperti, i denti da latte e la scelta della dentatura per paziente.
+- **Regole uguali** in linguetta, in seduta e sul server. Per l'igienista l'odontogramma è in sola lettura.
+- **Resta da fare** la certezza del reperto (sospetto, confermato); la conferma dei reperti AI è la #187.
 
 Il modello di riferimento tratta ogni reperto come un **fatto clinico datato**:
 
@@ -219,7 +224,8 @@ periodontal_exam             (per sede, nello schema del tenant)
 - **Confronto** con un esame precedente (a pari copertura), **PDF** dell'esame (una bozza esce
   con la filigrana), e segno **«P»** nell'odontogramma anatomico sul dente con sondaggio ≥ 6 mm
   o mobilità di grado ≥ 2 nell'ultimo esame confermato che l'ha valutato (vedi
-  [03-Frontend](03-Frontend.md)).
+  [03-Frontend](03-Frontend.md)). Dalla 0.18.0 gli impianti hanno una soglia propria e il segno
+  avvisa se l'esame ha più di 12 mesi.
 - Ogni accesso all'esame è un evento clinico (`AuditResourceType.PERIODONTAL_EXAM`) e passa dal
   confine «per medico» e dai controlli di ruolo lato server (`ClinicalPathCatalog`,
   `PatientGuard`).
@@ -240,6 +246,10 @@ Una voce di anamnesi assente è ambigua: non si distingue *"negato dal paziente"
 indagato"*. Il modello di riferimento richiede per ogni voce: **stato** (presente /
 assente / non noto), **fonte** (paziente, caregiver, documento, professionista), data di
 rilevazione, autore, eventuale data di risoluzione.
+
+Dalla 0.17.0 (#199 b, ✅ in collaudo) un dato scritto nella scheda senza una voce del catalogo **non si perde al
+salvataggio**: resta visibile finché il clinico non lo aggiunge come voce o lo toglie, e un salvataggio partito da una
+versione superata è rifiutato.
 
 La struttura a catalogo (categorie e voci, con selezioni per paziente) è già in essere: il
 lavoro è sullo stato, non sull'impianto.
@@ -371,8 +381,17 @@ MIME verificato.
 Su object storage il percorso è costruito su **identificatori opachi**: nessun nome,
 cognome o codice fiscale nel path.
 
-Release 1.x aggiunge: **impronta SHA-256**, verifica del MIME reale, scansione malware,
-controllo di coerenza tra immagine e paziente selezionato.
+**In collaudo (#228, 0.19.0 e 0.20.0):**
+
+- data dell'esame, provenienza, esecutore, dente (FDI) e più parti per documento;
+- tipo riconosciuto dal contenuto (#214) e impronta per riconoscere i file doppi;
+- **annullamento con motivo** al posto dell'eliminazione, con ripristino: il file resta conservato;
+- **«Da verificare»**: ciò che importa l'assistente non si usa finché un clinico non conferma i dati;
+- **note** legate al documento, con un segno su foto e modelli 3D: non si modificano, si integrano o si annullano;
+- per i DICOM, confronto fra i dati del file e il paziente (vedi [05-DICOM](05-DICOM.md));
+- cifratura per account ([11 §3.1](11-Data-Encryption.md)).
+
+Resta da fare in Release 1.x la scansione malware.
 
 ## 8. Riepilogo dello stato
 
@@ -391,7 +410,8 @@ controllo di coerenza tra immagine e paziente selezionato.
 | **Finalizzazione e addendum** | 🔨 Release 1.x |
 | **Consensi versionati** | 🔨 Release 1.x |
 | **Audit trail clinico** | 🔨 Release 1.x |
-| Storicità dell'odontogramma | 🟡 confronto fra date via episodi (#67) · storia per singolo reperto in Release 1.x |
+| Storicità dell'odontogramma | ✅ in collaudo la storia per dente, senza cancellazioni (#139 B1, 0.14.0) · confronto fra date via episodi (#67) |
+| Documenti con annullamento, note e verifica | ✅ in collaudo (#228, 0.19.0 e 0.20.0) |
 | Merge duplicati | 🔨 Release 1.x |
 | Conservazione a norma · firma qualificata · FHIR · FSE | ⏸️ post Release 1.x |
 

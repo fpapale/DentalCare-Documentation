@@ -46,6 +46,15 @@ Componenti condivisi introdotti di recente:
   riepilogo, dati di rischio, classificazione, confronto e il pulsante del PDF. Un segno **«P»** (`shared/odontogram/
   perio-marker.ts`) compare nell'odontogramma anatomico sul dente con sondaggio ≥ 6 mm o mobilità ≥ 2 nell'ultimo esame
   parodontale confermato che l'ha valutato (soglie di sistema, lette dal server); vedi [12-Clinical-Record-Model](12-Clinical-Record-Model.md);
+- **odontogramma, parte B** (#139, dalla 0.14.0 alla 0.18.0): pannello del dente con lo storico, più superfici con una
+  voce sola, livelli separati (stato, corona, endodonzia, da estrarre, superfici, reperti) e dentatura mista sotto i 12
+  anni. In sola lettura per l'igienista;
+- **visualizzatore dei documenti** (#228, 0.19.0): progetto a parte (`oravelys-viewer`), senza dipendenze dal framework,
+  copiato nel frontend con le sue licenze; apre foto, PDF e modelli 3D, solo in consultazione. Dalla 0.20.0 mostra i segni
+  delle note;
+- `core/uploads/` (#228 C, 0.20.0): coda dei caricamenti a blocchi, con ripresa e pannello nella shell;
+- `features/dashboard/` (#219, 0.16.0): dashboard **«Quadrante»**, predefinita, e **classica**, scelta per account da chi
+  amministra in Impostazioni → Clinica → Aspetto;
 - `shared/components/episode-prompt/` + `core/services/episode-guard.service.ts` (#67): la
   richiesta di apertura dell'episodio, montata una volta nella shell. I componenti che salvano
   dati clinici chiamano `ensureEpisode(patientId)` **prima** del salvataggio; per i ruoli non
@@ -62,8 +71,8 @@ Componenti condivisi introdotti di recente:
   caricata, dai metodi chiamati nei template (scrivere un signal durante il rendering dà NG0600).
 - `features/agenda/`: colonne della vista Giorno dalle poltrone attive (`GET /api/appointments/chairs`), colonna
   degli orari `sticky`, colori per posizione, filtro delle poltrone in `localStorage` (#115).
-- `features/impostazioni/`: schede della clinica (Clinica, Professionisti, Anagrafiche → Poltrone | Anamnesi,
-  Agenda, Per professionista, Preventivi, Fatturazione, Richiami, AI, Sistema → WhatsApp) e schede personali per
+- `features/impostazioni/`: schede della clinica in sei gruppi dalla 0.16.0 (Clinica, Professionisti, Agenda, Preventivi e
+  fatture, Sistema, Personali), con griglia sulla larghezza del pannello (#207) e schede personali per
   medici e igienisti (#98); `features/admin-tenant/` è la pagina del titolare (*Amministrazione account*, #117).
 
 ## 4. Service HTTP

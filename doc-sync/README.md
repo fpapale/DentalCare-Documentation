@@ -12,8 +12,8 @@ rilascio in collaudo (push su staging)            primo del mese, 05:30 UTC
                               2. delta: per ogni sottoprogetto, stato.json → ultimo commit del ramo
                               3. Claude Code + skill doc-sync: schede, sezioni consolidate, manuale, storico
                               4. Graphify della documentazione (in questo repo, nella PR)
-                              5. Graphify del codice e consolidato (ramo privato `graphify` di fpapale/dentalcare)
-                              6. controllo del repo pubblico, poi PR (o commento sulla PR aperta)
+                              5. controllo del repo pubblico, poi PR (o commento sulla PR aperta)
+                              6. Graphify del codice e consolidato (ramo privato `graphify` di fpapale/dentalcare)
 ```
 
 ## Cosa produce
@@ -93,6 +93,7 @@ Senza il secret il job scrive un avviso e non fa fallire il rilascio.
 - Documentazione (pubblico): `graphify query "<domanda>"` nella cartella di questo repo.
 - Codice e consolidato (privati): `git -C D:\dentalcare fetch origin graphify` e `git -C D:\dentalcare worktree add ..\dentalcare-grafi graphify`, poi
   `graphify query "<domanda>" --graph ..\dentalcare-grafi\consolidato\graphify-out\graph.json`.
+  I grafi oltre 45 MB sono pubblicati compressi, perché GitHub rifiuta i file oltre 100 MB: se trovi `graph.json.gz`, prima decomprimilo (`gunzip -k`, o 7-Zip su Windows).
   Il consolidato unisce il codice di tutti i sottoprogetti e la documentazione: è il punto di partenza per domande trasversali e per preparare presentazioni, slide e video sul prodotto.
 
 ## Aggiungere un sottoprogetto

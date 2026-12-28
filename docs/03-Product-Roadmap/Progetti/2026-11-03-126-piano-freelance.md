@@ -1,6 +1,6 @@
 # #126 — Piano «Freelance»: il professionista senza studio proprio che lavora in più studi
 
-**Stato:** Confermata — 03/11/2026 (decisioni in §15) · aperti: prezzo (D1; periodicità mensile decisa), risposta del DPO (D7, prima del rilascio; condiziona S8) · **Fase:** 1 (nessuna AI) · **Registro:** registro interno delle proposte, #126
+**Stato:** Confermata — 03/11/2026 (decisioni in §15) · aperti: prezzo (D1; periodicità mensile decisa), risposta del DPO (D7, prima del rilascio; condiziona S8) · **S1** (titolare che è anche professionista) ✅ in collaudo con la versione 0.10.0 del 09/12/2026, con la decisione del committente del 09/12 (con *Entra* il titolare entra sempre da titolare) · prezzo «in arrivo» in pagina (09/12/2026, #195) · **Fase:** 1 (nessuna AI) · **Registro:** registro interno delle proposte, #126
 **Nome del piano:** **Freelance** («Un professionista, più studi»), deciso il 03/11/2026 (§15, D1).
 
 ---

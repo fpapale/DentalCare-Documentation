@@ -121,7 +121,7 @@ Fonte: #27, in prova su `test/bucket0` dal 14/10. **Vale dal rilascio di #27.**
 
 ## 9. Ruoli dei soggetti e accessi ai dati clinici
 
-Fonte: decisioni del committente del 03/11/2026 sulla proposta #126 ([progetto](../03-Product-Roadmap/Progetti/2026-11-03-126-piano-freelance.md) §5.3, §12). **D-90 vale dal rilascio del piano Freelance; D-91 dal rilascio della segregazione della segreteria (#18 Blocco 1) e di #126 S1.** Oggi nessuno dei due è rilasciato.
+Fonte: decisioni del committente del 03/11/2026 sulla proposta #126 ([progetto](../03-Product-Roadmap/Progetti/2026-11-03-126-piano-freelance.md) §5.3, §12). **D-90 vale dal rilascio del piano Freelance; D-91 dal rilascio della segregazione della segreteria (#18 Blocco 1) e di #126 S1.** Il piano Freelance non è rilasciato. #126 S1 (qualifica clinica distinta dalla capacità di amministrare; il titolare non professionista vale come la segreteria per la cartella) è ✅ in collaudo dalla versione 0.10.0 di Oravelys (09/12/2026); lo stato della D-91 resta da rivedere con il DPO.
 
 | ID | Cosa dichiarare | Perché conta | Misura collegata | Stato |
 |---|---|---|---|---|

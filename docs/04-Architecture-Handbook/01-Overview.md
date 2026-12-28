@@ -42,8 +42,8 @@ nginx (frontend container) ── proxy /api ──►  Spring Boot API (:8080)
 
 ## 4. Moduli funzionali
 
-**Clinici**: pazienti, anamnesi, cartella clinica, odontogramma, diagnosi,
-prescrizioni, piani di cura (treatment plan), appuntamenti/agenda, scheda di seduta,
+**Clinici**: pazienti, anamnesi, cartella clinica, odontogramma, cartella parodontale (#141, Fase 1),
+diagnosi, prescrizioni, piani di cura (treatment plan), appuntamenti/agenda, scheda di seduta,
 storico degli episodi clinici (#67).
 
 **Amministrativi**: preventivi, fatturazione (acconto e saldo, PDF ed e-mail), prestazioni (service catalog),

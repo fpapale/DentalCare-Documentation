@@ -7,8 +7,8 @@ Nome dei file: `AAAA-MM-GG-NNN-tema.md` (data del documento, numero della propos
 | # | Documento | Stato |
 |---|---|---|
 | #18 Blocco 1 | [Valore probatorio della cartella: registro degli accessi, note firmate, separazione dei ruoli, cancellazione logica](2026-11-04-018-blocco-1-valore-probatorio.md) | 📋 approvato il 04/11/2026 |
-| #123 | [Prescrizioni farmacologiche a fine seduta — fattibilità](2026-11-03-123-prescrizioni-seduta-fattibilita.md) | 📋 confermata |
-| #126 | [Piano «Freelance»: un professionista, più studi](2026-11-03-126-piano-freelance.md) | 📋 confermata; prezzo e risposta del DPO aperti |
+| #123 | [Prescrizioni farmacologiche a fine seduta — fattibilità](2026-11-03-123-prescrizioni-seduta-fattibilita.md) | 📋 confermata; dal 03/12/2026 nel gate di Fase 1 |
+| #126 | [Piano «Freelance»: un professionista, più studi](2026-11-03-126-piano-freelance.md) | 📋 confermata; prezzo e risposta del DPO aperti; dal 03/12/2026 (sera) in lavoro subito dopo la #141 e la #195 (prezzi dei piani in tabella, ✅ in collaudo con la 0.10.0), per presentare l'offerta ai giovani dentisti. Prima parte **S1** (titolare che è anche professionista) ✅ in collaudo con la 0.10.0; Freelance «in arrivo» nei prezzi (decisione del 09/12/2026) |
 | #136 | [DentalCare Clinical Knowledge: lezioni apprese, ricerca ibrida e percorsi clinici strutturati](2026-11-23-136-dck-ricerca-ibrida-e-percorsi-clinici.md) | 📋 proposta (23/11/2026) |
 | #141 | [Cartella parodontale, prima versione (Fase 1, senza AI)](2026-12-03-141-cartella-parodontale.md) | 📋 approvato il 03/12/2026; in collaudo con la versione 0.8.0 |
 

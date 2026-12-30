@@ -101,7 +101,7 @@ Fonti: [Connecting custom MCP servers in ChatGPT](https://help.openai.com/en/art
 ## 6. Sicurezza e privacy
 
 - **Nessun login**, per scelta: il servizio espone solo le lezioni del manuale, già pubbliche in questo wiki. Nessun dato dei pazienti, nessun codice, nessun documento di progetto.
-- **Cosa riceve:** i termini di ricerca che ChatGPT o Claude ricavano dalle domande degli utenti. Il servizio non li registra; Caddy non ha log degli accessi per questo sito. Un utente potrebbe comunque scrivere dati di un paziente nella domanda: per questo la guida per gli studi lo vieta esplicitamente e le istruzioni del server MCP (`instructions`) limitano l'assistente al programma. Voce **D-71** nel [registro DPIA](../06-Compliance/dichiarazioni-dpia.md).
+- **Cosa riceve:** i termini di ricerca che ChatGPT o Claude ricavano dalle domande degli utenti. Il servizio non li registra; Caddy non ha log degli accessi per questo sito. Un utente potrebbe comunque scrivere dati di un paziente nella domanda: per questo la guida per gli studi lo vieta esplicitamente e le istruzioni del server MCP (`instructions`) limitano l'assistente al programma. Voce **D-71** nel registro DPIA.
 - **Reindicizzazione** chiusa da token; senza `DOCS_REINDEX_TOKEN` l'endpoint risponde sempre 403.
 - **Nessun limite di richieste** oggi. Il servizio gira sullo stesso host della vetrina: se venisse martellato, rallenterebbe anche quella. Caddy non ha un limite di richieste di serie (serve il modulo `rate_limit`); da valutare se il collegamento si diffonde tra molti studi.
 

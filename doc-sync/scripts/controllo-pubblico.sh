@@ -8,6 +8,12 @@ if git diff --cached --name-only | grep -E '^(_src/|\.doc-sync-run/)' ; then
   exit 1
 fi
 
+# Documenti di compliance privati dal 30/12/2026: non devono tornare in questo repo.
+if git diff --cached --name-only --diff-filter=d | grep -E '(^|/)(dichiarazioni-dpia|domande-per-il-dpo|Fase-4-Clinical-Intelligence-DPIA-Addendum)\.md$' ; then
+  echo "ERRORE: il registro DPIA e le domande per il DPO sono privati (repo dentalcare, compliance/)."
+  exit 1
+fi
+
 # Solo righe aggiunte; esclusi il grafo dei documenti (deriva dagli stessi documenti) e questi script (contengono i modelli).
 aggiunte=$(git diff --cached -U0 --no-color -- . ':(exclude)graphify-out/**' ':(exclude)doc-sync/scripts/**' | grep -E '^\+[^+]' || true)
 

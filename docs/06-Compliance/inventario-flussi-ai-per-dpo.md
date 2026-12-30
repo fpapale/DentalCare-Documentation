@@ -5,7 +5,7 @@
 **Versione:** 1.0 — 18/09/2026
 **Scopo:** dare al DPO, in un unico posto, le risposte *tecniche* verificabili sul codice, così
 che ROPA (art. 30), DPIA (art. 35) e negoziazione dei DPA (art. 28) non debbano ricostruirle.
-**Vedi anche:** [`dichiarazioni-dpia.md`](dichiarazioni-dpia.md) (dal 14/10/2026) — scelte di progetto e
+**Vedi anche:** il registro delle dichiarazioni DPIA (dal 14/10/2026, nel repo privato) — scelte di progetto e
 rischi residui da dichiarare nella DPIA, compreso il gateway LLM (#74).
 **Riconoscitore di nomi del gateway:** dal 19/10/2026 il gateway è llm-ner-gateway, con il modello locale `llm-ner-dentalcare-0.3B` e spaCy (`it_core_news_lg`) come ripiego; numeri e rischio residuo in D-04.
 
@@ -172,7 +172,7 @@ Verificabili sul codice:
 |---|---|---|
 | Errori intelligenti | `app.ai.smart-errors.enabled` (server) | **Per studio** — a `false` nessun testo viene inviato |
 | Errori intelligenti | `AppSettings.smartErrors` (client) | Per utente/postazione, default attivo — **preferenza, non misura** (vedi nota) |
-| Copilot AI | `dentalcare.tenants.copilot_mode` (`off` / `amministrativo` / `clinico`) — **dal rilascio di #74** (oggi in sviluppo), vedi [D-11](dichiarazioni-dpia.md) | **Per tenant**, cambiato solo dal `TENANT_ADMIN`; con `off` il backend rifiuta la chat. Fino al rilascio: ⚠️ **nessun interruttore dedicato** |
+| Copilot AI | `dentalcare.tenants.copilot_mode` (`off` / `amministrativo` / `clinico`) — **dal rilascio di #74** (oggi in sviluppo), vedi D-11 | **Per tenant**, cambiato solo dal `TENANT_ADMIN`; con `off` il backend rifiuta la chat. Fino al rilascio: ⚠️ **nessun interruttore dedicato** |
 | AI radiologica | `ai.radiology.enabled` (previsto dal gate no-clinical) | Per studio — `directives/piano-lungo-termine.md:93` |
 
 > **Nota sul flag client.** `AppSettings.smartErrors` vive nel `localStorage` del browser:
@@ -183,7 +183,7 @@ Verificabili sul codice:
 > **Aggiornamento 15/10/2026.** La lacuna descritta sotto sarà chiusa dal rilascio di #74, che assorbe #55: il
 > Copilot ha un interruttore per tenant, la colonna `dentalcare.tenants.copilot_mode` a tre
 > posizioni (`off`, `amministrativo`, `clinico`), con rifiuto applicato lato server e modifica
-> riservata al `TENANT_ADMIN` (scelta registrata come D-11 in [`dichiarazioni-dpia.md`](dichiarazioni-dpia.md)).
+> riservata al `TENANT_ADMIN` (scelta registrata come D-11 nel registro DPIA).
 > Vale dal rilascio di #74: il codice è completo e la prova end-to-end è stata fatta il 19/10/2026 in sviluppo, con il gateway llm-ner-gateway (repo llm-rizzo-gateway) e il riconoscitore 0.3B; il rilascio non è ancora avvenuto. Il
 > testo che segue descrive la situazione fino ad allora.
 
@@ -309,4 +309,4 @@ sopra è stata modificata nel codice per anticiparne il parere.
 
 ## Addendum — Flussi di CLIPS NON in esercizio
 
-Questo inventario descrive i flussi correnti documentati; il [progetto CLIPS](../03-Product-Roadmap/Progetti/2026-11-12-fase-4-clinical-intelligence.md) introduce solo **flussi futuri**, non ancora attivati: proiezioni storiche degli eventi clinici, embeddings di referti per account/paziente, retrieval con pgvector, eventuale server HAPI FHIR isolato, dataset derivati per ML e proposte di richiami. Vedere [D-105..D-109](Fase-4-Clinical-Intelligence-DPIA-Addendum.md). Nessun uso cross-tenant per training autorizzato da questa specifica.
+Questo inventario descrive i flussi correnti documentati; il [progetto CLIPS](../03-Product-Roadmap/Progetti/2026-11-12-fase-4-clinical-intelligence.md) introduce solo **flussi futuri**, non ancora attivati: proiezioni storiche degli eventi clinici, embeddings di referti per account/paziente, retrieval con pgvector, eventuale server HAPI FHIR isolato, dataset derivati per ML e proposte di richiami. Vedere D-105..D-109. Nessun uso cross-tenant per training autorizzato da questa specifica.

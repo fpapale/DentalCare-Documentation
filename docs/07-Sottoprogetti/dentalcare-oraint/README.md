@@ -42,7 +42,7 @@ Il primo report, per la dashboard del titolare, usa il fatturato netto e gli app
 
 ## Dati e privacy
 
-Nel data warehouse il paziente è un codice calcolato: nome, recapiti e identificativo di Oravelys non ci sono. I report restituiscono solo totali. Il calcolo delle previsioni non legge il codice del paziente, il professionista né le fatture; quando un account viene tolto si cancellano anche le sue previsioni. Oggi i dati sono inventati. Gli indicatori per professionista sono anche dati sul lavoro del personale: la voce del [registro DPIA](../../06-Compliance/dichiarazioni-dpia.md) è ancora da scrivere (numero riservato D-131) e serve prima degli account veri.
+Nel data warehouse il paziente è un codice calcolato: nome, recapiti e identificativo di Oravelys non ci sono. I report restituiscono solo totali. Il calcolo delle previsioni non legge il codice del paziente, il professionista né le fatture; quando un account viene tolto si cancellano anche le sue previsioni. Oggi i dati sono inventati. Gli indicatori per professionista sono anche dati sul lavoro del personale: la voce del registro DPIA è ancora da scrivere (numero riservato D-131) e serve prima degli account veri.
 
 ## Documenti collegati
 

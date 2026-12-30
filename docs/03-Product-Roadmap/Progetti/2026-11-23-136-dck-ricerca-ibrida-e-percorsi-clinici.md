@@ -1,11 +1,11 @@
-# DentalCare Clinical Knowledge — lezioni apprese, ricerca ibrida e percorsi clinici strutturati
+# Oravelys Clinical Knowledge — lezioni apprese, ricerca ibrida e percorsi clinici strutturati
 
 **Versione:** 1.0 · **Data:** 23 novembre 2026  
 **Proposta:** #136 del registro delle proposte  
-**Progetto:** [CLIPS — DentalCare Clinical Knowledge, il componente Clinical Knowledge](CLIPS-AnalysisFunctionLLM.md)  
+**Progetto:** [CLIPS — Oravelys Clinical Knowledge, il componente Clinical Knowledge](CLIPS-AnalysisFunctionLLM.md)  
 **Stato:** logica RAG ✅ realizzata e pubblicata il 24/11/2026 · percorsi clinici strutturati 📋 proposta · decisioni del 23/11 in §8 · misura in §3
 
-> **Nome.** «DentalCare Clinical Knowledge» (DCK) è il nome deciso il 21/11/2026 per AnalysisFunctionLLM. Dal rilascio del 24/11/2026 (PR #35) lo usa anche l'interfaccia; prima era «DentalCare Support».
+> **Nome.** «DentalCare Clinical Knowledge» (DCK) è il nome deciso il 21/11/2026 per AnalysisFunctionLLM. Dal rilascio del 24/11/2026 (PR #35) lo usa anche l'interfaccia; prima era «DentalCare Support». Dal 30/12/2026 il nome deciso è **Oravelys Clinical Knowledge**; la sigla resta DCK e l'interfaccia si aggiorna a parte.
 
 ## 1. In breve
 
@@ -196,7 +196,7 @@ La chat risponde dal testo a ogni domanda. Un percorso clinico per CLIPS ha inve
 
 ## 9. Riferimenti
 
-- [CLIPS — DentalCare Clinical Knowledge, il componente Clinical Knowledge](CLIPS-AnalysisFunctionLLM.md)
+- [CLIPS — Oravelys Clinical Knowledge, il componente Clinical Knowledge](CLIPS-AnalysisFunctionLLM.md)
 - [Progetto CLIPS](2026-11-12-fase-4-clinical-intelligence.md)
 - [Clinical Event Model, FHIR e Predictive AI](../../04-Architecture-Handbook/17-Clinical-Event-Model-and-Predictive-AI.md)
 - [HL7 FHIR Clinical Practice Guidelines (CPG-on-FHIR)](https://hl7.org/fhir/uv/cpg/)

@@ -92,7 +92,7 @@ flowchart TB
 | Core e Clinical Event API | Spring Boot + SQL-first | Verifica identità, autorizzazione, lettura/scrittura dei dati autorevoli |
 | Proiezioni temporali | PostgreSQL, transactional outbox, worker | Ricostruzione degli eventi senza alterare la fonte, replay e idempotenza |
 | Corpus/RAG | pgvector + full-text PostgreSQL | Retrieval di testi con filtri server-side e citazioni |
-| Clinical Knowledge | [DentalCare Clinical Knowledge (DCK)](CLIPS-AnalysisFunctionLLM.md) (repository `AnalysisFunctionLLM`) | Consultazione di guide e **Clinical Pathway** con citazioni, chiamato dal Clinical RAG Service (Stadio 2 di CLIPS). Già in uso in collaudo per l'Academy |
+| Clinical Knowledge | [Oravelys Clinical Knowledge (DCK)](CLIPS-AnalysisFunctionLLM.md) (repository `AnalysisFunctionLLM`) | Consultazione di guide e **Clinical Pathway** con citazioni, chiamato dal Clinical RAG Service (Stadio 2 di CLIPS). Già in uso in collaudo per l'Academy |
 | Originali | MinIO | Documenti, ortopanoramiche e file clinici |
 | ML | Python, scikit-learn / boosting / survival | Training, stime e controllo scientifico del modello |
 | Clinical Orchestrator | Python FastAPI o Spring Boot (scelta al design review) | Compone risultati ML, contesto paziente ed evidenze RAG |
@@ -136,7 +136,7 @@ Si mantengono due domini logici separati:
 1. **Corpus scientifico:** linee guida, protocolli e letteratura con licenza, fonte, versione, data, validità e specialità; **senza dati identificativi del paziente**.
 2. **Corpus documentale clinico autorizzato:** note/referti/documenti con scope di account, clinica, paziente, ruolo e stato della cartella.
 
-**Clinical Knowledge.** La consultazione dei Clinical Pathway ha un servizio proprio, [DentalCare Clinical Knowledge (DCK)](CLIPS-AnalysisFunctionLLM.md). Già oggi risponde sulla guida del prodotto per la chat dell'Academy e lavora anche su fonti cliniche, nessuna ancora validata. In CLIPS diventerà il punto di accesso al corpus scientifico governato, con fonti e versioni dichiarate: lo interroga il Clinical RAG Service con una lista chiusa dei campi, senza dati dei pazienti ([17 §4.3](../../04-Architecture-Handbook/17-Clinical-Event-Model-and-Predictive-AI.md#43-richiesta-di-evidenze-da-clips-a-dck)).
+**Clinical Knowledge.** La consultazione dei Clinical Pathway ha un servizio proprio, [Oravelys Clinical Knowledge (DCK)](CLIPS-AnalysisFunctionLLM.md). Già oggi risponde sulla guida del prodotto per la chat dell'Academy e lavora anche su fonti cliniche, nessuna ancora validata. In CLIPS diventerà il punto di accesso al corpus scientifico governato, con fonti e versioni dichiarate: lo interroga il Clinical RAG Service con una lista chiusa dei campi, senza dati dei pazienti ([17 §4.3](../../04-Architecture-Handbook/17-Clinical-Event-Model-and-Predictive-AI.md#43-richiesta-di-evidenze-da-clips-a-dck)).
 
 Per dati quantitativi/eventi utilizzare SQL e Clinical Event API deterministiche; per i testi utilizzare ricerca full-text + similarity vettoriale. I risultati per il Copilot devono indicare **provenienza, data, incertezza e citazione**. Gli embedding non sostituiscono diagnosi o outcome strutturati.
 
@@ -202,7 +202,7 @@ Un software che prevede complicanze e informa decisioni diagnostico-terapeutiche
 - Piani qualità: gestione dei rischi, validation protocol, model card, kill switch, rollback, monitoraggio del drift, formazione e incident management.
 - Il training su dati sanitari per finalità ulteriori richiede verifica specifica di base giuridica, ROPA/DPIA e accordi; non abilitato da questo documento.
 
-Vedi [proposta voci DPIA D-105..D-109](../../06-Compliance/Fase-4-Clinical-Intelligence-DPIA-Addendum.md). Da integrare nel registro ufficiale dopo revisione DPO.
+Le voci DPIA proposte sono D-105..D-109, nel repo privato. Da integrare nel registro ufficiale dopo revisione DPO.
 
 ## 12. Roadmap per milestone/gate (nessuna data promessa)
 
@@ -251,6 +251,6 @@ Completezza timeline; quota procedure legate a dente/sito; eventi con esito osse
 
 ## 15. Riferimenti
 
-**Interne:** [Product Roadmap](../Product-Roadmap.md) · [AI Roadmap](../AI-Roadmap.md) · [Clinical Record Model](../../04-Architecture-Handbook/12-Clinical-Record-Model.md) · [Multi-tenancy](../../04-Architecture-Handbook/06-Multitenancy.md) · [Audit Trail](../../04-Architecture-Handbook/13-Audit-Trail.md) · [DPIA](../../06-Compliance/dichiarazioni-dpia.md).
+**Interne:** [Product Roadmap](../Product-Roadmap.md) · [AI Roadmap](../AI-Roadmap.md) · [Clinical Record Model](../../04-Architecture-Handbook/12-Clinical-Record-Model.md) · [Multi-tenancy](../../04-Architecture-Handbook/06-Multitenancy.md) · [Audit Trail](../../04-Architecture-Handbook/13-Audit-Trail.md) · DPIA.
 
 **Esterni:** [HL7 FHIR R4](https://hl7.org/fhir/R4/) · [pgvector](https://github.com/pgvector/pgvector) · [HAPI FHIR JPA Starter](https://github.com/hapifhir/hapi-fhir-jpaserver-starter) · [Commissione europea, linee guida MDCG](https://health.ec.europa.eu/medical-devices-sector/new-regulations/guidance-mdcg-endorsed-documents-and-other-guidance_en) · Reg. (UE) 2017/745 (MDR) · Reg. (UE) 2024/1689 (AI Act) · Reg. (UE) 2016/679 (GDPR).

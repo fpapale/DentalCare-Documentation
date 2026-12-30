@@ -1,4 +1,4 @@
-# dentalcare-clinical-knowledge — DentalCare Clinical Knowledge (DCK/CKM)
+# dentalcare-clinical-knowledge — Oravelys Clinical Knowledge (DCK/CKM)
 
 **Ultimo allineamento:** 30/12/2026 · in collaudo · commit `c011835`
 
@@ -20,7 +20,7 @@ Il collaudo si aggiorna a ogni push sul ramo `staging`, comprese le fonti cambia
 
 ## Dati e privacy
 
-Nessun dato di pazienti verso DCK (vincolo organizzativo). Flussi verso i fornitori di modelli e di embedding nell'[inventario dei flussi AI](../../06-Compliance/inventario-flussi-ai-per-dpo.md) e nell'[addendum DPIA di CLIPS](../../06-Compliance/Fase-4-Clinical-Intelligence-DPIA-Addendum.md).
+Nessun dato di pazienti verso DCK (vincolo organizzativo). Flussi verso i fornitori di modelli e di embedding nell'[inventario dei flussi AI](../../06-Compliance/inventario-flussi-ai-per-dpo.md) e nell'addendum DPIA di CLIPS.
 
 ## Storico
 

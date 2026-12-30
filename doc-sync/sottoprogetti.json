@@ -22,7 +22,7 @@
     "dentalcare-clinical-knowledge": {
       "repo": "fpapale/dentalcare-clinical-knowledge",
       "ramo": "staging",
-      "nome": "DentalCare Clinical Knowledge (DCK/CKM), componente Clinical Knowledge di CLIPS",
+      "nome": "Oravelys Clinical Knowledge (DCK/CKM), componente Clinical Knowledge di CLIPS",
       "rilascio": "Deploy Collaudo CKM (COLL), .github/workflows/deploy-coll.yml",
       "fonti_di_verita": [
         "AnalysisFunctionLLM/README.md",

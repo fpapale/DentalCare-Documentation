@@ -1,7 +1,7 @@
-# Specifiche Tecniche e di Prodotto: DentalCare Credits & Clinical Reputation Network
+# Specifiche Tecniche e di Prodotto: Oravelys Credits & Clinical Reputation Network
 
 **Codice Feature:** FEAT-ROADMAP-3X-COMMONS  
-**Modulo:** DentalCare AI Lab & Community Gamification  
+**Modulo:** Oravelys AI Lab & Community Gamification  
 **Target Release:** Release 3.x / 4.x  
 **Stato:** Specifica per il Team di Progettazione & Architettura  
 **Data:** 21 Luglio 2026  
@@ -10,9 +10,9 @@
 
 ## 1. Executive Summary & Vision
 
-Il sistema **DentalCare Credits & Clinical Reputation Network** è un modulo di *Crowdsourced Clinical AI Training & Gamification* progettato per creare un circolo virtuoso di dati (*Data Flywheel*).
+Il sistema **Oravelys Credits & Clinical Reputation Network** è un modulo di *Crowdsourced Clinical AI Training & Gamification* progettato per creare un circolo virtuoso di dati (*Data Flywheel*).
 
-L'obiettivo è incentivare gli odontoiatri e i radiologi a partecipare alla de-identificazione, annotazione e validazione coordinata di immagini radiologiche (endorali, OPT, CBCT) e casi clinici. In cambio del loro contributo, i medici accumulano **DentalCare Credits** (utilizzabili per sconti sul canone SaaS del software) e **Punti Reputazione Scientifica** nel network collaborativo della community.
+L'obiettivo è incentivare gli odontoiatri e i radiologi a partecipare alla de-identificazione, annotazione e validazione coordinata di immagini radiologiche (endorali, OPT, CBCT) e casi clinici. In cambio del loro contributo, i medici accumulano **Oravelys Credits** (utilizzabili per sconti sul canone SaaS del software) e **Punti Reputazione Scientifica** nel network collaborativo della community.
 
 ```
 +-------------------+      Annotazione /      +-----------------------+
@@ -22,7 +22,7 @@ L'obiettivo è incentivare gli odontoiatri e i radiologi a partecipare alla de-i
           ▲                                               │
           │ Accumulo Crediti                              ▼
           │ & Sconti SaaS                     +-----------------------+
-          └────────────────────────────────── | DentalCare AI Lab &   |
+          └────────────────────────────────── | Oravelys AI Lab &     |
                                               | Multi-Peer Consensus  |
                                               +-----------------------+
 ```
@@ -31,10 +31,10 @@ L'obiettivo è incentivare gli odontoiatri e i radiologi a partecipare alla de-i
 
 ## 2. Requisiti di Prodotto e Gamification
 
-### 2.1 Sistema di Incentivazione ("DentalCare Credits")
+### 2.1 Sistema di Incentivazione ("Oravelys Credits")
 I crediti non hanno un valore di conversione diretto in valuta monetaria (per evitare restrizioni sulla compravendita di dati sanitari), ma operano come token interni di utilità:
 
-*   **Sconto Canone SaaS**: 100 Credits = 10€ di sconto sulla fattura mensile del software DentalCare Pro (con tetto massimo di sconto impostato al 50% del valore del canone mensile dello studio).
+*   **Sconto Canone SaaS**: 100 Credits = 10€ di sconto sulla fattura mensile del software Oravelys (con tetto massimo di sconto impostato al 50% del valore del canone mensile dello studio).
 *   **Servizi AI Premium Gratuiti**: Utilizzo dei crediti per sbloccare funzionalità avanzate di rendering 3D CBCT o analisi AI su volumetrie complesse.
 *   **Crediti Formativi ECM / FAD**: Conversione dell'attività di validazione e revisione clinica in ore di formazione riconosciute per l'assolvimento dell'obbligo ECM (in partnership con provider FAD).
 
@@ -66,7 +66,7 @@ L'AI Lab non eroga crediti all'atto della semplice annotazione, ma **solo dopo l
 *   **Regola del 3-Peer Consensus**: Una radiografia viene inviata a 3 medici distinti in cieco (*blind review*).
 *   **Calcolo dell'Accordo (Fleiss' Kappa)**: 
     *   Se l'accordo tra i 3 medici supera la soglia $K \ge 0.80$, la bounding box / segmentazione viene promossa a **"Gold Standard Label"**.
-    *   Tutti e 3 i medici ricevono l'intero ammontare di **DentalCare Credits**.
+    *   Tutti e 3 i medici ricevono l'intero ammontare di **Oravelys Credits**.
     *   Se uno dei medici differisce radicalmente dagli altri due, il caso viene scalato a un *Senior Validator (KOL)*.
 
 ### 3.3 Anonymized Clinical Cases Feed & Peer-Consultation
@@ -145,7 +145,7 @@ CREATE TABLE ai_commons.credit_transactions (
 ```
 [ Release 1.x / 2.x ] ──► [ Release 3.x ] ──────────────────► [ Release 4.x ]
 - Core Cartella Clinica   - Modulo Client Anonymizer          - Full Peer Consensus Engine
-- Viewer DICOM Base       - Dashboard "DentalCare AI Lab"    - Integrazione Billing (Sconti SaaS)
+- Viewer DICOM Base       - Dashboard "Oravelys AI Lab"    - Integrazione Billing (Sconti SaaS)
                           - Task di Annotazione Manuale       - Sistema Crediti ECM & Challenge
 ```
 

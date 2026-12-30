@@ -1,7 +1,7 @@
-# AI Roadmap — DentalCare Pro
+# AI Roadmap — Oravelys
 
 **Versione:** 1.1 · **Data:** 22 luglio 2026
-**Principio guida:** l'AI di DentalCare si divide in due mondi separati da un confine
+**Principio guida:** l'AI di Oravelys si divide in due mondi separati da un confine
 regolatorio — **amministrativa** (oggi) e **clinica** (dopo il CE). Confonderli
 riclassifica l'intero prodotto.
 
@@ -9,7 +9,7 @@ riclassifica l'intero prodotto.
 
 ## 1. Executive Summary
 
-DentalCare ha tre sistemi AI in essere e un'estensione pianificata del Copilot:
+Oravelys ha tre sistemi AI in essere e un'estensione pianificata del Copilot:
 
 | Sistema | Cosa fa | Classificazione | Stato |
 |---|---|---|---|
@@ -143,7 +143,7 @@ riscritte.
 ## 10. AI Knowledge
 
 **Documentazione per i clienti (in preparazione, 28/10/2026).** `dentalcare-docs-service` espone il manuale di
-DentalCare Pro, cioè le lezioni dell'Academy (fonte unica), al ChatGPT o al Claude del cliente, tramite un Custom GPT
+Oravelys, cioè le lezioni dell'Academy (fonte unica), al ChatGPT o al Claude del cliente, tramite un Custom GPT
 con Action e un connettore MCP. Il modello lo paga il cliente con il proprio abbonamento; il servizio fa solo
 ricerca full-text e restituisce testo e link pubblici. Nessun dato di pazienti o di studi. Da decidere: dove
 ospitarlo (oggi Docker sul server di collaudo; ipotesi Cloudflare Workers + D1 con dominio proprio) e la
@@ -165,7 +165,7 @@ autonoma: richiederebbe autorizzazioni per tool e conferme più stringenti, non 
 
 Modelli di visione **proprietari** (ONNX, on-premise: le immagini non lasciano il
 server). LLM di terze parti per il conversazionale, con vincolo contrattuale di
-**no-training** sui dati DentalCare.
+**no-training** sui dati Oravelys.
 
 Nota di responsabilità: usare un modello open source o l'API di un terzo **non** trasferisce
 la responsabilità al fornitore. Chi commercializza il sistema con il proprio marchio è il

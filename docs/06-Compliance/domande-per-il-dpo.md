@@ -41,11 +41,11 @@ Tutto ciò che riguarda contratti, contatti con il paziente, agenda, organizzazi
 
 ### A1. Rapporto con lo studio e fornitori
 
-**Contesto.** Lo studio usa Oravelys come servizio in abbonamento. I dati dei pazienti sono dello studio; DentalCare li tratta per suo conto e si serve di fornitori: OpenAI (Copilot), Retell AI e OpenAI (telefonate), Brevo (e-mail, comprese le fatture ai pazienti). Nell'inventario del 18/09 nessun accordo con OpenAI e Retell risulta firmato.
+**Contesto.** Lo studio usa Oravelys come servizio in abbonamento. I dati dei pazienti sono dello studio; Oravelys li tratta per suo conto e si serve di fornitori: OpenAI (Copilot), Retell AI e OpenAI (telefonate), Brevo (e-mail, comprese le fatture ai pazienti). Nell'inventario del 18/09 nessun accordo con OpenAI e Retell risulta firmato.
 
 | # | Domanda | Voce |
 |---|---|---|
-| A1.1 | È corretta l'impostazione «studio titolare, DentalCare responsabile», con i fornitori come sub-responsabili? | Inventario §1-bis |
+| A1.1 | È corretta l'impostazione «studio titolare, Oravelys responsabile», con i fornitori come sub-responsabili? | Inventario §1-bis |
 | A1.2 | Quale base giuridica va indicata per ogni riga della tabella del ROPA? | Inventario §1-bis |
 | A1.3 | OpenAI e Retell: gli accordi devono escludere l'addestramento sui dati, e con quali limiti di conservazione presso il fornitore? | Inventario §2.2, §2.4, §3; D-14 |
 | A1.4 | OpenAI e Retell: dove sono trattati i dati, e servono clausole tipo e valutazione del trasferimento fuori dall'UE? | Inventario §2.3 |

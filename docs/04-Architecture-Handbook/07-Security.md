@@ -361,7 +361,7 @@ La piattaforma è oggi in **stato dimostrativo**: nessuno studio la usa su pazie
 Questo determina il regime applicabile.
 
 - **AI Act** — si applica quando un sistema è immesso sul mercato o messo in servizio.
-  Finché DentalCare è una demo con dati fittizi gli obblighi non sono ancora scattati;
+  Finché Oravelys è una demo con dati fittizi gli obblighi non sono ancora scattati;
   scattano **tutti insieme al primo paziente reale**. Per questo la conformità è
   organizzata come **gate di go-live** e non come scadenza di calendario: vedi i criteri
   in [Release 1.x §29](../03-Product-Roadmap/Release-1.x.md#29-criteri-go-live--gate-1).

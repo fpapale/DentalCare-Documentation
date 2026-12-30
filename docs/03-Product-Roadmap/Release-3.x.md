@@ -24,7 +24,7 @@ Release-3.md
 
 12. Multi-Hospital Platform
 
-13. DentalCare Marketplace 2.0
+13. Oravelys Marketplace 2.0
 
 14. API Economy
 

@@ -1,5 +1,5 @@
 # 05 - Analisi SWOT
-## DentalCare Pro
+## Oravelys
 
 **Versione:** 1.0  
 **Data:** Luglio 2026
@@ -8,7 +8,7 @@
 
 # 1. Introduzione
 
-L'analisi SWOT (Strengths, Weaknesses, Opportunities, Threats) costituisce uno strumento strategico per valutare il posizionamento competitivo di DentalCare Pro e definire le priorità di sviluppo nei prossimi tre anni.
+L'analisi SWOT (Strengths, Weaknesses, Opportunities, Threats) costituisce uno strumento strategico per valutare il posizionamento competitivo di Oravelys e definire le priorità di sviluppo nei prossimi tre anni.
 
 L'obiettivo è identificare i principali fattori interni ed esterni che possono influenzare il successo del progetto, evidenziando le azioni necessarie per valorizzare i punti di forza, ridurre le debolezze, cogliere le opportunità e mitigare i rischi.
 
@@ -39,7 +39,7 @@ L'obiettivo è identificare i principali fattori interni ed esterni che possono 
 
 ## 3.1 AI-First
 
-DentalCare Pro è progettato secondo un paradigma AI-First: l'Intelligenza Artificiale non è un modulo aggiuntivo ma una componente trasversale dell'intera piattaforma.
+Oravelys è progettato secondo un paradigma AI-First: l'Intelligenza Artificiale non è un modulo aggiuntivo ma una componente trasversale dell'intera piattaforma.
 
 ## 3.2 Ecosistema integrato
 
@@ -172,4 +172,4 @@ Il successo dipenderà dalla capacità di:
 - sviluppare partnership strategiche;
 - mantenere un ritmo costante di innovazione.
 
-La combinazione di una visione AI-Native, un'architettura moderna e un approccio orientato alla ricerca rappresenta la base per posizionare DentalCare Pro come futura piattaforma di riferimento nel panorama europeo dell'odontoiatria digitale.
+La combinazione di una visione AI-Native, un'architettura moderna e un approccio orientato alla ricerca rappresenta la base per posizionare Oravelys come futura piattaforma di riferimento nel panorama europeo dell'odontoiatria digitale.

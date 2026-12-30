@@ -123,16 +123,16 @@ flowchart LR
 
 **Servizio esterno.** In locale, su un portatile senza GPU, la logica RAG è impraticabile: 2 ore per indicizzare, 31 secondi di riordino per domanda. Il servizio misurato è Cohere, con accesso diretto. In alternativa c'è Voyage AI (MongoDB), da misurare prima di sceglierlo: i primi 200 milioni di token sono gratuiti e c'è un endpoint con geografia Europa. Ne è attivo uno alla volta. Un workflow n8n è servito solo alla prova e aggiunge circa 0,5 s a chiamata. Serve una chiave Cohere a pagamento, oppure un metodo di pagamento registrato su Voyage AI. Privacy: voci D-113…D-115 del registro DPIA.
 
-### 5.1 Guida DentalCare Pro e le altre guide dell'applicazione
+### 5.1 Guida Oravelys e le altre guide dell'applicazione
 
-La Guida DentalCare Pro alimenta la chat «Chiedi all'Academy»: domande in italiano su documentazione in italiano. Con la logica classica le frasi chiave entrano nel contesto in tutti i 54 casi. Con la logica RAG:
+La Guida Oravelys alimenta la chat «Chiedi all'Academy»: domande in italiano su documentazione in italiano. Con la logica classica le frasi chiave entrano nel contesto in tutti i 54 casi. Con la logica RAG:
 
 - **misurato: anche con la logica RAG 54 su 54.** A parità resta principale la classica, che è locale, gratuita, più veloce e non dipende da un servizio esterno;
 - **la RAG resta disponibile** se in futuro le parafrasi degli utenti («spostare un appuntamento» contro «riprogrammare la visita») mettessero in difficoltà la classica;
 - **restano le funzioni di struttura costruite per la guida:** passi numerati delle procedure, sezioni intere, domande negative («cosa non fa…»), tabelle con il testo che le introduce;
 - **i percorsi clinici strutturati (§6) non la riguardano:** valgono solo per le fonti cliniche.
 
-Il contratto delle risposte verso DentalCare (testo e citazioni) non cambia.
+Il contratto delle risposte verso Oravelys (testo e citazioni) non cambia.
 
 ## 6. Percorsi clinici strutturati
 
@@ -181,7 +181,7 @@ La chat risponde dal testo a ogni domanda. Un percorso clinico per CLIPS ha inve
 | 1 | ✅ Pilota fermato il 23/11, dopo la promozione di 3 casi (49 chiamate) | — | — |
 | 2 | ✅ Misura usa e getta della logica RAG sugli stessi casi della classica (§3): con instradamento per fonte e domanda, 162–163 casi su 163 contro 153 | Centesimi (Cohere) | Recuperati i casi fermi per l'ordinamento; la classica resta migliore sulle raccomandazioni con codice |
 | 3 | Prototipo di estrazione strutturata su una guida (SDCEP 2022, anticoagulanti), con revisione clinica | Poche chiamate più il tempo di un odontoiatra | Misura del lavoro umano per un percorso validato |
-| 4 | ✅ Logica RAG implementata il 23/11: modulo suo, tre modi per fonte (Classica, RAG, Automatica), fornitore Cohere o Voyage AI, taratura senza modello, verifica su domande nuove. Misura senza costi sui 169 casi: Automatica 167, classica 156. Prova dal vivo con Cohere su Fonti_Cliniche: la taratura propone «automatica-0», 68 casi su 68 contro 55 della classica. Revisione finale approvata; i difetti segnalati sono corretti. Pubblicata il 24/11/2026 dopo la conferma del committente (PR #35 del repo DCK). Documenti nel repo DCK: `docs/plans/2026-11-23-logica-rag-design.md` e `-piano.md` | Chiave Cohere a pagamento o Voyage AI con metodo di pagamento; pochi euro al mese. Indice di Fonti_Cliniche: circa 60 chiamate | Nessun caso peggiore: la taratura non propone mai una variante che ne ha. Guida DentalCare Pro resta in Classica (54 su 54) |
+| 4 | ✅ Logica RAG implementata il 23/11: modulo suo, tre modi per fonte (Classica, RAG, Automatica), fornitore Cohere o Voyage AI, taratura senza modello, verifica su domande nuove. Misura senza costi sui 169 casi: Automatica 167, classica 156. Prova dal vivo con Cohere su Fonti_Cliniche: la taratura propone «automatica-0», 68 casi su 68 contro 55 della classica. Revisione finale approvata; i difetti segnalati sono corretti. Pubblicata il 24/11/2026 dopo la conferma del committente (PR #35 del repo DCK). Documenti nel repo DCK: `docs/plans/2026-11-23-logica-rag-design.md` e `-piano.md` | Chiave Cohere a pagamento o Voyage AI con metodo di pagamento; pochi euro al mese. Indice di Fonti_Cliniche: circa 60 chiamate | Nessun caso peggiore: la taratura non propone mai una variante che ne ha. Guida Oravelys resta in Classica (54 su 54) |
 
 **Decisioni del committente (23/11):**
 - due logiche affiancate e mai mescolate, con un interruttore nel codice. Scartati il branch separato (due server, correzioni da fare due volte, fusione finale) e il servizio separato (progetto molto più grande);

@@ -164,7 +164,7 @@ le risposte di errore nel contratto `{ code, message, fieldErrors? }`:
 - **n8n / Giulia** (#100): `POST /api/public/voice/identify` (header `X-N8N-Key`) riconosce la clinica e rilascia un
   biglietto firmato; `POST /api/public/service-token` con l'id dell'agente centrale e il biglietto rilascia un JWT
   `voice_agent` (ruolo segreteria) valido solo per quella clinica e limitato agli endpoint di `VoiceAgentScope`.
-- **Posta**: `EmailService` (SMTP di DentalCare, oppure FakeSMTP su file in sviluppo) per fatture, richiami, avvisi
+- **Posta**: `EmailService` (SMTP di Oravelys, oppure FakeSMTP su file in sviluppo) per fatture, richiami, avvisi
   e conferme di Giulia; le risposte vanno all'e-mail della clinica.
 - **WhatsApp** (#111, modalità manuale): solo link `wa.me` aperti dal browser della clinica; nessuna chiamata a Meta.
 - **Servizio AI Python**: chiamate outbound + callback firmati HMAC

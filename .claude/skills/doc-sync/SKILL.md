@@ -1,6 +1,6 @@
 ---
 name: doc-sync
-description: Riallinea la documentazione di DentalCare/Oravelys alle modifiche architetturali, funzionali e applicative rilasciate in collaudo dai sottoprogetti (repo dentalcare-* e llm-ner-gateway), aggiorna lo storico mensile (per sottoprogetto e consolidato) e lo stato documentato. Usala dopo un rilascio in collaudo, per la chiusura del mese, o quando chiedono di "allineare la documentazione".
+description: Riallinea la documentazione di Oravelys alle modifiche architetturali, funzionali e applicative rilasciate in collaudo dai sottoprogetti (repo dentalcare-* e llm-ner-gateway), aggiorna lo storico mensile (per sottoprogetto e consolidato) e lo stato documentato. Usala dopo un rilascio in collaudo, per la chiusura del mese, o quando chiedono di "allineare la documentazione".
 ---
 
 # doc-sync: allineamento automatico della documentazione
@@ -20,7 +20,7 @@ Il risultato finisce sempre in una **PR** da rivedere: questa skill non fa commi
 3. **Regole del README** (sezione «Come è organizzato e come si aggiorna questo wiki»): leggile ogni volta, valgono più di questa skill. In particolare:
    - `docs/05-Manuale-Utente` è **generato** dalle lezioni dell'Academy: non si modifica a mano, si rigenera (vedi passo 5).
    - `docs/01-*` e `docs/02-*` (fattibilità, business plan, listino) cambiano **solo su decisione del committente**: non toccarli; se un rilascio li rende inesatti, segnalalo nel riepilogo della PR.
-   - Termini: **account** (tenant) → **clinica** (= sede) → **poltrona**; mai «Centro», né «Studio» da solo. Il prodotto si chiama **Oravelys** dalla 0.6.0 (01/12/2026); «DentalCare» resta nei nomi tecnici.
+   - Termini: **account** (tenant) → **clinica** (= sede) → **poltrona**; mai «Centro», né «Studio» da solo. Il prodotto, e chi lo gestisce, si chiama sempre **Oravelys** (fino al 01/12/2026 «DentalCare Pro»): se una fonte scrive «DentalCare» o «DentalCare Pro», nei documenti si scrive Oravelys. «DentalCare» resta solo in: nomi di repo, file, percorsi, URL, classi e identificatori (`dentalcare-core`, `DentalCareAiTools`, `Guida_DentalCare_Pro`); il componente **DentalCare Clinical Knowledge** (DCK), finché il committente non lo rinomina; citazioni testuali e vecchi nomi indicati come tali. Prima di finire, controlla che le righe aggiunte non contengano altri usi.
    - Stato dichiarato: ✅ fatto (dev/collaudo/produzione), 📋 confermato, 🔨 in lavorazione, ⏸️ rimandato. Una funzione non rilasciata non si descrive come presente. Ciò che è in **collaudo** si scrive «✅ in collaudo», non «in produzione».
 4. **Italiano** semplice, frasi intere, come il resto del repo. Date in formato `GG/MM/AAAA` nel testo, `AAAA-MM` nei nomi dei file dello storico.
 5. **Modifica il minimo.** Aggiorna solo le sezioni toccate dal delta; non riscrivere documenti interi, non cambiare stile o struttura, non «migliorare» testi che non c'entrano. Ogni modifica deve poter essere ricondotta a un commit, a una voce di `versioni.md` o a una proposta `#NN`.

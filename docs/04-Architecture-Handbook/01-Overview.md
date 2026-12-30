@@ -1,6 +1,6 @@
 # 01 — Overview Architetturale
 
-> Documentazione tecnica dello **stato reale** della piattaforma DentalCare Pro.
+> Documentazione tecnica dello **stato reale** della piattaforma Oravelys.
 > Aggiornata al: 2026-07 (branch `master`).
 
 ## 1. Cos'è

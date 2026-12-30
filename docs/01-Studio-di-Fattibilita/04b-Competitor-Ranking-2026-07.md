@@ -9,14 +9,14 @@
 Pipeline a due stadi:
 
 1. **Ricerca** — tre agenti web in parallelo, per segmento: (a) gestionali odontoiatrici italiani, (b) PMS cloud internazionali, (c) AI-native dentistry (radiologia AI + receptionist vocale AI). 37 prodotti trovati, ognuno con fonte reale verificata.
-2. **Scoring esperto** — consolidamento + deduplica (37→36) + punteggio importanza/minaccia per DentalCare Pro.
+2. **Scoring esperto** — consolidamento + deduplica (37→36) + punteggio importanza/minaccia per Oravelys.
 
 **Rubrica score (0-100):**
 
 | Componente | Peso | Criterio |
 |---|---|---|
 | **Prossimità mercato** | 40% | già in Italia = 90-100 · EU/EU-adjacent (UK/IE/FR/ES/DE) = 55-80 · solo US/altro = 15-45 |
-| **Overlap feature** | 35% | match del bundle DentalCare Pro (PMS cloud + Copilot + segretaria vocale + radiologia AI). Full gestionale + più AI = 80-100 · forte su un asse AI = 45-75 · adiacente/parziale = 15-45 |
+| **Overlap feature** | 35% | match del bundle Oravelys (PMS cloud + Copilot + segretaria vocale + radiologia AI). Full gestionale + più AI = 80-100 · forte su un asse AI = 45-75 · adiacente/parziale = 15-45 |
 | **Traction/forza** | 25% | funding, n° studi, ownership/parent, quota. Grande/ben finanziato/incumbent = 70-100 · medio = 40-70 · early = 10-40 |
 
 `score = 0.40·prossimità + 0.35·overlap + 0.25·traction`
@@ -27,11 +27,11 @@ Pipeline a due stadi:
 
 Le minacce **reali e in Italia oggi** sono gli **incumbent domestici**, non le AI-startup USA:
 
-- **XDENT/CGM (93)** è il più pericoloso: già oggi spedisce una segretaria vocale AI (AIDA), dettatura (SPEAKY) e imaging AI a 8.000+ dentisti italiani — rispecchia l'intera tesi di DentalCare Pro.
-- **Docplanner/Gipo (90)** e **OrisDent/Henry Schein One (87)** abbinano gestionale completo a muscolo distributivo (funnel MioDottore; reach globale HS One) che DentalCare Pro non ha.
+- **XDENT/CGM (93)** è il più pericoloso: già oggi spedisce una segretaria vocale AI (AIDA), dettatura (SPEAKY) e imaging AI a 8.000+ dentisti italiani — rispecchia l'intera tesi di Oravelys.
+- **Docplanner/Gipo (90)** e **OrisDent/Henry Schein One (87)** abbinano gestionale completo a muscolo distributivo (funnel MioDottore; reach globale HS One) che Oravelys non ha.
 - **Alfadocs (83)** è l'insurgent cloud-native con AI-scribe nella stessa identica corsia.
 
-Sull'asse AI, la minaccia singola più affilata è **Pearl (80)**: radiologia **CE-marcata, vendibile in Italia oggi**, mentre il modulo radiologia di DentalCare Pro è congelato pre-CE. **Diagnocat** e la francese **Allisone** sono i successivi entranti radiologia EU-credibili.
+Sull'asse AI, la minaccia singola più affilata è **Pearl (80)**: radiologia **CE-marcata, vendibile in Italia oggi**, mentre il modulo radiologia di Oravelys è congelato pre-CE. **Diagnocat** e la francese **Allisone** sono i successivi entranti radiologia EU-credibili.
 
 I benchmark USA (Curve, Archy, Denti.AI, CareStack, Arini) mostrano dove va il mercato ma la **geografia** (prossimità 25-40) li tiene fuori dal board a breve — finché uno non si internazionalizza.
 
@@ -86,10 +86,10 @@ Sub-score: **P**=prossimità · **O**=overlap · **T**=traction.
 
 ### 🔴 Critical (≥75)
 - **XDENT (CGM):** gestionale IT cloud/desktop, 8.000+ dentisti. AIDA (segretaria vocale AI), SPEAKY (dettatura), imaging AI via Dürr Dental. Match 1:1 dell'intero stack, gruppo health-IT pan-europeo (~30.000 clienti IT). Minaccia incumbent più completa sul terreno di casa.
-- **GipoDental/GipoNext (Docplanner):** gestionale cloud + marketplace MioDottore (~11M visite/mese IT) + AI note "Noa". Funnel acquisizione pazienti che DentalCare Pro non può eguagliare, sotto il più grande gruppo booking sanitario al mondo.
+- **GipoDental/GipoNext (Docplanner):** gestionale cloud + marketplace MioDottore (~11M visite/mese IT) + AI note "Noa". Funnel acquisizione pazienti che Oravelys non può eguagliare, sotto il più grande gruppo booking sanitario al mondo.
 - **OrisDent Air (Henry Schein One):** brand storico IT, cloud, Sistema TS/GDPR, firma elettronica, AI "dentIA". Parent HS One possiede anche Dentally e Dentrix — il gruppo più "accerchiante".
 - **Alfadocs:** gestionale cloud-native IT, 11.000+ professionisti, AI "Scribe" (trascrizione ambientale) + "Sintesi IA". Overlappa quasi identico le ambizioni Copilot.
-- **Pearl (Second Opinion):** prima radiologia AI dentale **CE-marcata**, sito EU, 23.000+ studi. Vende oggi in Italia ciò che la radiologia di DentalCare Pro (pre-CE) non può.
+- **Pearl (Second Opinion):** prima radiologia AI dentale **CE-marcata**, sito EU, 23.000+ studi. Vende oggi in Italia ciò che la radiologia di Oravelys (pre-CE) non può.
 - **Windent (Zucchetti):** gestionale completo, 5.000+ studi, 70+ integrazioni imaging, **niente AI**. Incumbent legacy da spiazzare, vulnerabile sull'asse AI.
 - **UNO (Dental Trey):** ~8.000 professionisti, forte su magazzino e catene, niente AI. Canale distributore + base installata. *(borderline Critical/High, raw 74.6)*
 
@@ -98,8 +98,8 @@ Sub-score: **P**=prossimità · **O**=overlap · **T**=traction.
 - **MedicHub:** gestionale cloud IT, AI "Molarìx" (comandi vocali IT), da 79€/mese. Stesso segmento del piano Essential. *(traction non verificata)*
 - **Doctolib:** marketplace booking pan-EU, directory dentisti IT + Doctolib Pro. Compete sul layer prenotazione/reminder che serve Giulia.
 - **MIND (ANDI):** gestionale distribuito dall'associazione dentisti IT, sconto soci. Canale fiducia difficile da replicare.
-- **Diagnocat:** radiologia AI CBCT/3D, FDA + CE, siti EU. Profondità 3D oltre lo scope DentalCare Pro; footprint EU.
-- **Allisone:** AI dentale francese **CE Classe IIa** + voice assistant, cloud HDS/MDR/GDPR. Già nel regime regolatorio non superato dalla radiologia DentalCare Pro.
+- **Diagnocat:** radiologia AI CBCT/3D, FDA + CE, siti EU. Profondità 3D oltre lo scope Oravelys; footprint EU.
+- **Allisone:** AI dentale francese **CE Classe IIa** + voice assistant, cloud HDS/MDR/GDPR. Già nel regime regolatorio non superato dalla radiologia Oravelys.
 - **CareStack:** cloud all-in-one US/UK/AU, "VoiceStack" (voce AI 24/7 ≈ Giulia), ~$145M. Global player meglio finanziato con presenza EU-adjacent.
 - **Aerona:** PMS cloud Nord Irlanda, marketing UK/EU, "RoboReception" (voce AI ≈ Giulia). Prova che il concetto Giulia si vende già in Europa.
 - **DentalOpera:** gestionale cloud made-in-IT (2017), da ~88€, no AI. Stesso core, stesso paese, piccolo.
@@ -112,9 +112,9 @@ Sub-score: **P**=prossimità · **O**=overlap · **T**=traction.
 ### ⚪ Low (<45) — overlap minimo o geografia/architettura sbagliata
 - **Cloud 9 Ortho** (ortho, NA) · **Eaglesoft** (legacy desktop US) · **Open Dental** (open-source self-hosted US) · **Voiceoc / Peerlogic / Newton / Annie AI** (voce AI US, early/analytics).
 
-## 5. Deep-dive: i 4 critici italiani vs DentalCare Pro
+## 5. Deep-dive: i 4 critici italiani vs Oravelys
 
-| | Ha che DentalCare Pro NON ha | DentalCare Pro ha che loro NON hanno | Takeaway |
+| | Ha che Oravelys NON ha | Oravelys ha che loro NON hanno | Takeaway |
 |---|---|---|---|
 | **XDENT (CGM)** | Segretaria vocale AI (AIDA) e dettatura (SPEAKY) **in produzione**; 8.000 dentisti; gruppo pan-EU | Radiologia AI proprietaria (YOLO) su panoramiche; odontogramma con provenienza Aic; stack più integrato/moderno | È lo scenario "già arrivato": non differenzi sull'*esistenza* dell'AI vocale, ma su qualità/prezzo/integrazione. La radiologia AI è l'unico asse dove sei avanti — ma è congelata pre-CE. |
 | **GipoDental (Docplanner)** | Funnel acquisizione pazienti (MioDottore, ~11M visite/mese); scala e capitale | Segretaria vocale outbound/inbound (Giulia); radiologia AI; controllo verticale dello stack | Non li batti sull'acquisizione. Differenzia su automazione clinica + voce, non su marketing/lead. |
@@ -139,13 +139,13 @@ Sub-score: **P**=prossimità · **O**=overlap · **T**=traction.
 
 ## 8. Nuove Opportunità di Prodotto e Stime di Pricing
 
-Sulla base dei gap dei competitor analizzati, si delineano quattro opportunità chiave di differenziazione e posizionamento di prezzo per DentalCare Pro:
+Sulla base dei gap dei competitor analizzati, si delineano quattro opportunità chiave di differenziazione e posizionamento di prezzo per Oravelys:
 
 ### 1. Assistente Vocale "Hands-Free" da Poltrona (Chairside Agent)
 * **Descrizione**: Interazione vocale interattiva (tramite hotword *"Ehi Giulia"*) per permettere al medico di operare a mani libere (es. dettare note, interrogare anamnesi, proiettare radiografie) senza rompere la sterilità clinica.
 * **Pricing consigliato**: **49 - 79 € / mese per studio** come add-on (incluso nel piano *Clinic*).
 
-### 2. Peer Consensus & Clinical Reputation Network (DentalCare Credits)
+### 2. Peer Consensus & Clinical Reputation Network (Oravelys Credits)
 * **Descrizione**: Condivisione e validazione di radiografie anonimizzate per consulti ed etichettatura dati in modalità cooperativa. I dentisti guadagnano crediti effettuando peer review.
 * **Pricing consigliato**: Sistema a gettoni per chi richiede pareri esterni (**2 - 5 € a caso**) e modello di incentivo con sconti sul canone SaaS (fino al 50% di sconto sul piano *Professional*) per i medici che validano i casi.
 

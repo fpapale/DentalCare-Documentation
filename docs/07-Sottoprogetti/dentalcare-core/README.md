@@ -1,4 +1,4 @@
-# dentalcare-core — Oravelys (DentalCare Pro)
+# dentalcare-core — Oravelys
 
 **Ultimo allineamento:** 30/12/2026 · versione **0.24.0** in collaudo · commit `ffed9c6`
 

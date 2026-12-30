@@ -146,7 +146,7 @@ oppure lock globale per-tenant (collo di bottiglia).
 ### D — Modulo interno vs servizio separato (riuso)
 
 L'audit come modulo dentro il backend, o come **servizio separato** che
-DentalCare usa applicativamente e che un altro applicativo medico potrebbe
+Oravelys usa applicativamente e che un altro applicativo medico potrebbe
 riusare?
 
 - **D1** *(raccomandato per Tier 1)* — **modulo interno dietro un'interfaccia

@@ -1,6 +1,6 @@
 # dentalcare-lab — Oravelys Lab
 
-**Ultimo allineamento:** 30/12/2026 · 📋 in progettazione · commit `51afcc4`
+**Ultimo allineamento:** 30/12/2026 · 📋 in progettazione · commit `c3dd6f6`
 
 ## Cos'è
 

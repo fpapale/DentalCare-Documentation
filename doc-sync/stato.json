@@ -37,15 +37,15 @@
     "nota": "1 commit: Spring Boot 4.2.1, contratto e calcolo invariati"
   },
   "dentalcare-oraint": {
-    "commit": "2ff4b59606f7316dbe649568d93d9fb8b653edac",
+    "commit": "211548d3081e911a0ab33e217a128a428d89cc7b",
     "versione": null,
     "documentato_il": "2026-12-30",
-    "nota": "punto di partenza: scheda sullo stato attuale"
+    "nota": "3 commit: previsioni delle ore di poltrona (solo sviluppo)"
   },
   "dentalcare-lab": {
-    "commit": "51afcc43403d3bf6400747475404e98da5ab564e",
+    "commit": "c3dd6f63842932970409a84543c5bf338bc4c441",
     "versione": null,
     "documentato_il": "2026-12-30",
-    "nota": "punto di partenza: scheda essenziale, progetto in progettazione"
+    "nota": "6 commit: aggiornati commit e data"
   }
 }

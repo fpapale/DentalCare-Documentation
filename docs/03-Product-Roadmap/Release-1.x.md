@@ -97,7 +97,8 @@ DentalCare non può. Al termine di Release 1.x, sì.
   liberati, applicate solo con conferma umana; spenta per predefinito. Assenze, calcolo notturno, pannello e lista
   d'attesa dopo il go-live.
 - **Andamento dello studio** per il titolare — ✅ **in collaudo (#142, 0.22.0)** con dati di esempio in demo e prova; per gli
-  account veri serve il collegamento a OraInt.
+  account veri serve il collegamento a OraInt. La previsione delle ore di poltrona nelle prossime quattro settimane è
+  🔨 in lavorazione in OraInt (solo sviluppo) e in Oravelys non si vede ancora.
 - **Dashboard «Quadrante»** — ✅ **in collaudo (#219, 0.16.0)**, con la classica selezionabile.
 - **Calendario delle presenze** — ✅ **Fatta (dev, #99)**: fasce orarie e assenze per professionista; fuori presenza
   l'appuntamento è rifiutato con alternative (`422 PROVIDER_NOT_PRESENT`), anche da Copilot e Giulia.

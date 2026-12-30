@@ -7,10 +7,10 @@
     "nota": "0.25.0 (20 commit): verifica in due passaggi #73. Manuale rigenerato"
   },
   "dentalcare-clinical-knowledge": {
-    "commit": "c011835e6208fc4564a9461613e96c9a76abd921",
+    "commit": "aade50ba090e05edbb338efd69a4665eafa2af4b",
     "versione": null,
     "documentato_il": "2026-12-30",
-    "nota": "1 commit: lezioni di Guida_DentalCare_Pro allineate a Oravelys 0.24.0, nessuna modifica del servizio"
+    "nota": "1 commit: lezioni di Guida_DentalCare_Pro allineate a Oravelys 0.25.0, nessuna modifica del servizio"
   },
   "dentalcare-theme": {
     "commit": "5aee39b042a4fe0f714c69b348864dce749035bb",

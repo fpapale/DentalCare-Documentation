@@ -1,6 +1,6 @@
 # Executive Summary
 ## Studio di Fattibilità
-# DentalCare Pro
+# Oravelys
 ### La piattaforma AI-Native per la nuova odontoiatria digitale
 
 **Versione:** 1.0  
@@ -19,7 +19,7 @@ L'introduzione della digitalizzazione dei processi clinici, della radiologia dig
 
 Nonostante questa evoluzione tecnologica, la maggior parte dei software gestionali oggi presenti sul mercato continua ad essere basata su architetture progettate oltre dieci anni fa, con un approccio prevalentemente amministrativo e limitate capacità di automazione intelligente.
 
-DentalCare Pro nasce proprio per colmare questo divario.
+Oravelys nasce proprio per colmare questo divario.
 
 L'obiettivo non è realizzare un semplice software gestionale, ma costruire il primo ecosistema europeo AI-Native dedicato esclusivamente all'odontoiatria.
 
@@ -31,7 +31,7 @@ La nostra visione è trasformare il concetto stesso di studio odontoiatrico.
 
 Non più un insieme di strumenti separati, ma una piattaforma intelligente capace di assistere il professionista durante ogni fase del percorso clinico e gestionale.
 
-DentalCare Pro mira a diventare il punto di riferimento europeo per la gestione intelligente dello studio dentistico attraverso l'integrazione di:
+Oravelys mira a diventare il punto di riferimento europeo per la gestione intelligente dello studio dentistico attraverso l'integrazione di:
 
 - gestione clinica
 - intelligenza artificiale
@@ -48,7 +48,7 @@ L'obiettivo finale è realizzare lo **Studio Odontoiatrico AI-Native**, nel qual
 
 # 3. Mission
 
-La missione di DentalCare Pro consiste nel migliorare la qualità del lavoro del professionista odontoiatrico attraverso una piattaforma software moderna, intelligente e completamente integrata.
+La missione di Oravelys consiste nel migliorare la qualità del lavoro del professionista odontoiatrico attraverso una piattaforma software moderna, intelligente e completamente integrata.
 
 La piattaforma intende:
 
@@ -86,7 +86,7 @@ Questa evoluzione rende necessario un cambiamento radicale nell'approccio alla g
 
 # 5. La soluzione
 
-DentalCare Pro propone una piattaforma cloud completamente integrata che unisce in un unico ecosistema:
+Oravelys propone una piattaforma cloud completamente integrata che unisce in un unico ecosistema:
 
 - gestionale odontoiatrico;
 - cartella clinica digitale;
@@ -110,7 +110,7 @@ L'Intelligenza Artificiale non rappresenta un modulo aggiuntivo, ma costituisce 
 
 # 6. Elementi distintivi
 
-DentalCare Pro introduce numerosi elementi innovativi rispetto ai software oggi presenti sul mercato.
+Oravelys introduce numerosi elementi innovativi rispetto ai software oggi presenti sul mercato.
 
 Tra i principali:
 
@@ -168,7 +168,7 @@ Dashboard evolute per l'analisi di:
 
 # 7. Mercato di riferimento
 
-DentalCare Pro si rivolge a differenti segmenti del mercato odontoiatrico.
+Oravelys si rivolge a differenti segmenti del mercato odontoiatrico.
 
 ## Studi odontoiatrici privati
 
@@ -217,7 +217,7 @@ Per i moduli basati su Intelligenza Artificiale verrà costituito un Clinical Ad
 
 # 9. Modello di business
 
-DentalCare Pro adotta un modello Software as a Service (SaaS).
+Oravelys adotta un modello Software as a Service (SaaS).
 
 La piattaforma verrà distribuita mediante differenti livelli di servizio:
 
@@ -253,10 +253,10 @@ Nel triennio di riferimento il progetto intende raggiungere i seguenti risultati
 
 # 11. Visione di lungo periodo
 
-DentalCare Pro non nasce con l'obiettivo di diventare un semplice software gestionale.
+Oravelys non nasce con l'obiettivo di diventare un semplice software gestionale.
 
 L'ambizione è costruire una piattaforma tecnologica capace di integrare gestione clinica, Intelligenza Artificiale, automazione dei processi, analisi dei dati e diagnostica assistita in un unico ecosistema.
 
 Nel medio periodo il progetto intende evolvere verso una piattaforma europea di riferimento per l'innovazione digitale in odontoiatria, favorendo la collaborazione tra professionisti, università, strutture sanitarie e partner tecnologici.
 
-Attraverso una strategia fondata su innovazione, validazione scientifica e sviluppo continuo, DentalCare Pro si propone di contribuire alla trasformazione digitale del settore odontoiatrico, migliorando l'efficienza organizzativa degli studi e la qualità dell'assistenza offerta ai pazienti.
+Attraverso una strategia fondata su innovazione, validazione scientifica e sviluppo continuo, Oravelys si propone di contribuire alla trasformazione digitale del settore odontoiatrico, migliorando l'efficienza organizzativa degli studi e la qualità dell'assistenza offerta ai pazienti.

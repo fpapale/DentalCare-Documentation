@@ -65,7 +65,7 @@ un'affermazione non verificata, e questo documento non ne contiene.
 
 **Interessati:** pazienti dello studio (A2-A4, C1-C2, D1-D2); personale di studio (A1, A5, B1).
 
-**Titolare / responsabile:** il rapporto fra studio odontoiatrico e DentalCare Pro è impostato
+**Titolare / responsabile:** il rapporto fra studio odontoiatrico e Oravelys è impostato
 in `directives/DentalCare_Pro_EU_AI_Act_Compliance_2026.md:976` (*"DentalCare come responsabile
 del trattamento per l'erogazione SaaS, se opera su istruzioni"*). **[DA COMPILARE — DPO]** la
 qualificazione definitiva e la catena verso i sub-responsabili OpenAI e Retell.

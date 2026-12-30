@@ -1,4 +1,4 @@
-# DentalCare Pro — Conformità EU AI Act
+# Oravelys — Conformità EU AI Act
 
 **Versione:** 1.0  
 **Aggiornato:** 2026-07-28  

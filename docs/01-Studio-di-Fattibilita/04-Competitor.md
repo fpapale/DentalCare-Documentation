@@ -1,5 +1,5 @@
 # 04 - Analisi dei Competitor
-## DentalCare Pro
+## Oravelys
 
 **Versione:** 1.0  
 **Data:** Luglio 2026
@@ -8,13 +8,13 @@
 
 # 1. Obiettivo
 
-Questo documento analizza il panorama competitivo del software gestionale odontoiatrico in Italia ed Europa, individuando opportunità di differenziazione per DentalCare Pro.
+Questo documento analizza il panorama competitivo del software gestionale odontoiatrico in Italia ed Europa, individuando opportunità di differenziazione per Oravelys.
 
 # 2. Executive Summary
 
 Il mercato è dominato da soluzioni storiche nate come gestionali amministrativi e successivamente evolute verso il cloud. La quasi totalità dei concorrenti offre agenda, cartella clinica e fatturazione, ma pochi integrano realmente l'Intelligenza Artificiale come componente nativa del prodotto.
 
-La strategia di DentalCare Pro è quella di posizionarsi come piattaforma **AI-Native**, con automazione, assistente clinico, segretaria AI e analisi radiografica assistita.
+La strategia di Oravelys è quella di posizionarsi come piattaforma **AI-Native**, con automazione, assistente clinico, segretaria AI e analisi radiografica assistita.
 
 # 3. Segmentazione competitiva
 
@@ -95,7 +95,7 @@ Le soluzioni sono confrontate secondo:
 
 # 6. Competitive Matrix
 
-| Funzionalità | Legacy | Cloud moderni | DentalCare Pro |
+| Funzionalità | Legacy | Cloud moderni | Oravelys |
 |--------------|:------:|:-------------:|:--------------:|
 | Cloud-native | ◐ | ✔ | ✔ |
 | Multitenant | ✖ | ◐ | ✔ |
@@ -109,7 +109,7 @@ Le soluzioni sono confrontate secondo:
 
 # 7. Posizionamento strategico
 
-DentalCare Pro non intende competere esclusivamente sul numero di funzionalità, ma su quattro elementi distintivi:
+Oravelys non intende competere esclusivamente sul numero di funzionalità, ma su quattro elementi distintivi:
 
 1. AI integrata in ogni processo.
 2. Ecosistema unico (gestionale + AI + imaging).
@@ -139,4 +139,4 @@ Mitigazioni:
 
 # 10. Conclusioni
 
-L'analisi evidenzia che il mercato presenta numerosi prodotti maturi ma ancora fortemente orientati al gestionale tradizionale. L'opportunità per DentalCare Pro consiste nel diventare il riferimento europeo per gli studi odontoiatrici che vogliono adottare un modello AI-Native, integrando gestione, automazione, supporto clinico e diagnostica assistita in un'unica piattaforma.
+L'analisi evidenzia che il mercato presenta numerosi prodotti maturi ma ancora fortemente orientati al gestionale tradizionale. L'opportunità per Oravelys consiste nel diventare il riferimento europeo per gli studi odontoiatrici che vogliono adottare un modello AI-Native, integrando gestione, automazione, supporto clinico e diagnostica assistita in un'unica piattaforma.

@@ -8,9 +8,9 @@
 
 ## 1. Executive Summary
 
-Rilasciare dataset odontoiatrici de-identificati e modelli AI open-weights (benchmark) colloca **DentalCare Pro** nell'élite dell'**Open Science Sanitaria**. 
+Rilasciare dataset odontoiatrici de-identificati e modelli AI open-weights (benchmark) colloca **Oravelys** nell'élite dell'**Open Science Sanitaria**. 
 
-Mentre i software gestionali tradizionali operano come "black box" chiuse, DentalCare Pro si impone come l'**"ImageNet dell'Odontoiatria Digitale"**. Questa scelta strategica trasforma la piattaforma da semplice gestore aziendale a **standard di riferimento tecnologico e scientifico globale**.
+Mentre i software gestionali tradizionali operano come "black box" chiuse, Oravelys si impone come l'**"ImageNet dell'Odontoiatria Digitale"**. Questa scelta strategica trasforma la piattaforma da semplice gestore aziendale a **standard di riferimento tecnologico e scientifico globale**.
 
 ---
 
@@ -18,7 +18,7 @@ Mentre i software gestionali tradizionali operano come "black box" chiuse, Denta
 
 ```
                         +---------------------------------------+
-                        |     DENTALCARE OPEN AI INITIATIVE     |
+                        |     ORAVELYS OPEN AI INITIATIVE       |
                         +---------------------------------------+
                                             │
         ┌───────────────────┬───────────────┴───────────────┬───────────────────┐
@@ -32,25 +32,25 @@ Mentre i software gestionali tradizionali operano come "black box" chiuse, Denta
 ### 2.1 Università, Facoltà di Medicina/Odontoiatria e Politecnici
 *   **Perché sono interessati**: Le università soffrono perenne scarsità di dataset radiologici sanitari di grandi dimensioni, de-identificati e con etichettatura *Gold Standard* per condurre tesi, dottorati e pubblicazioni scientifiche.
 *   **Come contribuiscono alla crescita del brand**:
-    *   **Educational Lock-in**: Gli studenti di odontoiatria e gli specializzandi apprendono e fanno ricerca usando l'ecosistema DentalCare Pro. Una volta laureati e a capo di propri studi, pretenderanno DentalCare Pro come software di riferimento.
-    *   **Paper e Citazioni Scientifiche**: Ogni pubblicazione su riviste ad alto impatto (es. *Nature Digital Health*, *IEEE Transactions on Medical Imaging*, *Journal of Dentistry*) citante *"Dataset fornito da DentalCare Pro"* consolida un'autorità di brand imbattibile.
+    *   **Educational Lock-in**: Gli studenti di odontoiatria e gli specializzandi apprendono e fanno ricerca usando l'ecosistema Oravelys. Una volta laureati e a capo di propri studi, pretenderanno Oravelys come software di riferimento.
+    *   **Paper e Citazioni Scientifiche**: Ogni pubblicazione su riviste ad alto impatto (es. *Nature Digital Health*, *IEEE Transactions on Medical Imaging*, *Journal of Dentistry*) citante *"Dataset fornito da Oravelys"* consolida un'autorità di brand imbattibile.
 
 ### 2.2 Società Scientifiche & Associazioni Odontoiatriche (ANDI, AIO, SIDO, SIE)
 *   **Perché sono interessate**: Hanno la missione di promuovere la qualità delle cure, l'aggiornamento professionale dei soci e la validazione delle nuove tecnologie sanitarie.
 *   **Come contribuiscono alla crescita del brand**:
-    *   **Patrocini e Validazione Clinica**: Le società scientifiche possono patrocinare l'iniziativa Open Data di DentalCare Pro come "Progetto Nazionale per la Prevenzione e la Diagnosi Precoce".
-    *   **Corsi ECM e Workshop**: Organizzazione di eventi formativi ed esami di diagnosi radiologica basati sui dataset pubblici di DentalCare, portando migliaia di medici sulla piattaforma.
+    *   **Patrocini e Validazione Clinica**: Le società scientifiche possono patrocinare l'iniziativa Open Data di Oravelys come "Progetto Nazionale per la Prevenzione e la Diagnosi Precoce".
+    *   **Corsi ECM e Workshop**: Organizzazione di eventi formativi ed esami di diagnosi radiologica basati sui dataset pubblici di Oravelys, portando migliaia di medici sulla piattaforma.
 
 ### 2.3 AI Research Community (Hugging Face, Kaggle, FAIR, Google Health)
 *   **Perché sono interessate**: Sviluppatori, data scientist e ricercatori AI cercano dataset complessi su cui addestrare o fare benchmark di modelli multimodali.
 *   **Come contribuiscono alla crescita del brand**:
-    *   **Viralità Developer & PR Gratuita**: La creazione di una "DentalCare AI Challenge" su Kaggle o Hugging Face attira l'attenzione di testate tecnologiche (TechCrunch, Wired, MIT Tech Review).
-    *   **Crowdsourced Innovation**: Sviluppatori di tutto il mondo contribuiranno a ottimizzare l'architettura open di DentalCare gratis, migliorando gli algoritmi che poi alimentano la versione commerciale SaaS.
+    *   **Viralità Developer & PR Gratuita**: La creazione di una "Oravelys AI Challenge" su Kaggle o Hugging Face attira l'attenzione di testate tecnologiche (TechCrunch, Wired, MIT Tech Review).
+    *   **Crowdsourced Innovation**: Sviluppatori di tutto il mondo contribuiranno a ottimizzare l'architettura open di Oravelys gratis, migliorando gli algoritmi che poi alimentano la versione commerciale SaaS.
 
 ### 2.4 Produttori di Hardware e Scanner Intraorali / CBCT (Dentsply Sirona, Planmeca, Carestream)
 *   **Perché sono interessati**: I produttori di macchine radiografiche vogliono dimostrare che le proprie immagini (RX/CBCT) si integrano perfettamente con le AI di nuova generazione.
 *   **Come contribuiscono alla crescita del brand**:
-    *   **Partnership Industriali & Co-Marketing**: I produttori certificheranno la compatibilità dei propri macchinari con la piattaforma DentalCare Pro, promuovendola nelle proprie reti commerciali globali.
+    *   **Partnership Industriali & Co-Marketing**: I produttori certificheranno la compatibilità dei propri macchinari con la piattaforma Oravelys, promuovendola nelle proprie reti commerciali globali.
 
 ### 2.5 Enti di Regolamentazione & Notified Bodies (MDR, Istituto Superiore di Sanità)
 *   **Perché sono interessati**: Cercano modelli trasparenti (*Explainable AI*) e dataset liberi da *bias* per definire le linee guida della regolamentazione dei dispositivi medici (MDR UE 2017/745).
@@ -65,6 +65,6 @@ Mentre i software gestionali tradizionali operano come "black box" chiuse, Denta
 [ Dataset & Modelli Open ] ──► [ Autorità Scientifica & Citazioni ] ──► [ Trust del Medico ] ──► [ Vendita SaaS Studio ]
 ```
 
-1. **Brand Trust ("La Piattaforma Trasparente")**: In un mercato pieno di soluzioni AI "scatola chiusa" di dubbia efficacia, DentalCare Pro dimostra scientificamente la qualità dei propri dati, conquistando la fiducia immediata dei Direttori Sanitari più scettici.
-2. **Inbound Marketing Organico (Zero Costi ADs)**: Le ricerche accademiche, le menzioni nei blog di tecnologia e i benchmark pubblici posizionano DentalCare al primo posto nelle ricerche Google per "AI Odontoiatrica", annullando i costi di acquisizione clienti (CAC).
-3. **Moat Difensivo (Barriera all'Entrata)**: Nessun competitor gestionale tradizionale potrà eguagliare la credibilità scientifica accumulata da DentalCare Pro nel mondo accademico e clinico.
+1. **Brand Trust ("La Piattaforma Trasparente")**: In un mercato pieno di soluzioni AI "scatola chiusa" di dubbia efficacia, Oravelys dimostra scientificamente la qualità dei propri dati, conquistando la fiducia immediata dei Direttori Sanitari più scettici.
+2. **Inbound Marketing Organico (Zero Costi ADs)**: Le ricerche accademiche, le menzioni nei blog di tecnologia e i benchmark pubblici posizionano Oravelys al primo posto nelle ricerche Google per "AI Odontoiatrica", annullando i costi di acquisizione clienti (CAC).
+3. **Moat Difensivo (Barriera all'Entrata)**: Nessun competitor gestionale tradizionale potrà eguagliare la credibilità scientifica accumulata da Oravelys nel mondo accademico e clinico.

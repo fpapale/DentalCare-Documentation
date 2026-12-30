@@ -6,7 +6,7 @@
 
 ## 1. Executive Summary
 
-Release 1.x porta DentalCare Pro dallo stato **demo** al primo **studio pagante con
+Release 1.x porta Oravelys dallo stato **demo** al primo **studio pagante con
 pazienti reali**. Il prodotto include il gestionale completo e l'AI **amministrativa**
 (Copilot conversazionale in modalità amministrativa e Giulia, la segreteria telefonica). Il **Copilot clinico** è
 spento in Fase 1 (decisione del committente, #114) e passa con il resto dell'AI clinica alla
@@ -33,7 +33,7 @@ produzione.
 
 Uno studio odontoiatrico deve poter rispondere, in qualsiasi momento e a un controllo:
 *chi ha visto cosa, chi ha scritto cosa, quando, e sulla base di quale consenso.* Oggi
-DentalCare non può. Al termine di Release 1.x, sì.
+Oravelys non può. Al termine di Release 1.x, sì.
 
 ---
 
@@ -208,7 +208,7 @@ Giulia si presenta come segreteria AI (AI Act art. 50) e riconosce la clinica da
 da tastiera), dal numero chiamante con il cognome, o da nome e città, con conferma a voce. Il riconoscimento rilascia
 un **biglietto firmato** (30 minuti, una chiamata) con cui si ottiene un token di servizio ristretto alla clinica
 (`VoiceAgentScope`); un modello linguistico non può scegliere la clinica. Le e-mail di conferma partono dal server
-di posta di DentalCare (D-26). Stato: in collaudo; go-live con la vera produzione (gennaio 2027). Il
+di posta di Oravelys (D-26). Stato: in collaudo; go-live con la vera produzione (gennaio 2027). Il
 `retell-provisioner` per-tenant è **in dismissione**.
 
 ### LLM Gateway (`dentalcare-llm-gateway`)
@@ -216,10 +216,10 @@ di posta di DentalCare (D-26). Stato: in collaudo; go-live con la vera produzion
 ✅ **Fatta (dev, #74)**: servizio `llm-ner-gateway` (repo `llm-rizzo-gateway`, riconoscitore 0.3B). Aperto: n8n
 usa ancora una propria chiave OpenAI per gli agenti di Giulia (#105).
 
-Trust boundary tra DentalCare e i provider LLM (OpenAI). Intercetta ogni chiamata
+Trust boundary tra Oravelys e i provider LLM (OpenAI). Intercetta ogni chiamata
 Copilot/AI, pseudonimizza PII/PHI prima dell'invio al provider e detokenizza la
 risposta prima di restituirla al backend. API OpenAI-compatible (`POST /v1/chat/completions`).
-Dopo la migrazione **nessuna API key LLM risiede in DentalCare**. Obbligatorio per il
+Dopo la migrazione **nessuna API key LLM risiede in Oravelys**. Obbligatorio per il
 Gate 1: senza gateway il trasferimento di dati clinici verso OpenAI non è coperto da
 adeguate misure tecniche per il DPA. Spec completa: `directives/dentalcare-llm-gateway/`.
 
@@ -356,7 +356,7 @@ stato di annullamento al posto della cancellazione fisica.
 ## 21. Integrazioni
 
 Assistente vocale (fornitore esterno) e automazioni di workflow; server di posta per le e-mail ai pazienti;
-WhatsApp in modalità manuale con link `wa.me` (DentalCare non scambia dati con Meta: il messaggio lo invia la
+WhatsApp in modalità manuale con link `wa.me` (Oravelys non scambia dati con Meta: il messaggio lo invia la
 clinica dal proprio WhatsApp Business, D-28). Ogni fornitore che tratta
 dati personali richiede DPA, valutazione del trasferimento e divieto di training: è parte
 del Gate 1.
@@ -368,7 +368,7 @@ radiologica resta deployato ma **non raggiungibile dai tenant clinici**.
 
 Le chiamate LLM transitano obbligatoriamente per **`dentalcare-llm-gateway`** (privacy
 engine, pseudonimizzazione, audit). Giulia è un unico agente per tutte le cliniche (#100): il
-**`retell-provisioner`** per-tenant è in dismissione. Il gateway è indipendente da DentalCare e riutilizzabile da
+**`retell-provisioner`** per-tenant è in dismissione. Il gateway è indipendente da Oravelys e riutilizzabile da
 altri prodotti futuri.
 
 ## 23. Performance
@@ -424,7 +424,7 @@ Nessun paziente reale prima che **tutte** le voci siano verdi:
 - [ ] informative aggiornate (privacy + uso AI)
 - [ ] DPA firmati con tutti i fornitori AI
 - [ ] disclosure assistente vocale + fallback umano
-- [ ] `dentalcare-llm-gateway` attivo: nessuna API key LLM in DentalCare, privacy engine operativo
+- [ ] `dentalcare-llm-gateway` attivo: nessuna API key LLM in Oravelys, privacy engine operativo
 - [ ] Giulia centralizzata (#100) collaudata: riconoscimento della clinica, biglietto firmato, numero dedicato
 - [ ] Copilot clinico spento in produzione (#114)
 - [ ] AI literacy erogata, con evidenze

@@ -1,7 +1,7 @@
 # Specifiche Tecniche e di Prodotto: Assistente Vocale "Hands-Free" da Poltrona (Chairside Agent)
 
 **Codice Feature:** FEAT-ROADMAP-2X-CHAIRSIDE-VOICE  
-**Modulo:** DentalCare Hands-Free Voice Assistant  
+**Modulo:** Oravelys Hands-Free Voice Assistant  
 **Target Release:** Release 2.x / 3.x (Integrazione Clinica)  
 **Stato:** Specifica di Progettazione Architetturale  
 **Data:** 23 Luglio 2026  
@@ -16,7 +16,7 @@ L'**Assistente Vocale "Hands-Free" (Chairside Agent)** consente all'odontoiatra 
 *   **Compilazione Odontogramma**: Trascrizione vocale dei rilievi dentali (es. *"Dente 16, carie occlusale"* oppure *"Dente 24, corona in ceramica"*).
 *   **Sondaggio Parodontale**: Inserimento sequenziale e rapido delle misure di tasca parodontale (es. *"Dente 11: mesiale tre, vestibolare due, distale quattro"*).
 *   **Dettatura Diario Clinico**: Trascrizione hands-free delle note cliniche e delle raccomandazioni post-operatorie nel diario del paziente.
-*   **Interrogazione Cartella**: Richiesta vocale di dati sensibili del paziente senza interrompere l'intervento (es. *"DentalCare, mostra ultima radiografia"* o *"DentalCare, il paziente ha allergie?"*).
+*   **Interrogazione Cartella**: Richiesta vocale di dati sensibili del paziente senza interrompere l'intervento (es. *"Oravelys, mostra ultima radiografia"* o *"Oravelys, il paziente ha allergie?"*).
 
 ---
 
@@ -79,7 +79,7 @@ Per evitare inserimenti accidentali dettati da conversazioni informali con il pa
 ```mermaid
 stateDiagram-v2
     [*] --> Idle
-    Idle --> Listening : Wake Word rilevata ("DentalCare")
+    Idle --> Listening : Wake Word rilevata ("Oravelys")
     Listening --> Parsing : Fine rilevamento audio (Silence Detection)
     Parsing --> AwaitingConfirmation : Comando valido identificato
     Parsing --> Idle : Comando non valido / Timeout
@@ -98,7 +98,7 @@ Ogni studio dentistico può configurare e calibrare le impostazioni della voce p
 CREATE TABLE ai_voice.chairside_agent_settings (
     tenant_id UUID PRIMARY KEY,
     is_enabled BOOLEAN DEFAULT FALSE,
-    wake_word VARCHAR(50) DEFAULT 'DentalCare',
+    wake_word VARCHAR(50) DEFAULT 'Oravelys',
     stt_model_lang VARCHAR(10) DEFAULT 'it-IT',
     noise_suppression_level INT DEFAULT 3, -- Scala 1-5
     voice_gender VARCHAR(10) DEFAULT 'FEMALE',

@@ -264,11 +264,11 @@ Regole (dettaglio nella proposta per il DPO, §4.2):
   - scelta per ciascun paziente: restituito oppure passato al professionista;
   - soft delete, poi cancellazione alla scadenza indicata dal DPO (Q6).
 - Il passaggio da A a B, o da B ad A, avviene solo con il documento del paziente (Q7). Ogni cambio scrive una riga in `patient_controller_changes`.
-- Se lo studio ospitante è a sua volta un tenant DentalCare, nessun dato attraversa i tenant: la condivisione resta **fuori dalla Fase 1**.
+- Se lo studio ospitante è a sua volta un tenant Oravelys, nessun dato attraversa i tenant: la condivisione resta **fuori dalla Fase 1**.
 
 ## 13. Fuori dalla Fase 1
 
-- Collegamento con lo studio ospitante come tenant DentalCare (agenda condivisa, cartella condivisa).
+- Collegamento con lo studio ospitante come tenant Oravelys (agenda condivisa, cartella condivisa).
 - Listini diversi per studio ospitante.
 - Fattura B2B allo studio ospitante.
 - Chiusure per singola poltrona (si usano le assenze del professionista).

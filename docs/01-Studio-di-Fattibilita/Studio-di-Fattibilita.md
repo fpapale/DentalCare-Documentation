@@ -1,5 +1,5 @@
 # Studio di Fattibilità
-# DentalCare Pro
+# Oravelys
 ## Piattaforma AI-Native per la gestione intelligente degli studi odontoiatrici
 
 Versione 1.0
@@ -11,7 +11,7 @@ Luglio 2026
 
 ## Vision
 
-DentalCare Pro nasce con l'obiettivo di diventare il primo ecosistema europeo AI-native dedicato
+Oravelys nasce con l'obiettivo di diventare il primo ecosistema europeo AI-native dedicato
 all'odontoiatria.
 
 Non un semplice gestionale.
@@ -134,11 +134,11 @@ Perché giovani dentisti.
 
 # 5 Visione del prodotto
 
-DentalCare Platform
+Oravelys Platform
 
 composta da
 
-## DentalCare Core
+## Oravelys Core
 
 Gestionale
 
@@ -154,31 +154,31 @@ Richiami
 
 ...
 
-## DentalCare AI
+## Oravelys AI
 
 Copilot
 
 ...
 
-## DentalCare Voice
+## Oravelys Voice
 
 Segretaria AI
 
 ...
 
-## DentalCare Vision
+## Oravelys Vision
 
 Analisi DICOM
 
 ...
 
-## DentalCare Analytics
+## Oravelys Analytics
 
 Business Intelligence
 
 ...
 
-## DentalCare Academy
+## Oravelys Academy
 
 Formazione
 
@@ -558,7 +558,7 @@ Qualità
 
 # 22 Conclusioni
 
-DentalCare Pro non nasce come un semplice software gestionale.
+Oravelys non nasce come un semplice software gestionale.
 
 Nasce con l'obiettivo di diventare la piattaforma europea di riferimento
 per l'Intelligenza Artificiale applicata all'odontoiatria.

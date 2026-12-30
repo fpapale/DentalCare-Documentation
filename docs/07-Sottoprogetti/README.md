@@ -4,7 +4,7 @@ Ogni sottoprogetto (i repo `dentalcare-*` e `llm-ner-gateway`) ha una **scheda**
 
 | Sottoprogetto | Repository | Cosa è | Scheda | Storico |
 |---|---|---|---|---|
-| dentalcare-core | `fpapale/dentalcare` (privato) | Oravelys (DentalCare Pro): gestionale e cartella clinica | [scheda](dentalcare-core/README.md) | [mesi](dentalcare-core/README.md#storico) |
+| dentalcare-core | `fpapale/dentalcare` (privato) | Oravelys: gestionale e cartella clinica | [scheda](dentalcare-core/README.md) | [mesi](dentalcare-core/README.md#storico) |
 | dentalcare-clinical-knowledge | `fpapale/dentalcare-clinical-knowledge` (privato) | DentalCare Clinical Knowledge (DCK/CKM), il componente Clinical Knowledge di CLIPS | [scheda](dentalcare-clinical-knowledge/README.md) | [mesi](dentalcare-clinical-knowledge/README.md#storico) |
 | dentalcare-gaia-chairside | `fpapale/dentalcare-gaia-chairside` (privato) | Gaia, assistente vocale alla poltrona (prototipo) | [scheda](dentalcare-gaia-chairside/README.md) | [mesi](dentalcare-gaia-chairside/README.md#storico) |
 | llm-ner-gateway | `fpapale/llm-ner-gateway` (privato) | LLM NER Gateway: pseudonimizzazione dei dati personali verso i modelli | [scheda](llm-ner-gateway/README.md) | [mesi](llm-ner-gateway/README.md#storico) |

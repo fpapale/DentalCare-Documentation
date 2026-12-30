@@ -129,7 +129,7 @@ Indici almeno su `(patient_id, occurred_at)`, `(actor_provider_id, occurred_at)`
 - Nessuna cancellazione automatica.
 - `app.audit.retention-min-months` (24, come chiede il Garante per gli accessi al dossier) impedisce qualsiasi eliminazione più giovane. L'eliminazione oltre la soglia sarà una procedura documentata, non una funzione dell'interfaccia.
 - L'export del tenant (`TenantExportService`) include registro e sigilli, in streaming, perché possono essere milioni di righe.
-- **Alla chiusura dell'account** il registro va allo studio con l'export: lo studio è il titolare del trattamento ed è lui a conservarlo per i 24 mesi. Dopo il periodo di grazia la cancellazione dello schema procede come oggi. DentalCare, come responsabile, restituisce e cancella. Scelta del coordinatore, da dichiarare nel registro DPIA e da confermare col DPO.
+- **Alla chiusura dell'account** il registro va allo studio con l'export: lo studio è il titolare del trattamento ed è lui a conservarlo per i 24 mesi. Dopo il periodo di grazia la cancellazione dello schema procede come oggi. Oravelys, come responsabile, restituisce e cancella. Scelta del coordinatore, da dichiarare nel registro DPIA e da confermare col DPO.
 
 **5.1.8 Ambienti con dati fittizi.**
 - Il ripristino dei dati d'esempio di demo, studio di prova e ambiente di prova ricrea registro e sigilli da zero: toglie i trigger, svuota e li rimette.

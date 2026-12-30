@@ -4,7 +4,7 @@ Vision.md
 
 2. Executive Summary
 
-3. Perché nasce DentalCare Pro
+3. Perché nasce Oravelys
 
 4. Il problema che vogliamo risolvere
 

@@ -1,12 +1,14 @@
-# Documentazione Ufficiale DentalCare Pro
+# Documentazione Ufficiale Oravelys
 
-Benvenuti nella documentazione ufficiale di **DentalCare Pro**, la piattaforma gestionale e clinica *AI-Native* progettata per trasformare gli studi odontoiatrici attraverso l'integrazione di Intelligenza Artificiale, sicurezza informatica avanzata e un'architettura cloud scalabile.
+Benvenuti nella documentazione ufficiale di **Oravelys**, la piattaforma gestionale e clinica *AI-Native* progettata per trasformare gli studi odontoiatrici attraverso l'integrazione di Intelligenza Artificiale, sicurezza informatica avanzata e un'architettura cloud scalabile.
+
+> **Nome.** Fino al 01/12/2026 il prodotto si chiamava «DentalCare Pro». Il vecchio nome resta solo nei nomi tecnici (repository, file, indirizzi, identificatori), nelle citazioni e nel componente DentalCare Clinical Knowledge (DCK).
 
 ---
 
 ## 🧭 Come è organizzato e come si aggiorna questo wiki
 
-DentalCare Pro ha **due wiki ufficiali** (decisione del committente, 28/10/2026):
+Oravelys ha **due wiki ufficiali** (decisione del committente, 28/10/2026):
 
 | Wiki | Dove | Cosa contiene |
 |---|---|---|
@@ -55,7 +57,7 @@ Dal 02/12/2026 la documentazione si riallinea da sola: a ogni rilascio in collau
 - [AI Roadmap](docs/03-Product-Roadmap/AI-Roadmap.md) — Evoluzione dei modelli LLM e Computer Vision.
 - [Release 1.x](docs/03-Product-Roadmap/Release-1.x.md) — Gestionale odontoiatrico con AI amministrativa.
 - [Release 2.x](docs/03-Product-Roadmap/Release-2.x.md) — AI radiologica certificata e percorso MDR.
-- [Specifica DentalCare Credits & Reputation Network](docs/03-Product-Roadmap/DentalCare-Credits-and-Reputation-Spec.md) — Sistema di gamification, anonimizzazione DICOM, incentivi SaaS e validazione peer-to-peer (Release 3.x/4.x).
+- [Specifica Oravelys Credits & Reputation Network](docs/03-Product-Roadmap/DentalCare-Credits-and-Reputation-Spec.md) — Sistema di gamification, anonimizzazione DICOM, incentivi SaaS e validazione peer-to-peer (Release 3.x/4.x).
 - 🆕 [**Specifica Assistente Vocale Chairside Agent**](docs/03-Product-Roadmap/Chairside-Voice-Agent-Spec.md) — Architettura della pipeline vocale offline, acquisizione audio PCM, integrazione Vosk STT, Voices TTS, interprete DSL dei comandi clinici e conformità GDPR/AI Act.
 
 ### 4. Manuale Architetturale (`docs/04-Architecture-Handbook/`)

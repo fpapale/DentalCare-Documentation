@@ -1,5 +1,5 @@
 # 07 - Clinical Advisory Board
-## DentalCare Pro
+## Oravelys
 
 **Versione:** 1.0  
 **Data:** Luglio 2026
@@ -8,7 +8,7 @@
 
 # 1. Scopo
 
-Il Clinical Advisory Board (CAB) rappresenta l'organo consultivo scientifico e clinico di DentalCare Pro.
+Il Clinical Advisory Board (CAB) rappresenta l'organo consultivo scientifico e clinico di Oravelys.
 
 Il suo obiettivo è garantire che lo sviluppo della piattaforma avvenga nel rispetto delle migliori pratiche cliniche, scientifiche, etiche e regolatorie, assicurando che ogni innovazione tecnologica produca un reale valore per professionisti e pazienti.
 
@@ -16,7 +16,7 @@ Il suo obiettivo è garantire che lo sviluppo della piattaforma avvenga nel risp
 
 # 2. Visione
 
-DentalCare Pro nasce con l'ambizione di diventare una piattaforma AI-Native per l'odontoiatria. Per raggiungere questo obiettivo, ogni evoluzione del prodotto dovrà essere supportata da evidenze cliniche e da un confronto continuo con esperti del settore.
+Oravelys nasce con l'ambizione di diventare una piattaforma AI-Native per l'odontoiatria. Per raggiungere questo obiettivo, ogni evoluzione del prodotto dovrà essere supportata da evidenze cliniche e da un confronto continuo con esperti del settore.
 
 Il CAB costituisce il collegamento tra ricerca, pratica clinica e sviluppo software.
 
@@ -92,7 +92,7 @@ Valutano workflow, usabilità e aderenza alla pratica clinica.
 ## Membri scientifici
 Supportano studi, protocolli di validazione e pubblicazioni.
 
-## Team DentalCare Pro
+## Team Oravelys
 Recepisce le raccomandazioni e le traduce in backlog di sviluppo.
 
 ---
@@ -184,7 +184,7 @@ Il CAB promuoverà collaborazioni con:
 
 # 12. Benefici attesi
 
-Per DentalCare Pro:
+Per Oravelys:
 - Maggiore credibilità
 - Riduzione del rischio progettuale
 - Migliore qualità del prodotto
@@ -202,6 +202,6 @@ Per i pazienti:
 
 # 13. Conclusioni
 
-Il Clinical Advisory Board costituisce uno degli elementi strategici di differenziazione di DentalCare Pro. La collaborazione continuativa tra clinici, università, ricercatori ed esperti tecnologici consentirà di sviluppare una piattaforma innovativa, scientificamente solida e orientata alle reali esigenze del settore odontoiatrico.
+Il Clinical Advisory Board costituisce uno degli elementi strategici di differenziazione di Oravelys. La collaborazione continuativa tra clinici, università, ricercatori ed esperti tecnologici consentirà di sviluppare una piattaforma innovativa, scientificamente solida e orientata alle reali esigenze del settore odontoiatrico.
 
 Nel medio periodo il CAB potrà evolvere in un vero ecosistema di innovazione, favorendo ricerca applicata, sperimentazione clinica e diffusione di buone pratiche nell'impiego dell'Intelligenza Artificiale in odontoiatria.

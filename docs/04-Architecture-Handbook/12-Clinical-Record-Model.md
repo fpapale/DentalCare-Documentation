@@ -1,6 +1,6 @@
 # 12 — Modello della cartella clinica
 
-> Questo capitolo descrive il **modello clinico di riferimento** di DentalCare Pro: cosa
+> Questo capitolo descrive il **modello clinico di riferimento** di Oravelys: cosa
 > è implementato oggi e cosa la [Release 1.x](../03-Product-Roadmap/Release-1.x.md)
 > aggiunge per portare la cartella al livello di **valore probatorio** richiesto a una
 > cartella clinica digitale.
@@ -334,7 +334,7 @@ standard evolvono; il dominio interno deve restare stabile. L'integrazione avvie
 
 Mappatura di riferimento (post Release 1.x):
 
-| DentalCare | FHIR |
+| Oravelys | FHIR |
 |---|---|
 | Patient | Patient |
 | Provider | Practitioner + PractitionerRole |

@@ -1,5 +1,5 @@
 # Vision
-# DentalCare Pro
+# Oravelys
 ## Costruire la piattaforma europea di riferimento per l'Intelligenza Artificiale applicata all'odontoiatria
 
 **Versione:** 1.0  
@@ -30,7 +30,7 @@ Parallelamente, il paziente moderno richiede un'esperienza completamente diversa
 
 Vuole comunicare rapidamente, prenotare online, ricevere spiegazioni comprensibili del proprio piano di cura, consultare documenti digitali e interagire con lo studio attraverso strumenti semplici e immediati.
 
-In questo scenario nasce DentalCare Pro.
+In questo scenario nasce Oravelys.
 
 ---
 
@@ -52,7 +52,7 @@ Più preciso.
 
 Più libero di concentrarsi sulla relazione con il paziente.
 
-DentalCare Pro vuole rappresentare il punto di incontro tra innovazione tecnologica, competenza clinica e qualità dell'assistenza.
+Oravelys vuole rappresentare il punto di incontro tra innovazione tecnologica, competenza clinica e qualità dell'assistenza.
 
 ---
 
@@ -82,7 +82,7 @@ Successivamente la conoscenza dovrà diventare supporto decisionale.
 
 Infine il software dovrà essere capace di collaborare attivamente con il professionista.
 
-DentalCare Pro nasce proprio per accompagnare questa evoluzione.
+Oravelys nasce proprio per accompagnare questa evoluzione.
 
 ---
 
@@ -112,7 +112,7 @@ Lo Studio AI-Native è caratterizzato da:
 
 # 5. Una piattaforma, non un software
 
-DentalCare Pro viene progettato come una piattaforma modulare.
+Oravelys viene progettato come una piattaforma modulare.
 
 Ogni componente è indipendente ma perfettamente integrato con gli altri.
 
@@ -120,7 +120,7 @@ L'obiettivo è creare un ecosistema in grado di crescere nel tempo seguendo l'ev
 
 La piattaforma è composta da differenti domini funzionali.
 
-## DentalCare Core
+## Oravelys Core
 
 Gestione completa dello studio.
 
@@ -136,7 +136,7 @@ Gestione completa dello studio.
 
 ---
 
-## DentalCare AI
+## Oravelys AI
 
 Il Copilot intelligente.
 
@@ -154,7 +154,7 @@ Supporta le decisioni.
 
 ---
 
-## DentalCare Voice
+## Oravelys Voice
 
 La Segretaria AI.
 
@@ -171,7 +171,7 @@ Disponibile 24 ore su 24.
 
 ---
 
-## DentalCare Vision
+## Oravelys Vision
 
 La piattaforma dedicata all'analisi radiologica.
 
@@ -187,7 +187,7 @@ Comprende:
 
 ---
 
-## DentalCare Analytics
+## Oravelys Analytics
 
 Dashboard evolute dedicate alla gestione dello studio.
 
@@ -201,7 +201,7 @@ Business Intelligence.
 
 ---
 
-## DentalCare Academy
+## Oravelys Academy
 
 Una piattaforma dedicata alla formazione continua.
 
@@ -260,7 +260,7 @@ Gli algoritmi verranno progressivamente migliorati grazie ai dati raccolti duran
 
 # 7. Innovazione responsabile
 
-DentalCare Pro intende adottare un approccio etico allo sviluppo dell'Intelligenza Artificiale.
+Oravelys intende adottare un approccio etico allo sviluppo dell'Intelligenza Artificiale.
 
 La piattaforma sarà progettata nel rispetto dei principali principi internazionali di AI affidabile:
 
@@ -316,7 +316,7 @@ L'obiettivo è garantire che ogni nuova funzionalità venga sviluppata secondo c
 
 # 10. Una piattaforma aperta
 
-DentalCare Pro nasce con una filosofia aperta.
+Oravelys nasce con una filosofia aperta.
 
 La piattaforma dovrà essere in grado di dialogare con l'intero ecosistema digitale dello studio.
 
@@ -339,7 +339,7 @@ L'obiettivo è eliminare le barriere tra i diversi strumenti oggi utilizzati neg
 
 # 11. La visione a lungo termine
 
-DentalCare Pro guarda oltre il semplice software gestionale.
+Oravelys guarda oltre il semplice software gestionale.
 
 La piattaforma aspira a diventare il sistema operativo digitale dello studio odontoiatrico.
 
@@ -353,7 +353,7 @@ Successivamente la piattaforma verrà estesa al mercato europeo attraverso partn
 
 # 12. Conclusioni
 
-DentalCare Pro nasce dalla convinzione che il futuro dell'odontoiatria non risieda semplicemente nella digitalizzazione dei processi, ma nella capacità di trasformare la tecnologia in un alleato quotidiano del professionista.
+Oravelys nasce dalla convinzione che il futuro dell'odontoiatria non risieda semplicemente nella digitalizzazione dei processi, ma nella capacità di trasformare la tecnologia in un alleato quotidiano del professionista.
 
 L'integrazione tra gestione clinica, Intelligenza Artificiale, automazione dei processi, diagnostica assistita e analisi dei dati rappresenta la base su cui costruire una nuova generazione di strumenti per la professione odontoiatrica.
 

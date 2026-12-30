@@ -4,7 +4,7 @@
     "dentalcare-core": {
       "repo": "fpapale/dentalcare",
       "ramo": "staging",
-      "nome": "Oravelys (DentalCare Pro), gestionale e cartella clinica",
+      "nome": "Oravelys, gestionale e cartella clinica",
       "rilascio": "Deploy Collaudo (COLL), .github/workflows/deploy-coll.yml",
       "fonti_di_verita": [
         "directives/versioni.md",

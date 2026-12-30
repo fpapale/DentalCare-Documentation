@@ -1,5 +1,5 @@
 # 03 - Analisi di Mercato
-## DentalCare Pro
+## Oravelys
 ### Focus Italia ed Europa per piattaforma SaaS AI-Native odontoiatrica
 
 **Versione:** 1.0  
@@ -20,9 +20,9 @@
 7. Digital dentistry e AI in dentistry
 8. Segmentazione dei clienti target
 9. Customer personas
-10. Analisi della domanda per DentalCare Pro
+10. Analisi della domanda per Oravelys
 11. Analisi dell'offerta e dei competitor
-12. Posizionamento strategico di DentalCare Pro
+12. Posizionamento strategico di Oravelys
 13. TAM, SAM, SOM: stima ragionata
 14. Opportunità commerciali
 15. Rischi di mercato
@@ -34,7 +34,7 @@
 
 # 1. Executive Summary del mercato
 
-DentalCare Pro si colloca all'intersezione tra tre mercati in forte evoluzione:
+Oravelys si colloca all'intersezione tra tre mercati in forte evoluzione:
 
 1. **software gestionali odontoiatrici**;
 2. **digital dentistry**;
@@ -50,7 +50,7 @@ Parallelamente, il mercato della **digital dentistry** in Europa è stimato into
 
 Il mercato dell'**AI in dentistry** è ancora più giovane, ma mostra tassi di crescita molto superiori rispetto al software gestionale tradizionale. Le stime disponibili indicano CAGR superiori al 20% nei prossimi anni, trainati da diagnostica assistita, radiologia, treatment planning, automazione amministrativa e patient engagement.
 
-In questo scenario, DentalCare Pro può posizionarsi non come un gestionale tradizionale, ma come **piattaforma AI-native per lo studio odontoiatrico moderno**, con particolare attenzione a:
+In questo scenario, Oravelys può posizionarsi non come un gestionale tradizionale, ma come **piattaforma AI-native per lo studio odontoiatrico moderno**, con particolare attenzione a:
 
 - giovani dentisti e studi di nuova generazione;
 - studi privati in fase di digitalizzazione;
@@ -72,7 +72,7 @@ La seconda fase è stata la **digitalizzazione clinica**: radiologia digitale, i
 
 La terza fase, oggi emergente, è la **intelligenza dello studio**: AI, automazione, analisi predittiva, assistenti vocali, copiloti clinici, sistemi di supporto decisionale.
 
-DentalCare Pro deve entrare nel mercato proprio in questa terza fase.
+Oravelys deve entrare nel mercato proprio in questa terza fase.
 
 ## 2.1 Driver principali
 
@@ -89,7 +89,7 @@ I principali fattori che rendono il mercato attrattivo sono:
 - sviluppo di modelli di Computer Vision applicati a radiografie e immagini cliniche;
 - pressione competitiva che spinge gli studi a differenziarsi attraverso tecnologia ed esperienza paziente.
 
-## 2.2 Opportunità specifica per DentalCare Pro
+## 2.2 Opportunità specifica per Oravelys
 
 Il mercato non ha bisogno di un altro gestionale generico.
 
@@ -105,9 +105,9 @@ Ha bisogno di una piattaforma che risolva problemi misurabili:
 - supporto intelligente nella lettura delle informazioni cliniche;
 - strumenti più moderni per giovani professionisti digital-native.
 
-Il vantaggio competitivo di DentalCare Pro non deve essere presentato come “ha tante funzionalità”, ma come:
+Il vantaggio competitivo di Oravelys non deve essere presentato come “ha tante funzionalità”, ma come:
 
-> DentalCare Pro aiuta lo studio a lavorare meglio, vendere meglio, comunicare meglio e prendere decisioni migliori.
+> Oravelys aiuta lo studio a lavorare meglio, vendere meglio, comunicare meglio e prendere decisioni migliori.
 
 ---
 
@@ -115,7 +115,7 @@ Il vantaggio competitivo di DentalCare Pro non deve essere presentato come “ha
 
 ## 3.1 Dimensione del mercato professionale
 
-L'Italia rappresenta un mercato odontoiatrico molto rilevante per una piattaforma come DentalCare Pro.
+L'Italia rappresenta un mercato odontoiatrico molto rilevante per una piattaforma come Oravelys.
 
 Secondo dati riportati da Infodent sulla base dell'analisi ANDI, in Italia risultano **46.953 studi odontoiatrici attivi**. La composizione del mercato è frammentata:
 
@@ -127,7 +127,7 @@ Secondo dati riportati da Infodent sulla base dell'analisi ANDI, in Italia risul
 - 5,9% in forma di Srl;
 - 1,6% in forma di STP.
 
-Questi dati indicano un mercato ampio, ma non omogeneo. DentalCare Pro dovrà quindi evitare una strategia commerciale unica per tutti e costruire proposte distinte per:
+Questi dati indicano un mercato ampio, ma non omogeneo. Oravelys dovrà quindi evitare una strategia commerciale unica per tutti e costruire proposte distinte per:
 
 - studio individuale;
 - studio giovane in fase di apertura;
@@ -154,7 +154,7 @@ Secondo analisi settoriali citate da DoctorOs/Key-Stone, nel 2024 la domanda odo
 
 Questa informazione è importante perché conferma che il mercato non è solo numeroso, ma economicamente significativo.
 
-Per DentalCare Pro, tuttavia, il mercato rilevante non è l'intero valore delle prestazioni odontoiatriche, ma la quota di spesa software, automazione, AI, marketing, comunicazione e strumenti digitali sostenuta dagli studi.
+Per Oravelys, tuttavia, il mercato rilevante non è l'intero valore delle prestazioni odontoiatriche, ma la quota di spesa software, automazione, AI, marketing, comunicazione e strumenti digitali sostenuta dagli studi.
 
 ## 3.4 Struttura del mercato italiano
 
@@ -178,9 +178,9 @@ Il mercato italiano presenta alcune caratteristiche specifiche:
 6. **Adozione tecnologica disomogenea**  
    Alcuni studi sono già digitalizzati; altri utilizzano ancora processi tradizionali o software datati.
 
-## 3.5 Implicazioni per DentalCare Pro
+## 3.5 Implicazioni per Oravelys
 
-Per entrare nel mercato italiano, DentalCare Pro dovrà superare quattro barriere:
+Per entrare nel mercato italiano, Oravelys dovrà superare quattro barriere:
 
 - fiducia;
 - migrazione dati;
@@ -211,7 +211,7 @@ Questo dato ha due implicazioni opposte:
 1. una parte rilevante del mercato può essere meno incline al cambio gestionale;
 2. il ricambio generazionale crea una nuova domanda da parte di giovani professionisti più aperti a cloud, AI e automazione.
 
-DentalCare Pro dovrebbe concentrarsi inizialmente sul secondo segmento.
+Oravelys dovrebbe concentrarsi inizialmente sul secondo segmento.
 
 ## 4.2 Giovani dentisti come early adopters
 
@@ -226,7 +226,7 @@ Sono più propensi a:
 - cercare soluzioni moderne e scalabili;
 - integrare scanner, radiologia digitale e workflow digitali.
 
-Per questo segmento, DentalCare Pro non deve essere venduto come gestionale, ma come:
+Per questo segmento, Oravelys non deve essere venduto come gestionale, ma come:
 
 > sistema operativo intelligente per avviare e far crescere uno studio moderno.
 
@@ -267,7 +267,7 @@ Le esigenze principali sono:
 - uniformità documentale;
 - audit e tracciabilità.
 
-DentalCare Pro, essendo concepito con logica multitenant, può avere un vantaggio competitivo in questo segmento.
+Oravelys, essendo concepito con logica multitenant, può avere un vantaggio competitivo in questo segmento.
 
 ---
 
@@ -305,7 +305,7 @@ Nel 2024, Eurostat ha rilevato che il 6,3% delle persone UE di almeno 16 anni ch
 
 Questo dato non riguarda direttamente il software gestionale, ma mostra che l'accessibilità alle cure è un tema rilevante in Europa.
 
-Una piattaforma come DentalCare Pro potrebbe contribuire indirettamente migliorando:
+Una piattaforma come Oravelys potrebbe contribuire indirettamente migliorando:
 
 - efficienza dello studio;
 - gestione dei richiami;
@@ -364,12 +364,12 @@ Il mercato comprende soluzioni per:
 
 Secondo la stessa fonte, il segmento practice management deteneva nel 2025 circa il **36,6%** del mercato europeo dental software, mentre il segmento clinical application software rappresentava una quota rilevante grazie all'adozione crescente di imaging digitale, diagnostica e treatment planning.
 
-Per DentalCare Pro questo dato è molto importante.
+Per Oravelys questo dato è molto importante.
 
 La piattaforma può presidiare entrambi i segmenti:
 
-- practice management attraverso DentalCare Core;
-- clinical application software attraverso DentalCare Vision, AI Radiology e Clinical Copilot.
+- practice management attraverso Oravelys Core;
+- clinical application software attraverso Oravelys Vision, AI Radiology e Clinical Copilot.
 
 ## 6.3 Trend del mercato software
 
@@ -382,7 +382,7 @@ I principali trend europei sono:
 - crescente importanza di analytics e KPI;
 - sviluppo di soluzioni integrate da parte di grandi gruppi industriali.
 
-## 6.4 Opportunità per DentalCare Pro
+## 6.4 Opportunità per Oravelys
 
 La maggior parte dei gestionali esistenti è nata prima dell'attuale ondata AI.
 
@@ -419,7 +419,7 @@ Secondo Fortune Business Insights, il mercato europeo della digital dentistry ra
 
 Questo trend dimostra che gli studi stanno investendo in tecnologia clinica. Tuttavia, l'aumento degli strumenti digitali crea anche complessità: più dati, più immagini, più software, più workflow da coordinare.
 
-DentalCare Pro può posizionarsi come piattaforma di orchestrazione.
+Oravelys può posizionarsi come piattaforma di orchestrazione.
 
 ## 7.2 AI in dentistry
 
@@ -448,7 +448,7 @@ Le principali aree applicative sono:
 
 Le funzionalità AI applicate alla radiologia e al supporto clinico possono rientrare in ambiti regolatori sensibili.
 
-Per DentalCare Pro è essenziale distinguere tra:
+Per Oravelys è essenziale distinguere tra:
 
 - AI amministrativa;
 - AI conversazionale;
@@ -624,7 +624,7 @@ Messaggio commerciale:
 
 ---
 
-# 10. Analisi della domanda per DentalCare Pro
+# 10. Analisi della domanda per Oravelys
 
 ## 10.1 Domanda esplicita
 
@@ -640,7 +640,7 @@ La domanda esplicita riguarda studi che cercano:
 
 Questo mercato è già presidiato da competitor consolidati.
 
-DentalCare Pro può entrare, ma non deve basare tutto il posizionamento su queste funzionalità.
+Oravelys può entrare, ma non deve basare tutto il posizionamento su queste funzionalità.
 
 ## 10.2 Domanda latente
 
@@ -708,7 +708,7 @@ Questi competitor hanno vantaggi importanti:
 - supporto clienti;
 - integrazione con workflow esistenti.
 
-Tuttavia, molti player tradizionali non comunicano un posizionamento AI-native comparabile a quello previsto da DentalCare Pro.
+Tuttavia, molti player tradizionali non comunicano un posizionamento AI-native comparabile a quello previsto da Oravelys.
 
 ## 11.2 Competitor europei e internazionali
 
@@ -731,7 +731,7 @@ Questi player hanno capacità industriale molto superiore a una startup, ma spes
 
 ## 11.3 Matrice competitiva sintetica
 
-| Area | Legacy italiani | Cloud internazionali | DentalCare Pro |
+| Area | Legacy italiani | Cloud internazionali | Oravelys |
 |---|---:|---:|---:|
 | Gestionale base | Forte | Forte | Necessario |
 | Localizzazione Italia | Forte | Media/bassa | Forte da costruire |
@@ -747,7 +747,7 @@ Questi player hanno capacità industriale molto superiore a una startup, ma spes
 
 ## 11.4 Conclusione competitiva
 
-DentalCare Pro non deve competere frontalmente contro i gestionali storici sul terreno della sola completezza funzionale.
+Oravelys non deve competere frontalmente contro i gestionali storici sul terreno della sola completezza funzionale.
 
 La strategia corretta è competere su:
 
@@ -762,11 +762,11 @@ La strategia corretta è competere su:
 
 ---
 
-# 12. Posizionamento strategico di DentalCare Pro
+# 12. Posizionamento strategico di Oravelys
 
 ## 12.1 Posizionamento consigliato
 
-DentalCare Pro dovrebbe essere posizionato come:
+Oravelys dovrebbe essere posizionato come:
 
 > La piattaforma AI-native per lo studio odontoiatrico moderno.
 
@@ -798,7 +798,7 @@ L'AI-native platform è il posizionamento.
 
 ## 12.3 Brand territory
 
-DentalCare Pro deve presidiare tre territori:
+Oravelys deve presidiare tre territori:
 
 1. **AI per odontoiatria**;
 2. **studio dentistico moderno**;
@@ -831,13 +831,13 @@ Se si considera l'intera base degli studi italiani come mercato teoricamente rag
 **TAM Italia realistico con AI add-on**  
 46.953 studi × 2.700 euro/anno = circa **126,8 milioni di euro/anno**
 
-Questa è una stima del potenziale software/SaaS per DentalCare Pro, non del mercato odontoiatrico complessivo.
+Questa è una stima del potenziale software/SaaS per Oravelys, non del mercato odontoiatrico complessivo.
 
 ## 13.3 SAM Italia
 
 Il Serviceable Available Market iniziale dovrebbe essere più ristretto.
 
-Si può ipotizzare che nei primi anni DentalCare Pro possa realisticamente rivolgersi al 20-30% degli studi più predisposti all'adozione:
+Si può ipotizzare che nei primi anni Oravelys possa realisticamente rivolgersi al 20-30% degli studi più predisposti all'adozione:
 
 - giovani studi;
 - studi digitalizzati;
@@ -879,7 +879,7 @@ Per un progetto early-stage, l'obiettivo di 250-500 studi paganti entro tre anni
 
 Il mercato europeo del dental software, stimato in circa 0,69 miliardi di dollari nel 2026, rappresenta il contesto di crescita successivo.
 
-DentalCare Pro non dovrebbe puntare subito all'intera Europa.
+Oravelys non dovrebbe puntare subito all'intera Europa.
 
 La strategia più realistica è:
 
@@ -903,7 +903,7 @@ Vantaggi:
 - produce ROI misurabile;
 - genera lead per migrazione futura;
 - permette pricing add-on;
-- differenzia immediatamente DentalCare Pro.
+- differenzia immediatamente Oravelys.
 
 ## 14.2 Opportunità 2 - Giovani dentisti
 
@@ -941,7 +941,7 @@ Il modulo AI Radiology può diventare un add-on ad alto valore, soprattutto se i
 
 ## 14.5 Opportunità 5 - Academy e community
 
-DentalCare Academy può generare:
+Oravelys Academy può generare:
 
 - lead;
 - autorevolezza;
@@ -1072,19 +1072,19 @@ I contenuti più efficaci dovrebbero riguardare:
 
 # 17. Conclusioni
 
-Il mercato italiano ed europeo offre una finestra favorevole per DentalCare Pro.
+Il mercato italiano ed europeo offre una finestra favorevole per Oravelys.
 
 L'Italia rappresenta un mercato iniziale ampio, frammentato e ancora in parte legato a soluzioni gestionali tradizionali. La presenza di circa 47.000 studi odontoiatrici e oltre 40.000 odontoiatri liberi professionisti indica una base potenziale significativa.
 
 L'Europa rappresenta una seconda fase di crescita, sostenuta da un mercato dental software in espansione, da investimenti in digital dentistry e dall'emergere dell'AI in dentistry.
 
-La principale raccomandazione strategica è evitare di posizionare DentalCare Pro come semplice gestionale.
+La principale raccomandazione strategica è evitare di posizionare Oravelys come semplice gestionale.
 
 Il mercato dei gestionali è già presidiato.
 
 Il mercato delle piattaforme AI-native per studi odontoiatrici è invece ancora in costruzione.
 
-DentalCare Pro deve quindi occupare per primo questo spazio, costruendo credibilità attraverso:
+Oravelys deve quindi occupare per primo questo spazio, costruendo credibilità attraverso:
 
 - validazione clinica;
 - studi pilota;

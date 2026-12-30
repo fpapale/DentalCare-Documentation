@@ -385,7 +385,8 @@ cognome o codice fiscale nel path.
 
 - data dell'esame, provenienza, esecutore, dente (FDI) e più parti per documento;
 - tipo riconosciuto dal contenuto (#214) e impronta per riconoscere i file doppi;
-- **annullamento con motivo** al posto dell'eliminazione, con ripristino: il file resta conservato;
+- **annullamento con motivo** al posto dell'eliminazione, con ripristino: il file resta conservato. Dalla 0.23.4 lo
+  ripristina solo chi l'ha caricato, o l'amministratore se quella persona non può più farlo (#237);
 - **«Da verificare»**: ciò che importa l'assistente non si usa finché un clinico non conferma i dati;
 - **note** legate al documento, con un segno su foto e modelli 3D: non si modificano, si integrano o si annullano;
 - per i DICOM, confronto fra i dati del file e il paziente (vedi [05-DICOM](05-DICOM.md));

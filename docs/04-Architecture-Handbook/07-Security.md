@@ -208,7 +208,21 @@ pazienti con cui ha un rapporto di cura o un appuntamento, e su quello senza rap
 episodi rispondono 404, con gli appuntamenti filtrati dal server.
 
 I seguiti della revisione finale della 0.6.4 sono stati in parte chiusi nella 0.6.9 (#182, #183, sotto);
-restano aperte la #181 e la #186, 🔨 in lavorazione.
+la #181 e la #186 sono chiuse nella 0.21.0.
+
+### Confine «per medico»: prenotazioni, preventivi, urgenza e assistente (#181, #186) — 0.21.0, ✅ in collaudo
+
+Con la visibilità «per medico» il confine vale ora anche fuori dalla cartella:
+
+- **Prenotazioni, preventivi e visite di controllo** seguono il paziente, anche dal Copilot: medico e igienista lavorano
+  sui pazienti che seguono. L'autore di un preventivo lo stabilisce il server.
+- **Accesso d'urgenza:** un dentista apre fino a sera la cartella di un paziente che non segue. Servono i dati del paziente e
+  un motivo; legge tutto e scrive solo nel Diario clinico. Titolare, medico di riferimento e segreteria ricevono un
+  avviso (la segreteria senza il motivo). Le ricerche hanno un limite orario.
+- **Assistente alla poltrona:** vede solo le sedute in corso dei professionisti con cui lavora, indicati dal titolare; il
+  medico può farla entrare per una seduta o per la giornata. Fatture e visite di controllo le restano chiuse.
+- **Messaggi «non trovato»** senza identificativi del paziente (#186).
+- Accessi d'urgenza, ingressi delle assistenti e cambi di «con chi lavora» sono nel registro degli accessi.
 
 ### Confine «per medico»: registro degli accessi, autore e bozze orfane (#182, #183) — 0.6.9
 
@@ -310,8 +324,11 @@ presenti si cifrano con un lavoro notturno. Motivazioni e formato in [11 §3.1](
   0.20.0 gli ZIP che contengono programmi sono rifiutati.
 - **Professionisti:** profilo e ruolo li modificano titolare e amministratore, con il controllo sul server; le altre
   figure hanno la scheda in sola lettura (0.13.3).
-- **Correzioni di sicurezza** #210, #216 e, in parte, #211 (0.13.3, ✅ in collaudo); seguiti in #211, #212, #213 e #215,
-  🔨 in lavorazione.
+- **Regola del browser sui contenuti (CSP) attiva** e stili serviti da Oravelys: l'applicazione non carica programmi da
+  siti esterni (#211, 0.21.0, ✅ in collaudo).
+- **Correzioni di sicurezza** #210 e #216 (0.13.3) e #211 (0.21.0), ✅ in collaudo; seguiti in #212, #213 e #215, 📋.
+- **«Anteprima ruolo» applicata dal server** (#236, 0.23.4, ✅ in collaudo): i dati visibili sono quelli della persona scelta;
+  le operazioni restano a nome di chi è entrato.
 - **CORS** controllato; **HTTPS** in produzione.
 - Segreti fuori dal repo (config esterne gitignored) e fuori dall'immagine
   Docker (montati a runtime).

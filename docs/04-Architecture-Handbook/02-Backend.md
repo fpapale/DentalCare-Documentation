@@ -2,7 +2,7 @@
 
 ## 1. Panoramica
 
-API REST Spring Boot 3.5 su Java 25. Architettura **layered** classica con DTO
+API REST Spring Boot 4.2 su Java 25 (dalla 0.23.1, #231, ✅ in collaudo; prima 3.5). Architettura **layered** classica con DTO
 separati dalle entity. Persistenza prevalentemente via SQL esplicito
 (`NamedParameterJdbcTemplate`), non ORM: scelta deliberata per controllo su
 query multi-tenant e viste. JPA/Hibernate è presente ma limitato a 6 entity.
@@ -176,6 +176,9 @@ le risposte di errore nel contratto `{ code, message, fieldErrors? }`:
   dell'agenda e da una conferma nel Copilot, mai automatica. Spento per predefinito, si accende per sede. Il servizio è in
   [dentalcare-skedul-ai](../07-Sottoprogetti/dentalcare-skedul-ai/README.md); privacy in D-127…D-130 del
   [registro DPIA](../06-Compliance/dichiarazioni-dpia.md).
+- **OraInt** (#142, 0.22.0, ✅ in collaudo con dati di esempio): il backend legge in sola lettura i totali per «Andamento
+  dello studio». L'account viene dal contesto del server; escono solo totali, senza pazienti. Se il collegamento non è
+  configurato, un account vero non vede la voce; demo e prove ricevono dati inventati, con un'etichetta.
 - **SSE**: streaming eventi (suggerimenti copilot, analisi documenti,
   eventi agenda) via `SseEmitterRegistry`.
 
@@ -213,6 +216,10 @@ spazio, entro i tetti dell'installazione.
 Odontogramma e dashboard: `app.odontogram.removal-reason-required` (motivo obbligatorio per togliere un segno, 0.14.0),
 `app.odontogram.mixed-under-age-years` (dentatura mista, 0.18.0), `app.periodontal.implant-pocket-mm` e
 `app.periodontal.marker-stale-months` (segno «P», 0.18.0), `app.dashboard.stale-estimate-days` (preventivi fermi, 0.16.0).
+
+Accesso d'urgenza (#181, 0.21.0): `app.emergency-access.min-hours` e `app.emergency-access.max-searches-per-hour`.
+Immagini DICOM (#228 F, 0.23.0): `app.documents.dicom.viewer-enabled`. Gateway AI (0.23.1): `app.llm-gateway.timeout` e
+`app.llm-gateway.retry.*`, che sostituiscono le proprietà dei tentativi di Spring AI.
 
 I segreti reali stanno in file esterni gitignored (`backend/config/` in dev,
 `config/application-prod.properties` montata in prod), che sovrascrivono i default

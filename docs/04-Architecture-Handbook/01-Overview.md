@@ -14,7 +14,7 @@ livelli con separazione netta UI / API / persistenza.
 | Livello | Tecnologia |
 |---------|-----------|
 | Frontend | Angular 21 (standalone components, signals), Tailwind CSS |
-| Backend API | Spring Boot 3.5, Java 25 |
+| Backend API | Spring Boot 4.2, Java 25 (dalla 0.23.1, in collaudo) |
 | Persistenza | PostgreSQL 15, accesso via `JdbcTemplate`/`NamedParameterJdbcTemplate` (JPA/Hibernate solo per 6 entity) |
 | AI Copilot | Spring AI + OpenAI GPT-4.1 (function calling) |
 | AI Radiologia | Servizio Python FastAPI + ONNX Runtime (modelli YOLO) |
@@ -87,7 +87,8 @@ workspace demo per medico, ambiente di prova per ogni studio cliente e Academy e
 | Copilot clinico | Spento in Fase 1 (#114), passa alla Fase 2 |
 | Documenti, foto e modelli 3D nell'applicazione | ✅ in collaudo (#228 A-C, 0.19.0 e 0.20.0) |
 | Ottimizzazione dell'agenda con SkedulAI | ✅ in collaudo (#203, 0.11.0) |
-| DICOM | File conservati con la scheda dell'esame (✅ in collaudo, 0.19.0); **visore non implementato** — vedi [05-DICOM](05-DICOM.md) |
+| Andamento dello studio | ✅ in collaudo con dati di esempio (#142, 0.22.0); collegamento a OraInt da configurare |
+| DICOM | File conservati con la scheda dell'esame (✅ in collaudo, 0.19.0) e immagini in sola consultazione (✅ in collaudo, 0.23.0); DICOMweb e PACS non implementati — vedi [05-DICOM](05-DICOM.md) |
 | Secret store esterno (Vault) | Predisposto (seam), non ancora attivo |
 
 Dettaglio nelle sezioni successive (02–10).

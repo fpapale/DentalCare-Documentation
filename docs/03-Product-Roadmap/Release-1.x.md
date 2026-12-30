@@ -76,7 +76,7 @@ DentalCare non può. Al termine di Release 1.x, sì.
 ### Identità, accessi e usabilità operativa
 - **MFA** per professionisti e amministratori.
 - **Segregazione dei ruoli verificata lato server** — ✅ **Fatta (dev, #42, #44, #62)**: `AccessScopeService` per visibilità pazienti e `/api/appointments/*/session/**` protetto da `CLINICAL_WRITE_ROLES` (la segreteria non può firmare atti clinici).
-- **Relazione di cura** come criterio di autorizzazione — ✅ **in collaudo (#24, 0.6.4; collaudata il 03/12/2026)**: con la visibilità «per medico» il confine sui dati clinici (cartella, odontogramma, anamnesi, episodi, diagnosi, prescrizioni, documenti, piani, seduta) è deciso dal server, con 404 per il medico che non è di riferimento e non ha un appuntamento con il paziente; l'igienista vede chi tratta. Il menu «Anteprima ruolo» non cambia l'autore di un atto (#25). La 0.6.9 chiude due seguiti: ogni accesso respinto lascia un solo rifiuto nel registro e i preventivi e i richiami del Copilot vanno all'utente vero (#182); la regola di visibilità è in un punto solo e le bozze su un paziente non più visibile restano firmabili dall'autore (#183). Restano aperte la #181 e la nuova #186. Dettaglio in [07-Security](../04-Architecture-Handbook/07-Security.md).
+- **Relazione di cura** come criterio di autorizzazione — ✅ **in collaudo (#24, 0.6.4; collaudata il 03/12/2026)**: con la visibilità «per medico» il confine sui dati clinici (cartella, odontogramma, anamnesi, episodi, diagnosi, prescrizioni, documenti, piani, seduta) è deciso dal server, con 404 per il medico che non è di riferimento e non ha un appuntamento con il paziente; l'igienista vede chi tratta. Il menu «Anteprima ruolo» non cambia l'autore di un atto (#25). La 0.6.9 chiude due seguiti: ogni accesso respinto lascia un solo rifiuto nel registro e i preventivi e i richiami del Copilot vanno all'utente vero (#182); la regola di visibilità è in un punto solo e le bozze su un paziente non più visibile restano firmabili dall'autore (#183). La #181 e la #186 sono chiuse nella 0.21.0 (✅ in collaudo), con l'accesso d'urgenza e l'assistente alla poltrona. Dettaglio in [07-Security](../04-Architecture-Handbook/07-Security.md).
 - **Merge dei duplicati** paziente con approvazione e audit.
 - **Layout tablet 10" e mobile** — ✅ **Fatta (dev, #72)**: menu con etichette da `md`, logout sempre visibile,
   target touch; menu riducibile alle icone e pannello destro nascondibile.
@@ -96,6 +96,8 @@ DentalCare non può. Al termine di Release 1.x, sì.
 - **Ottimizzazione dell'agenda con SkedulAI** — ✅ **in collaudo (#203 S1-S2, 0.11.0)**: proposte per riempire i posti
   liberati, applicate solo con conferma umana; spenta per predefinito. Assenze, calcolo notturno, pannello e lista
   d'attesa dopo il go-live.
+- **Andamento dello studio** per il titolare — ✅ **in collaudo (#142, 0.22.0)** con dati di esempio in demo e prova; per gli
+  account veri serve il collegamento a OraInt.
 - **Dashboard «Quadrante»** — ✅ **in collaudo (#219, 0.16.0)**, con la classica selezionabile.
 - **Calendario delle presenze** — ✅ **Fatta (dev, #99)**: fasce orarie e assenze per professionista; fuori presenza
   l'appuntamento è rifiutato con alternative (`422 PROVIDER_NOT_PRESENT`), anche da Copilot e Giulia.
@@ -230,7 +232,7 @@ Rimandati consapevolmente al post-Release 1.x:
 
 - conservazione a norma dei documenti (backup ≠ conservazione);
 - firma elettronica avanzata/qualificata e PAdES;
-- **visore** DICOM / DICOMweb / PACS (i file DICOM si conservano già con la loro scheda, #228 A);
+- DICOMweb / PACS e misure sulle immagini DICOM (la sola consultazione è in collaudo, #228 F);
 - FHIR API;
 - connettore FSE 2.0;
 - portale paziente;
@@ -273,7 +275,7 @@ Percorsi operativi per ruolo: vedi Manuale Utente. Journey commerciale da defini
 ## 10. Architettura
 
 Vedi [Architecture Handbook](../04-Architecture-Handbook/Architecture-Handbook.md).
-In sintesi: Angular 21 → API Spring Boot 3.5 / Java 25 → PostgreSQL multi-tenant
+In sintesi: Angular 21 → API Spring Boot 4.2 / Java 25 → PostgreSQL multi-tenant
 schema-per-tenant; MinIO per documenti e immagini; servizi AI disaccoppiati.
 
 ## 11. Moduli Core
@@ -315,8 +317,9 @@ integrità dei documenti, pen test.
 
 ## 15. DICOM
 
-Visore fuori scope. I file DICOM si conservano con la scheda dell'esame (✅ in collaudo, 0.19.0); le immagini si
-aprono in formati standard (JPEG/PNG/PDF). Il visore è prerequisito pratico della Release 2.x e aspetta il parere MDR.
+I file DICOM si conservano con la scheda dell'esame (✅ in collaudo, 0.19.0) e le immagini si guardano in sola
+consultazione (#228 F, ✅ in collaudo, 0.23.0), anticipate dal committente il 28/12/2026. Un interruttore le spegne: prima
+dei dati reali decide il parere MDR. DICOMweb, PACS e misure restano fuori scope.
 
 ## 16. Clinical Workflow
 

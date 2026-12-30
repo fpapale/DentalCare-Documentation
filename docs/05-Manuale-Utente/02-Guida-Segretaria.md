@@ -1,6 +1,6 @@
 # Oravelys — Guida per la segreteria
 
-> Versione 28 dicembre 2026. Generato dalle lezioni dell'**Academy**, il manuale ufficiale dentro il programma (`tools/genera_manuale.py`): per correggerlo si corregge la lezione e si rigenera. Le schermate vengono dall'ambiente dimostrativo: nomi e dati dei pazienti sono fittizi.
+> Versione 30 dicembre 2026. Generato dalle lezioni dell'**Academy**, il manuale ufficiale dentro il programma (`tools/genera_manuale.py`): per correggerlo si corregge la lezione e si rigenera. Le schermate vengono dall'ambiente dimostrativo: nomi e dati dei pazienti sono fittizi.
 
 Il percorso dice cosa fare e in che ordine; le lezioni che richiama seguono, nell'ordine in cui compaiono. Il resto è nel [manuale integrale](MANUALE_UTENTE.md).
 
@@ -23,9 +23,10 @@ Il percorso dice cosa fare e in che ordine; le lezioni che richiama seguono, nel
 - [Ottimizzazione dell'agenda](#lezione-ottimizzazione-agenda)
 - [Spostare o annullare un appuntamento collegato](#lezione-spostare-appuntamento-collegato)
 - [I vincoli dell'agenda](#lezione-vincoli-agenda)
+- [Accesso d'urgenza](#lezione-accesso-urgenza)
 - [Documenti, immagini e file 3D](#lezione-documenti-immagini-3d)
 - [Medico, segreteria o amministratore](#lezione-punto-di-vista)
-- [Esami e foto durante la visita](#lezione-esami-in-seduta)
+- [L'assistente alla poltrona](#lezione-assistente-poltrona)
 - [Chiedere al Copilot](#lezione-copilot)
 
 ---
@@ -70,6 +71,8 @@ Il percorso di chi organizza lo studio: telefono, agenda, accoglienza, preventiv
 - Un posto in agenda si libera e il Copilot propone come riempirlo: [Ottimizzazione dell'agenda](#lezione-ottimizzazione-agenda).
 - Spostare un appuntamento legato a un piano di cura, o cambiare medico: [Spostare o annullare un appuntamento collegato](#lezione-spostare-appuntamento-collegato).
 - L'orario chiesto non è libero, è fuori orario, non è sulla griglia o l'ultimo orario della giornata è indicato: [I vincoli dell'agenda](#lezione-vincoli-agenda).
+- Un dentista ha aperto una cartella in urgenza e la visita è *da regolarizzare*: [Accesso d'urgenza](#lezione-accesso-urgenza).
+- Alla registrazione leggi «Potrebbe esserci già», o un medico ti chiede di un paziente che non trova: [Registrare un nuovo paziente](#lezione-nuovo-paziente).
 - Una fattura da correggere: [Fatture, acconti e storni](#lezione-fatturazione).
 
 #### 5. Cosa vede la segreteria, e cosa no
@@ -86,7 +89,7 @@ La segreteria organizza lo studio, non legge la cartella clinica.
 
 Nell'ambiente di prova scegliere *Segreteria* cambia l'interfaccia, non i permessi: [Medico, segreteria o amministratore](#lezione-punto-di-vista).
 
-L'**assistente alla poltrona** ha ancora meno: vede solo la seduta in corso, con le prestazioni previste, le allerte e gli esami. Può importare un esame e scattare una foto, che il dentista poi verifica: [Esami e foto durante la visita](#lezione-esami-in-seduta).
+L'**assistente alla poltrona** ha ancora meno: vede solo la seduta in corso, con le prestazioni previste, le allerte e gli esami. Può importare un esame e scattare una foto, che il dentista poi verifica. Le sue regole: [L'assistente alla poltrona](#lezione-assistente-poltrona).
 
 #### 6. Il Copilot come aiuto
 
@@ -112,7 +115,7 @@ Ogni schermata di Oravelys ha la stessa struttura: dopo cinque minuti sai sempre
 
 #### Le tre zone
 
-- **Menu a sinistra**: Academy, Dashboard, Copilot AI, Agenda, Pazienti, Preventivi, Fatturazione, Visite di controllo, Magazzino, Prestazioni e Impostazioni (per medici e igienisti solo le schede personali: tariffe, visite di controllo, fatturazione e calendario). Le voci cambiano con il ruolo: la segreteria non vede ciò che è solo clinico; negli studi veri il titolare ha in più **Amministrazione** e, se è anche dentista o igienista, in Impostazioni trova le schede dell'amministratore più le sue.
+- **Menu a sinistra**: Academy, Dashboard, Copilot AI, Agenda, Pazienti, Preventivi, Fatturazione, Visite di controllo, Magazzino, Prestazioni e Impostazioni (per medici e igienisti solo le schede personali: tariffe, visite di controllo, fatturazione e calendario). Le voci cambiano con il ruolo: la segreteria non vede ciò che è solo clinico; **Analisi** compare solo al titolare e all'amministratore, dove i report sono attivi; negli studi veri il titolare ha in più **Amministrazione** e, se è anche dentista o igienista, in Impostazioni trova le schede dell'amministratore più le sue.
 - **Contenuto al centro**: la sezione in cui stai lavorando.
 - **Pannello a destra**, sugli schermi larghi: indicatori e scorciatoie della sezione (per esempio le visite di controllo urgenti o le scorte in esaurimento).
 
@@ -201,6 +204,10 @@ Le parti che seguono valgono per tutte e due le dashboard: cambia solo dove si t
 
 Compare solo quando c'è qualcosa da fare: i pazienti a cui va comunicata una **prenotazione**, uno **spostamento** o una **cancellazione** e che nessuno ha ancora avvisato. Ci finiscono le operazioni fatte da **Giulia** al telefono (l'e-mail l'ha già mandata lei: resta da decidere WhatsApp) e quelle per cui qualcuno ha scelto «Più tardi». **Avvisa** apre la finestra [Avvisa il paziente](#lezione-gestire-appuntamenti); se gli avvisi sono più d'uno, **Avvisa uno dopo l'altro** li propone in fila.
 
+#### Accessi d'urgenza
+
+Compare quando un dentista ha aperto in urgenza la cartella di un paziente che non segue. Titolare e medico di riferimento leggono chi, quando e perché; la segreteria legge solo che c'è una visita *da regolarizzare*, con **Registra l'appuntamento**. L'avviso resta finché non premi **Ho visto**: [Accesso d'urgenza](#lezione-accesso-urgenza).
+
 #### Note da firmare, Da confermare, Restituite, Documenti da verificare
 
 Nel quadrante sono righe di *Da fare* e si chiamano *Note da firmare*, *Atti da confermare*, *Atti restituiti* e *Documenti da verificare*.
@@ -210,7 +217,7 @@ Medici, igienisti e il titolare che è anche un professionista trovano, dopo *Da
 - **Note da firmare**: le tue note cliniche ancora in bozza. Il riquadro dice anche quante sono *abbandonate* e quante sono su pazienti che non vedi più. Firmarle resta sempre un tuo gesto: [Diagnosi, prescrizioni e documenti](MANUALE_UTENTE.md#lezione-diagnosi-prescrizioni-documenti).
 - **Da confermare**: gli atti inviati per la conferma; oggi sono gli esami parodontali, di solito inviati dall'igienista. Nell'elenco vedi paziente, seduta, chi l'ha preparato e da quanti giorni aspetta; il clic apre la linguetta *Parodontale* del paziente. Finché non lo confermi l'esame resta *non confermato*: [La cartella parodontale](MANUALE_UTENTE.md#lezione-cartella-parodontale).
 - **Restituite**: gli atti che hai preparato e che ti sono stati restituiti, con chi li ha restituiti, quando e il motivo. Se non vedi più la cartella di quel paziente, l'atto non si apre da qui.
-- **Documenti da verificare**: gli esami importati dall'assistente e i documenti ripristinati. Si confermano paziente, tipo e data, non il contenuto dell'esame. L'igienista vede solo quelli che può confermare: [Esami e foto durante la visita](#lezione-esami-in-seduta).
+- **Documenti da verificare**: gli esami importati dall'assistente e i documenti ripristinati. Si confermano paziente, tipo e data, non il contenuto dell'esame. L'igienista vede solo quelli che può confermare: [Esami e foto durante la visita](MANUALE_UTENTE.md#lezione-esami-in-seduta).
 
 Se il programma non riesce a controllarli, al posto del riquadro compare un avviso ambra («Impossibile controllare…») con **Vedi l'elenco**.
 
@@ -251,6 +258,10 @@ Scrivi nome o cognome nella barra in alto: l'elenco si aggiorna mentre digiti. P
 
 L'elenco mostra i pazienti in uso. Spunta **Mostra archiviati** per vedere anche quelli archiviati, segnati con l'etichetta **Archiviato**; un paziente archiviato si trova comunque con la ricerca. Per riportarlo nell'elenco usa l'icona **Riattiva paziente** sulla sua scheda nell'elenco.
 
+#### Se non lo trovi
+
+Negli studi con la visibilità «per medico» medici e igienisti trovano solo i pazienti che seguono. Se leggi *Nessun paziente fra quelli che segui*, il paziente può esserci ed essere seguito da un collega: **chiedi alla segreteria prima di registrarlo di nuovo**. Attento anche agli omonimi: chi vedi in elenco può essere un'altra persona. Se sei un dentista e devi curarlo adesso, usa il pulsante in fondo ai risultati: [accesso d'urgenza](#lezione-accesso-urgenza).
+
 #### Archiviare o eliminare
 
 Per più pazienti insieme spunta la **casella** in alto a destra di ogni scheda e usa **Archivia selezionati**: il programma chiede conferma nella stessa pagina. Con **Mostra archiviati** attivo le caselle servono a **Ripristina selezionati**. Archiviati e cancellati restano due cose distinte.
@@ -289,6 +300,14 @@ Di solito registra la **segreteria**, ma possono farlo anche medici e igienisti.
 3. **Note organizzative** — preferenze di orario, lingua, come contattare il paziente. **Allergie, farmaci e malattie non si scrivono qui**: si registrano in [Anamnesi](MANUALE_UTENTE.md#lezione-anamnesi), dalla scheda del paziente. Se il paziente riferisce un'allergia alla segreteria, avvisa il medico prima della visita.
 
 **Avanti** controlla i campi del passo e segnala quelli mancanti o non validi. Premi **Salva** nell'ultimo passo: se manca ancora qualcosa, il programma torna al passo da completare e dice cosa manca.
+
+#### «Potrebbe esserci già»
+
+Se nella sede c'è già un paziente con lo **stesso cognome e nome** e, in più, la stessa data di nascita o lo stesso telefono, il programma si ferma prima di registrare. Se è la stessa persona, una seconda cartella partirebbe **vuota, senza allergie né terapie**.
+
+- **Apri la sua cartella** compare se puoi vedere quel paziente: controlla che sia la stessa persona.
+- Se non lo segui tu, il programma ti dice solo di chiedere alla segreteria. Se devi curarlo adesso c'è l'[accesso d'urgenza](#lezione-accesso-urgenza).
+- **È un'altra persona, registra**: gli omonimi esistono, per esempio due familiari con lo stesso nome e lo stesso telefono. Il programma non decide al posto tuo.
 
 #### Da sapere
 
@@ -371,7 +390,7 @@ Un appuntamento si fissa da **+ Appuntamento** in agenda, da **+ Nuovo** nella s
 
 #### I campi
 
-1. **Paziente** — scrivi almeno due lettere del nome o del cognome e scegli dall'elenco.
+1. **Paziente** — scrivi almeno due lettere del nome o del cognome e scegli dall'elenco. Con la visibilità «per medico» medici e igienisti trovano solo i pazienti che seguono; per gli altri prenota la segreteria.
 2. **Prestazione** — facoltativa, ma utile: porta con sé la **durata** e fa partire subito la ricerca del primo orario libero.
 3. **Data** e **Ora** — l'ora si sceglie da un elenco a passi di slot (con slot da 15 minuti: 08:00, 08:15, 08:30…), dentro l'orario di lavoro dello studio. Sabati, domeniche e festivi non sono prenotabili.
 4. **Durata** — in multipli dello slot (15, 30, 45… minuti). La durata della prestazione viene arrotondata per eccesso: una prestazione da 20 minuti, con slot da 15, occupa 30 minuti.
@@ -425,6 +444,10 @@ Nella **scheda del paziente**, Panoramica, elenco **Appuntamenti**. Da ogni riga
 - **Modifica** (icona calendario con matita) — data, ora di inizio, ora di fine, poltrona; poi **Salva**;
 - **Cancella** (icona calendario barrato) — chiede conferma;
 - **WhatsApp** (icona fumetto) — apre WhatsApp, sull'app o su WhatsApp Web dello studio, con il messaggio già scritto: promemoria per un appuntamento futuro programmato o confermato, avviso di annullamento per uno cancellato. Il messaggio lo inviate voi dal vostro WhatsApp Business; il programma non manda niente da solo. Se il paziente non ha un numero di telefono, il programma lo dice.
+
+#### Appuntamenti presi da Giulia
+
+Un appuntamento preso al telefono mostra in agenda che cosa ha chiesto il paziente, per esempio «**Richiesta tel.: Igiene orale**». È una richiesta, non una voce del piano di cura: quando colleghi una prestazione del piano, in agenda compare quella.
 
 #### Avvisa il paziente
 
@@ -545,9 +568,10 @@ Il preventivo sa quante delle sue prestazioni sono state eseguite in seduta (per
 
 #### Da sapere
 
+- **Scritto da** dice chi ha preparato il preventivo. Con la visibilità «per medico» il medico vede tutti i preventivi dei pazienti che segue, anche quelli scritti da un collega o dalla segreteria.
 - L'esecuzione si registra nella scheda di seduta, non qui.
 - Le righe libere non hanno un'esecuzione e non entrano nel conteggio: un preventivo di 3 righe può dire *1 di 2 eseguite*.
-- Il pulsante **Vai all'emissione** compare, nell'elenco e nel dettaglio, con la stessa regola di «Fatturabile», e apre la fatturazione già collegata a quel preventivo.
+- Il pulsante **Vai all'emissione** compare, nell'elenco e nel dettaglio, con la stessa regola di «Fatturabile», e apre la fatturazione già collegata a quel preventivo. Un medico o un igienista non lo trova sui preventivi scritti da un collega: li fattura chi li ha scritti, o la segreteria.
 - «Fatturabile» è un'informazione, non un permesso: al momento dell'emissione il programma ricontrolla.
 
 #### Prova nel programma
@@ -641,6 +665,18 @@ Ogni visita di controllo ha paziente, tipo, scadenza, **priorità** (alta, media
 Quando la data prevista è passata, la visita di controllo può comparire anche come *Scaduta*: è un avviso sulla data, non uno stato.
 
 Il pannello a destra elenca le visite di controllo urgenti.
+
+#### Chi le vede
+
+Con la visibilità «per medico» ([Agenda e visibilità](MANUALE_UTENTE.md#lezione-impostazioni-agenda)) medici e igienisti vedono solo le visite di controllo dei pazienti che seguono. Segreteria e titolare le vedono tutte, e hanno anche la colonna **Medico** e questi filtri:
+
+- **Tutte** e **Scadute**;
+- **Senza medico di riferimento** — nella scheda del paziente non è indicato un medico di riferimento;
+- **Medico non più attivo** — il medico di riferimento non lavora più nella sede.
+
+Le ultime due sono da guardare con regolarità: se la segreteria non se ne occupa, nessuno contatta quei pazienti per il controllo. Il medico di riferimento si assegna in [Clinica e professionisti](MANUALE_UTENTE.md#lezione-impostazioni-studio).
+
+**Genera visite di controllo** lavora su tutta la sede. Con la visibilità «per medico» lo usano solo segreteria e titolare; con la visibilità «condivisa» anche medici e igienisti.
 
 #### Registrare un contatto
 
@@ -741,7 +777,7 @@ Apri la scheda di *Marco Rossi*, segna **Non presentato** un appuntamento passat
 
 <a id="lezione-ottimizzazione-agenda"></a>
 
-## 4.6 Ottimizzazione dell'agenda
+## 4.7 Ottimizzazione dell'agenda
 
 *Proposte per riempire i posti liberati: chi le accende, come si confermano nel Copilot e cosa non fanno.*
 
@@ -938,6 +974,7 @@ Il programma rifiuta alcuni appuntamenti, e lo dice con un messaggio chiaro. Con
 | **Stesso medico** già occupato | rifiutato | altro orario o altro medico |
 | **Stessa poltrona** già occupata | rifiutato | altra poltrona: il Copilot elenca quelle libere |
 | **Agenda di un collega**, con visibilità «per medico» | medici e igienisti prenotano e spostano solo nella propria agenda | chiedi alla segreteria |
+| **Paziente di un collega**, con visibilità «per medico» | medici e igienisti prenotano solo i pazienti che seguono: *Non trovo questo paziente fra quelli che segui* | chiedi alla segreteria; se è un'urgenza, [accesso d'urgenza](#lezione-accesso-urgenza) |
 | **Ultimo orario della giornata** indicato per il paziente | si può prenotare solo l'ultimo orario della giornata | *Proponi orario* propone solo quello |
 
 #### L'ultimo orario della giornata
@@ -952,11 +989,69 @@ Anche il Copilot rispetta gli stessi vincoli. A una richiesta come *«alle 14:10
 
 Apri **+ Appuntamento**, scegli un sabato: il programma lo segnala. Poi scegli un giorno feriale e guarda l'elenco degli orari: sono solo quelli della griglia.
 
+<a id="lezione-accesso-urgenza"></a>
+
+## 3.5 Accesso d'urgenza
+
+*Curare adesso il paziente di un collega assente, con allergie e terapie davanti.*
+
+Un paziente sta male, lo segue un collega che non c'è, e non c'è nemmeno la segreteria. L'**accesso d'urgenza** ti apre la sua cartella fino a stasera: vedi allergie e terapie prima di curarlo.
+
+**Per:** dentisti, ortodontisti e chirurghi, negli studi con la visibilità «per medico» ([Agenda e visibilità](MANUALE_UTENTE.md#lezione-impostazioni-agenda)). L'igienista, in urgenza, chiama un dentista. Con la visibilità «condivisa» non serve: vedi già tutti i pazienti.
+
+#### Quando si usa
+
+**Solo se devi curare il paziente adesso.** In tutti gli altri casi chiedi alla segreteria: quando ti fissa un appuntamento con quel paziente, lo vedi come gli altri tuoi pazienti.
+
+#### Aprire la cartella
+
+1. In **Pazienti** cerca il paziente per nome. **Accesso d'urgenza** compare quando non c'è nessun risultato, e anche sotto i risultati, alla riga *Non è fra questi?*: chi vedi in elenco può essere un omonimo.
+2. Scrivi **cognome** e **nome** come sono in anagrafica, più la **data di nascita** oppure il telefono.
+3. Scegli il **motivo**: *Dolore acuto*, *Gonfiore o ascesso*, *Trauma*, *Sanguinamento* o *Altro*. Con *Altro* lo scrivi tu.
+4. Premi **Cerca il paziente**.
+5. Alla domanda *È questa persona?* chiedi al paziente la data di nascita e controlla che coincida: con un omonimo leggeresti le allergie di un'altra persona. Se in anagrafica la data manca, il programma lo dice: aperta la cartella, controlla con il paziente che le ultime cure siano le sue. Poi premi **È questa persona: apri la cartella**.
+
+Se il programma non lo trova, controlla come hai scritto il nome: non propone nomi simili, perché direbbe chi è paziente dello studio. Dopo molte ricerche in poco tempo si ferma e chiede di aspettare. Se continui a non trovarlo, **fatti dire a voce allergie, terapie, malattie e, se è il caso, gravidanza** prima di iniziare.
+
+#### Che cosa puoi fare
+
+- **Leggere tutta la cartella**: anamnesi e allerte, odontogramma, cartella parodontale, diagnosi, piani di cura, episodi, documenti e radiografie.
+- **Scrivere solo nel Diario clinico** (linguetta **Cartella Clinica**): che cosa hai trovato e che cosa hai fatto. Per ogni farmaco dato o prescritto scrivi **farmaco, dose, quante volte al giorno e per quanti giorni**: in *Prescrizioni* non compare, e il collega lo legge da qui.
+
+Tutto il resto è in sola lettura, prescrizioni comprese. A una nota già firmata si aggiunge scrivendone una nuova.
+
+Preventivi, visite di controllo, prenotazioni e Copilot restano fuori.
+
+La fascia in alto dice fino a che ora vale l'accesso: di solito mezzanotte, e mai meno di due ore. **Firma la nota prima che finisca.** Una bozza rimasta indietro si firma da *Note da firmare*, nella Dashboard. Se hai terminato, premi **Chiudi l'accesso**. Una cartella ancora aperta in urgenza si ritrova in cima alla pagina **Pazienti**.
+
+#### Chi lo viene a sapere
+
+Ogni accesso è scritto nel registro con il tuo nome e il motivo. In più compare un avviso nella Dashboard, che resta finché chi lo legge non preme **Ho visto**:
+
+| Chi | Che cosa legge |
+|---|---|
+| Titolare | chi ha aperto quale cartella, quando e perché |
+| Medico di riferimento del paziente | lo stesso, con l'invito a leggere nel Diario clinico cure e farmaci |
+| Segreteria | solo che c'è un accesso *da regolarizzare*, senza il motivo |
+
+#### Per la segreteria: regolarizzare la visita
+
+1. Premi **Registra l'appuntamento** e scrivi la visita **a nome del dentista che ha curato**, nel giorno dell'accesso.
+2. Segnalo subito **Presente**: un appuntamento passato rimasto *Programmato* nella notte diventa *Non presentato*, e sarebbe falso.
+3. Se il giorno o l'orario non è accettato (festivo, fuori orario, poltrona occupata), usa il primo orario possibile e scrivi nelle note: *visita d'urgenza del …, ore …*.
+4. Alla domanda *Avvisa il paziente* scegli **Non serve avvisarlo**: la visita c'è già stata.
+
+Da quel momento il paziente è anche fra quelli del dentista, che ritrova la nota che ha scritto.
+
+#### Prova nel programma
+
+In **Pazienti** cerca un nome qualunque. Se vedi il pulsante **Accesso d'urgenza**, aprilo, guarda che cosa chiede e premi **Annulla**.
+
 <a id="lezione-documenti-immagini-3d"></a>
 
 ## 6.8 Documenti, immagini e file 3D
 
-*Caricare e aprire radiografie, foto, scansioni 3D e referti; i file DICOM; annullare e ripristinare un documento.*
+*Caricare e aprire radiografie, foto, scansioni 3D e referti; consultare i file DICOM; annullare e ripristinare un documento.*
 
 Nella scheda **Documenti** del paziente conservi radiografie, foto, scansioni 3D, progetti del laboratorio, referti e consensi, e li apri a tutto schermo.
 
@@ -964,7 +1059,7 @@ Nella scheda **Documenti** del paziente conservi radiografie, foto, scansioni 3D
 
 #### Trovare un documento
 
-I documenti sono in ordine di **data dell'esame**, dal più recente; quelli senza data stanno in fondo. I filtri in alto li dividono in **Radiografie**, **Foto**, **Modelli 3D** e **Referti e altro**; compaiono anche **Da verificare** e **Annullati**, quando ce ne sono. Gli ultimi cinque si aprono anche dalla **Cartella Clinica**, nel riquadro *Esami e documenti*.
+I documenti sono in ordine di **data dell'esame**, dal più recente; quelli senza data stanno in fondo. I filtri in alto li dividono in **Radiografie e altri esami**, **Foto**, **Modelli 3D** e **Referti e altro**; compaiono anche **Da verificare** e **Annullati**, quando ce ne sono. Gli ultimi cinque si aprono anche dalla **Cartella Clinica**, nel riquadro *Esami e documenti*.
 
 La data scritta sul riquadro è sempre quella dell'esame, della foto o del documento. Se manca, lo dice: *Data dell'esame non nota*, oppure *Data non indicata · caricato il…* per i documenti caricati prima che la data fosse obbligatoria.
 
@@ -973,7 +1068,7 @@ La data scritta sul riquadro è sempre quella dell'esame, della foto o del docum
 1. Premi **Aggiungi documento** e poi **Scegli il file**.
 2. Scegli il **Tipo**: non è mai già scelto.
 3. Scrivi la **data**, oppure spunta **Non nota**.
-4. Per una radiografia indica la **Provenienza**: *Nostra sede* o *Altro centro*. Per un altro centro puoi scriverne il nome.
+4. Per una radiografia o un altro esame per immagini indica la **Provenienza**: *Nostra sede* o *Altro centro*. Per un altro centro puoi scriverne il nome.
 5. Per una radiografia endorale indica il **dente**, anche più di uno, oppure scegli *Dente non indicato*. Va bene anche un dente da latte, mancante o un impianto. Per foto, scansioni e altre radiografie il dente è facoltativo.
 6. Se vuoi, completa titolo, **Eseguita da** e note, poi premi **Carica**.
 
@@ -990,11 +1085,14 @@ Per una foto puoi indicare **Foto allo specchio**: *Sì* vuol dire che nell'imma
 | **JPEG, PNG, WebP** | si aprono a tutto schermo |
 | **PDF** | si apre a tutto schermo, pagina per pagina |
 | **STL, PLY, OBJ** (modelli 3D) | si aprono e si girano con il mouse o con le dita |
-| **DICOM** (radiografie) | si conservano con i dati dell'esame; l'immagine si apre nel programma dell'apparecchio |
-| **ZIP di una CBCT** | si conserva con la scheda dell'esame; le immagini si aprono con un altro programma |
+| **DICOM** (radiografie, CBCT, risonanze) | si aprono a tutto schermo per consultarli; per la diagnosi usa il programma dell'apparecchio |
+| **ZIP di una CBCT** | si scorrono gli strati senza scaricarlo |
+| **ZIP con modelli 3D** (STL, PLY, OBJ) | i modelli si aprono insieme, uno per file |
 | **DCM di 3Shape** | si conserva e si scarica, ma non si apre qui: chiedi anche il file STL o PLY |
 
 Il programma guarda il **contenuto** del file, non il nome: una pagina web rinominata *foto.jpg* viene rifiutata. Foto, PDF e altre radiografie possono arrivare a 50 MB, i modelli 3D a 300 MB, le CBCT a 1.000 MB: il titolare può cambiare questi limiti. Una scansione può avere fino a 10 file.
+
+Per una risonanza scegli il tipo **Risonanza magnetica**, per un'ecografia **Altro esame per immagini**. Se il tipo che scegli non concorda con quello scritto in un file DICOM, compare un avviso giallo: il programma non lo cambia da solo.
 
 I file grandi si caricano mentre continui a lavorare: [CBCT e file grandi](MANUALE_UTENTE.md#lezione-cbct-file-grandi). Se il file è già in cartella, Oravelys non lo carica una seconda volta.
 
@@ -1004,7 +1102,7 @@ Molti scanner salvano un file per l'arcata superiore, uno per l'inferiore e uno 
 
 #### Guardare un modello 3D
 
-Premi **Apri**. Puoi girare il modello, spostarlo e ingrandirlo. Nel pannello **Parti** mostri o nascondi un'arcata con l'icona dell'occhio e la rendi trasparente. **Vista iniziale** torna al punto di partenza.
+Premi **Apri**, anche su uno ZIP che contiene modelli. Oravelys non confronta i nomi scritti in quei file con il paziente: controlla tu. Puoi girare il modello, spostarlo e ingrandirlo. Nel pannello **Parti** mostri o nascondi un'arcata con l'icona dell'occhio e la rendi trasparente. **Vista iniziale** torna al punto di partenza.
 
 Per vedere le superfici occlusali dell'arcata superiore nascondi l'inferiore e scegli **Dal basso** (*Sotto*, prima della conferma). Per l'inferiore nascondi la superiore e scegli **Dall'alto** (*Sopra*).
 
@@ -1022,32 +1120,34 @@ Il modello serve a vedere la **forma**: qui non si valutano l'occlusione né il 
 
 #### Guardare una radiografia
 
-- **Immagine (JPEG o PNG):** è una *copia per consultazione* e non basta da sola per la diagnosi. L'ingrandimento si ferma ai punti veri dell'immagine: oltre si vedrebbero dettagli che non esistono. Non ci sono comandi per luminosità e contrasto.
-- **DICOM:** premi **Apri la scheda** per leggere nome, data di nascita e apparecchio scritti nel file, e confrontali con il paziente. Se sono diversi compare un **avviso rosso** con i due dati affiancati: controlla che l'esame sia suo e, se non lo è, usa **Annulla documento** con il motivo *Paziente sbagliato*. Se nel file mancano, il programma non può confrontarli e lo scrive. L'immagine si guarda nel programma dell'apparecchio o, se viene da un altro centro, con il visore consegnato con l'esame. Dopo averla guardata, il dentista preme **Segna come visto**: restano il suo nome e la data. L'igienista vede la scheda, ma non può segnarla come vista.
+- **Immagine (JPEG o PNG):** è una *copia per consultazione* e non basta da sola per la diagnosi. L'ingrandimento si ferma ai punti veri dell'immagine: oltre si vedrebbero dettagli che non esistono. Su JPEG e PNG non ci sono comandi per luminosità e contrasto.
+- **DICOM:** premi **Apri**. Puoi ingrandire, spostare, regolare **Luminosità e contrasto** e scorrere gli strati, se ce ne sono. Sul bordo leggi sempre che il visore **non è certificato come dispositivo medico**: serve a consultare, non a fare diagnosi. [CBCT e file grandi](MANUALE_UTENTE.md#lezione-cbct-file-grandi) spiega gli strati. Alcuni file DICOM non si aprono: Oravelys lo dice, e puoi scaricarli. Se invece leggi *Le immagini non si vedono in Oravelys*, la visualizzazione è spenta: restano la scheda, le note e lo scarico.
+- **Dati del file DICOM:** leggi nome, data di nascita, apparecchio e tipo di esame scritti nel file, e confrontali con il paziente. Se sono diversi compare un **avviso rosso** con i due dati affiancati: controlla che l'esame sia suo e, se non lo è, usa **Annulla documento** con il motivo *Paziente sbagliato*. Se nel file mancano, il programma non può confrontarli e lo scrive.
+- **Segna come visto:** lo preme il dentista dopo aver guardato l'esame nel programma dell'apparecchio o, se viene da un altro centro, in un visore certificato. Guardarlo solo in Oravelys non basta. Restano il suo nome e la data. L'igienista vede immagini e dati, ma non può segnarlo come visto.
 
 #### Correggere o annullare
 
 Dal menu con i tre puntini:
 
 - **Modifica** corregge tipo, data, provenienza e gli altri dati, non il file. Il campo **Note** descrive il documento. Ciò che osservi sull'immagine va in [Note sulle immagini](MANUALE_UTENTE.md#lezione-note-sulle-immagini), nel diario o nelle diagnosi;
-- **Annulla documento** toglie il documento dall'elenco. Scegli il motivo: *Caricato due volte*, *Paziente sbagliato*, *File sbagliato*, *Non leggibile* o *Altro*, con una nota. Il file **non si elimina**: resta conservato con il motivo, il tuo nome e la data.
+- **Annulla documento** toglie il documento dall'elenco. Scegli il motivo: *Caricato due volte*, *Paziente sbagliato*, *File sbagliato*, *Non leggibile* o *Altro*, con una nota. Il file **non si elimina**: resta conservato con il motivo, il tuo nome e la data. Se il documento l'ha caricato un altro, dopo non lo puoi rimettere in cartella tu: la finestra te lo dice prima.
 
 Un *Visto* segnato per errore su un esame DICOM o una CBCT si toglie dalla sua scheda, con **Ritira**. Lo fa solo chi l'ha segnato, con un motivo: l'esame torna *Non ancora visto da un dentista*.
 
-Per rimettere in cartella un documento annullato scegli il filtro **Annullati** e premi **Ripristina**, con il motivo. Lo può fare ogni dentista della sede; l'igienista e la segreteria solo per ciò che hanno annullato loro. Un esame, una foto o un referto torna **Da verificare**, con le sue note.
+Per rimettere in cartella un documento annullato scegli il filtro **Annullati** e premi **Ripristina**, con il motivo. Lo può fare **solo chi l'ha caricato**, anche se l'ha annullato un altro: accanto a ogni documento annullato c'è scritto a chi chiederlo. Se chi l'ha caricato non lavora più nello studio, è un assistente o non è registrato, lo ripristina solo l'**amministratore dello studio**. Un esame, una foto o un referto torna **Da verificare**, con le sue note.
 
 Se hai caricato il file nella cartella di un altro paziente, annullalo lì con *Paziente sbagliato*: se non hai un'altra copia del file, scaricalo prima di annullare. Poi caricalo di nuovo in quella giusta. Poi ricontrolla diagnosi, piano, odontogramma e note scritti nel frattempo: potrebbero basarsi sull'esame sbagliato.
 
 #### Continua con
 
-- [Esami e foto durante la visita](#lezione-esami-in-seduta): il riquadro in seduta, le foto dal tablet, i dati da verificare.
+- [Esami e foto durante la visita](MANUALE_UTENTE.md#lezione-esami-in-seduta): il riquadro in seduta, le foto dal tablet, i dati da verificare.
 - [Note sulle immagini](MANUALE_UTENTE.md#lezione-note-sulle-immagini): segnare un punto e scrivere che cosa hai osservato.
 
 #### Da sapere
 
 I file sono conservati **cifrati**: senza passare da Oravelys non si leggono.
 
-Nell'ambiente di prova i documenti di esempio sono **segnaposto** (un PDF e un'immagine sintetica): puoi aprirli, scaricarli e caricarne di tuoi, purché non contengano dati di pazienti veri. Anche una scansione 3D e un file DICOM possono contenere il nome del paziente.
+Nell'ambiente di prova i documenti di esempio sono **segnaposto** (un PDF e un'immagine sintetica): puoi aprirli, scaricarli e caricarne di tuoi, purché non contengano dati di pazienti veri. Anche una scansione 3D e un file DICOM possono contenere il nome del paziente. Il nome può essere anche impresso nell'immagine o in rilievo sul modello.
 
 #### Prova nel programma
 
@@ -1078,79 +1178,69 @@ Quando scegli una persona diversa da te, sotto la tendina compare un avviso con 
 
 #### Cosa cambia davvero
 
-- **Le schermate**: ogni ruolo vede le sue voci di menu e i suoi dati. La **scheda di seduta** e lo **storico degli episodi** sono clinici; la **registrazione di un nuovo paziente** è di solito della segreteria, ma la possono fare anche i ruoli clinici.
+- **Le schermate e i dati**: ogni ruolo vede le sue voci di menu e riceve solo i suoi dati. La **scheda di seduta** e lo **storico degli episodi** sono clinici; la **registrazione di un nuovo paziente** è di solito della segreteria, ma la possono fare anche i ruoli clinici.
 - **Il Copilot**: risponde come la persona scelta. Con un medico è **clinico** (legge anamnesi, odontogramma, piani); con igienista e segreteria è **amministrativo** (agenda, anagrafica, preventivi, fatture, visite di controllo). Lo spiega la lezione [Copilot clinico](MANUALE_UTENTE.md#lezione-copilot-clinico).
 - **Con Amministratore** compaiono le Impostazioni, e il server ti riconosce come amministratore del solo studio di prova, o del solo ambiente di prova del tuo studio.
 
 #### Da sapere
 
-La persona cambia l'interfaccia, **non i permessi**: fuori dalla chat del Copilot l'account di prova vede tutti i dati, cartella clinica compresa, anche scegliendo *Segreteria*. In uno studio vero i limiti del ruolo (per esempio niente cartella clinica per la segreteria e l'assistente) li applica il server.
+La persona porta con sé anche i **permessi** del suo ruolo, come in uno studio vero: con *Segreteria* non arrivano la cartella clinica né le radiografie, e fra i documenti restano solo i consensi e i documenti amministrativi. Quando cambi persona la pagina si riapre con i dati di quel ruolo; se quel ruolo non la vede, torni alla dashboard.
 
-L'anteprima cambia **cosa vedi e come risponde il Copilot**, non **chi firma**: ciò che registri (una seduta, una nota) resta a tuo nome, come ricorda l'avviso **Le registrazioni vanno a nome di …**. In uno studio vero ognuno entra con le proprie credenziali.
+L'anteprima cambia **cosa vedi, cosa puoi fare e come risponde il Copilot**, non **chi firma**: ciò che registri (una seduta, una nota) resta a tuo nome, come ricorda l'avviso **Le registrazioni vanno a nome di …**. In uno studio vero ognuno entra con le proprie credenziali.
 
 #### Prova nel programma
 
 Apri l'agenda, apri **Anteprima ruolo**, scegli **Segreteria** e guarda come cambiano gli appuntamenti mostrati e che compare l'avviso sull'autore. Poi passa a **Amministratore** e apri le Impostazioni dal menu. Torna infine al tuo nome.
 
-<a id="lezione-esami-in-seduta"></a>
+<a id="lezione-assistente-poltrona"></a>
 
-## 6.9 Esami e foto durante la visita
+## 4.6 L'assistente alla poltrona
 
-*Il riquadro Esami, importare un esame, scattare una foto, i dati da verificare, che cosa può fare l'assistente.*
+*Quali sedute vede, con chi lavora e come farla entrare in una sostituzione.*
 
-Durante la visita vedi gli esami utili per i denti di oggi, importi un esame appena fatto e scatti una foto, senza uscire dalla seduta.
+L'assistente vede le **sedute in corso** dei medici e degli igienisti con cui lavora: prestazioni previste, allerte ed esami. Non apre la cartella clinica e non legge le note.
 
-**Per:** medici, igienisti e assistenti alla poltrona.
+**Per:** assistenti alla poltrona, medici, igienisti e titolare.
 
-#### Il riquadro «Esami»
+#### Con chi lavora: lo indica il titolare
 
-Sta nella [scheda di seduta](MANUALE_UTENTE.md#lezione-scheda-seduta) e mostra, dal più recente:
+In **Impostazioni → Professionisti → Elenco** il titolare o un amministratore seleziona l'assistente e compila **Con chi lavora**:
 
-- **Importati in questa seduta**, in alto, finché qualcuno non ne ha verificato i dati;
-- **Denti di oggi**: gli esami che indicano gli stessi denti delle prestazioni previste;
-- **L'ultimo di ogni tipo**: ortopanoramica, CBCT, scansione. Se hai appena importato qualcosa il titolo è **Ultimi già in cartella**. Se manca leggi *Nessuna in cartella*.
+- **Tutti i medici e gli igienisti della sede**, anche quelli che arriveranno;
+- **Solo questi**, scelti dall'elenco.
 
-Se nessun esame indica i denti di oggi, trovi le endorali più recenti con la scritta *dente non indicato*: il programma non ricava mai il dente dal titolo. **Tutti gli esami** porta alla scheda Documenti.
+Nessuna delle due voci è già scelta. Negli studi con la visibilità «per medico», finché nessuno sceglie l'assistente **non vede nessuna seduta**: un avviso in cima all'elenco dice chi manca. Con la visibilità «condivisa» l'assistente vede tutte le sedute in corso e questa scelta non conta ([Agenda e visibilità](MANUALE_UTENTE.md#lezione-impostazioni-agenda)).
 
-#### Importare un esame già fatto
+#### Far entrare un'assistente adesso
 
-1. Premi **Importa esame già eseguito** e scegli il file.
-2. Scegli il **Tipo** e la **data**; per una radiografia anche la **Provenienza**.
-3. Per un'endorale indica il **dente**, anche più di uno. I denti di oggi sono scorciatoie da toccare, mai già scelte. Se non lo sai, scegli *Dente non indicato*.
-4. Premi **Salva nella cartella**.
+Serve per una sostituzione: l'assistente di turno non è fra quelle che lavorano con te. Lo fai tu dalla scheda di seduta, meglio prima di mettere i guanti.
 
-#### Scattare una foto
+1. Premi **Assistente**, in alto nella scheda di seduta.
+2. Scegli **chi**.
+3. Scegli **per quanto**: *Solo questa seduta* oppure *Tutte le mie sedute di oggi*.
+4. Premi **Fai entrare**.
 
-1. Premi **Scatta foto**. In alto leggi sempre il nome del paziente: controllalo prima di scattare, il tablet potrebbe essere rimasto sul paziente di prima.
-2. Premi **Scatta**, guarda la foto e, se non va bene, **Rifai la foto**.
-3. Scegli il **Tipo**, il dente se serve e **Foto allo specchio**: *Sì* vuol dire che destra e sinistra sono scambiate.
-4. Premi **Salva**, oppure **Salva e scatta un'altra** per continuare con lo stesso tipo.
+Puoi prepararlo prima, ma l'assistente vede la seduta solo quando è in corso. L'accesso finisce da solo, e con **Togli** lo chiudi prima. Può farlo il medico o l'igienista dell'appuntamento, oppure il titolare che è anche un clinico; la segreteria no.
 
-La data è quella dello scatto. Dentro Oravelys la foto non resta nella galleria del tablet. Se la connessione non è sicura (l'indirizzo non comincia con *https*), si apre l'app del dispositivo: la data la scrivi tu, e una copia può restare nella galleria. Quando leggi che la foto è in cartella, cancellala dal tablet, anche dagli elementi eliminati.
+L'accesso resta nel registro. Dice che quell'assistente poteva vedere la seduta, **non che ha assistito**.
 
-**Non fotografare radiografie:** importa il file.
+#### Se sei l'assistente e la seduta non si apre
 
-#### Che cosa può fare l'assistente
+| Che cosa leggi | Che cosa fare |
+|---|---|
+| *Non è ancora indicato con chi lavori* | chiedi al titolare di compilare **Con chi lavora**; se devi assistere adesso, chiedi al medico di farti entrare |
+| *Questa seduta è di …* | quel medico non è fra quelli con cui lavori: chiedigli di farti entrare |
+| *La seduta non è in corso* | se deve ancora cominciare, aspetta che il medico prema **Inizia visita**; se è già chiusa, non si riapre da qui |
 
-L'assistente vede il riquadro solo con la **seduta in corso**. Può importare radiografie, foto e scansioni, scattare foto e aprire le immagini. Non vede le note cliniche, non scarica i file e non corregge né annulla. *Importata da* riporta il suo nome; in *Eseguita da* lascia **Non indicato** se non sa chi ha fatto l'esame: lo completa il dentista.
+Nei primi due casi **fatti dire subito a voce allergie e terapie**, prima di preparare anestesia, farmaci e materiali.
 
-Importare non vuol dire eseguire: la radiografia la esegue il dentista. Le foto si scattano su indicazione del dentista o dell'igienista. Se ti accorgi di un errore, dillo subito al dentista: corregge o annulla lui.
+#### Durante la seduta
 
-#### «Da verificare»
-
-Ciò che importa l'assistente entra subito in cartella con la scritta **Da verificare**. Chi apre il documento vede i dati da controllare: paziente, tipo, dente, data, chi l'ha eseguito.
-
-- **Sì, sono corretti** conferma i dati, non il contenuto dell'esame.
-- **Correggi i dati** se qualcosa è sbagliato.
-- **Annulla documento** se l'esame non è di questo paziente. Se non hai un'altra copia del file, scaricalo prima. Poi importalo nella cartella giusta.
-
-Si conferma **un documento alla volta**. Il dentista li conferma tutti; l'igienista conferma le foto e le scansioni della sua seduta, non le radiografie. Prima della conferma non si scrivono note, non si segna l'esame come visto e non si lancia l'analisi AI.
-
-Alla chiusura della seduta leggi, per esempio, *Restano 2 documenti da verificare*: puoi chiudere lo stesso. Li ritrovi nella [Dashboard](#lezione-dashboard), alla voce **Documenti da verificare**.
+Puoi importare radiografie, risonanze, ecografie, foto e scansioni e scattare foto. Il dentista o l'igienista ne verifica poi i dati: [Esami e foto durante la visita](MANUALE_UTENTE.md#lezione-esami-in-seduta).
 
 #### Prova nel programma
 
-Apri una seduta *In corso* e guarda il riquadro **Esami**. Poi importa un'immagine di prova come *foto clinica*, senza dati di pazienti veri.
+Come **Amministratore**, apri **Impostazioni → Professionisti → Elenco** e premi **+ Nuovo Professionista**. Scegli il ruolo **Assistente**, guarda il riquadro **Con chi lavora** e chiudi senza salvare.
 
 <a id="lezione-copilot"></a>
 
@@ -1160,7 +1250,7 @@ Apri una seduta *In corso* e guarda il riquadro **Esami**. Poi importa un'immagi
 
 Il **Copilot AI** è l'assistente dello studio: legge i dati di Oravelys e risponde in linguaggio naturale. Prepara anche le modifiche, ma le salva solo dopo la tua conferma.
 
-**Per:** segreteria, medici, igienisti (menu **Copilot AI**).
+**Per:** segreteria, medici, igienisti (menu **Copilot AI**). L'assistente alla poltrona non ha il Copilot: nel suo menu la voce non c'è.
 
 #### Le due modalità
 
@@ -1185,7 +1275,7 @@ Sotto la casella di scrittura ci sono domande già pronte.
 
 Se la richiesta comporta una modifica (creare, spostare o annullare un appuntamento, un preventivo, una visita di controllo), il Copilot **non la fa da solo**: mostra un'**anteprima** di cosa farà e aspetta la tua conferma (*«sì, conferma»*). Se l'orario chiesto è occupato o fuori dagli slot, propone le alternative invece dell'anteprima.
 
-Vale la visibilità della sede: con «per medico» un medico o un igienista chiede, sposta e prenota solo nella propria agenda, e se chiedi quella di un collega il Copilot te lo dice; con «condivisa» la mostra, con il nome del collega.
+Vale la visibilità della sede: con «per medico» un medico o un igienista chiede, sposta e prenota solo nella propria agenda, e se chiedi quella di un collega il Copilot te lo dice; con «condivisa» la mostra, con il nome del collega. Anche i pazienti, i preventivi e le visite di controllo sono solo quelli dei pazienti che segui: per gli altri il Copilot risponde *Non trovo questo paziente fra quelli che segui: chiedi alla segreteria.* L'accesso d'urgenza non vale per il Copilot.
 
 Dopo aver prenotato, spostato o annullato un appuntamento, la risposta porta il pulsante **Avvisa** con il nome del paziente: apre la finestra [Avvisa il paziente](#lezione-gestire-appuntamenti) (WhatsApp, e-mail o «non serve»). Se non lo usi, l'avviso resta nella Dashboard.
 

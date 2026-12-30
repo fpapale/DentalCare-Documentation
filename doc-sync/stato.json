@@ -1,16 +1,16 @@
 {
   "_nota": "Ultimo commit documentato per ogni sottoprogetto. Lo aggiorna solo doc-sync, nella stessa PR che documenta il delta.",
   "dentalcare-core": {
-    "commit": "60c634fb3d6e19096131a826ada5dd556147d8fa",
-    "versione": "0.20.0",
-    "documentato_il": "2026-12-28",
-    "nota": "0.11.0-0.20.0 (271 commit): SkedulAI #203, luogo sulla poltrona #126 S2, odontogramma #139 parte B, dashboard Quadrante #219, allerte e diagnosi #220-#222, anamnesi #199 b, documenti e immagini #228 A-C con cifratura #78. Manuale rigenerato"
+    "commit": "5efd23ae35853e90f54f1a36f0c9beddc2fc42e7",
+    "versione": "0.23.4",
+    "documentato_il": "2026-12-30",
+    "nota": "0.21.0-0.23.4 (119 commit): confine per medico #181, Andamento dello studio #142, immagini DICOM #228 F, Spring Boot 4.2 #231, Giulia al telefono #235, #234, #236, #237. Manuale rigenerato"
   },
   "dentalcare-clinical-knowledge": {
-    "commit": "df564dd2e74d566fa905e2ca2bd1c6b9df727798",
+    "commit": "48802b3117bff33f97c43deb0d116a72ffb9ee36",
     "versione": null,
-    "documentato_il": "2026-12-28",
-    "nota": "10 commit: base Guida_DentalCare_Pro allineata alle lezioni di Oravelys dalla 0.11.0 alla 0.20.0, nessuna modifica del servizio"
+    "documentato_il": "2026-12-30",
+    "nota": "1 commit: lezioni di Guida_DentalCare_Pro allineate a Oravelys 0.23.0, nessuna modifica del servizio"
   },
   "dentalcare-theme": {
     "commit": "5aee39b042a4fe0f714c69b348864dce749035bb",
@@ -31,9 +31,9 @@
     "nota": "solo l'avviso doc-sync a ogni rilascio; nessun impatto sulla documentazione"
   },
   "dentalcare-skedul-ai": {
-    "commit": "f7de1e6ad6ced1de748996917b1467dbd0b83d6e",
-    "versione": "0.3.2",
-    "documentato_il": "2026-12-11",
-    "nota": "0.2.0-0.3.2 (32 commit): rilascio automatico in collaudo (Oravelys non lo usa ancora), Aggiunte 1.1 al contratto (campi facoltativi; lockReason e reason solo codici brevi), scenario descritto a parole con un modello AI nella console, scenari della sede grande, legenda dei pesi, prove di carico, CLI di Claude nell'immagine"
+    "commit": "72cc30ee3a4449d49c5e4944ed2ae66bc89fc1bc",
+    "versione": "0.3.3",
+    "documentato_il": "2026-12-30",
+    "nota": "1 commit: Spring Boot 4.2.1, contratto e calcolo invariati"
   }
 }

@@ -19,9 +19,6 @@
 
 Obiettivi da validare:
 
-- 3-5 design partner entro Q1.
-- 10 studi paganti entro Q2.
-- 25-40 studi paganti entro fine anno.
 - onboarding medio sotto 10 giorni.
 - utilizzo settimanale sopra 70%.
 - churn logo inferiore al 3% mensile dopo il periodo pilota.
@@ -66,6 +63,14 @@ Per Giulia e Copilot amministrativo:
 - casi fuori policy;
 - tempo medio risparmiato stimato.
 
+## KPI Oravelys-Lab
+
+- laboratori attivi;
+- studi collegati per laboratorio;
+- prescrizioni complete al primo invio;
+- lavori consegnati nella data prevista;
+- documenti di conformità disponibili allo studio.
+
 ## Clinical e compliance KPI
 
 - percentuale note finalizzate;
@@ -81,8 +86,7 @@ Per Giulia e Copilot amministrativo:
 
 KPI per aprire il percorso:
 
-- 20-30 studi paganti;
-- 8-10 lettere di interesse per AI radiologica;
+- domanda reale per AI radiologica;
 - partner clinico o universitario;
 - budget MDR identificato;
 - SOP di annotazione approvate;

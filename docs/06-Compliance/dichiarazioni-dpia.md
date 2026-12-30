@@ -68,7 +68,7 @@ Fonte: decisione 4 del 14/10 (#76, #77, #78 separate da #74, da riprendere al co
 |---|---|---|---|---|
 | D-30 | **Cronologia del Copilot in chiaro** nel database: `chat_messages.content` e il titolo della sessione (primi 60 caratteri del primo messaggio) | Può contenere nomi e richieste sui pazienti | Conservazione configurabile, default 90 giorni (inventario §2.4). Cifratura: **#76** | da dichiarare |
 | D-31 | **Registro delle azioni AI con dati personali:** `ai_audit_log.args_summary` e `result` sono testo libero e possono contenere il nome del paziente; nessuna cancellazione automatica | Dato personale in un registro senza scadenza | Registro senza dati personali: **#77**. Conservazione: da fissare | da dichiarare |
-| D-32 | **Documenti su MinIO non cifrati:** l'unica implementazione di `DocumentEncryptionService` è `NoOpDocumentEncryptionService`. Tra i documenti ci sono documenti clinici | Rischio più alto dei tre | Cifratura per tenant e migrazione degli oggetti: **#78** | da dichiarare |
+| D-32 | **Cifratura dei documenti su MinIO** (tra cui documenti clinici). Dalla versione 0.20.0 (28/12/2026, in collaudo) ogni file nuovo è cifrato con una chiave per account; i file già presenti si cifrano con un lavoro notturno. Nelle versioni precedenti i documenti non erano cifrati | Rischio più alto dei tre | Cifratura per tenant e migrazione degli oggetti: **#78**, ✅ in collaudo | da dichiarare |
 | D-33 | In anagrafica **nomi, telefoni ed email dei pazienti sono in chiaro**; sono cifrati per tenant solo data di nascita e codice fiscale (#7). Telefono, email e indirizzo cifrati sono la slice 2b di #7, aperta | Contesto per pesare D-30…D-32: cifrare solo la chat cambia poco senza una regola unica | Regola unica sulla cifratura a riposo, da decidere al consolidamento | da dichiarare |
 | D-34 | **Log del server PostgreSQL** (04/11/2026, emerso nei test di #18): quando il database rifiuta un'operazione, per esempio per un vincolo violato, scrive nel proprio log la riga intera (`DETAIL: Failing row contains ...`). Vale per ogni tabella, comprese cartella clinica, anamnesi e valori prima e dopo del registro degli accessi. Lo stesso succede con il testo delle istruzioni fallite, con i parametri delle query lente e con un `log_statement` esteso. L'applicazione non può impedirlo | È una copia nascosta di dati sanitari fuori dal database: la leggono gli amministratori di sistema, resta quanto dura la rotazione dei log (e nei log dei container) e sfugge ai diritti dell'interessato (accesso, cancellazione). Con la misura applicata, nei log del database non entrano dati dei pazienti: il DPO non deve valutare un archivio in più | Configurazione dei server PostgreSQL che ospitano dati reali: `log_error_verbosity = terse`, `log_min_error_statement = panic`, parametri delle query mai nei log, `log_statement` al massimo `ddl`, conservazione breve dei log (7 giorni), anche nei container. Verifica della configurazione a ogni nuovo server: **#130** | da dichiarare |
 
@@ -121,7 +121,7 @@ Fonte: #27, in prova su `test/bucket0` dal 14/10. **Vale dal rilascio di #27.**
 
 ## 9. Ruoli dei soggetti e accessi ai dati clinici
 
-Fonte: decisioni del committente del 03/11/2026 sulla proposta #126 ([progetto](../03-Product-Roadmap/Progetti/2026-11-03-126-piano-freelance.md) §5.3, §12). **D-90 vale dal rilascio del piano Freelance; D-91 dal rilascio della segregazione della segreteria (#18 Blocco 1) e di #126 S1.** Oggi nessuno dei due è rilasciato.
+Fonte: decisioni del committente del 03/11/2026 sulla proposta #126 ([progetto](../03-Product-Roadmap/Progetti/2026-11-03-126-piano-freelance.md) §5.3, §12). **D-90 vale dal rilascio del piano Freelance; D-91 dal rilascio della segregazione della segreteria (#18 Blocco 1) e di #126 S1.** Il piano Freelance non è rilasciato. #126 S1 (qualifica clinica distinta dalla capacità di amministrare; il titolare non professionista vale come la segreteria per la cartella) è ✅ in collaudo dalla versione 0.10.0 di Oravelys (09/12/2026); lo stato della D-91 resta da rivedere con il DPO.
 
 | ID | Cosa dichiarare | Perché conta | Misura collegata | Stato |
 |---|---|---|---|---|
@@ -197,7 +197,7 @@ Fonte: piano della cartella parodontale approvato dal committente il 03/12/2026 
 - piano dell'integrazione, approvato dal committente il 10/12/2026: repository dell'applicazione, `directives/plans/2026-12-10-skedulai-integrazione-piano.md`;
 - progetto e contratto del servizio: repository `dentalcare-skedul-ai`, `docs/superpowers/specs/2026-12-09-ottimizzatore-agenda-design.md` e `optimizer/docs/contratto-v1.md`.
 
-**Valgono dal rilascio della prima parte** (S1), oggi non rilasciata.
+**Valgono dalla versione 0.11.0** (14/12/2026, in collaudo), che contiene la prima e la seconda parte (S1 e S2).
 
 SkedulAI è un servizio interno, dello stesso titolare: dopo un annullamento o uno spostamento propone come riempire il posto liberato. Non ha un database proprio, gira sulla rete interna e non è raggiungibile da internet. Nessun fornitore esterno e nessuna AI generativa: è ottimizzazione combinatoria.
 

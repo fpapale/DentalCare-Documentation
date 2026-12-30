@@ -36,6 +36,7 @@ Le prime tre domande riguardano il **modello dati**; la quarta l'**audit trail**
 | **Prescrizione** | terapia prescritta | ✅ implementato |
 | **Documento** | immagini, referti, consensi acquisiti | ✅ implementato · integrità in Release 1.x |
 | **Analisi AI** + revisione | proposta algoritmica e sua verifica | ✅ implementato (vedi [04-AI](04-AI.md)) |
+| **Esame parodontale** | sei siti per dente, indici, classificazione 2017, flusso di conferma | ✅ **implementato (#141, Fase 1, senza AI)** · vedi §2.4 |
 | **Consenso** | consenso informato versionato | 🔨 Release 1.x |
 | **Audit event** | accessi e operazioni | 🔨 Release 1.x |
 | **Preventivo / Fattura** | piano economico | ✅ implementato |
@@ -73,7 +74,7 @@ TreatmentPlanItem (piano di cura del paziente)
 
 «Genera piano di cura» serve a non dimenticare nulla, non a decidere al posto del medico:
 
-- propone solo ciò che l'odontogramma indica **da fare**: `cavity` sulle superfici, `to_extract`, `missing`, `impacted` sul dente intero. Corona, impianto, ponte e devitalizzato sono cure presenti e non si ripropongono;
+- propone solo ciò che l'odontogramma indica **da fare**: `cavity` sulle superfici, `to_extract`, `missing`, `impacted` sul dente intero. Corona, impianto, ponte e trattamento endodontico (già «devitalizzato») sono cure presenti e non si ripropongono. Un reperto di origine `ai` ancora da confermare **non è stato clinico** (0.7.1, #188): non si propone e compare fra le «Non proposte» con il motivo, finché il medico non lo registra a suo nome;
 - una voce per condizione: le carie di un dente diventano un'unica otturazione con le sue superfici, e la prestazione dipende dal numero di superfici (`condition_service_defaults.surface_count`);
 - ciò che si scarta resta **visibile con il motivo**: carie su un dente assente o da estrarre («Non proposte»), stessa prestazione già aperta sullo stesso dente (esclusa, recuperabile con «Aggiungi comunque»);
 - il server applica le **stesse regole** (`PlanItemApplicabilityService`) alla creazione da odontogramma, all'aggiunta e al singolo `addItem`: FDI valido, prestazione attiva, posizione, stato del dente (`service_catalog.requires_natural_tooth`), superfici valide. Tutti i problemi in un'unica risposta `422 SERVICE_NOT_APPLICABLE`;
@@ -81,12 +82,17 @@ TreatmentPlanItem (piano di cura del paziente)
 
 ### 2.2 Reperto dentale: da snapshot a storia
 
-L'odontogramma è oggi la **fotografia dello stato corrente**: la condizione di un
-dente/superficie viene aggiornata in luogo, con la sua origine (`manual` | `ai` |
-`session`) e il riferimento all'analisi o alla seduta che l'ha prodotta (#65). La
-provenienza è modellata bene; la **storia per singolo reperto** no. Il confronto fra date
-oggi lo danno gli **episodi clinici** (§2.3), che congelano l'odontogramma all'ingresso e
-all'uscita di ogni visita.
+Dalla 0.14.0 (#139 B1, ✅ in collaudo) **nessun segno dell'odontogramma si cancella**: una riga tolta o cambiata
+si chiude con data, autore e motivo, e la nuova ricorda quella che sostituisce. Ogni segno conserva l'origine
+(`manual` | `ai` | `session`) e il riferimento all'analisi o alla seduta (#65), la data clinica e quella di
+registrazione. Il pannello del dente mostra la **storia per singolo dente**; le righe precedenti alla 0.14.0
+risultano senza autore. Il disegno dell'odontogramma a una data lo danno ancora gli **episodi clinici** (§2.3).
+
+- **Livelli** (0.15.0, #139 B2a): stato, corona, endodonzia, da estrarre e superfici convivono sullo stesso dente,
+  con una voce attiva per livello; con l'estrazione si chiudono insieme al dente. La 0.18.0 (B2b) aggiunge il
+  livello dei reperti, i denti da latte e la scelta della dentatura per paziente.
+- **Regole uguali** in linguetta, in seduta e sul server. Per l'igienista l'odontogramma è in sola lettura.
+- **Resta da fare** la certezza del reperto (sospetto, confermato); la conferma dei reperti AI è la #187.
 
 Il modello di riferimento tratta ogni reperto come un **fatto clinico datato**:
 
@@ -100,7 +106,9 @@ DentalFinding
   supersedes_id · void_reason   ← storia, non sovrascrittura
 ```
 
-Il rendering grafico si genera dai dati. Un'immagine dell'odontogramma può essere prodotta
+Il rendering grafico si genera dai dati. Dalla 0.7.0 ci sono due rendering, **schematico** e
+**anatomico** (#139, parte A): stessi reperti, superfici e origine, solo disegnati in modo diverso
+(vedi [03-Frontend](03-Frontend.md)). Un'immagine dell'odontogramma può essere prodotta
 come snapshot leggibile, ma non è mai la fonte.
 
 Questo abilita il **confronto tra date** — cioè la ricostruzione dell'evoluzione clinica
@@ -160,12 +168,88 @@ ruoli clinici anche in lettura.
 e odontogramma all'episodio. La consultazione non ne ha bisogno, perché lavora sulle differenze
 fra fotografie.
 
-### 2.4 Anamnesi: tre stati, non due
+### 2.4 Cartella parodontale (implementato #141, Fase 1)
+
+La **cartella parodontale** (0.8.0, #141, Fase 1, **senza AI**) è un modulo clinico che
+registra l'esame parodontale del paziente nella sua scheda. È visibile a medici e igienisti;
+il titolare la legge, la segreteria non la vede (dalla 0.10.0 la legge solo il titolare che è anche
+dentista o igienista: quello non professionista vale come la segreteria, #126 S1, vedi
+[07-Security](07-Security.md)). Le sue tabelle nascono in ogni schema tenant
+**all'avvio**, senza una patch del database.
+
+**Modello dell'esame:**
+
+```text
+periodontal_exam             (per sede, nello schema del tenant)
+  type        initial | reassessment | maintenance
+  origin      measured_in_session | transcribed
+  scope       full_mouth | partial                 status  draft | pending | confirmed | returned
+  thresholds  soglie salvate con l'esame (sondaggio, tasca profonda, mobilità, variazione)
+  classification  diagnosi EFP/AAP 2017, scritta dal dentista (o «non espressa»)
+  risk_data   fumo, diabete, HbA1c, perdita ossea      supersedes_id  per la correzione
+     │ 1..N denti · 6 siti per dente
+     ▼
+  valori per sito: sondaggio, sanguinamento, recessione, placca, forcazioni, mobilità, suppurazione
+```
+
+- **Sei siti per dente**, immessi in giri (sondaggio, sanguinamento, recessione) e tratti,
+  con un'**immissione rapida** testuale e salvataggio automatico. Lo stato dei denti da sondare
+  si copia dall'odontogramma all'apertura; un dente segnato assente **solo nell'esame non cambia
+  l'odontogramma**: nasce una segnalazione per il dentista (il dente non cambia stato da solo,
+  come per la seduta #65).
+- **Indici e controlli** (sanguinamento, placca, siti profondi, sondaggio massimo, perdita di
+  attacco) sono calcoli **puri e deterministici**, senza AI. Il vuoto non vale zero.
+- **Classificazione EFP/AAP 2017** scelta **solo dal dentista**, a mano: nessuna proposta né
+  preselezione. La proposta automatica di stadio e grado è una funzione **futura** (rischio
+  dispositivo medico, MDR regola 11), fuori da questa versione.
+- **Flusso di conferma** (vedi §2.4.1): l'igienista prepara e invia, il medico conferma o
+  restituisce con il motivo. Un esame **confermato non si modifica**, nemmeno via SQL diretto:
+  **Correggi** apre una versione nuova con il motivo (`supersedes_id`), e quella confermata
+  resta valida finché la nuova non è confermata. Il **titolare** conferma solo con l'interruttore
+  `app.periodontal.owner-confirm` acceso e dichiarando albo e numero di iscrizione.
+- **Fumo e diabete dall'anamnesi** (0.9.0, #197, ✅ in collaudo). Accanto ai dati di rischio
+  l'esame mostra le voci **attive** dell'anamnesi in vigore della sede (non i campi riassuntivi
+  della scheda clinica), con la data della voce e la versione dell'anamnesi, lette da
+  `GET /api/patients/{id}/anamnesis/periodontal-reference` con le regole di ruolo dell'anamnesi e
+  un evento nel registro clinico. Il dato si copia **solo al clic** («Riporta dall'anamnesi») e si
+  registra con il salvataggio: sei colonne di `periodontal_exam_risk_data` ricordano versione
+  dell'anamnesi, data della voce, chi e quando, per fumo e diabete, con vincoli tutto-o-niente e
+  chiavi esterne verso i professionisti della stessa sede. Un cambio a mano toglie l'origine; se
+  l'anamnesi cambia fra il clic e il salvataggio il server non salva. Le differenze fra esame e
+  anamnesi sono **avvisi** nei Controlli, che non bloccano e non correggono. L'esame **non scrive
+  mai** nell'anamnesi. Sigarette al giorno e HbA1c restano a mano.
+- **Soglie, età e interruttore del titolare** sono proprietà `app.periodontal.*` (vedi
+  [02-Backend](02-Backend.md)): ogni esame salva le soglie con cui è nato. Sotto i 12 anni
+  la cartella non si apre; fino ai 17 compare l'avviso sulle pseudotasche.
+- **Confronto** con un esame precedente (a pari copertura), **PDF** dell'esame (una bozza esce
+  con la filigrana), e segno **«P»** nell'odontogramma anatomico sul dente con sondaggio ≥ 6 mm
+  o mobilità di grado ≥ 2 nell'ultimo esame confermato che l'ha valutato (vedi
+  [03-Frontend](03-Frontend.md)). Dalla 0.18.0 gli impianti hanno una soglia propria e il segno
+  avvisa se l'esame ha più di 12 mesi.
+- Ogni accesso all'esame è un evento clinico (`AuditResourceType.PERIODONTAL_EXAM`) e passa dal
+  confine «per medico» e dai controlli di ruolo lato server (`ClinicalPathCatalog`,
+  `PatientGuard`).
+
+#### 2.4.1 Flusso di conferma clinica (riusabile)
+
+La pagina **«Da confermare»** (e «Restituite») è servita da un flusso **generico** di conferma
+clinica (`ClinicalConfirmationController`, `/api/clinical-confirmations/**`), fuori dal catalogo
+dei percorsi, riservato ai soli ruoli clinici; chi può confermare e il confine «per medico» li
+applica il service. Un atto clinico nasce **preparato**, viene **inviato**, poi **confermato**
+oppure **restituito con il motivo**; dal cruscotto un riquadro «Da confermare» porta all'elenco.
+La cartella parodontale è il primo uso; l'**odontogramma provvisorio dell'igienista** (#145)
+riuserà lo stesso disegno.
+
+### 2.5 Anamnesi: tre stati, non due
 
 Una voce di anamnesi assente è ambigua: non si distingue *"negato dal paziente"* da *"non
 indagato"*. Il modello di riferimento richiede per ogni voce: **stato** (presente /
 assente / non noto), **fonte** (paziente, caregiver, documento, professionista), data di
 rilevazione, autore, eventuale data di risoluzione.
+
+Dalla 0.17.0 (#199 b, ✅ in collaudo) un dato scritto nella scheda senza una voce del catalogo **non si perde al
+salvataggio**: resta visibile finché il clinico non lo aggiunge come voce o lo toglie, e un salvataggio partito da una
+versione superata è rifiutato.
 
 La struttura a catalogo (categorie e voci, con selezioni per paziente) è già in essere: il
 lavoro è sullo stato, non sull'impianto.
@@ -297,8 +381,18 @@ MIME verificato.
 Su object storage il percorso è costruito su **identificatori opachi**: nessun nome,
 cognome o codice fiscale nel path.
 
-Release 1.x aggiunge: **impronta SHA-256**, verifica del MIME reale, scansione malware,
-controllo di coerenza tra immagine e paziente selezionato.
+**In collaudo (#228, 0.19.0 e 0.20.0):**
+
+- data dell'esame, provenienza, esecutore, dente (FDI) e più parti per documento;
+- tipo riconosciuto dal contenuto (#214) e impronta per riconoscere i file doppi;
+- **annullamento con motivo** al posto dell'eliminazione, con ripristino: il file resta conservato. Dalla 0.23.4 lo
+  ripristina solo chi l'ha caricato, o l'amministratore se quella persona non può più farlo (#237);
+- **«Da verificare»**: ciò che importa l'assistente non si usa finché un clinico non conferma i dati;
+- **note** legate al documento, con un segno su foto e modelli 3D: non si modificano, si integrano o si annullano;
+- per i DICOM, confronto fra i dati del file e il paziente (vedi [05-DICOM](05-DICOM.md));
+- cifratura per account ([11 §3.1](11-Data-Encryption.md)).
+
+Resta da fare in Release 1.x la scansione malware.
 
 ## 8. Riepilogo dello stato
 
@@ -311,12 +405,14 @@ controllo di coerenza tra immagine e paziente selezionato.
 | **Encounter** (ciclo della seduta) | ✅ implementato (#56-#62) · FK `encounter_id` su diagnosi, prescrizioni, anamnesi e odontogramma in Release 1.x |
 | **Episodi clinici con fotografie prima/dopo** | ✅ implementato (#67, Fase 1) · riepilogo AI in Fase 2 |
 | Odontogramma aggiornato dalla seduta, con autore | ✅ implementato (#65), solo su conferma del medico |
+| **Cartella parodontale** (sei siti, indici, classificazione 2017, conferma) | ✅ implementato (#141, Fase 1, senza AI); proposta AI di stadio e grado in una fase futura |
 | Scheda di seduta in tre passi (prima, esito, odontogramma) | ✅ implementato (#106): nessun esito né dente preselezionato, chiusura separata |
 | Stato «Non presentato» automatico | ✅ implementato (#108): la notte dopo, solo senza esiti né visita avviata; marcato «automatico» (`status_auto_at`) e correggibile, mai silenzioso (DPIA D-27) |
 | **Finalizzazione e addendum** | 🔨 Release 1.x |
 | **Consensi versionati** | 🔨 Release 1.x |
 | **Audit trail clinico** | 🔨 Release 1.x |
-| Storicità dell'odontogramma | 🟡 confronto fra date via episodi (#67) · storia per singolo reperto in Release 1.x |
+| Storicità dell'odontogramma | ✅ in collaudo la storia per dente, senza cancellazioni (#139 B1, 0.14.0) · confronto fra date via episodi (#67) |
+| Documenti con annullamento, note e verifica | ✅ in collaudo (#228, 0.19.0 e 0.20.0) |
 | Merge duplicati | 🔨 Release 1.x |
 | Conservazione a norma · firma qualificata · FHIR · FSE | ⏸️ post Release 1.x |
 

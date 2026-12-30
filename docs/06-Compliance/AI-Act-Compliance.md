@@ -47,6 +47,8 @@ Documentazione tecnica: `compliance/aiact/retell/` nel repo principale.
 
 ### Copilot interno (SegretarIA)
 
+Dalla 0.23.2 (29/12/2026, in collaudo) il Copilot si presenta come **Giulia**, «l'assistente basata su intelligenza artificiale di questo studio» (#234).
+
 **Disclosure:** messaggio di apertura con badge "Assistente AI · EU AI Act art. 50" ad ogni sessione.  
 **System prompt:** clausola esplicita identità AI + divieto fingersi umano.  
 **History isolation:** il messaggio di disclosure non viene incluso nella history inviata al backend.

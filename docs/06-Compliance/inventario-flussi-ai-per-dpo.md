@@ -35,7 +35,7 @@ Fornitori esterni che ricevono dati, allo stato attuale del codice:
 | Componente | Perché | Evidenza |
 |---|---|---|
 | **AI radiologica** (rilevamento carie su ortopanoramica) | Servizio **self-hosted**: container proprio, modelli ONNX montati da volume locale, raggiunto per nome di rete interna | `docker-compose.yml:62-73` · `application.properties:98` (`app.ai.base-url=http://dentalcare-ai-service:8000`) |
-| Immagini e documenti paziente | MinIO self-hosted, bucket per tenant | `MinioStorageService` |
+| Immagini e documenti paziente | MinIO self-hosted, bucket per tenant, cifrati per tenant dalla 0.20.0 (#78, in collaudo) | `MinioStorageService` |
 | Database clinico | PostgreSQL su rete interna, uno schema per tenant | — |
 
 > **Nota di rilievo per la DPIA.** Il componente a rischio più alto sotto l'AI Act — la
@@ -60,7 +60,7 @@ un'affermazione non verificata, e questo documento non ne contiene.
 | B1 | Testo del messaggio d'errore (numeri documento, importi, nomi prestazione) | Dati comuni — vedi §4 | Rendere comprensibile l'errore all'operatore | **OpenAI** | Da verificare | **Nessuna** (cache volatile) | **[DPO]** |
 | C1 | Audio della telefonata del paziente | **Art. 9 — potenziale** | Prenotazione e gestione appuntamenti | **Retell AI** | Da verificare | **[DPO]** — lato fornitore | **[DPO]** |
 | C2 | Trascrizione della telefonata | **Art. 9 — potenziale** | Come sopra | **Retell AI** | Da verificare | **[DPO]** — lato fornitore | **[DPO]** |
-| D1 | Immagine radiografica (ortopanoramica) | **Art. 9 — salute** | Rilevamento assistito di carie | *Interno — self-hosted* | **No** | MinIO, per tenant | **[DPO]** |
+| D1 | Immagine radiografica (ortopanoramica) | **Art. 9 — salute** | Rilevamento assistito di carie | *Interno — self-hosted* | **No** | MinIO, per tenant; dalla 0.20.0 il servizio AI non ne conserva copie | **[DPO]** |
 | D2 | Esito del rilevamento (condizioni dentali) | **Art. 9 — salute** | Proposta al medico, mai diagnosi automatica | *Interno — self-hosted* | **No** | DB per tenant | **[DPO]** |
 
 **Interessati:** pazienti dello studio (A2-A4, C1-C2, D1-D2); personale di studio (A1, A5, B1).
@@ -92,7 +92,7 @@ conversazione.
 |---|---|:-:|
 | Anagrafica paziente (senza dati clinici) | *"Get the personal and contact data of a specific patient"* | — |
 | **Allergie, terapie in corso** (anticoagulanti, bifosfonati) | *"Get anamnesis alerts for a patient"* | **Sì** |
-| Odontogramma, incluse condizioni rilevate dall'AI radiologica | *"Get the odontogram (tooth conditions)"* | **Sì** |
+| Odontogramma; dalla 0.7.1 un reperto dell'AI radiologica non confermato esce come reperto a parte («non è una diagnosi, da confermare dal medico»), non fra le condizioni del dente | *"Get the odontogram (tooth conditions)"* | **Sì** |
 | Diagnosi | *"Prepare adding a diagnosis (diagnosi)"* | **Sì** |
 | Prescrizioni | *"Prepare adding a prescription (prescrizione)"* | **Sì** |
 | Diario clinico | *"Prepare adding a clinical diary entry"* | **Sì** |

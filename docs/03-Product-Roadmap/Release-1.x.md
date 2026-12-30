@@ -49,14 +49,19 @@ DentalCare non può. Al termine di Release 1.x, sì.
 - **Encounter / Ciclo della seduta** — ✅ **Fatta (dev, #56-#62)**: perno relazionale tra appuntamento e piano di cura (`appointment_treatment_items`), firma reale dell'atto (`performed_by_provider_id`), chiusura autonoma seduta (#60), gestione prestazioni in sospeso con riprogrammazione o rimozione motivata (#61).
 - **Odontogramma temporale**: storia dei reperti, non snapshot corrente; confronto tra date.
   Il confronto tra date è coperto dallo **storico degli episodi (#67)**, che fotografa
-  l'odontogramma all'ingresso e all'uscita di ogni episodio; la storia per singolo reperto
-  (`supersedes_id`, certezza) resta da fare.
+  l'odontogramma all'ingresso e all'uscita di ogni episodio; la **storia per singolo dente**, senza
+  cancellazioni e con autore e motivo, è ✅ **in collaudo (#139 B1, 0.14.0)**. Resta da fare la certezza
+  del reperto. In collaudo anche più voci sullo stesso dente (B2a, 0.15.0), più superfici e denti da latte
+  (B2b, 0.18.0).
 - **Storico degli episodi clinici** — ✅ **Fatta (dev, #67, Fase 1)**: ogni visita e ogni
   contatto fuori visita è un episodio con la situazione del paziente **prima e dopo**
   (anamnesi, diagnosi, terapie, odontogramma, piani di cura) in fotografie **append-only con
   hash**; differenze e riepilogo testuale composti dai dati, senza AI; richiesta di apertura
   prima di un salvataggio clinico fuori episodio. Il riepilogo scritto dall'AI è Fase 2.
 - **Anamnesi tri-stato**: presente / assente / non noto, con fonte e data.
+- **Documenti, foto e modelli 3D del paziente** — ✅ **in collaudo (#228 A-C, 0.19.0 e 0.20.0)**: apertura
+  nell'applicazione, annullamento con motivo, esami e foto in seduta, note, documenti «Da verificare», CBCT in ZIP.
+- **Diagnosi** da attiva a risolta (#222) e **anamnesi senza perdite** (#199 b) — ✅ **in collaudo (0.16.1, 0.17.0)**.
 - **Soft delete & export con password monouso**: ✅ **Fatta (dev, #47)**: archivio ZIP AES-256 e grace period con congelamento JWT.
 - **Odontogramma da seduta clinica** — ✅ **Fatta (dev, #65)**: il listino dichiara lo stato che
   ogni prestazione lascia sul dente; in seduta è una **proposta** che il medico applica, cambia o
@@ -71,7 +76,7 @@ DentalCare non può. Al termine di Release 1.x, sì.
 ### Identità, accessi e usabilità operativa
 - **MFA** per professionisti e amministratori.
 - **Segregazione dei ruoli verificata lato server** — ✅ **Fatta (dev, #42, #44, #62)**: `AccessScopeService` per visibilità pazienti e `/api/appointments/*/session/**` protetto da `CLINICAL_WRITE_ROLES` (la segreteria non può firmare atti clinici).
-- **Relazione di cura** come criterio di autorizzazione — ✅ **in collaudo (#24, 0.6.4)**: con la visibilità «per medico» il confine sui dati clinici (cartella, odontogramma, anamnesi, episodi, diagnosi, prescrizioni, documenti, piani, seduta) è deciso dal server, con 404 per il medico che non è di riferimento e non ha un appuntamento con il paziente; l'igienista vede chi tratta. Il menu «Anteprima ruolo» non cambia l'autore di un atto (#25). Restano aperte tre vie (#181–#183). Dettaglio in [07-Security](../04-Architecture-Handbook/07-Security.md).
+- **Relazione di cura** come criterio di autorizzazione — ✅ **in collaudo (#24, 0.6.4; collaudata il 03/12/2026)**: con la visibilità «per medico» il confine sui dati clinici (cartella, odontogramma, anamnesi, episodi, diagnosi, prescrizioni, documenti, piani, seduta) è deciso dal server, con 404 per il medico che non è di riferimento e non ha un appuntamento con il paziente; l'igienista vede chi tratta. Il menu «Anteprima ruolo» non cambia l'autore di un atto (#25). La 0.6.9 chiude due seguiti: ogni accesso respinto lascia un solo rifiuto nel registro e i preventivi e i richiami del Copilot vanno all'utente vero (#182); la regola di visibilità è in un punto solo e le bozze su un paziente non più visibile restano firmabili dall'autore (#183). La #181 e la #186 sono chiuse nella 0.21.0 (✅ in collaudo), con l'accesso d'urgenza e l'assistente alla poltrona. Dettaglio in [07-Security](../04-Architecture-Handbook/07-Security.md).
 - **Merge dei duplicati** paziente con approvazione e audit.
 - **Layout tablet 10" e mobile** — ✅ **Fatta (dev, #72)**: menu con etichette da `md`, logout sempre visibile,
   target touch; menu riducibile alle icone e pannello destro nascondibile.
@@ -86,6 +91,14 @@ DentalCare non può. Al termine di Release 1.x, sì.
   poltrone attive (`422 CHAIR_UNKNOWN`); rinomina propagata agli appuntamenti; una poltrona con appuntamenti si
   disattiva, non si elimina. Agenda, disponibilità, Giulia e Copilot usano l'anagrafica. Vista Giorno con orari
   fissi a sinistra, colori per posizione e filtro delle poltrone; avviso oltre 8 poltrone attive.
+- **Luogo sulla poltrona** — ✅ **in collaudo (#126 S2, 0.11.0)**: indirizzo facoltativo per ogni poltrona, indicato al
+  paziente in e-mail e WhatsApp.
+- **Ottimizzazione dell'agenda con SkedulAI** — ✅ **in collaudo (#203 S1-S2, 0.11.0)**: proposte per riempire i posti
+  liberati, applicate solo con conferma umana; spenta per predefinito. Assenze, calcolo notturno, pannello e lista
+  d'attesa dopo il go-live.
+- **Andamento dello studio** per il titolare — ✅ **in collaudo (#142, 0.22.0)** con dati di esempio in demo e prova; per gli
+  account veri serve il collegamento a OraInt.
+- **Dashboard «Quadrante»** — ✅ **in collaudo (#219, 0.16.0)**, con la classica selezionabile.
 - **Calendario delle presenze** — ✅ **Fatta (dev, #99)**: fasce orarie e assenze per professionista; fuori presenza
   l'appuntamento è rifiutato con alternative (`422 PROVIDER_NOT_PRESENT`), anche da Copilot e Giulia.
 - **Appuntamenti a passi di slot** — ✅ **Fatta (dev, #90)**: orari e durate a multipli dello slot della clinica;
@@ -139,8 +152,8 @@ DentalCare non può. Al termine di Release 1.x, sì.
   utente in `05-Manuale-Utente` si generano dalle lezioni (`tools/genera_manuale.py`).
 
 ### Integrità dei documenti
-- Impronta **SHA-256**, verifica del MIME reale, scansione malware, controllo di coerenza
-  paziente↔immagine sugli upload.
+- **Cifratura dei documenti** per account — ✅ **in collaudo (#78, 0.20.0)**.
+- Verifica del tipo reale (#214) e confronto fra DICOM e paziente — ✅ **in collaudo (0.19.0)**; scansione malware da fare.
 
 ### Diritti dell'interessato
 - **Export completo per paziente** (art. 15 GDPR) e report degli accessi.
@@ -161,7 +174,14 @@ DentalCare non può. Al termine di Release 1.x, sì.
 - **Kill switch** per modulo e **gate no-clinical** sul modulo radiologico.
 - Logging AI esteso (paziente, esito, correlation ID).
 
-### Chairside Agent “Ehi Giulia”
+### Chairside Agent “Ehi Gaia” (Gaia)
+
+Dal 03/12/2026 l'assistente alla poltrona si chiama **Gaia** e la hotword è «Ehi Gaia»
+(#39, decisione del committente); **Giulia** resta la segretaria al telefono e online.
+
+⏸️ **Fuori dal rilascio di marzo 2027** (#39, #184; decisione del committente del 09/12/2026): Gaia
+diventa una funzione futura. Progettazione e piano restano approvati, lo sviluppo nel prodotto non è
+avviato; dalla 0.10.0 la landing la elenca fra le funzioni future.
 
 Canale vocale hands-free del **Copilot esistente**, disponibile dalla postazione di
 poltrona. La richiesta pronunciata viene trascritta nella stessa chat e sessione del
@@ -212,12 +232,12 @@ Rimandati consapevolmente al post-Release 1.x:
 
 - conservazione a norma dei documenti (backup ≠ conservazione);
 - firma elettronica avanzata/qualificata e PAdES;
-- DICOM / DICOMweb / PACS;
+- DICOMweb / PACS e misure sulle immagini DICOM (la sola consultazione è in collaudo, #228 F);
 - FHIR API;
 - connettore FSE 2.0;
 - portale paziente;
 - terminology service;
-- charting parodontale avanzato ed esame obiettivo strutturato;
+- esame obiettivo strutturato e **charting parodontale avanzato con proposta AI di stadio e grado** (la **cartella parodontale** di base — sei siti, indici, classificazione 2017 scritta dal medico, conferma, confronto e PDF — è in collaudo dalla 0.8.0, #141 Fase 1, senza AI; vedi [storico dentalcare-core](../07-Sottoprogetti/dentalcare-core/storico/2026-12.md));
 - **WhatsApp automatico** (API Meta: promemoria del giorno prima, stato di consegna, risposte) e **prenotazioni e
   disdette via WhatsApp** dei pazienti registrati (#111 fasi B-D, #112);
 - interfaccia nelle **lingue dell'UE** con traduzione assistita (#71);
@@ -255,7 +275,7 @@ Percorsi operativi per ruolo: vedi Manuale Utente. Journey commerciale da defini
 ## 10. Architettura
 
 Vedi [Architecture Handbook](../04-Architecture-Handbook/Architecture-Handbook.md).
-In sintesi: Angular 21 → API Spring Boot 3.5 / Java 25 → PostgreSQL multi-tenant
+In sintesi: Angular 21 → API Spring Boot 4.2 / Java 25 → PostgreSQL multi-tenant
 schema-per-tenant; MinIO per documenti e immagini; servizi AI disaccoppiati.
 
 ## 11. Moduli Core
@@ -272,7 +292,7 @@ non sulle funzioni.
 |---|---|
 | **Copilot conversazionale** | ✅ modalità amministrativa, con conferma umana obbligatoria per ogni scrittura; modalità clinica spenta in Fase 1 (#114) |
 | **Giulia, segreteria telefonica** (prenotazioni, spostamenti, cancellazioni) | ✅ inclusa, con disclosure e fallback umano — un agente e un numero per tutte le cliniche (#100); limite nelle prove (#109) |
-| **Chairside Agent “Ehi Giulia”** (Copilot hands-free in poltrona) | 📋 incluso nello scope; attivazione subordinata a doppio gate, DPIA e pilota |
+| **Chairside Agent “Ehi Gaia”** (Gaia, Copilot hands-free in poltrona) | ⏸️ fuori dal rilascio di marzo 2027, funzione futura (decisione del committente del 09/12/2026); attivazione subordinata a doppio gate, DPIA e pilota |
 | **Analisi radiologica** | 🔒 **disattivato** in produzione clinica → Release 2.x |
 
 Vedi [AI-Roadmap](AI-Roadmap.md) per la classificazione regolatoria di ciascuno.
@@ -297,8 +317,9 @@ integrità dei documenti, pen test.
 
 ## 15. DICOM
 
-Fuori scope. Le immagini sono gestite in formati standard (JPEG/PNG/PDF). Il supporto
-DICOM nativo è prerequisito pratico della Release 2.x.
+I file DICOM si conservano con la scheda dell'esame (✅ in collaudo, 0.19.0) e le immagini si guardano in sola
+consultazione (#228 F, ✅ in collaudo, 0.23.0), anticipate dal committente il 28/12/2026. Un interruttore le spegne: prima
+dei dati reali decide il parere MDR. DICOMweb, PACS e misure restano fuori scope.
 
 ## 16. Clinical Workflow
 

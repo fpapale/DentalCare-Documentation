@@ -29,6 +29,32 @@ Componenti condivisi introdotti di recente:
 - `shared/components/odontogram-chart/` (#67): odontogramma in **sola lettura** per il
   confronto prima/dopo. Geometria, colori ed etichette stanno in
   `shared/odontogram/odontogram-render.ts`, usato anche dal tab Odontogramma editabile;
+- `shared/components/odontogram-anatomic/` + `shared/odontogram/anatomy/` (#139, parte A): la **vista
+  anatomica** dell'odontogramma, affiancata alla vista schematica nel tab editabile e nelle viste in sola
+  lettura (storico episodi, scheda paziente della seduta). Ogni dente è disegnato dal lato vestibolare (con le
+  radici) e dall'alto (occlusale), adulti e bambini. Il modulo `anatomy/` tiene geometria e dati generati; i
+  disegni sono SVG di **Advanced Odontogram** (Zoltán Dul, licenza MIT), alleggeriti da uno strumento del repo
+  applicativo (`frontend/tools/odontogram-anatomy/`), con licenza e `THIRD-PARTY-NOTICES` nel repo. La vista
+  cambia solo il **disegno**, non i dati: condizioni, superfici, API e modello restano quelli della vista
+  schematica. Un service ricorda la vista scelta sul dispositivo; dalla 0.8.0 (#196) la vista predefinita è
+  **anatomica** (`odontogram-view-preference.service.ts`, `DEFAULT_VIEW`), ferma la memoria del dispositivo: chi ha
+  già scelto una vista la ritrova. I disegni restano fuori dal ramo `master` (vetrina e produzione) finché non
+  arrivano la conferma dell'autore e il parere legale (#194);
+- `features/pazienti/parodontale-tab/` + `shared/periodontal/` (#141, 0.8.0): la **linguetta Parodontale**, nascosta
+  alla segreteria. La logica di dominio sta in moduli puri e testati di `shared/periodontal/` (immissione rapida,
+  griglia, indici, perdita di attacco, disegni, classificazione), senza AI; il tab monta griglia, riquadro del dente,
+  riepilogo, dati di rischio, classificazione, confronto e il pulsante del PDF. Un segno **«P»** (`shared/odontogram/
+  perio-marker.ts`) compare nell'odontogramma anatomico sul dente con sondaggio ≥ 6 mm o mobilità ≥ 2 nell'ultimo esame
+  parodontale confermato che l'ha valutato (soglie di sistema, lette dal server); vedi [12-Clinical-Record-Model](12-Clinical-Record-Model.md);
+- **odontogramma, parte B** (#139, dalla 0.14.0 alla 0.18.0): pannello del dente con lo storico, più superfici con una
+  voce sola, livelli separati (stato, corona, endodonzia, da estrarre, superfici, reperti) e dentatura mista sotto i 12
+  anni. In sola lettura per l'igienista;
+- **visualizzatore dei documenti** (#228, 0.19.0): progetto a parte (`oravelys-viewer`), senza dipendenze dal framework,
+  copiato nel frontend con le sue licenze; apre foto, PDF e modelli 3D, solo in consultazione. Dalla 0.20.0 mostra i segni
+  delle note;
+- `core/uploads/` (#228 C, 0.20.0): coda dei caricamenti a blocchi, con ripresa e pannello nella shell;
+- `features/dashboard/` (#219, 0.16.0): dashboard **«Quadrante»**, predefinita, e **classica**, scelta per account da chi
+  amministra in Impostazioni → Clinica → Aspetto;
 - `shared/components/episode-prompt/` + `core/services/episode-guard.service.ts` (#67): la
   richiesta di apertura dell'episodio, montata una volta nella shell. I componenti che salvano
   dati clinici chiamano `ensureEpisode(patientId)` **prima** del salvataggio; per i ruoli non
@@ -45,8 +71,8 @@ Componenti condivisi introdotti di recente:
   caricata, dai metodi chiamati nei template (scrivere un signal durante il rendering dà NG0600).
 - `features/agenda/`: colonne della vista Giorno dalle poltrone attive (`GET /api/appointments/chairs`), colonna
   degli orari `sticky`, colori per posizione, filtro delle poltrone in `localStorage` (#115).
-- `features/impostazioni/`: schede della clinica (Clinica, Professionisti, Anagrafiche → Poltrone | Anamnesi,
-  Agenda, Per professionista, Preventivi, Fatturazione, Richiami, AI, Sistema → WhatsApp) e schede personali per
+- `features/impostazioni/`: schede della clinica in sei gruppi dalla 0.16.0 (Clinica, Professionisti, Agenda, Preventivi e
+  fatture, Sistema, Personali), con griglia sulla larghezza del pannello (#207) e schede personali per
   medici e igienisti (#98); `features/admin-tenant/` è la pagina del titolare (*Amministrazione account*, #117).
 
 ## 4. Service HTTP

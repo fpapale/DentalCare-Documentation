@@ -1,16 +1,16 @@
 {
   "_nota": "Ultimo commit documentato per ogni sottoprogetto. Lo aggiorna solo doc-sync, nella stessa PR che documenta il delta.",
   "dentalcare-core": {
-    "commit": "b979fcfc130ac9509b1f82924cea23d44d453562",
-    "versione": "0.6.5",
-    "documentato_il": "2026-12-02",
-    "nota": "0.6.4 (confine per medico #24, Anteprima ruolo #25) e 0.6.5 (intestazione responsive, manuale rigenerato)"
+    "commit": "5efd23ae35853e90f54f1a36f0c9beddc2fc42e7",
+    "versione": "0.23.4",
+    "documentato_il": "2026-12-30",
+    "nota": "0.21.0-0.23.4 (119 commit): confine per medico #181, Andamento dello studio #142, immagini DICOM #228 F, Spring Boot 4.2 #231, Giulia al telefono #235, #234, #236, #237. Manuale rigenerato"
   },
   "dentalcare-clinical-knowledge": {
-    "commit": "042cb54e5a6408411e9e08feba17c52678726259",
+    "commit": "48802b3117bff33f97c43deb0d116a72ffb9ee36",
     "versione": null,
-    "documentato_il": "2026-12-02",
-    "nota": "base Guida_DentalCare_Pro allineata alle lezioni di Oravelys 0.6.4 e 0.6.5 (#25)"
+    "documentato_il": "2026-12-30",
+    "nota": "1 commit: lezioni di Guida_DentalCare_Pro allineate a Oravelys 0.23.0, nessuna modifica del servizio"
   },
   "dentalcare-theme": {
     "commit": "5aee39b042a4fe0f714c69b348864dce749035bb",
@@ -31,9 +31,9 @@
     "nota": "solo l'avviso doc-sync a ogni rilascio; nessun impatto sulla documentazione"
   },
   "dentalcare-skedul-ai": {
-    "commit": "ea1102b0daa3fea837c9b41c9a0ee7048d224fc2",
-    "versione": "0.1.0",
-    "documentato_il": "2026-12-10",
-    "nota": "punto di partenza: la scheda documenta la fase 1 (il motore) come unita in main"
+    "commit": "72cc30ee3a4449d49c5e4944ed2ae66bc89fc1bc",
+    "versione": "0.3.3",
+    "documentato_il": "2026-12-30",
+    "nota": "1 commit: Spring Boot 4.2.1, contratto e calcolo invariati"
   }
 }

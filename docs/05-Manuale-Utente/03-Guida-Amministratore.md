@@ -1,6 +1,6 @@
 # Oravelys — Guida per il titolare e l'amministratore
 
-> Versione 15 dicembre 2026. Generato dalle lezioni dell'**Academy**, il manuale ufficiale dentro il programma (`tools/genera_manuale.py`): per correggerlo si corregge la lezione e si rigenera. Le schermate vengono dall'ambiente dimostrativo: nomi e dati dei pazienti sono fittizi.
+> Versione 30 dicembre 2026. Generato dalle lezioni dell'**Academy**, il manuale ufficiale dentro il programma (`tools/genera_manuale.py`): per correggerlo si corregge la lezione e si rigenera. Le schermate vengono dall'ambiente dimostrativo: nomi e dati dei pazienti sono fittizi.
 
 Il percorso dice cosa fare e in che ordine; le lezioni che richiama seguono, nell'ordine in cui compaiono. Il resto è nel [manuale integrale](MANUALE_UTENTE.md).
 
@@ -8,6 +8,7 @@ Il percorso dice cosa fare e in che ordine; le lezioni che richiama seguono, nel
 
 - [Percorso del titolare](#lezione-percorso-titolare)
 - [Clinica e professionisti](#lezione-impostazioni-studio)
+- [L'assistente alla poltrona](#lezione-assistente-poltrona)
 - [Agenda e visibilità](#lezione-impostazioni-agenda)
 - [Prestazioni e listino](#lezione-prestazioni-listino)
 - [Preventivi, fatture, visite di controllo e sistema](#lezione-impostazioni-documenti)
@@ -16,8 +17,10 @@ Il percorso dice cosa fare e in che ordine; le lezioni che richiama seguono, nel
 - [La dashboard](#lezione-dashboard)
 - [Preventivi e avanzamento](#lezione-preventivi)
 - [Le visite di controllo](#lezione-richiami)
+- [Andamento dello studio](#lezione-andamento-studio)
 - [Fatture, acconti e storni](#lezione-fatturazione)
 - [Il magazzino](#lezione-magazzino)
+- [Accesso d'urgenza](#lezione-accesso-urgenza)
 - [Trovare un paziente](#lezione-cercare-paziente)
 - [Diagnosi, prescrizioni e documenti](#lezione-diagnosi-prescrizioni-documenti)
 - [Cosa fa il Copilot e cosa no](#lezione-copilot-limiti)
@@ -43,7 +46,7 @@ Il percorso di chi è responsabile dello studio: avvio, configurazione, controll
 Negli studi veri, al primo accesso, il programma chiede al titolare **Sei anche un professionista?**, con tre risposte: **Dentista**, **Igienista** oppure **No, solo amministratore**. La finestra non si chiude senza scegliere e la risposta si dà una volta sola: decide l'accesso alla cartella clinica.
 
 - **Dentista** o **Igienista**: lavori sui pazienti con quella qualifica, compari in agenda e resti amministratore dell'account. Il menu è quello del tuo ruolo, con in più **Amministrazione**; in **Impostazioni** trovi le schede dell'amministratore e, in più, le tue (*Le mie visite di controllo*, *La mia fatturazione*, *Il mio calendario*). Dopo l'accesso parti dalla dashboard.
-- **No, solo amministratore**: gestisci agenda, anagrafica, preventivi, fatture, impostazioni e utenti, ma non apri la cartella clinica: per i dati clinici vali come la segreteria. Il menu ha Dashboard, Agenda, Pazienti, Preventivi, Fatturazione, Visite di controllo, Magazzino, Prestazioni, Impostazioni e Amministrazione, più l'Academy dove è attiva. Dopo l'accesso parti da **Amministrazione account**.
+- **No, solo amministratore**: gestisci agenda, anagrafica, preventivi, fatture, impostazioni e utenti, ma non apri la cartella clinica: per i dati clinici vali come la segreteria. Il menu ha Dashboard, Agenda, Pazienti, Preventivi, Fatturazione, Visite di controllo, Magazzino, Prestazioni, Impostazioni e Amministrazione, più l'Academy e **Analisi** dove sono attive. Dopo l'accesso parti da **Amministrazione account**.
 
 Finché non hai risposto, la cartella clinica resta chiusa. Nella demo e nell'ambiente di prova la domanda non compare e la persona **Amministratore** resta com'era.
 
@@ -53,6 +56,7 @@ Finché non hai risposto, la cartella clinica resta chiusa. Nella demo e nell'am
 |---|---|---|
 | Dati dello studio | ragione sociale, partita IVA, SDI, IBAN, intestazione delle fatture | [Clinica e professionisti](#lezione-impostazioni-studio) |
 | Professionisti | medici, igienisti, segreteria, con ruolo e dati di fatturazione | [Clinica e professionisti](#lezione-impostazioni-studio) |
+| Assistenti | con quali medici e igienisti lavora ognuna: finché non lo indichi, con la visibilità «per medico» non vede nessuna seduta | [L'assistente alla poltrona](#lezione-assistente-poltrona) |
 | Agenda | orario di lavoro, giorni, durata dello slot, visibilità dei pazienti | [Agenda e visibilità](#lezione-impostazioni-agenda) |
 | Listino | prestazioni, prezzi, durate, effetto sul dente | [Prestazioni e listino](#lezione-prestazioni-listino) |
 | Documenti | validità dei preventivi, IVA, pagamenti, visite di controllo | [Preventivi, fatture, visite di controllo e sistema](#lezione-impostazioni-documenti) |
@@ -63,12 +67,14 @@ Finché non hai risposto, la cartella clinica resta chiusa. Nella demo e nell'am
 
 - Ogni giorno: [La dashboard](#lezione-dashboard) (occupazione, piani da decidere, preventivi inviati).
 - Ogni settimana: preventivi **fatturabili** e non ancora fatturati, visite di controllo scadute: [Preventivi e avanzamento](#lezione-preventivi), [Le visite di controllo](#lezione-richiami).
+- Ogni mese: fatturato, appuntamenti saltati e confronto fra le sedi, in **Analisi**: [Andamento dello studio](#lezione-andamento-studio).
 - Ogni mese: fatture, note di credito, scorte: [Fatture, acconti e storni](#lezione-fatturazione), [Il magazzino](#lezione-magazzino).
 
 #### 3. Cura dei dati e responsabilità
 
 - Chi vede quali pazienti (per medico o condivisi): [Agenda e visibilità](#lezione-impostazioni-agenda).
-- **Sicurezza**: ogni consultazione dei dati clinici è scritta nel **registro degli accessi**. In **Impostazioni → Sicurezza** regoli le soglie degli avvisi, leggi gli avvisi del registro e verifichi l'integrità: [Preventivi, fatture, visite di controllo e sistema](#lezione-impostazioni-documenti).
+- **Accessi d'urgenza**: se un dentista apre la cartella di un paziente che non segue, lo leggi nella Dashboard con il motivo: [Accesso d'urgenza](#lezione-accesso-urgenza).
+- **Sicurezza**: ogni consultazione dei dati clinici è scritta nel **registro degli accessi**. In **Impostazioni → Sistema → Sicurezza** regoli le soglie degli avvisi, leggi gli avvisi del registro e verifichi l'integrità: [Preventivi, fatture, visite di controllo e sistema](#lezione-impostazioni-documenti).
 - **Pazienti cancellati**: in **Pazienti**, solo il titolare vede **Pazienti cancellati** e può ripristinare un paziente eliminato con **Ripristina**: [Trovare un paziente](#lezione-cercare-paziente).
 - **Note da firmare** (se sei anche un professionista): l'elenco delle tue bozze. Una bozza lasciata ferma a lungo diventa *abbandonata*, e un altro clinico la può annullare dalla scheda del paziente; il titolare che non è un professionista no, perché non apre la cartella clinica: [Diagnosi, prescrizioni e documenti](#lezione-diagnosi-prescrizioni-documenti).
 - Il Copilot clinico e la riservatezza delle conversazioni: [Copilot e AI](#lezione-impostazioni-ai), [Cosa fa il Copilot e cosa no](#lezione-copilot-limiti).
@@ -96,9 +102,22 @@ I dati dello studio e le persone che ci lavorano. Si impostano una volta all'avv
 
 **Per:** amministratore (menu **Impostazioni**). Nell'ambiente di prova scegli **Amministratore** nel menu in alto.
 
+#### Come sono raccolte le schede
+
+In alto ci sono i gruppi; sotto, le schede del gruppo aperto:
+
+- **Clinica** — dati della clinica, aspetto, poltrone, anamnesi;
+- **Professionisti** — elenco, per professionista;
+- **Agenda** — orari e slot, visite di controllo, ottimizzazione agenda;
+- **Preventivi e fatture** — preventivi, fatturazione;
+- **Sistema** — generali, AI, sicurezza;
+- **Personali** — le schede di chi lavora anche come professionista. Con una scheda sola il gruppo ne prende il nome (*Le mie tariffe*).
+
+Medici e igienisti vedono solo le loro schede personali.
+
 #### Clinica
 
-Scheda **Clinica** (i dati della clinica in cui sei entrato): ragione sociale, partita IVA, codice fiscale, indirizzo, telefono, e-mail, sito, **PEC**, **codice SDI** e **IBAN**. Sono i dati che compaiono su preventivi e fatture: vanno compilati prima di emettere il primo documento.
+Scheda **Dati della clinica** (quella in cui sei entrato): ragione sociale, partita IVA, codice fiscale, indirizzo, telefono, e-mail, sito, **PEC**, **codice SDI** e **IBAN**. Sono i dati che compaiono su preventivi e fatture: vanno compilati prima di emettere il primo documento.
 
 Nella stessa scheda c'è la **modalità di fatturazione**:
 
@@ -107,18 +126,20 @@ Nella stessa scheda c'è la **modalità di fatturazione**:
 
 #### Aspetto
 
-In fondo alla scheda **Clinica**, il riquadro **Aspetto** decide come appare Oravelys a tutti. Lo vede solo il titolare dell'account; nello studio di prova, chi sceglie **Amministratore**.
+In **Clinica → Aspetto** si decide come appare Oravelys a tutti. Lo vede chi amministra: il titolare o un amministratore; nello studio di prova, chi sceglie **Amministratore**. Nell'ambiente di prova del tuo studio l'aspetto è quello dello studio vero: lì la scheda c'è solo per chi lo amministra davvero.
 
 - **Menu** — *Chiaro* o *Scuro*: il colore del menu a sinistra;
-- **Tema predefinito** — *Automatico* (chiaro o scuro come il dispositivo), *Chiaro* o *Scuro*.
+- **Tema predefinito** — *Automatico* (chiaro o scuro come il dispositivo), *Chiaro* o *Scuro*;
+- **Dashboard** — *Quadrante* (predefinita) o *Classica* ([La dashboard](#lezione-dashboard)).
 
 Con **Salva** le scelte valgono per tutte le sedi e per tutte le persone dell'account. Ognuno può poi cambiare il tema solo per sé, dal proprio nome in alto a destra ([L'interfaccia in un minuto](MANUALE_UTENTE.md#lezione-interfaccia)).
 
 #### Professionisti
 
-Scheda **Professionisti**: l'elenco delle persone dello studio con il loro ruolo. Selezionandone una:
+**Professionisti → Elenco**: l'elenco delle persone dello studio con il loro ruolo. Selezionandone una:
 
-- **Profilo anagrafico** — nome, cognome, **ruolo** (dentista, igienista, ortodontista, chirurgo, assistente, segreteria, amministratore, altro), telefono, e-mail, *professionista attivo*;
+- **Profilo anagrafico** — nome, cognome, **ruolo** (dentista, igienista, ortodontista, chirurgo, assistente, segreteria, altro), telefono, e-mail, *professionista attivo*. Il ruolo di amministratore e quello di titolare non si assegnano da qui;
+- **Con chi lavora** — solo per il ruolo *assistente*: tutti i medici e gli igienisti della sede, oppure solo alcuni. Finché non è indicato, con la visibilità «per medico» l'assistente non vede nessuna seduta e un avviso in cima all'elenco dice chi manca: [L'assistente alla poltrona](#lezione-assistente-poltrona);
 - **Dati fatturazione** — partita IVA e dati per le parcelle, se lo studio fattura a nome dei medici;
 - **Riassegna pazienti** — passa i pazienti a un altro medico (per esempio quando un collega lascia lo studio);
 - **Disattiva** — il professionista non compare più nelle scelte, ma la sua storia resta;
@@ -126,21 +147,23 @@ Scheda **Professionisti**: l'elenco delle persone dello studio con il loro ruolo
 
 **+ Nuovo Professionista** crea una persona; **Pazienti senza medico** elenca i pazienti senza un medico di riferimento, da assegnare.
 
+Le modifiche le fa solo il titolare o un amministratore (nello studio di prova, chi sceglie **Amministratore**). Gli altri vedono l'elenco in sola lettura, senza i dati di fatturazione, e possono cambiare solo la propria foto e i propri dati di fatturazione, sulla propria riga. Nessuno cambia il proprio ruolo né disattiva il proprio account, e solo il titolare cambia l'e-mail di un collega.
+
 #### L'account di un nuovo professionista
 
 Se indichi un'**e-mail**, il programma crea un account e spedisce una **password temporanea**: al primo accesso il professionista ne sceglie una sua ([Accesso e password](MANUALE_UTENTE.md#lezione-accesso-e-password)). Il ruolo decide cosa vede e come risponde il Copilot.
 
 Nello **studio di prova** l'e-mail non si può impostare: i professionisti sono persone fittizie e non devono diventare account veri.
 
-#### Anagrafiche
+#### Poltrone e anamnesi
 
 Le cliniche dell'account non si creano qui: le crea il titolare dalla sua pagina ([Amministrazione account](#lezione-ambiente-prova-studio)), poi ci entra e completa qui dati, orari, poltrone e il resto.
 
-Scheda **Anagrafiche**:
+Nel gruppo **Clinica**:
 
 - **Poltrone** — le poltrone della clinica in cui sei entrato: aggiungile, rinominale (gli appuntamenti seguono il nuovo nome), disattivale quando non si usano più. Si prenota solo sulle poltrone attive; una poltrona con appuntamenti non si elimina, si disattiva. Una clinica nuova parte con *Poltrona 1*. Oltre 8 poltrone attive il programma avvisa prima di aggiungerne: l'agenda giornaliera non le mostra più tutte insieme nemmeno su un monitor grande.
   Ogni poltrona può avere un **luogo** (facoltativo): con l'icona a forma di segnaposto accanto alla poltrona si apre il riquadro *Luogo*, dove indichi nome del luogo, indirizzo, CAP, città, provincia, telefono e note per il paziente (per esempio «citofono 3, secondo piano»). Serve a un ambulatorio distaccato o a chi lavora in più studi. Se è vuoto vale l'indirizzo della sede. Sotto il nome della poltrona compare un riepilogo del luogo; per toglierlo basta svuotare i campi e salvare. Con l'indirizzo serve anche la città, e CAP, città e provincia non si indicano senza l'indirizzo. **Attenzione**: modificare il luogo cambia anche i messaggi degli appuntamenti già fissati su quella poltrona; per un altro studio crea una poltrona nuova e disattiva la vecchia;
-- **Anamnesi** — il catalogo delle voci dell'anamnesi, uguale per tutte le sedi: categorie, voci, quali sono **allerta**.
+- **Anamnesi** — il catalogo delle voci dell'anamnesi, uguale per tutte le sedi: categorie, voci, quali sono **allerta** (le voci della categoria Allergie lo sono sempre).
 
 #### Prova nel programma
 
@@ -154,11 +177,63 @@ Giulia, la segreteria vocale, risponde da un **numero unico** per tutti gli stud
 2. altrimenti indica il **codice a 5 cifre** dello studio, a voce o con la tastiera del telefono;
 3. oppure dice il nome dello studio o del dentista e la città.
 
-Il codice è nella scheda **Clinica**, riquadro *Codice segreteria vocale*: scrivetelo sui promemoria, sul sito e alla reception. **Genera un nuovo codice** lo sostituisce (dopo una conferma): quello vecchio smette subito di funzionare.
+Poi Giulia chiede quale prestazione serve e propone gli orari **di chi la può eseguire**, secondo i **Ruoli abilitati** della categoria nel [listino](#lezione-prestazioni-listino). Un dolore o una richiesta che non è nel listino vanno all'odontoiatra; una visita non va mai all'igienista, nemmeno se è in una sua categoria. Se nessuno è libero, Giulia non propone un'altra persona: dice che lo studio può ricontattare il paziente.
+
+Il codice è in **Clinica → Dati della clinica**, riquadro *Codice segreteria vocale*: scrivetelo sui promemoria, sul sito e alla reception. **Genera un nuovo codice** lo sostituisce (dopo una conferma): quello vecchio smette subito di funzionare.
 
 Giulia nomina lo studio solo se numero **e** cognome corrispondono, così chi usa il telefono di un altro non scopre da quale dentista è in cura. Negli studi di prova i pazienti sono fittizi: si arriva allo studio solo con il codice.
 
 **Nello studio di prova** Giulia può fare in tutto un numero limitato di **prenotazioni o spostamenti** (di base 5; le cancellazioni non contano). Il codice dello studio e quante operazioni restano sono nella **Dashboard**, nel riquadro *Prova Giulia al telefono*, e nell'e-mail di benvenuto; Giulia lo ricorda anche all'inizio della chiamata. Finite le operazioni, Giulia può solo cancellare appuntamenti. Generare un nuovo codice non le rimette a disposizione.
+
+<a id="lezione-assistente-poltrona"></a>
+
+## 4.6 L'assistente alla poltrona
+
+*Quali sedute vede, con chi lavora e come farla entrare in una sostituzione.*
+
+L'assistente vede le **sedute in corso** dei medici e degli igienisti con cui lavora: prestazioni previste, allerte ed esami. Non apre la cartella clinica e non legge le note.
+
+**Per:** assistenti alla poltrona, medici, igienisti e titolare.
+
+#### Con chi lavora: lo indica il titolare
+
+In **Impostazioni → Professionisti → Elenco** il titolare o un amministratore seleziona l'assistente e compila **Con chi lavora**:
+
+- **Tutti i medici e gli igienisti della sede**, anche quelli che arriveranno;
+- **Solo questi**, scelti dall'elenco.
+
+Nessuna delle due voci è già scelta. Negli studi con la visibilità «per medico», finché nessuno sceglie l'assistente **non vede nessuna seduta**: un avviso in cima all'elenco dice chi manca. Con la visibilità «condivisa» l'assistente vede tutte le sedute in corso e questa scelta non conta ([Agenda e visibilità](#lezione-impostazioni-agenda)).
+
+#### Far entrare un'assistente adesso
+
+Serve per una sostituzione: l'assistente di turno non è fra quelle che lavorano con te. Lo fai tu dalla scheda di seduta, meglio prima di mettere i guanti.
+
+1. Premi **Assistente**, in alto nella scheda di seduta.
+2. Scegli **chi**.
+3. Scegli **per quanto**: *Solo questa seduta* oppure *Tutte le mie sedute di oggi*.
+4. Premi **Fai entrare**.
+
+Puoi prepararlo prima, ma l'assistente vede la seduta solo quando è in corso. L'accesso finisce da solo, e con **Togli** lo chiudi prima. Può farlo il medico o l'igienista dell'appuntamento, oppure il titolare che è anche un clinico; la segreteria no.
+
+L'accesso resta nel registro. Dice che quell'assistente poteva vedere la seduta, **non che ha assistito**.
+
+#### Se sei l'assistente e la seduta non si apre
+
+| Che cosa leggi | Che cosa fare |
+|---|---|
+| *Non è ancora indicato con chi lavori* | chiedi al titolare di compilare **Con chi lavora**; se devi assistere adesso, chiedi al medico di farti entrare |
+| *Questa seduta è di …* | quel medico non è fra quelli con cui lavori: chiedigli di farti entrare |
+| *La seduta non è in corso* | se deve ancora cominciare, aspetta che il medico prema **Inizia visita**; se è già chiusa, non si riapre da qui |
+
+Nei primi due casi **fatti dire subito a voce allergie e terapie**, prima di preparare anestesia, farmaci e materiali.
+
+#### Durante la seduta
+
+Puoi importare radiografie, risonanze, ecografie, foto e scansioni e scattare foto. Il dentista o l'igienista ne verifica poi i dati: [Esami e foto durante la visita](MANUALE_UTENTE.md#lezione-esami-in-seduta).
+
+#### Prova nel programma
+
+Come **Amministratore**, apri **Impostazioni → Professionisti → Elenco** e premi **+ Nuovo Professionista**. Scegli il ruolo **Assistente**, guarda il riquadro **Con chi lavora** e chiudi senza salvare.
 
 <a id="lezione-impostazioni-agenda"></a>
 
@@ -193,8 +268,22 @@ Uno slot corto dà più flessibilità; uno lungo un'agenda più ordinata. 15 min
 
 Chi vede e gestisce quali pazienti, fra i medici della sede:
 
-- **Per medico (predefinito)** — ogni medico vede e gestisce solo i propri pazienti;
+- **Per medico (predefinito)** — ogni medico e ogni igienista vede e gestisce solo i pazienti che segue: quelli di cui è il riferimento e quelli con cui ha, o ha avuto, un appuntamento;
 - **Condivisi** — tutti i medici vedono e gestiscono tutti i pazienti della sede, cartella inclusa.
+
+Con **per medico** il confine è il paziente, e vale ovunque:
+
+| Che cosa | Che cosa cambia per medici e igienisti |
+|---|---|
+| Cartella e ricerca | solo i pazienti che seguono |
+| Prenotazioni | solo i pazienti che seguono, solo nella propria agenda |
+| Preventivi | tutti quelli dei pazienti che seguono, anche se li ha scritti un collega |
+| Visite di controllo | solo quelle dei pazienti che seguono |
+| Copilot | lo stesso confine |
+| Assistente alla poltrona | vede le sedute in corso dei soli medici e igienisti con cui lavora: [L'assistente alla poltrona](#lezione-assistente-poltrona) |
+| Urgenze | un dentista può aprire la cartella fino a stasera, con un motivo: [Accesso d'urgenza](#lezione-accesso-urgenza) |
+
+Se l'igienista fa le visite di controllo di tutta la sede, con «per medico» vedrà solo quelle dei propri pazienti: le altre le segue la segreteria.
 
 La segreteria vede sempre tutti i pazienti, ma non la cartella clinica. È una scelta che riguarda la riservatezza: va decisa con il responsabile della privacy dello studio.
 
@@ -239,11 +328,13 @@ Le prestazioni sono raggruppate per **categoria** (Conservativa, Endodonzia, Igi
 
 Ogni categoria ha i suoi **Ruoli abilitati** (Odontoiatra, Igienista…): solo quei ruoli trovano le sue prestazioni quando ne scelgono una. Senza ruoli selezionati la categoria vale per tutti. Gli elenchi di scelta mostrano le prestazioni che il professionista indicato può eseguire; finché non c'è un professionista, segreteria e amministrazione vedono tutto il listino. I ruoli abilitati li stabiliscono solo il **titolare** e l'**amministratore**: gli altri li vedono in sola lettura, così nessuno si abilita da sé le prestazioni di un altro ruolo.
 
+Gli stessi ruoli decidono a chi **Giulia**, la segreteria vocale, assegna un appuntamento preso al telefono: prima lo specialista della categoria, poi l'odontoiatra se è abilitato. Per dare l'igiene **solo** all'igienista, nella categoria *Igiene* lasciate selezionato soltanto **Igienista**.
+
 I ruoli decidono anche **chi può eseguire** la prestazione: il programma rifiuta un professionista non abilitato in una voce del piano di cura, in un appuntamento nato dal piano e in una seduta. Anche **spostare una prestazione in un'altra categoria** e **creare una categoria** spettano al titolare e all'amministratore; le altre modifiche al listino restano ai ruoli clinici.
 
 #### Default per condizione
 
-In fondo alla pagina, **Default per condizione** dice al programma quale prestazione proporre per ogni condizione dell'odontogramma, per esempio *carie su una superficie → otturazione monofacciale*, *carie su due superfici → bifacciale*. È la tabella che usa [Genera piano di cura](MANUALE_UTENTE.md#lezione-genera-piano). **Ordine** decide quale proposta compare per prima quando ce n'è più d'una.
+In fondo alla pagina, **Default per condizione** dice al programma quale prestazione proporre per ogni condizione dell'odontogramma, per esempio *carie su una superficie → otturazione monofacciale*, *carie su due superfici → bifacciale*. È la tabella che usa [Genera piano di cura](MANUALE_UTENTE.md#lezione-genera-piano). **Ordine** decide quale proposta compare per prima quando ce n'è più d'una. La *Lesione periapicale* non si collega a nessuna prestazione: è un reperto da valutare.
 
 #### Da sapere
 
@@ -259,7 +350,7 @@ Apri **Prestazioni**, trova *Otturazione composito monofacciale* e guarda cosa l
 
 ## 9.4 Preventivi, fatture, visite di controllo e sistema
 
-*Valori predefiniti dei documenti, intervalli delle visite di controllo, preferenze, scheda Sicurezza.*
+*Valori predefiniti dei documenti, intervalli delle visite di controllo, preferenze, spazio dei file, scheda Sicurezza.*
 
 Le impostazioni che decidono come nascono preventivi, fatture e visite di controllo, e alcune preferenze dell'applicazione. Preventivi, fatturazione e visite di controllo valgono per **tutta la sede**: le salva il server e le applica a chiunque lavori nella sede, da qualunque computer.
 
@@ -277,7 +368,7 @@ Le impostazioni che decidono come nascono preventivi, fatture e visite di contro
 - **Scadenza Predefinita Fattura** — quanti giorni dopo la creazione scade il pagamento, quando la fattura nuova non ha una scadenza.
 - **Prefisso Fatture Studio** — la parte fissa del numero delle fatture intestate allo studio (per esempio FATT-2026-00001). Cambiarlo non fa ripartire il numero progressivo dell'anno.
 
-A chi è intestata la fattura (studio o medico) si sceglie nella scheda Clinica: [Clinica e professionisti](#lezione-impostazioni-studio).
+A chi è intestata la fattura (studio o medico) si sceglie in Clinica → Dati della clinica: [Clinica e professionisti](#lezione-impostazioni-studio).
 
 #### Visite di controllo
 
@@ -287,7 +378,7 @@ A chi è intestata la fattura (studio o medico) si sceglie nella scheda Clinica:
 
 Sono i valori che usa **Genera visite di controllo**: [Le visite di controllo](#lezione-richiami). Un medico o un igienista può impostare intervalli e testo propri (**Impostazioni → Le mie visite di controllo**): valgono per i pazienti la cui ultima visita è stata con lui.
 
-Allo stesso modo, nella fatturazione a nome dei medici, ciascuno può avere metodo di pagamento, scadenza, prefisso e IBAN propri (**Impostazioni → La mia fatturazione**). L'amministratore li vede e li cambia in **Impostazioni → Per professionista**.
+Allo stesso modo, nella fatturazione a nome dei medici, ciascuno può avere metodo di pagamento, scadenza, prefisso e IBAN propri (**Impostazioni → La mia fatturazione**). L'amministratore li vede e li cambia in **Impostazioni → Professionisti → Per professionista**.
 
 #### Sistema
 
@@ -300,6 +391,15 @@ Allo stesso modo, nella fatturazione a nome dei medici, ciascuno può avere meto
 - **Righe appuntamenti in Dashboard** — quante righe mostrare per pagina.
 - **Note delle allergie nella scheda paziente** — oltre quanti caratteri si accorcia la nota di un'allergia nell'intestazione del paziente: 20, 40, 60 o 80, oppure un numero da 10 a 200 (predefinito 40; un valore fuori da questi limiti vale come il predefinito). Il nome dell'allergia non si accorcia mai e la nota intera si legge col mouse o col tocco. Vale sul dispositivo su cui la salvi.
 - **Versione applicazione** — utile quando si scrive all'assistenza.
+
+#### File e spazio
+
+La scheda **Sistema → File e spazio** compare solo al titolare:
+
+- **Spazio usato**, diviso fra radiografie, modelli 3D e foto. Quando è quasi finito compare un avviso anche nella Dashboard; quando finisce, i file nuovi vengono rifiutati;
+- **Dimensione massima di un file**: per CBCT e archivi ZIP, per i modelli 3D, per foto, PDF e altre radiografie. Accanto a ogni campo leggi il massimo ammesso;
+- **Caricamento non finito: si può riprendere entro** — dopo quanti giorni si cancella la parte già arrivata;
+- **Protezione dei file**: i file sono conservati cifrati. I file caricati prima di questa funzione vengono cifrati di notte, e qui leggi quanti ne mancano.
 
 #### Sicurezza
 
@@ -322,7 +422,7 @@ Ogni scheda ha il suo **Salva**: salva prima di uscire dalle Impostazioni. Valor
 
 #### Prova nel programma
 
-Come **Amministratore**, apri **Impostazioni → Visite di controllo** e guarda gli intervalli. Poi apri **Visite di controllo** dal menu e prova **Genera visite di controllo**.
+Come **Amministratore**, apri **Impostazioni → Agenda → Visite di controllo** e guarda gli intervalli. Poi apri **Visite di controllo** dal menu e prova **Genera visite di controllo**.
 
 <a id="lezione-impostazioni-ai"></a>
 
@@ -332,7 +432,7 @@ Come **Amministratore**, apri **Impostazioni → Visite di controllo** e guarda 
 
 Come si comporta il Copilot nello studio: se risponde, a chi, e con quali istruzioni.
 
-**Per:** titolare dello studio (Impostazioni → **AI**). Nello studio di prova: **Amministratore**.
+**Per:** titolare dello studio (Impostazioni → **Sistema → AI**). Nello studio di prova: **Amministratore**.
 
 #### Modo del Copilot
 
@@ -362,11 +462,11 @@ Modificarli cambia il comportamento del Copilot per tutti: farlo con prudenza, e
 
 #### Prova nel programma
 
-Come **Amministratore**, apri **Impostazioni → AI**, passa a **Amministrativo** e salva. Torna al tuo nome, apri il Copilot e leggi il messaggio di apertura. Poi rimetti **Clinico**.
+Come **Amministratore**, apri **Impostazioni → Sistema → AI**, passa a **Amministrativo** e salva. Torna al tuo nome, apri il Copilot e leggi il messaggio di apertura. Poi rimetti **Clinico**.
 
 <a id="lezione-ottimizzazione-agenda"></a>
 
-## 4.6 Ottimizzazione dell'agenda
+## 4.7 Ottimizzazione dell'agenda
 
 *Proposte per riempire i posti liberati: chi le accende, come si confermano nel Copilot e cosa non fanno.*
 
@@ -394,7 +494,7 @@ Le proposte non si applicano mai da sole: le vedi nel Copilot, ne apri l'antepri
 
 #### Chi la accende
 
-La accende il **titolare**, da **Impostazioni → Ottimizzazione agenda**. Le scelte cliniche le fa l'odontoiatra responsabile della sede (direttore sanitario): le regole per categoria, i giorni di blocco post-operatorio e i ruoli idonei per le visite di controllo. Il direttore sanitario controlla anche quali voci del catalogo anamnesi valgono «severa». L'ottimizzazione si accende dopo queste scelte. L'ottimizzazione parte **spenta**, **per sede**: ogni sede del tenant ha le sue impostazioni e va accesa una per una. Nessuna regola per categoria parte spuntata, e nemmeno lo spostamento degli appuntamenti; partono spuntate le due caselle di «Cosa può essere proposto per riempire un posto» e il ruolo idoneo Odontoiatra. Nello studio di prova: scegli **Amministratore** nel menu in alto. Nello studio di prova e nell'ambiente di prova l'ottimizzazione è già **accesa**, con regole preimpostate per l'esempio (vedi *Prova tu*).
+La accende il **titolare**, da **Impostazioni → Agenda → Ottimizzazione agenda**. Le scelte cliniche le fa l'odontoiatra responsabile della sede (direttore sanitario): le regole per categoria, i giorni di blocco post-operatorio e i ruoli idonei per le visite di controllo. Il direttore sanitario controlla anche quali voci del catalogo anamnesi valgono «severa». L'ottimizzazione si accende dopo queste scelte. L'ottimizzazione parte **spenta**, **per sede**: ogni sede del tenant ha le sue impostazioni e va accesa una per una. Nessuna regola per categoria parte spuntata, e nemmeno lo spostamento degli appuntamenti; partono spuntate le due caselle di «Cosa può essere proposto per riempire un posto» e il ruolo idoneo Odontoiatra. Nello studio di prova: scegli **Amministratore** nel menu in alto. Nello studio di prova e nell'ambiente di prova l'ottimizzazione è già **accesa**, con regole preimpostate per l'esempio (vedi *Prova tu*).
 
 Accanto alle impostazioni, nel pannello destro, una guida spiega ogni impostazione con un esempio. Su uno schermo stretto, o con il pannello laterale nascosto, la stessa guida è nel riquadro **Come funziona l'ottimizzazione**, in cima alla scheda.
 
@@ -487,7 +587,7 @@ Nello **studio di prova**, e nell'ambiente di prova del tuo studio, l'ottimizzaz
 1. Apri la scheda di **Lorenzo Pace** (*Prova ora*) e annulla il suo primo appuntamento futuro: è nella tua agenda. Se Lorenzo Pace non c'è, la prova è stata creata prima di questo esempio: usa **Ripristina i dati di esempio**.
 2. Aspetta un minuto, poi chiedi al Copilot: *«mostrami le proposte dell'agenda»*. Per il posto liberato compaiono fino a cinque proposte, scelte dal servizio di ottimizzazione fra i candidati dell'esempio: anticipare l'otturazione di **Giorgia Valli**, prenotare la prossima seduta del piano di cura di **Federico Sala**, prenotare la visita di controllo di **Anna Testa**.
 3. Scegline una: *«prepara il passo 1 della proposta P-…»*. In agenda non è ancora cambiato niente; scrivi *«conferma»* con il codice di 4 cifre e solo allora l'appuntamento viene spostato o prenotato.
-4. Scegli la persona **Amministratore** e apri **Impostazioni → Ottimizzazione agenda**: guarda le regole per categoria e i valori consigliati. Tre pazienti con la stessa otturazione di Giorgia Valli non vengono mai proposti, ognuno per un motivo: **Davide Orsini** ha «Non spostare», **Teresa Galli** ha un'anamnesi severa, **Pietro Riva** è stato operato da poco ed è nel blocco post-operatorio.
+4. Scegli la persona **Amministratore** e apri **Impostazioni → Agenda → Ottimizzazione agenda**: guarda le regole per categoria e i valori consigliati. Tre pazienti con la stessa otturazione di Giorgia Valli non vengono mai proposti, ognuno per un motivo: **Davide Orsini** ha «Non spostare», **Teresa Galli** ha un'anamnesi severa, **Pietro Riva** è stato operato da poco ed è nel blocco post-operatorio.
 
 Da sapere, nella prova:
 
@@ -498,7 +598,7 @@ Da sapere, nella prova:
 - per rifare la prova, o se sono passati più di 10 giorni, usa **Ripristina i dati di esempio**: le date ripartono da oggi;
 - non inserire dati di pazienti veri.
 
-Nel tuo studio vero, da titolare: apri **Impostazioni → Ottimizzazione agenda**, leggi la guida a lato, guarda i valori consigliati e fai scegliere al direttore sanitario quali caselle spuntare.
+Nel tuo studio vero, da titolare: apri **Impostazioni → Agenda → Ottimizzazione agenda**, leggi la guida a lato, guarda i valori consigliati e fai scegliere al direttore sanitario quali caselle spuntare.
 
 <a id="lezione-dashboard"></a>
 
@@ -506,18 +606,43 @@ Nel tuo studio vero, da titolare: apri **Impostazioni → Ottimizzazione agenda*
 
 *Indicatori, prossimi appuntamenti, allerte e scadenze.*
 
-![La dashboard: «Da avvisare», indicatori, prossimi appuntamenti e scheda dell'appuntamento scelto.](img/academy/02-segreteria-dashboard.png)
+![La dashboard «Quadrante»: la giornata come un orologio, accanto gli indicatori e la legenda, a destra chi è in poltrona e cosa resta da fare.](img/academy/02-segreteria-dashboard.png)
 
-*La dashboard: «Da avvisare», indicatori, prossimi appuntamenti e scheda dell'appuntamento scelto.*
+*La dashboard «Quadrante»: la giornata come un orologio, accanto gli indicatori e la legenda, a destra chi è in poltrona e cosa resta da fare.*
 
 La dashboard è la prima schermata dopo l'accesso: in un colpo d'occhio dice com'è la giornata e cosa aspetta una decisione.
 
 **Per:** tutti. Il medico vede i propri appuntamenti, la segreteria e l'amministratore l'intero studio.
 
-#### Gli indicatori in alto
+Le dashboard sono due, con le stesse informazioni e le stesse funzioni: **Quadrante**, quella predefinita, e **Classica**. La scelta la fa il titolare o un amministratore in **Impostazioni → Clinica → Aspetto** e vale per tutte le persone dell'account.
+
+#### Il quadrante
+
+La giornata è disegnata come un orologio: le 12 in alto, le 15 a destra, le 18 in basso. Ogni **anello** è una poltrona, ogni **spicchio** un appuntamento; la lancetta segna l'ora e il titolo riassume le visite chiuse, quelle in poltrona e quelle da accogliere. Il colore dice lo stato, spiegato nella legenda: *Chiusa*, *In poltrona*, *Presente*, *Confermata*, *Da confermare*, *Posto libero*. Quando servono compaiono anche *Non presentato* e *Senza esito*: un appuntamento già passato di cui nessuno ha scritto com'è andata.
+
+Il cerchio con il **punto esclamativo** segnala un'**allerta clinica** sulle visite non ancora chiuse. È uguale per tutti e non dice di quale allerta si tratta: per saperlo il clinico apre il dettaglio. Se il segno non c'è vuol dire solo che non risulta nessuna allerta registrata, non che il paziente non abbia rischi: l'anamnesi va comunque verificata.
+
+Un **posto libero** è l'orario lasciato da un appuntamento annullato, quando la poltrona è ancora libera e il professionista è in sede e senza altri impegni: **Riempi** apre un nuovo appuntamento già compilato con quell'orario.
+
+Cliccando uno spicchio si apre la scheda dell'appuntamento, con il collegamento alla scheda del paziente. Il pulsante **Elenco** mostra gli stessi appuntamenti in righe, con i filtri per stato; su telefono si parte da lì.
+
+Sul computer il quadrante sta in **una sola schermata**: accanto all'orologio ci sono gli indicatori e la legenda, a destra il pannello. Se le cose da fare sono tante, scorre solo il pannello.
+
+Il pannello a destra ha queste parti:
+
+- **Prova Giulia al telefono**: solo negli studi di prova, in cima, con il numero, il codice da usare e quante operazioni restano.
+- **In poltrona adesso**: chi è in cura in questo momento, con chi e fino a che ora.
+- **Da fare**: i pazienti *da avvisare*, gli appuntamenti di oggi *senza esito*, i posti liberi, gli appuntamenti ancora da confermare e, per i clinici, *Note da firmare*, *Atti da confermare*, *Atti restituiti* e *Documenti da verificare*. Il titolare vede anche un avviso quando lo spazio dei file è quasi finito.
+- **Preventivi**: quanti aspettano una risposta e quanti sono fermi da troppi giorni. Quando tutto sta in una schermata li trovi fra gli indicatori.
+
+Se lo schermo è stretto, o se hai nascosto il pannello con il suo pulsante, le stesse parti stanno sotto il quadrante e in alto compare **Da fare**, con il numero delle cose che aspettano: un clic ti ci porta. Sugli schermi piccoli, o molto bassi, la pagina scorre e gli indicatori sono in fondo.
+
+Le parti che seguono valgono per tutte e due le dashboard: cambia solo dove si trovano nella pagina.
+
+#### Gli indicatori
 
 - **Pazienti** e **Oggi**: quanti pazienti segue lo studio e quanti appuntamenti ci sono oggi.
-- **Preventivi inviati**: offerte consegnate e in attesa di risposta.
+- **Preventivi inviati**: offerte consegnate e in attesa di risposta. Nel quadrante in una schermata, sotto il numero leggi quanti sono fermi da troppi giorni: un clic apre l'elenco di quelli in attesa.
 - **Piani attivi**, divisi in *Bozza*, *Da decidere*, *Accettati*, *Rifiutati*. Molti piani *da decidere* sono lavoro che aspetta il paziente.
 - **Occupazione oggi**: quanto sono piene le poltrone, con previsti, completati e annullati.
 
@@ -525,13 +650,20 @@ La dashboard è la prima schermata dopo l'accesso: in un colpo d'occhio dice com
 
 Compare solo quando c'è qualcosa da fare: i pazienti a cui va comunicata una **prenotazione**, uno **spostamento** o una **cancellazione** e che nessuno ha ancora avvisato. Ci finiscono le operazioni fatte da **Giulia** al telefono (l'e-mail l'ha già mandata lei: resta da decidere WhatsApp) e quelle per cui qualcuno ha scelto «Più tardi». **Avvisa** apre la finestra [Avvisa il paziente](MANUALE_UTENTE.md#lezione-gestire-appuntamenti); se gli avvisi sono più d'uno, **Avvisa uno dopo l'altro** li propone in fila.
 
-#### Note da firmare, Da confermare, Restituite
+#### Accessi d'urgenza
 
-Medici, igienisti e il titolare che è anche un professionista trovano, sotto *Da avvisare* e prima degli indicatori, fino a tre riquadri. Ognuno compare solo quando c'è qualcosa dentro, con il conteggio, e **Vedi l'elenco** apre la pagina con l'elenco:
+Compare quando un dentista ha aperto in urgenza la cartella di un paziente che non segue. Titolare e medico di riferimento leggono chi, quando e perché; la segreteria legge solo che c'è una visita *da regolarizzare*, con **Registra l'appuntamento**. L'avviso resta finché non premi **Ho visto**: [Accesso d'urgenza](#lezione-accesso-urgenza).
+
+#### Note da firmare, Da confermare, Restituite, Documenti da verificare
+
+Nel quadrante sono righe di *Da fare* e si chiamano *Note da firmare*, *Atti da confermare*, *Atti restituiti* e *Documenti da verificare*.
+
+Medici, igienisti e il titolare che è anche un professionista trovano, dopo *Da avvisare*, fino a quattro riquadri. Ognuno compare solo quando c'è qualcosa dentro, con il conteggio, e **Vedi l'elenco** apre la pagina con l'elenco:
 
 - **Note da firmare**: le tue note cliniche ancora in bozza. Il riquadro dice anche quante sono *abbandonate* e quante sono su pazienti che non vedi più. Firmarle resta sempre un tuo gesto: [Diagnosi, prescrizioni e documenti](#lezione-diagnosi-prescrizioni-documenti).
 - **Da confermare**: gli atti inviati per la conferma; oggi sono gli esami parodontali, di solito inviati dall'igienista. Nell'elenco vedi paziente, seduta, chi l'ha preparato e da quanti giorni aspetta; il clic apre la linguetta *Parodontale* del paziente. Finché non lo confermi l'esame resta *non confermato*: [La cartella parodontale](MANUALE_UTENTE.md#lezione-cartella-parodontale).
 - **Restituite**: gli atti che hai preparato e che ti sono stati restituiti, con chi li ha restituiti, quando e il motivo. Se non vedi più la cartella di quel paziente, l'atto non si apre da qui.
+- **Documenti da verificare**: gli esami importati dall'assistente e i documenti ripristinati. Si confermano paziente, tipo e data, non il contenuto dell'esame. L'igienista vede solo quelli che può confermare: [Esami e foto durante la visita](MANUALE_UTENTE.md#lezione-esami-in-seduta).
 
 Se il programma non riesce a controllarli, al posto del riquadro compare un avviso ambra («Impossibile controllare…») con **Vedi l'elenco**.
 
@@ -539,9 +671,9 @@ Il titolare che non è un professionista questi riquadri non li vede, nemmeno **
 
 #### Prossimi appuntamenti
 
-L'elenco degli appuntamenti da ora in poi, con orario, paziente, prestazione, poltrona e stato. Le icone avvisano di un'**allerta clinica** (⚠; la segreteria vede solo l'icona neutra *Allerta clinica*, senza dettagli), di una terapia in corso o di una **visita di controllo scaduta**. I pulsanti *Programmato*, *Confermato*, *Presente* filtrano l'elenco per stato.
+L'elenco degli appuntamenti da ora in poi, con orario, paziente, prestazione, poltrona e stato. Le icone avvisano di un'**allerta clinica** (allergia, farmaci in corso o condizione clinica, ognuna con la sua icona; la segreteria vede solo l'icona neutra *Allerta clinica*, senza dettagli) o di una **visita di controllo scaduta**. I pulsanti *Programmato*, *Confermato*, *Presente* filtrano l'elenco per stato.
 
-Cliccando un appuntamento, a destra compare la sua scheda: motivo, trattamento, orario e poltrona, **alert clinici**, contatti del paziente e **scadenze** (visite di controllo scadute, preventivi in attesa). È il riassunto da leggere prima di chiamare il paziente o di farlo accomodare.
+Dell'appuntamento scelto (nella classica quello sotto il puntatore) si vede la scheda: motivo, trattamento, orario e poltrona, **alert clinici**, contatti del paziente e **scadenze** (visite di controllo scadute, preventivi in attesa). È il riassunto da leggere prima di chiamare il paziente o di farlo accomodare.
 
 #### Da sapere
 
@@ -550,7 +682,7 @@ Cliccando un appuntamento, a destra compare la sua scheda: motivo, trattamento, 
 
 #### Prova nel programma
 
-Apri la dashboard, clicca il primo appuntamento della giornata e controlla se il paziente ha un'allerta clinica o una scadenza.
+Apri la dashboard, scegli il primo appuntamento della giornata e controlla se il paziente ha un'allerta clinica o una scadenza.
 
 <a id="lezione-preventivi"></a>
 
@@ -586,9 +718,10 @@ Il preventivo sa quante delle sue prestazioni sono state eseguite in seduta (per
 
 #### Da sapere
 
+- **Scritto da** dice chi ha preparato il preventivo. Con la visibilità «per medico» il medico vede tutti i preventivi dei pazienti che segue, anche quelli scritti da un collega o dalla segreteria.
 - L'esecuzione si registra nella scheda di seduta, non qui.
 - Le righe libere non hanno un'esecuzione e non entrano nel conteggio: un preventivo di 3 righe può dire *1 di 2 eseguite*.
-- Il pulsante **Vai all'emissione** compare, nell'elenco e nel dettaglio, con la stessa regola di «Fatturabile», e apre la fatturazione già collegata a quel preventivo.
+- Il pulsante **Vai all'emissione** compare, nell'elenco e nel dettaglio, con la stessa regola di «Fatturabile», e apre la fatturazione già collegata a quel preventivo. Un medico o un igienista non lo trova sui preventivi scritti da un collega: li fattura chi li ha scritti, o la segreteria.
 - «Fatturabile» è un'informazione, non un permesso: al momento dell'emissione il programma ricontrolla.
 
 #### Prova nel programma
@@ -625,6 +758,18 @@ Quando la data prevista è passata, la visita di controllo può comparire anche 
 
 Il pannello a destra elenca le visite di controllo urgenti.
 
+#### Chi le vede
+
+Con la visibilità «per medico» ([Agenda e visibilità](#lezione-impostazioni-agenda)) medici e igienisti vedono solo le visite di controllo dei pazienti che seguono. Segreteria e titolare le vedono tutte, e hanno anche la colonna **Medico** e questi filtri:
+
+- **Tutte** e **Scadute**;
+- **Senza medico di riferimento** — nella scheda del paziente non è indicato un medico di riferimento;
+- **Medico non più attivo** — il medico di riferimento non lavora più nella sede.
+
+Le ultime due sono da guardare con regolarità: se la segreteria non se ne occupa, nessuno contatta quei pazienti per il controllo. Il medico di riferimento si assegna in [Clinica e professionisti](#lezione-impostazioni-studio).
+
+**Genera visite di controllo** lavora su tutta la sede. Con la visibilità «per medico» lo usano solo segreteria e titolare; con la visibilità «condivisa» anche medici e igienisti.
+
 #### Registrare un contatto
 
 Dal menu della visita di controllo, **Registra contatto**: canale (telefono, e-mail, WhatsApp), esito (risposto, non risponde, messaggio lasciato, confermato, rifiutato) e note. Lo storico dei contatti resta nella visita di controllo: chi chiama dopo di te sa cosa è già stato detto. Passando il mouse su una riga, il pannello a destra mostra lo storico di quella visita di controllo (esito, data e ora, note, chi ha chiamato); un clic sulla riga lo tiene fermo, comodo sul tablet. Dopo il salvataggio il nuovo contatto compare lì e la colonna Contatti mostra il numero e la data dell'ultimo. Il primo contatto porta la visita di controllo da «Da contattare» a «Contattata» da sola; gli altri passaggi (in attesa, confermata, chiusa) li fai tu dal menu della colonna Stato.
@@ -635,7 +780,7 @@ Nella stessa finestra c'è il **testo del promemoria** con il nome del paziente 
 - **Apri in WhatsApp** — si apre WhatsApp (app o WhatsApp Web dello studio) con il testo pronto: lo invii tu dal vostro WhatsApp Business;
 - **Copia** — per incollarlo dove vuoi.
 
-Con e-mail e WhatsApp il contatto si registra da solo (canale e «messaggio lasciato») e compare nello storico; se l'e-mail non parte, il programma lo dice e non registra niente. Il testo si cambia in [Impostazioni → Visite di controllo](#lezione-impostazioni-documenti).
+Con e-mail e WhatsApp il contatto si registra da solo (canale e «messaggio lasciato») e compare nello storico; se l'e-mail non parte, il programma lo dice e non registra niente. Il testo si cambia in [Impostazioni → Agenda → Visite di controllo](#lezione-impostazioni-documenti).
 
 #### Da sapere
 
@@ -644,6 +789,55 @@ Con e-mail e WhatsApp il contatto si registra da solo (canale e «messaggio lasc
 #### Prova nel programma
 
 Apri le visite di controllo, prendi la prima *da contattare* ad alta priorità e registra una telefonata con esito *messaggio lasciato*.
+
+<a id="lezione-andamento-studio"></a>
+
+## 7.7 Andamento dello studio
+
+*Fatturato, appuntamenti annullati e non presentati, confronto fra mesi e sedi: la pagina del titolare.*
+
+**Andamento dello studio** risponde in una pagina a tre domande del titolare: quanto si è fatturato, quanti appuntamenti saltano, come va ogni sede.
+
+**Per:** titolare e amministratore dello studio. Nell'ambiente di prova scegli **il tuo nome — Amministratore** nel menu in alto. Le altre persone non vedono la voce **Analisi**.
+
+> Nella demo e nell'ambiente di prova i numeri sono **inventati**: lo dice l'etichetta *Dati di esempio* in cima alla pagina. Non vengono dagli appuntamenti e dalle fatture che trovi in Oravelys. Negli studi veri la voce **Analisi** compare quando i report dell'account sono attivi.
+
+#### Leggere la pagina
+
+1. Nel menu a sinistra premi **Analisi**.
+2. Leggi la **frase in alto**: periodo, fatturato netto e differenza dal periodo di confronto. Sotto c'è scritto fino a che giorno arrivano i dati.
+3. Guarda i **quattro riquadri**: *Fatturato netto*, *Annullati*, *Non presentati*, *Non presentati automatici*. Accanto a ogni percentuale trovi i casi, per esempio *45 su 595*.
+4. Scorri i grafici **mese per mese** e la tabella **Confronto fra le sedi** (solo con due o più sedi).
+
+#### Cambiare che cosa si vede
+
+- **Periodo**: un mese o un anno intero. Fai prima così: premi un mese su un grafico.
+- **Confronta con**: *Stesso periodo dell'anno prima* oppure il mese precedente. Per i mesi con stagioni diverse, come agosto, il primo è più onesto.
+- **Sede**: una sola sede o tutte.
+
+#### Che cosa contano i numeri
+
+| Voce | Che cosa c'è dentro |
+|---|---|
+| **Fatturato netto** | imponibile, senza IVA, di fatture, ricevute, parcelle e acconti emessi o pagati, nel mese della loro data. Una fattura stornata resta nel suo mese: la nota di credito si toglie nel mese in cui è emessa. Bozze e documenti annullati senza nota non contano |
+| **Annullati** | appuntamenti annullati sul totale di quelli già passati |
+| **Non presentati** | pazienti segnati come non presentati dal personale |
+| **Non presentati automatici** | appuntamenti rimasti aperti, che il sistema ha chiuso di notte. Sono una deduzione: per questo stanno a parte |
+
+**Il fatturato non è l'incassato**: una fattura emessa e non ancora pagata conta.
+
+Il mese in corso si confronta con **gli stessi giorni** dell'altro periodo, non con il mese intero. *Punti* è la differenza fra due percentuali: da 6% a 7% è un punto in più. *Nessun dato* vuol dire che in quel periodo non risultano movimenti. Gli importi sono arrotondati all'euro: la somma delle sedi può differire di 1 € dal totale.
+
+#### Che cosa farne
+
+- **Annullati in crescita**: chi libera un posto lascia un buco. Prova l'[ottimizzazione dell'agenda](#lezione-ottimizzazione-agenda).
+- **Non presentati in crescita**: controlla promemoria e conferme; quando succede si registra così: [Il paziente non si presenta](MANUALE_UTENTE.md#lezione-paziente-non-presentato).
+- **Automatici alti**: qualcuno non chiude gli appuntamenti a fine giornata, e i numeri diventano meno affidabili: [La seduta dimenticata](MANUALE_UTENTE.md#lezione-seduta-dimenticata).
+- **Fatturato in calo**: guarda i preventivi *fatturabili* e non ancora fatturati: [Preventivi e avanzamento](#lezione-preventivi).
+
+#### Prova nel programma
+
+Apri **Analisi**, premi il mese più basso sul grafico del fatturato e leggi la frase in alto: è un calo rispetto all'anno prima, o quel mese va sempre così?
 
 <a id="lezione-fatturazione"></a>
 
@@ -697,7 +891,7 @@ Dipende dalla **modalità di fatturazione** scelta dall'amministratore (Impostaz
 - **Studio** (predefinita) — i documenti sono intestati allo studio, con la sua numerazione.
 - **Medico** — i documenti sono intestati al medico del preventivo (parcella), con i suoi dati di fatturazione; i preventivi propongono le sue tariffe: [Le tariffe del medico](MANUALE_UTENTE.md#lezione-tariffe-medico).
 
-Metodo di pagamento e scadenza proposti nei nuovi documenti si impostano in Impostazioni → Fatturazione.
+Metodo di pagamento e scadenza proposti nei nuovi documenti si impostano in Impostazioni → Preventivi e fatture → Fatturazione.
 
 #### Prova nel programma
 
@@ -733,6 +927,64 @@ Anagrafica essenziale: ragione sociale, referente, contatti, note.
 
 Apri il magazzino, trova un prodotto in rosso e registra un **carico** che lo riporti sopra la soglia.
 
+<a id="lezione-accesso-urgenza"></a>
+
+## 3.5 Accesso d'urgenza
+
+*Curare adesso il paziente di un collega assente, con allergie e terapie davanti.*
+
+Un paziente sta male, lo segue un collega che non c'è, e non c'è nemmeno la segreteria. L'**accesso d'urgenza** ti apre la sua cartella fino a stasera: vedi allergie e terapie prima di curarlo.
+
+**Per:** dentisti, ortodontisti e chirurghi, negli studi con la visibilità «per medico» ([Agenda e visibilità](#lezione-impostazioni-agenda)). L'igienista, in urgenza, chiama un dentista. Con la visibilità «condivisa» non serve: vedi già tutti i pazienti.
+
+#### Quando si usa
+
+**Solo se devi curare il paziente adesso.** In tutti gli altri casi chiedi alla segreteria: quando ti fissa un appuntamento con quel paziente, lo vedi come gli altri tuoi pazienti.
+
+#### Aprire la cartella
+
+1. In **Pazienti** cerca il paziente per nome. **Accesso d'urgenza** compare quando non c'è nessun risultato, e anche sotto i risultati, alla riga *Non è fra questi?*: chi vedi in elenco può essere un omonimo.
+2. Scrivi **cognome** e **nome** come sono in anagrafica, più la **data di nascita** oppure il telefono.
+3. Scegli il **motivo**: *Dolore acuto*, *Gonfiore o ascesso*, *Trauma*, *Sanguinamento* o *Altro*. Con *Altro* lo scrivi tu.
+4. Premi **Cerca il paziente**.
+5. Alla domanda *È questa persona?* chiedi al paziente la data di nascita e controlla che coincida: con un omonimo leggeresti le allergie di un'altra persona. Se in anagrafica la data manca, il programma lo dice: aperta la cartella, controlla con il paziente che le ultime cure siano le sue. Poi premi **È questa persona: apri la cartella**.
+
+Se il programma non lo trova, controlla come hai scritto il nome: non propone nomi simili, perché direbbe chi è paziente dello studio. Dopo molte ricerche in poco tempo si ferma e chiede di aspettare. Se continui a non trovarlo, **fatti dire a voce allergie, terapie, malattie e, se è il caso, gravidanza** prima di iniziare.
+
+#### Che cosa puoi fare
+
+- **Leggere tutta la cartella**: anamnesi e allerte, odontogramma, cartella parodontale, diagnosi, piani di cura, episodi, documenti e radiografie.
+- **Scrivere solo nel Diario clinico** (linguetta **Cartella Clinica**): che cosa hai trovato e che cosa hai fatto. Per ogni farmaco dato o prescritto scrivi **farmaco, dose, quante volte al giorno e per quanti giorni**: in *Prescrizioni* non compare, e il collega lo legge da qui.
+
+Tutto il resto è in sola lettura, prescrizioni comprese. A una nota già firmata si aggiunge scrivendone una nuova.
+
+Preventivi, visite di controllo, prenotazioni e Copilot restano fuori.
+
+La fascia in alto dice fino a che ora vale l'accesso: di solito mezzanotte, e mai meno di due ore. **Firma la nota prima che finisca.** Una bozza rimasta indietro si firma da *Note da firmare*, nella Dashboard. Se hai terminato, premi **Chiudi l'accesso**. Una cartella ancora aperta in urgenza si ritrova in cima alla pagina **Pazienti**.
+
+#### Chi lo viene a sapere
+
+Ogni accesso è scritto nel registro con il tuo nome e il motivo. In più compare un avviso nella Dashboard, che resta finché chi lo legge non preme **Ho visto**:
+
+| Chi | Che cosa legge |
+|---|---|
+| Titolare | chi ha aperto quale cartella, quando e perché |
+| Medico di riferimento del paziente | lo stesso, con l'invito a leggere nel Diario clinico cure e farmaci |
+| Segreteria | solo che c'è un accesso *da regolarizzare*, senza il motivo |
+
+#### Per la segreteria: regolarizzare la visita
+
+1. Premi **Registra l'appuntamento** e scrivi la visita **a nome del dentista che ha curato**, nel giorno dell'accesso.
+2. Segnalo subito **Presente**: un appuntamento passato rimasto *Programmato* nella notte diventa *Non presentato*, e sarebbe falso.
+3. Se il giorno o l'orario non è accettato (festivo, fuori orario, poltrona occupata), usa il primo orario possibile e scrivi nelle note: *visita d'urgenza del …, ore …*.
+4. Alla domanda *Avvisa il paziente* scegli **Non serve avvisarlo**: la visita c'è già stata.
+
+Da quel momento il paziente è anche fra quelli del dentista, che ritrova la nota che ha scritto.
+
+#### Prova nel programma
+
+In **Pazienti** cerca un nome qualunque. Se vedi il pulsante **Accesso d'urgenza**, aprilo, guarda che cosa chiede e premi **Annulla**.
+
 <a id="lezione-cercare-paziente"></a>
 
 ## 3.1 Trovare un paziente
@@ -753,6 +1005,10 @@ Scrivi nome o cognome nella barra in alto: l'elenco si aggiorna mentre digiti. P
 
 L'elenco mostra i pazienti in uso. Spunta **Mostra archiviati** per vedere anche quelli archiviati, segnati con l'etichetta **Archiviato**; un paziente archiviato si trova comunque con la ricerca. Per riportarlo nell'elenco usa l'icona **Riattiva paziente** sulla sua scheda nell'elenco.
 
+#### Se non lo trovi
+
+Negli studi con la visibilità «per medico» medici e igienisti trovano solo i pazienti che seguono. Se leggi *Nessun paziente fra quelli che segui*, il paziente può esserci ed essere seguito da un collega: **chiedi alla segreteria prima di registrarlo di nuovo**. Attento anche agli omonimi: chi vedi in elenco può essere un'altra persona. Se sei un dentista e devi curarlo adesso, usa il pulsante in fondo ai risultati: [accesso d'urgenza](#lezione-accesso-urgenza).
+
 #### Archiviare o eliminare
 
 Per più pazienti insieme spunta la **casella** in alto a destra di ogni scheda e usa **Archivia selezionati**: il programma chiede conferma nella stessa pagina. Con **Mostra archiviati** attivo le caselle servono a **Ripristina selezionati**. Archiviati e cancellati restano due cose distinte.
@@ -772,11 +1028,11 @@ Apri l'elenco, cerca **Rossi** e apri la scheda di *Marco Rossi*: lo ritroverai 
 
 <a id="lezione-diagnosi-prescrizioni-documenti"></a>
 
-## 6.6 Diagnosi, prescrizioni e documenti
+## 6.7 Diagnosi, prescrizioni e documenti
 
-*Il diario clinico con firma e integrazioni, le terapie in corso e i documenti del paziente.*
+*Il diario clinico con firma e integrazioni, le diagnosi e le terapie in corso.*
 
-Oltre a odontogramma e piani, la cartella del paziente raccoglie diagnosi, prescrizioni, diario e documenti.
+Oltre a odontogramma e piani, la cartella del paziente raccoglie il diario, le diagnosi e le prescrizioni.
 
 **Per:** medici e igienisti; la segreteria lavora solo con i documenti amministrativi.
 
@@ -808,25 +1064,17 @@ Le tue note ancora da firmare le trovi in **Note da firmare**: un riquadro della
 
 #### Diagnosi e prescrizioni
 
-Le **diagnosi** registrano cosa hai riscontrato, con il dente quando serve; quelle attive entrano nella fotografia di ogni episodio. Le **prescrizioni** raccolgono farmaco, dosaggio, frequenza e durata: sono le *terapie in corso*, e quelle attive e non scadute entrano anch'esse nella fotografia dell'episodio.
+Le **diagnosi** registrano cosa hai riscontrato, con il dente quando serve; quelle attive entrano nella fotografia di ogni episodio. Le patologie che l'odontogramma non ha, come pulpite, granuloma o frattura, si registrano qui (la lesione periapicale vista in radiografia ha anche una sua voce nell'odontogramma): [Registrare patologie e cure su un dente](MANUALE_UTENTE.md#lezione-odontogramma-patologie-cure). Le **prescrizioni** raccolgono farmaco, dosaggio, frequenza e durata: sono le *terapie in corso*, e quelle attive e non scadute entrano anch'esse nella fotografia dell'episodio.
 
-Gli **alert** della scheda di seduta non vengono dalle prescrizioni, ma dall'anamnesi: allergie, terapia anticoagulante o con bisfosfonati, cardiopatia e le voci segnate come gravi. Una terapia che deve comparire fra gli alert va quindi registrata anche nell'anamnesi.
+Gli **alert** della scheda di seduta non vengono dalle prescrizioni, ma dall'anamnesi: **tutte** le allergie, le terapie con anticoagulanti, bifosfonati o cortisone, cardiopatie e coagulopatie, e le voci segnate come gravi o severe. Una terapia che deve comparire fra gli alert va quindi registrata anche nell'anamnesi.
 
 #### I documenti
 
-Nella scheda **Documenti** carichi radiografie, foto, consensi, referti (JPEG, PNG, WebP o PDF, fino a 50 MB) con **Aggiungi documento**. Ogni documento ha un tipo, un titolo, una data dell'esame e, se riguarda un dente, il suo numero. Un documento caricato mentre è aperto un episodio vi resta collegato. Le immagini si aprono in anteprima; gli altri file con **Scarica**.
-
-Su una **Radiografia panoramica** c'è anche **Analisi AI**: lo spiega [Analisi AI delle radiografie](MANUALE_UTENTE.md#lezione-analisi-ai-radiografie).
-
-La segreteria vede e carica solo due tipi, **Consenso informato** e **Documento amministrativo**: radiografie, foto, referti e il resto della cartella non sono per lei. Il titolo di un consenso porta il nome della procedura (per esempio *Consenso procedura implantare*), senza dente né diagnosi.
-
-#### Da sapere
-
-Nell'ambiente di prova i documenti di esempio sono **segnaposto** (un PDF e un'immagine sintetica): puoi aprirli, scaricarli e caricarne di tuoi, purché non contengano dati di pazienti veri.
+Radiografie, foto, scansioni 3D, referti e consensi stanno nella scheda **Documenti**: come caricarli, aprirli e correggerli lo spiega [Documenti, immagini e file 3D](MANUALE_UTENTE.md#lezione-documenti-immagini-3d). Un referto o una prescrizione si possono allegare anche mentre scrivi una diagnosi o una prescrizione: scegli il file e indica la sua data. Le radiografie no: caricale dalla scheda **Documenti**.
 
 #### Prova nel programma
 
-Apri i documenti di *Marco Rossi*, aprine uno, poi carica un file qualsiasi come *foto clinica*.
+Apri la **Cartella Clinica** di *Marco Rossi*, leggi l'ultima nota del diario e guarda se è firmata.
 
 <a id="lezione-copilot-limiti"></a>
 
@@ -939,6 +1187,8 @@ Il percorso di chi organizza lo studio: telefono, agenda, accoglienza, preventiv
 - Un posto in agenda si libera e il Copilot propone come riempirlo: [Ottimizzazione dell'agenda](#lezione-ottimizzazione-agenda).
 - Spostare un appuntamento legato a un piano di cura, o cambiare medico: [Spostare o annullare un appuntamento collegato](MANUALE_UTENTE.md#lezione-spostare-appuntamento-collegato).
 - L'orario chiesto non è libero, è fuori orario, non è sulla griglia o l'ultimo orario della giornata è indicato: [I vincoli dell'agenda](MANUALE_UTENTE.md#lezione-vincoli-agenda).
+- Un dentista ha aperto una cartella in urgenza e la visita è *da regolarizzare*: [Accesso d'urgenza](#lezione-accesso-urgenza).
+- Alla registrazione leggi «Potrebbe esserci già», o un medico ti chiede di un paziente che non trova: [Registrare un nuovo paziente](MANUALE_UTENTE.md#lezione-nuovo-paziente).
 - Una fattura da correggere: [Fatture, acconti e storni](#lezione-fatturazione).
 
 #### 5. Cosa vede la segreteria, e cosa no
@@ -946,7 +1196,7 @@ Il percorso di chi organizza lo studio: telefono, agenda, accoglienza, preventiv
 La segreteria organizza lo studio, non legge la cartella clinica.
 
 - **Allerte**: dove il medico vede il dettaglio, tu vedi solo un'icona neutra, **Allerta clinica**, senza dire di cosa si tratta. Se l'ultimo orario della giornata è indicato, il programma dice solo *«Si può prenotare solo l'ultimo orario della giornata (dalle HH:mm).»*: [I vincoli dell'agenda](MANUALE_UTENTE.md#lezione-vincoli-agenda).
-- **Documenti**: solo **Consenso informato** e **Documento amministrativo**.
+- **Documenti**: solo **Consenso informato** e **Documento amministrativo** ([Documenti, immagini e file 3D](MANUALE_UTENTE.md#lezione-documenti-immagini-3d)).
 - **Niente cartella**: non vedi piani di cura, diario, odontogramma né note.
 - **Prenotare dal piano**: nella scheda **Prestazioni da pianificare** il pulsante **Pianifica** fissa un appuntamento per una prestazione ancora da pianificare.
 - **Preventivo**: con **Importa dal Piano di Cura** parti senza voci selezionate; scegli le prestazioni una per una oppure usa **Seleziona tutte**.
@@ -955,7 +1205,7 @@ La segreteria organizza lo studio, non legge la cartella clinica.
 
 Nell'ambiente di prova scegliere *Segreteria* cambia l'interfaccia, non i permessi: [Medico, segreteria o amministratore](MANUALE_UTENTE.md#lezione-punto-di-vista).
 
-L'**assistente alla poltrona** ha ancora meno: vede solo la seduta in corso, con le prestazioni previste e le allerte, e non può scrivere nulla.
+L'**assistente alla poltrona** ha ancora meno: vede solo la seduta in corso, con le prestazioni previste, le allerte e gli esami. Può importare un esame e scattare una foto, che il dentista poi verifica. Le sue regole: [L'assistente alla poltrona](#lezione-assistente-poltrona).
 
 #### 6. Il Copilot come aiuto
 
@@ -984,7 +1234,7 @@ Il percorso del medico (dentista, chirurgo, ortodontista): dalla prima visita al
 
 | Tappa | Cosa fai | Lezione |
 |---|---|---|
-| Prima visita | anamnesi, odontogramma (vista anatomica o schematica), radiografie | [L'odontogramma](MANUALE_UTENTE.md#lezione-odontogramma), [Analisi AI delle radiografie](MANUALE_UTENTE.md#lezione-analisi-ai-radiografie) |
+| Prima visita | anamnesi, odontogramma (vista anatomica o schematica; niente si cancella, c'è lo storico del dente), radiografie | [L'odontogramma](MANUALE_UTENTE.md#lezione-odontogramma), [Registrare patologie e cure su un dente](MANUALE_UTENTE.md#lezione-odontogramma-patologie-cure), [Analisi AI delle radiografie](MANUALE_UTENTE.md#lezione-analisi-ai-radiografie) |
 | Parodontale | rivedi e confermi gli esami parodontali preparati dall'igienista, o li fai tu; la classificazione la scegli tu | [La cartella parodontale](MANUALE_UTENTE.md#lezione-cartella-parodontale) |
 | Diagnosi | diagnosi e prescrizioni | [Diagnosi, prescrizioni e documenti](#lezione-diagnosi-prescrizioni-documenti) |
 | Piano | dal dente al piano di cura | [Genera piano di cura](MANUALE_UTENTE.md#lezione-genera-piano), [Il piano di cura](MANUALE_UTENTE.md#lezione-piano-di-cura) |
@@ -998,6 +1248,7 @@ Il percorso del medico (dentista, chirurgo, ortodontista): dalla prima visita al
 2. Paziente *Presente* in sala → apri la **scheda di seduta** → **Inizia visita**: [Dal paziente in sala alla visita in corso](MANUALE_UTENTE.md#lezione-inizia-visita).
 3. A fine visita registra gli esiti e chiudi la seduta: [La scheda di seduta](MANUALE_UTENTE.md#lezione-scheda-seduta).
 4. Le sedute rimaste da registrare le trovi in **Già trascorsi oggi**.
+5. Gli esami importati dall'assistente aspettano la tua conferma, alla voce **Documenti da verificare** della Dashboard: [Esami e foto durante la visita](MANUALE_UTENTE.md#lezione-esami-in-seduta). Se puoi, confermali con il paziente ancora presente.
 
 #### 4. I casi particolari delle sedute
 
@@ -1006,6 +1257,8 @@ Il percorso del medico (dentista, chirurgo, ortodontista): dalla prima visita al
 - Hai dimenticato di iniziare la visita o di registrare la seduta: [Seduta dimenticata o già chiusa](MANUALE_UTENTE.md#lezione-seduta-dimenticata).
 - Il paziente non è venuto: [Paziente non presentato](MANUALE_UTENTE.md#lezione-paziente-non-presentato).
 - Un posto in agenda si libera e il Copilot propone come riempirlo; la casella «Non spostare» la metti tu: [Ottimizzazione dell'agenda](#lezione-ottimizzazione-agenda).
+- Devi curare adesso il paziente di un collega assente: [Accesso d'urgenza](#lezione-accesso-urgenza).
+- Oggi ti assiste un'altra persona e non vede la seduta: [L'assistente alla poltrona](#lezione-assistente-poltrona).
 - L'appuntamento va spostato ma è legato al piano: [Spostare o annullare un appuntamento collegato](MANUALE_UTENTE.md#lezione-spostare-appuntamento-collegato).
 - Paziente con anamnesi severa, conflitti d'orario: [I vincoli dell'agenda](MANUALE_UTENTE.md#lezione-vincoli-agenda). Per il paziente con una voce severa attiva nell'anamnesi il programma indica l'ultimo orario della giornata, così la sanificazione dopo la visita non ritarda gli altri pazienti.
 
@@ -1043,21 +1296,26 @@ Il percorso dell'igienista: sedute di igiene e mantenimento, visite di controllo
 
 #### 2. La seduta di igiene
 
+I piani di cura li vedi e puoi prenotare le sedute, ma li crea il dentista: non c'è **Genera piano di cura**. In seduta registri gli esiti come sempre ([Il piano di cura](MANUALE_UTENTE.md#lezione-piano-di-cura)).
+
+
 1. Paziente *Presente* → apri la **scheda di seduta** → **Inizia visita**: [Dal paziente in sala alla visita in corso](MANUALE_UTENTE.md#lezione-inizia-visita).
 2. Registra l'esito delle prestazioni (igiene professionale, levigatura, fluoroprofilassi) e chiudi: [La scheda di seduta](MANUALE_UTENTE.md#lezione-scheda-seduta).
-3. Se trovi qualcosa da segnalare al medico (una carie, una lesione), aggiorna l'odontogramma o scrivi nel diario clinico: [L'odontogramma](MANUALE_UTENTE.md#lezione-odontogramma), [Diagnosi, prescrizioni e documenti](#lezione-diagnosi-prescrizioni-documenti).
+3. Se trovi qualcosa da segnalare al medico (una carie, una lesione), scrivilo nel diario clinico (l'odontogramma lo vedi, ma lo aggiorna il dentista; una cura fatta la registri come prestazione eseguita nella seduta, oppure nel diario clinico con il numero del dente): [L'odontogramma](MANUALE_UTENTE.md#lezione-odontogramma), [Registrare patologie e cure su un dente](MANUALE_UTENTE.md#lezione-odontogramma-patologie-cure), [Diagnosi, prescrizioni e documenti](#lezione-diagnosi-prescrizioni-documenti).
 4. Se nella seduta fai il sondaggio parodontale, registralo nella linguetta **Parodontale** e invialo con **Invia al dentista**: lo conferma il dentista. [La cartella parodontale](MANUALE_UTENTE.md#lezione-cartella-parodontale).
+5. Foto e scansioni si importano dalla seduta; confermi i dati di quelle importate dall'assistente, mentre le radiografie le verifica il dentista: [Esami e foto durante la visita](MANUALE_UTENTE.md#lezione-esami-in-seduta).
 
 #### 3. Il mantenimento
 
-- La visita di controllo successiva (sei mesi, di norma): [Le visite di controllo](#lezione-richiami).
+- La visita di controllo successiva (sei mesi, di norma): [Le visite di controllo](#lezione-richiami). Con la visibilità «per medico» vedi solo quelle dei pazienti che segui.
 - La prenotazione della seduta successiva: [Fissare un appuntamento](MANUALE_UTENTE.md#lezione-nuovo-appuntamento).
 
 #### 4. I casi particolari
 
 - [Prestazione rinviata o non eseguita](MANUALE_UTENTE.md#lezione-prestazione-rinviata) (per esempio paziente con sanguinamento che richiede il parere del medico).
-- [Seduta fuori programma](MANUALE_UTENTE.md#lezione-seduta-fuori-programma): una fluoroprofilassi non prevista.
+- [Seduta fuori programma](MANUALE_UTENTE.md#lezione-seduta-fuori-programma): una fluoroprofilassi non prevista (se non è in nessun piano, la chiedi al dentista e intanto la scrivi nel Diario clinico).
 - [Paziente non presentato](MANUALE_UTENTE.md#lezione-paziente-non-presentato).
+- Oggi ti assiste un'altra persona e non vede la seduta: [L'assistente alla poltrona](#lezione-assistente-poltrona).
 - Un posto in agenda si libera e il Copilot propone come riempirlo: [Ottimizzazione dell'agenda](#lezione-ottimizzazione-agenda).
 
 #### 5. Il Copilot

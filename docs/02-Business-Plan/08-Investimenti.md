@@ -4,7 +4,7 @@
 
 Investire prima nella solidità del prodotto vendibile: cartella clinica, sicurezza, compliance, onboarding, supporto e AI amministrativa. L'Imaging AI certificato deve essere una seconda linea, attivata solo quando esistono segnali commerciali e finanziari sufficienti.
 
-## Priorità 2026
+## Priorità prima dell'uscita
 
 - DPO e DPIA.
 - Contratti e DPA fornitori.
@@ -17,6 +17,7 @@ Investire prima nella solidità del prodotto vendibile: cartella clinica, sicure
 
 ## Priorità 2027
 
+- Uscita di Oravelys e Oravelys-Lab.
 - Stabilizzazione SaaS.
 - Customer success.
 - Sales founder-led.
@@ -28,6 +29,7 @@ Investire prima nella solidità del prodotto vendibile: cartella clinica, sicure
 
 ## Priorità 2028
 
+- Percorso di certificazione come dispositivo medico.
 - API enterprise.
 - FHIR/DICOM integration.
 - FSE proof of concept.

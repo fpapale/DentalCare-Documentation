@@ -2,7 +2,7 @@
 
 ## Tesi
 
-DentalCare Pro adotta un modello SaaS B2B per studi odontoiatrici, con ricavi ricorrenti da abbonamento, add-on ad alto valore e servizi professionali di onboarding, migrazione e integrazione.
+Oravelys adotta un modello SaaS B2B per studi odontoiatrici e laboratori odontotecnici, con ricavi ricorrenti da abbonamento, add-on ad alto valore e servizi professionali di onboarding, migrazione e integrazione.
 
 Il business model deve finanziare prima il gestionale e l'AI amministrativa. Il modulo Imaging AI deve essere trattato come linea futura separata, soggetta a budget regolatorio, validazione clinica e marcatura CE.
 
@@ -15,6 +15,7 @@ Il business model deve finanziare prima il gestionale e l'AI amministrativa. Il 
 | Studio strutturato | più professionisti, segreteria, reportistica | Professional |
 | Clinica multi-sede | governance, analytics, ruoli, integrazioni | Clinic |
 | Catena / network | integrazione enterprise, SLA, compliance avanzata | Enterprise |
+| Laboratorio odontotecnico | richieste complete, stato dei lavori e documenti in un solo posto | Oravelys-Lab |
 | Università / ricerca | validazione, dataset, protocolli scientifici | Enterprise / progetto |
 
 ## Revenue Streams
@@ -24,6 +25,7 @@ Il business model deve finanziare prima il gestionale e l'AI amministrativa. Il 
 - Add-on AI amministrativi.
 - Add-on portale paziente, firma, conservazione e analytics.
 - API e integrazioni.
+- Piani Oravelys-Lab per i laboratori.
 - Servizi professionali per enterprise e network.
 - Futuro canone o usage fee per Imaging AI certificato.
 
@@ -31,8 +33,8 @@ Il business model deve finanziare prima il gestionale e l'AI amministrativa. Il 
 
 | Area | Scelte operative |
 | --- | --- |
-| Customer Segments | studi, cliniche, reti, università |
-| Value Proposition | cartella clinica probatoria, automazione, AI amministrativa, compliance |
+| Customer Segments | studi, cliniche, reti, laboratori odontotecnici, università |
+| Value Proposition | cartella clinica probatoria, automazione, AI amministrativa, compliance, collegamento fra studio e laboratorio |
 | Channels | vendita diretta, partner, advisor clinici, webinar, referral |
 | Customer Relationships | onboarding guidato, customer success, supporto prioritario sui piani superiori |
 | Revenue Streams | SaaS, add-on, setup, integrazioni, servizi professionali |

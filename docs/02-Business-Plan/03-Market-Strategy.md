@@ -22,33 +22,35 @@ Il primo ICP è lo studio odontoiatrico giovane o in modernizzazione, con:
 | Giovani dentisti | alta | Essential, onboarding semplice, prezzo accessibile |
 | Studi strutturati | alta | Professional, reportistica, segreteria AI |
 | Cliniche multi-sede | media | programma pilota Clinic nel secondo semestre |
+| Laboratori odontotecnici | alta | Oravelys-Lab, in uscita insieme a Oravelys |
 | Catene | bassa nel breve | relazione enterprise e roadmap 2028 |
 | Università | strategica | validazione, advisory, ricerca AI non commerciale |
 
 ## Posizionamento competitivo
 
-DentalCare Pro deve differenziarsi su:
+Oravelys deve differenziarsi su:
 
 - cartella clinica probatoria;
 - audit, finalizzazione e addendum;
 - segregazione reale tra segreteria e dati clinici;
 - AI amministrativa controllata;
 - architettura multi-tenant moderna;
+- collegamento fra studio e laboratorio odontotecnico;
 - percorso credibile verso FHIR, DICOMweb e AI certificata.
 
 ## Go-To-Market
 
-### Gennaio-marzo 2027: Design Partner Program
+### Da marzo 2027: uscita e Design Partner Program
 
-- 3-5 studi selezionati.
+- Uscita di Oravelys e Oravelys-Lab.
+- Gruppo ristretto di studi selezionati.
 - Prezzo agevolato per 12 mesi.
 - Onboarding incluso.
 - Feedback mensile.
 - Nessuna promessa commerciale sull'AI radiologica.
 
-### Aprile-giugno 2027: vendita controllata
+### Dopo il lancio: vendita controllata
 
-- Obiettivo: almeno 10 studi paganti.
 - Onboarding inferiore a 10 giorni.
 - Utilizzo settimanale superiore al 70%.
 - Misurazione del supporto per studio.
@@ -72,4 +74,4 @@ DentalCare Pro deve differenziarsi su:
 
 ## Messaggio chiave
 
-DentalCare Pro non è solo un gestionale: è il sistema operativo dello studio odontoiatrico AI-native, costruito per rendere più ordinati i processi clinici, più efficiente la segreteria e più misurabile la crescita dello studio.
+Oravelys non è solo un gestionale: è il sistema operativo dello studio odontoiatrico AI-native, costruito per rendere più ordinati i processi clinici, più efficiente la segreteria e più misurabile la crescita dello studio.

@@ -4,9 +4,9 @@
 
 | Periodo | Obiettivo |
 | --- | --- |
-| Q1 2027 | 3-5 design partner paganti o semi-paganti |
-| Q2 2027 | 10 studi paganti e processo di onboarding ripetibile |
-| H2 2027 | 25-40 studi paganti, primi clienti Clinic |
+| Q1 2027 | uscita di Oravelys e Oravelys-Lab, primi design partner |
+| Q2 2027 | processo di onboarding ripetibile |
+| H2 2027 | crescita degli studi, primi clienti Clinic |
 | 2028 | apertura Enterprise e partnership di integrazione |
 
 ## Offerta di lancio
@@ -18,6 +18,7 @@ La vendita iniziale deve proporre un perimetro chiaro:
 - Giulia Voice come add-on.
 - Copilot amministrativo incluso o add-on.
 - Setup iniziale e migrazione assistita.
+- Oravelys-Lab, con accesso gratuito di base.
 
 Non devono essere vendute funzioni cliniche AI, triage, diagnosi o imaging radiologico AI come funzionalità operative.
 
@@ -40,6 +41,7 @@ Non devono essere vendute funzioni cliniche AI, triage, diagnosi o imaging radio
 | Essential | nuovo studio o gestione semplice | partire bene, spendere poco, avere basi solide |
 | Professional | studio con team | coordinare agenda, clinica, segreteria e report |
 | Clinic | più sedi o governance avanzata | controllo centralizzato e analytics |
+| Oravelys-Lab | laboratorio che lavora con più studi | richieste complete, stato dei lavori e documenti |
 | Enterprise | rete o struttura complessa | integrazioni, SLA, compliance e progetto dedicato |
 
 ## Customer Success

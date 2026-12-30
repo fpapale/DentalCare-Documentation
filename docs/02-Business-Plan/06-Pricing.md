@@ -22,6 +22,10 @@ Setup iniziale consigliato:
 - Clinic: 1.500-5.000 euro.
 - Enterprise: progetto dedicato.
 
+## Oravelys-Lab
+
+L'accesso di base è gratuito per i laboratori e per gli studi con cui lavorano, anche se usano un altro gestionale. I piani a pagamento per i laboratori saranno pubblicati con il listino definitivo. Contenuti in [Oravelys-Lab](10-Oravelys-Lab.md).
+
 ## Matrice funzionalità
 
 | Funzionalità | Essential | Professional | Clinic | Enterprise |
@@ -71,9 +75,9 @@ Setup iniziale consigliato:
 
 | Add-on | Prezzo indicativo | Disponibilità |
 | --- | ---: | --- |
-| Giulia Voice | 79-149 euro/mese + consumo telefonico | gennaio 2027 |
+| Giulia Voice | 79-149 euro/mese + consumo telefonico | marzo 2027 |
 | Giulia Chat/Web | 39-79 euro/mese | 2027 |
-| Copilot amministrativo | 39-69 euro/mese o incluso in Professional | gennaio 2027 |
+| Copilot amministrativo | 39-69 euro/mese o incluso in Professional | marzo 2027 |
 | Portale paziente | 39-69 euro/mese | H2 2027 |
 | Firma e conservazione | 49-99 euro/mese | H2 2027 |
 | FHIR/DICOM Integration | 99-249 euro/mese | fine 2027-2028 |

@@ -2,7 +2,7 @@
 
 ## Posizionamento
 
-DentalCare Pro deve comunicare un'idea semplice: meno caos operativo, più controllo clinico, più tempo per il paziente.
+Oravelys deve comunicare un'idea semplice: meno caos operativo, più controllo clinico, più tempo per il paziente.
 
 Il brand deve evitare promesse mediche non certificate. L'AI va descritta come supporto amministrativo e operativo, non come sostituto del professionista.
 
@@ -21,6 +21,7 @@ Il brand deve evitare promesse mediche non certificate. L'AI va descritta come s
 | Giovane odontoiatra | aprire uno studio senza sistemi vecchi | parti con una piattaforma moderna |
 | Titolare studio | troppa operatività manuale | riduci caos, telefonate e attività ripetitive |
 | Segreteria | agenda, richiami, comunicazioni | lavora con strumenti più ordinati |
+| Titolare di laboratorio | richieste incomplete e telefonate | ricevi richieste complete e segui ogni lavoro |
 | Direttore clinica | controllo multi-team | monitora processi, produttività e compliance |
 
 ## Funnel

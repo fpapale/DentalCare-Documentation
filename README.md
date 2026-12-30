@@ -81,6 +81,7 @@ Dal 02/12/2026 la documentazione si riallinea da sola: a ogni rilascio in collau
 
 ### 6. Compliance, Privacy & EU AI Act (`docs/06-Compliance/`) — fonte ufficiale
 - 📄 [**Registro delle dichiarazioni DPIA**](docs/06-Compliance/dichiarazioni-dpia.md) — scelte di progetto e rischi residui (D-xx) da portare nella DPIA.
+- 📄 [**Domande per il DPO**](docs/06-Compliance/domande-per-il-dpo.md) — le domande aperte, divise in fase amministrativa e fase clinica e per processo, con il contesto e le voci collegate.
 - 📄 [**Inventario dei flussi AI per il DPO**](docs/06-Compliance/inventario-flussi-ai-per-dpo.md) — censimento tecnico per ROPA (art. 30), DPIA (art. 35) e DPA, con i dati art. 9.
 - 📄 [**Conformità EU AI Act**](docs/06-Compliance/AI-Act-Compliance.md) — classificazione dei sistemi, scadenze, disclosure art. 50.
 - 📁 [**Fascicolo di Giulia (Retell)**](docs/06-Compliance/retell/) — REL 1.0 del 28/07/2026, **superata dalla #100** (Giulia centralizzata); il nuovo fascicolo si redige al go-live.

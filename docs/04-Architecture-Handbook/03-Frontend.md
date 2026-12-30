@@ -52,6 +52,10 @@ Componenti condivisi introdotti di recente:
 - **visualizzatore dei documenti** (#228, 0.19.0): progetto a parte (`oravelys-viewer`), senza dipendenze dal framework,
   copiato nel frontend con le sue licenze; apre foto, PDF e modelli 3D, solo in consultazione. Dalla 0.20.0 mostra i segni
   delle note;
+- **verifica in due passaggi** (#73, 0.25.0, ✅ in collaudo): passi nuovi nella pagina di accesso (codice, recupero,
+  attivazione), voce nel menu dell'utente e regole in Impostazioni → Sistema → Sicurezza. Componenti in
+  `shared/components/second-factor/`, logica pura e testata in `shared/second-factor/`. Il codice QR si disegna nel
+  browser con `qrcode-generator` (MIT, copiata in `frontend/vendor/`);
 - `core/uploads/` (#228 C, 0.20.0): coda dei caricamenti a blocchi, con ripresa e pannello nella shell;
 - `features/dashboard/` (#219, 0.16.0): dashboard **«Quadrante»**, predefinita, e **classica**, scelta per account da chi
   amministra in Impostazioni → Clinica → Aspetto;

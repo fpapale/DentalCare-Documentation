@@ -13,6 +13,7 @@ Ogni modulo con le sue lezioni in una riga e le schermate principali. Il testo c
 - **[La dashboard](MANUALE_UTENTE.md#lezione-dashboard)** — Indicatori, prossimi appuntamenti, allerte e scadenze.
 - **[Medico, segreteria o amministratore](MANUALE_UTENTE.md#lezione-punto-di-vista)** — Anteprima ruolo: guardare la clinica con gli occhi degli altri ruoli; il Copilot segue la persona, le registrazioni restano a tuo nome.
 - **[Accesso e password](MANUALE_UTENTE.md#lezione-accesso-e-password)** — Primo accesso, password temporanea, password dimenticata.
+- **[Verifica in due passaggi](MANUALE_UTENTE.md#lezione-verifica-due-passaggi)** — La password più un codice sul telefono: attivarla, entrare, codici di recupero, telefono perso e regole dello studio.
 - **[Blocco dello schermo e PIN](MANUALE_UTENTE.md#lezione-blocco-schermo-pin)** — Perché lo schermo si blocca, il PIN di 4 cifre, «Blocca ora», sessione di una giornata e impostazioni per ruolo.
 
 ![La segnalazione di un errore: cosa non è riuscito e perché.](img/academy/20-pannello-errori.png)

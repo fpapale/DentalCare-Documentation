@@ -10,6 +10,7 @@ Il percorso dice cosa fare e in che ordine; le lezioni che richiama seguono, nel
 - [Clinica e professionisti](#lezione-impostazioni-studio)
 - [L'assistente alla poltrona](#lezione-assistente-poltrona)
 - [Agenda e visibilità](#lezione-impostazioni-agenda)
+- [Verifica in due passaggi](#lezione-verifica-due-passaggi)
 - [Prestazioni e listino](#lezione-prestazioni-listino)
 - [Preventivi, fatture, visite di controllo e sistema](#lezione-impostazioni-documenti)
 - [Copilot e AI](#lezione-impostazioni-ai)
@@ -58,6 +59,7 @@ Finché non hai risposto, la cartella clinica resta chiusa. Nella demo e nell'am
 | Professionisti | medici, igienisti, segreteria, con ruolo e dati di fatturazione | [Clinica e professionisti](#lezione-impostazioni-studio) |
 | Assistenti | con quali medici e igienisti lavora ognuna: finché non lo indichi, con la visibilità «per medico» non vede nessuna seduta | [L'assistente alla poltrona](#lezione-assistente-poltrona) |
 | Agenda | orario di lavoro, giorni, durata dello slot, visibilità dei pazienti | [Agenda e visibilità](#lezione-impostazioni-agenda) |
+| Verifica in due passaggi | attiva la tua, poi decidi le regole per il personale | [Verifica in due passaggi](#lezione-verifica-due-passaggi) |
 | Listino | prestazioni, prezzi, durate, effetto sul dente | [Prestazioni e listino](#lezione-prestazioni-listino) |
 | Documenti | validità dei preventivi, IVA, pagamenti, visite di controllo | [Preventivi, fatture, visite di controllo e sistema](#lezione-impostazioni-documenti) |
 | Copilot | modalità (spento, amministrativo, clinico) e istruzioni | [Copilot e AI](#lezione-impostazioni-ai) |
@@ -296,6 +298,75 @@ La segreteria vede sempre tutti i pazienti, ma non la cartella clinica. È una s
 
 Come **Amministratore**, apri **Impostazioni → Agenda**, porta lo slot a **30 minuti** e salva. Apri **+ Appuntamento** e guarda l'elenco degli orari. Poi riporta lo slot a 15 minuti.
 
+<a id="lezione-verifica-due-passaggi"></a>
+
+## 1.6 Verifica in due passaggi
+
+*La password più un codice sul telefono: attivarla, entrare, codici di recupero, telefono perso e regole dello studio.*
+
+Per entrare servono due cose: la password e un codice sul tuo telefono. Così chi scopre la password non vede le cartelle dei pazienti.
+
+**Per:** tutti; le regole le decide il titolare.
+
+#### Che cosa ti serve
+
+Un'**app dei codici** sul telefono, gratuita: per esempio Google Authenticator o Microsoft Authenticator. Ogni 30 secondi mostra un codice nuovo di 6 cifre. Funziona anche senza rete e non chiede il numero di telefono.
+
+Negli studi veri la verifica è **obbligatoria di partenza**. Dal tuo primo accesso hai **7 giorni** per attivarla (il titolare può cambiarli): finché durano, dopo la password leggi quanti ne restano e puoi scegliere **Più tardi**. Finiti i giorni non si entra senza averla attivata.
+
+#### Attivarla
+
+1. Dopo l'accesso premi **Attiva adesso**. Puoi farlo anche dal menu del tuo nome, in alto a destra, con **Verifica in due passaggi**: per sicurezza si può solo nei primi 10 minuti dopo l'accesso, poi ti chiede di uscire e rientrare.
+2. Nell'app dei codici premi **+** e inquadra il disegno (codice QR) che vedi sullo schermo. Se lavori dal telefono premi **Apri nell'app**, oppure copia la chiave e incollala nell'app.
+3. Scrivi le **6 cifre** che compaiono nell'app e premi **Continua**.
+4. Compaiono **8 codici di recupero**: stampali o scaricali. Servono per entrare se perdi il telefono, ognuno vale una volta sola e **non li vedrai più**. Tienili lontano dal PC dello studio.
+
+Se lavori in due studi diversi la attivi in ognuno: nell'app vedi due righe, con il nome dello studio. Se lavori in più sedi dello stesso studio basta una volta.
+
+#### Entrare ogni giorno
+
+1. Scrivi e-mail e password.
+2. Scrivi le 6 cifre che vedi nell'app e premi **Entra**.
+
+Con **Ricorda questo dispositivo** il codice non viene più chiesto su quel computer per un periodo: di partenza 30 giorni per medici e igienisti, 90 per segreteria e assistenti. Vale solo per te: chi usa lo stesso PC scrive il suo codice. Il titolare e gli amministratori lo scrivono a ogni accesso.
+
+Durante la giornata non cambia niente: lo schermo bloccato si riapre con il **PIN**. Dopo 5 tentativi sbagliati si rientra con la password e con il codice.
+
+#### Se qualcosa va storto
+
+- **Non hai il telefono con te.** Premi **Non ho il telefono** e scrivi uno dei codici di recupero. Ti arriva un'e-mail che lo dice.
+- **Hai cambiato telefono.** Dal menu del tuo nome apri **Verifica in due passaggi** e premi **Cambia telefono**: serve ancora un codice del telefono vecchio o un codice di recupero. Gli altri dispositivi su cui eri entrato si chiudono.
+- **Non hai né il telefono né i codici.** Il titolare azzera la tua verifica e ti dà, di persona o per telefono, un **codice di attivazione** valido 24 ore. Al prossimo accesso lo scrivi e colleghi il telefono nuovo.
+- **Sei il titolare e non hai né il telefono né i codici.** Scrivi all'assistenza: ti telefoniamo al numero scritto nel contratto e controlliamo un documento.
+- **Il codice è sempre sbagliato.** Controlla che data e ora del telefono siano automatiche. Dopo 5 errori si riparte dalla password; dopo 10 in un quarto d'ora bisogna aspettare 15 minuti. Se sono 10 di seguito ti arriva anche un'e-mail: se non sei stato tu, cambia la password.
+- **Ricevi un'e-mail e non sei stato tu.** Cambia subito la password e avvisa il titolare.
+
+#### Password dimenticata
+
+Il codice temporaneo che arriva per e-mail sostituisce solo la password: se hai attivato la verifica servono anche le 6 cifre dell'app. Vedi [Accesso e password](MANUALE_UTENTE.md#lezione-accesso-e-password).
+
+#### Le regole dello studio (titolare)
+
+In **Impostazioni → Sistema → Sicurezza** il titolare sceglie, per tutte le sedi:
+
+- se la verifica è **obbligatoria** o **a scelta di ognuno**, per *Medici e igienisti* e per *Segreteria e assistenti*. Per il titolare e gli amministratori è sempre obbligatoria;
+- per quanti giorni si può **ricordare un dispositivo**;
+- quanti **giorni** ci sono per attivarla.
+
+Togliere l'obbligo, o allungare i giorni, chiede il codice del titolare e resta scritto nel registro. Chi ha già attivato la verifica la tiene. Sotto le regole vedi **chi l'ha attivata** e a chi restano giorni.
+
+Per un collaboratore rimasto senza telefono apri **Impostazioni → Professionisti**, seleziona la persona e premi **Azzera verifica**. Detta il codice a voce, mai per e-mail: chi le ha rubato la password potrebbe leggere anche quella.
+
+**Cambiare l'e-mail di una persona** (o la tua) chiede il tuo codice, perché da lì passa «Password dimenticata?». Se quella persona aveva attivato la verifica, la riattiva al primo accesso con il nuovo indirizzo; per cambiargliela devi avere attivato la tua.
+
+#### Nello studio di prova
+
+La verifica è facoltativa: nessun invito e nessuna scadenza. Le regole si vedono ma non si cambiano. Nella demo pubblica condivisa non c'è.
+
+#### Prova nel programma
+
+Installa un'app dei codici sul telefono, poi dal menu del tuo nome apri **Verifica in due passaggi** e attivala. Esci e rientra: dopo la password ti chiede le 6 cifre.
+
 <a id="lezione-prestazioni-listino"></a>
 
 ## 7.5 Prestazioni e listino
@@ -403,7 +474,9 @@ La scheda **Sistema → File e spazio** compare solo al titolare:
 
 #### Sicurezza
 
-La scheda **Sicurezza** compare solo al titolare. Ogni volta che qualcuno apre o modifica dati clinici, il programma lo scrive nel **registro degli accessi**: non si cancella e non si modifica. Qui lo tieni d'occhio:
+La scheda **Sicurezza** compare solo al titolare. In cima c'è la **Verifica in due passaggi**: chi la deve usare, per quanto si ricorda un dispositivo e chi l'ha già attivata, per tutte le sedi ([lezione](#lezione-verifica-due-passaggi)).
+
+Ogni volta che qualcuno apre o modifica dati clinici, il programma lo scrive nel **registro degli accessi**: non si cancella e non si modifica. Qui lo tieni d'occhio:
 
 - **Soglie degli avvisi** — il registro segnala i comportamenti anomali. Le soglie valgono per la sede e ogni modifica viene a sua volta registrata. Sono tre voci:
   - **Pazienti aperti (5-500)** in una **Finestra in minuti (1-240)**;
@@ -1203,7 +1276,7 @@ La segreteria organizza lo studio, non legge la cartella clinica.
 - **Stati dell'appuntamento**: puoi segnare *Presente*, ma non portare un appuntamento a *In corso* o *Completato*, e non puoi nemmeno toglierlo da questi stati: lo fa il medico in seduta.
 - **Avanzamento**: vedi il conteggio, per esempio *2/4 eseguite*, ma non lo segni tu.
 
-Nell'ambiente di prova scegliere *Segreteria* cambia l'interfaccia, non i permessi: [Medico, segreteria o amministratore](MANUALE_UTENTE.md#lezione-punto-di-vista).
+Nell'ambiente di prova, scegliendo *Segreteria* valgono anche i suoi permessi: niente cartella clinica né radiografie. Lo spiega [Medico, segreteria o amministratore](MANUALE_UTENTE.md#lezione-punto-di-vista).
 
 L'**assistente alla poltrona** ha ancora meno: vede solo la seduta in corso, con le prestazioni previste, le allerte e gli esami. Può importare un esame e scattare una foto, che il dentista poi verifica. Le sue regole: [L'assistente alla poltrona](#lezione-assistente-poltrona).
 

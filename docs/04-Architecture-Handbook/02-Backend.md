@@ -219,6 +219,10 @@ Odontogramma e dashboard: `app.odontogram.removal-reason-required` (motivo obbli
 `app.odontogram.mixed-under-age-years` (dentatura mista, 0.18.0), `app.periodontal.implant-pocket-mm` e
 `app.periodontal.marker-stale-months` (segno «P», 0.18.0), `app.dashboard.stale-estimate-days` (preventivi fermi, 0.16.0).
 
+Verifica in due passaggi (#73, 0.25.0): `app.second-factor.*` (interruttore `enabled`, durate, tentativi, avvisi) e il
+limite `app.rate-limit.second-factor-per-5min`. Le regole di ogni account si scelgono in Impostazioni. La logica è nel
+package `service/secondfactor`; vedi [07-Security §1](07-Security.md#1-autenticazione-jwt).
+
 Accesso d'urgenza (#181, 0.21.0): `app.emergency-access.min-hours` e `app.emergency-access.max-searches-per-hour`.
 Immagini DICOM (#228 F, 0.23.0): `app.documents.dicom.viewer-enabled`. Gateway AI (0.23.1): `app.llm-gateway.timeout` e
 `app.llm-gateway.retry.*`, che sostituiscono le proprietà dei tentativi di Spring AI.

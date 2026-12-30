@@ -1,10 +1,10 @@
 {
   "_nota": "Ultimo commit documentato per ogni sottoprogetto. Lo aggiorna solo doc-sync, nella stessa PR che documenta il delta.",
   "dentalcare-core": {
-    "commit": "ffed9c67ac5e57e8720ec8725d3b5745eb6bbfec",
-    "versione": "0.24.0",
+    "commit": "e12e5b0fc392f1c733ef3e614e66926756e39e83",
+    "versione": "0.25.0",
     "documentato_il": "2026-12-30",
-    "nota": "0.24.0 (13 commit): risposta dell'Academy in una finestra #240, Giulia al telefono #238, #239. Manuale rigenerato"
+    "nota": "0.25.0 (20 commit): verifica in due passaggi #73. Manuale rigenerato"
   },
   "dentalcare-clinical-knowledge": {
     "commit": "c011835e6208fc4564a9461613e96c9a76abd921",

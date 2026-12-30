@@ -84,6 +84,11 @@ Durata, pulizia, tetti giornalieri e limiti per IP hanno default nel codice
 (`app.demo-workspace.*`, `app.rate-limit.*`). Il backend deve vedere l'IP vero del client:
 nginx inoltra `X-Forwarded-For`, che il backend legge solo se arriva dal proxy interno.
 
+### Verifica in due passaggi (#73, 0.25.0)
+Prima del rilascio: orologio del server sincronizzato (NTP), posta in uscita configurata e una copia di
+`app.encryption.master-key` fuori dal server (se si perde, tutti devono riattivare la verifica). Tabelle e colonne
+nascono all'avvio. Tornando alla 0.24.0 si entra con la sola password e le quattro tabelle nuove vanno svuotate.
+
 ## 4. Creazione database
 
 ```bash

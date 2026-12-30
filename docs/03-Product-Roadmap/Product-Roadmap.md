@@ -233,8 +233,8 @@ ambiente di prova e Academy come manuale ufficiale (#69, #70, #85), fatturazione
 PDF via e-mail (#50-#53, #63, #101, #102), agenda con slot, presenze, poltrone e stati automatici (#90, #99,
 #108, #115), avvisi ai pazienti per e-mail e WhatsApp manuale (#111), LLM Gateway (#74), Giulia centralizzata
 in collaudo (#100, #109), cliniche gestite dal titolare (#117). Da fare per il Gate 1: audit trail clinico,
-finalizzazione e addendum, consensi, MFA (#73), export art. 15, integrità dei documenti, Copilot clinico spento
-(#114), pacchetto privacy con il DPO.
+finalizzazione e addendum, consensi, export art. 15, integrità dei documenti, Copilot clinico spento
+(#114), pacchetto privacy con il DPO. La MFA (#73) è ✅ in collaudo dal 30/12/2026 (0.25.0).
 
 | Periodo | Milestone |
 |---|---|
@@ -285,7 +285,7 @@ finalizzazione e addendum, consensi, MFA (#73), export art. 15, integrità dei d
 - [ ] Giulia centralizzata in produzione (#100: in collaudo)
 - [ ] Consensi versionati
 - [ ] Odontogramma temporale (storia, non snapshot)
-- [ ] MFA
+- [x] MFA (verifica in due passaggi, #73; in collaudo)
 - [ ] Export paziente art. 15
 - [ ] Modulo radiologico attivabile/disattivabile per tenant
 - [ ] Restore testato

@@ -10,7 +10,8 @@
    - [1.3 La dashboard](#lezione-dashboard)
    - [1.4 Medico, segreteria o amministratore](#lezione-punto-di-vista)
    - [1.5 Accesso e password](#lezione-accesso-e-password)
-   - [1.6 Blocco dello schermo e PIN](#lezione-blocco-schermo-pin)
+   - [1.6 Verifica in due passaggi](#lezione-verifica-due-passaggi)
+   - [1.7 Blocco dello schermo e PIN](#lezione-blocco-schermo-pin)
 2. [Percorsi di lavoro](#modulo-percorsi) — Le tappe per ruolo, dalle basi ai casi particolari: da qui si sceglie cosa studiare.
    - [2.1 Percorso della segreteria](#lezione-percorso-segreteria)
    - [2.2 Percorso del medico](#lezione-percorso-medico)
@@ -96,7 +97,7 @@ L'Academy è il **manuale del corso**: ogni lezione spiega una funzione o un cas
 1. Leggi le lezioni di **Primi passi** (questa e le tre successive): bastano dieci minuti.
 2. Scegli il **percorso** del tuo ruolo: [segreteria](#lezione-percorso-segreteria), [medico](#lezione-percorso-medico), [igienista](#lezione-percorso-igienista) o [titolare dello studio](#lezione-percorso-titolare).
 3. Ogni lezione finisce con **Prova ora**, che ti porta nel punto esatto dell'applicazione di cui parla.
-4. Hai un dubbio? Sul computer, a destra di ogni lezione, c'è **Chiedi all'Academy**: cerca nel manuale e cita le lezioni da cui prende la risposta. Sotto la risposta, **Apri in una finestra** la tiene aperta mentre provi.
+4. Hai un dubbio? Sul computer, a destra di ogni lezione, c'è la chat **Chiedi all'Academy**: cerca nel manuale e cita le lezioni da cui prende la risposta. Sotto la risposta, **Apri in una finestra** la tiene aperta mentre provi.
 
 #### Cosa puoi fare nell'ambiente di prova
 
@@ -309,13 +310,15 @@ Come si entra, come si cambia la password e cosa fare se la si dimentica.
 
 Se la stessa e-mail appartiene a più studi o sedi, dopo la password scegli **dove vuoi accedere**.
 
+Negli studi veri, oltre alla password serve un codice sul telefono: hai qualche giorno per attivarlo. Lo spiega [Verifica in due passaggi](#lezione-verifica-due-passaggi).
+
 Negli studi veri il **titolare**, al primo accesso, risponde anche, una volta sola, alla domanda **Sei anche un professionista?** (per gli account già attivi: al primo accesso dopo l'aggiornamento). La spiega il [percorso del titolare](#lezione-percorso-titolare).
 
 #### Password dimenticata
 
 1. Nella pagina di accesso premi **Password dimenticata?** e scrivi la tua e-mail.
 2. Ricevi un **codice temporaneo**, valido **30 minuti**. Se l'e-mail non arriva, guarda anche nella posta indesiderata.
-3. Entra scrivendo il codice al posto della password: il programma ti chiede subito di sceglierne una nuova.
+3. Entra scrivendo il codice al posto della password: il programma ti chiede subito di sceglierne una nuova. Se hai attivato la **verifica in due passaggi**, prima ti chiede anche le 6 cifre dell'app.
 
 #### Casi particolari
 
@@ -333,9 +336,78 @@ Negli studi veri il **titolare**, al primo accesso, risponde anche, una volta so
 
 Esci dal programma (dal tuo nome in alto a destra) e prova **Password dimenticata?** con il tuo indirizzo. Rientra pure con la tua password: resta valida.
 
+<a id="lezione-verifica-due-passaggi"></a>
+
+### 1.6 Verifica in due passaggi
+
+*La password più un codice sul telefono: attivarla, entrare, codici di recupero, telefono perso e regole dello studio.*
+
+Per entrare servono due cose: la password e un codice sul tuo telefono. Così chi scopre la password non vede le cartelle dei pazienti.
+
+**Per:** tutti; le regole le decide il titolare.
+
+#### Che cosa ti serve
+
+Un'**app dei codici** sul telefono, gratuita: per esempio Google Authenticator o Microsoft Authenticator. Ogni 30 secondi mostra un codice nuovo di 6 cifre. Funziona anche senza rete e non chiede il numero di telefono.
+
+Negli studi veri la verifica è **obbligatoria di partenza**. Dal tuo primo accesso hai **7 giorni** per attivarla (il titolare può cambiarli): finché durano, dopo la password leggi quanti ne restano e puoi scegliere **Più tardi**. Finiti i giorni non si entra senza averla attivata.
+
+#### Attivarla
+
+1. Dopo l'accesso premi **Attiva adesso**. Puoi farlo anche dal menu del tuo nome, in alto a destra, con **Verifica in due passaggi**: per sicurezza si può solo nei primi 10 minuti dopo l'accesso, poi ti chiede di uscire e rientrare.
+2. Nell'app dei codici premi **+** e inquadra il disegno (codice QR) che vedi sullo schermo. Se lavori dal telefono premi **Apri nell'app**, oppure copia la chiave e incollala nell'app.
+3. Scrivi le **6 cifre** che compaiono nell'app e premi **Continua**.
+4. Compaiono **8 codici di recupero**: stampali o scaricali. Servono per entrare se perdi il telefono, ognuno vale una volta sola e **non li vedrai più**. Tienili lontano dal PC dello studio.
+
+Se lavori in due studi diversi la attivi in ognuno: nell'app vedi due righe, con il nome dello studio. Se lavori in più sedi dello stesso studio basta una volta.
+
+#### Entrare ogni giorno
+
+1. Scrivi e-mail e password.
+2. Scrivi le 6 cifre che vedi nell'app e premi **Entra**.
+
+Con **Ricorda questo dispositivo** il codice non viene più chiesto su quel computer per un periodo: di partenza 30 giorni per medici e igienisti, 90 per segreteria e assistenti. Vale solo per te: chi usa lo stesso PC scrive il suo codice. Il titolare e gli amministratori lo scrivono a ogni accesso.
+
+Durante la giornata non cambia niente: lo schermo bloccato si riapre con il **PIN**. Dopo 5 tentativi sbagliati si rientra con la password e con il codice.
+
+#### Se qualcosa va storto
+
+- **Non hai il telefono con te.** Premi **Non ho il telefono** e scrivi uno dei codici di recupero. Ti arriva un'e-mail che lo dice.
+- **Hai cambiato telefono.** Dal menu del tuo nome apri **Verifica in due passaggi** e premi **Cambia telefono**: serve ancora un codice del telefono vecchio o un codice di recupero. Gli altri dispositivi su cui eri entrato si chiudono.
+- **Non hai né il telefono né i codici.** Il titolare azzera la tua verifica e ti dà, di persona o per telefono, un **codice di attivazione** valido 24 ore. Al prossimo accesso lo scrivi e colleghi il telefono nuovo.
+- **Sei il titolare e non hai né il telefono né i codici.** Scrivi all'assistenza: ti telefoniamo al numero scritto nel contratto e controlliamo un documento.
+- **Il codice è sempre sbagliato.** Controlla che data e ora del telefono siano automatiche. Dopo 5 errori si riparte dalla password; dopo 10 in un quarto d'ora bisogna aspettare 15 minuti. Se sono 10 di seguito ti arriva anche un'e-mail: se non sei stato tu, cambia la password.
+- **Ricevi un'e-mail e non sei stato tu.** Cambia subito la password e avvisa il titolare.
+
+#### Password dimenticata
+
+Il codice temporaneo che arriva per e-mail sostituisce solo la password: se hai attivato la verifica servono anche le 6 cifre dell'app. Vedi [Accesso e password](#lezione-accesso-e-password).
+
+#### Le regole dello studio (titolare)
+
+In **Impostazioni → Sistema → Sicurezza** il titolare sceglie, per tutte le sedi:
+
+- se la verifica è **obbligatoria** o **a scelta di ognuno**, per *Medici e igienisti* e per *Segreteria e assistenti*. Per il titolare e gli amministratori è sempre obbligatoria;
+- per quanti giorni si può **ricordare un dispositivo**;
+- quanti **giorni** ci sono per attivarla.
+
+Togliere l'obbligo, o allungare i giorni, chiede il codice del titolare e resta scritto nel registro. Chi ha già attivato la verifica la tiene. Sotto le regole vedi **chi l'ha attivata** e a chi restano giorni.
+
+Per un collaboratore rimasto senza telefono apri **Impostazioni → Professionisti**, seleziona la persona e premi **Azzera verifica**. Detta il codice a voce, mai per e-mail: chi le ha rubato la password potrebbe leggere anche quella.
+
+**Cambiare l'e-mail di una persona** (o la tua) chiede il tuo codice, perché da lì passa «Password dimenticata?». Se quella persona aveva attivato la verifica, la riattiva al primo accesso con il nuovo indirizzo; per cambiargliela devi avere attivato la tua.
+
+#### Nello studio di prova
+
+La verifica è facoltativa: nessun invito e nessuna scadenza. Le regole si vedono ma non si cambiano. Nella demo pubblica condivisa non c'è.
+
+#### Prova nel programma
+
+Installa un'app dei codici sul telefono, poi dal menu del tuo nome apri **Verifica in due passaggi** e attivala. Esci e rientra: dopo la password ti chiede le 6 cifre.
+
 <a id="lezione-blocco-schermo-pin"></a>
 
-### 1.6 Blocco dello schermo e PIN
+### 1.7 Blocco dello schermo e PIN
 
 *Perché lo schermo si blocca, il PIN di 4 cifre, «Blocca ora», sessione di una giornata e impostazioni per ruolo.*
 
@@ -360,7 +432,7 @@ Se per il tuo ruolo il blocco è su *Mai*, il PIN non serve e non viene chiesto.
 1. Scrivi le 4 cifre del **PIN**: lo sblocco parte da solo all'ultima cifra.
 2. Se non lo ricordi, scegli **Usa la password** e scrivi la password dell'account.
 
-Se il PIN è sbagliato il programma dice quanti tentativi restano. Dopo **5 tentativi sbagliati (PIN o password)** la sessione si chiude e devi accedere di nuovo con la password. **Esci**, nella schermata di blocco, chiude la sessione subito.
+Se il PIN è sbagliato il programma dice quanti tentativi restano. Dopo **5 tentativi sbagliati (PIN o password)** la sessione si chiude e devi accedere di nuovo con la password e, se hai attivato la [verifica in due passaggi](#lezione-verifica-due-passaggi), con il codice dell'app. **Esci**, nella schermata di blocco, chiude la sessione subito.
 
 #### Bloccare quando vuoi
 
@@ -384,7 +456,7 @@ In **Impostazioni → Sistema → Blocco dello schermo** si scelgono i minuti pe
 
 - **Mai** serve per il PC della poltrona, dove il medico ha le mani occupate. Vale per tutto il ruolo, non per la sola postazione: chi lo sceglie decide che nessuno di quel ruolo avrà il blocco automatico, neppure su un portatile in sala d'attesa. Usalo con giudizio: la responsabilità di quel PC è della clinica.
 - **Azzera PIN**: se un collega dimentica il PIN, in **Impostazioni → Professionisti** seleziona il professionista e premi **Azzera PIN**. Alla volta successiva sceglierà un PIN nuovo.
-- **Esci da tutti i dispositivi**: dal menu del tuo nome, chiude le tue sessioni su tutti i computer e tablet. Utile se hai dimenticato aperto un PC altrove. Le altre postazioni escono al primo rinnovo, entro qualche minuto. Se invece pensi che qualcuno conosca la tua password, **cambia la password**: chiude già le altre sessioni, e chi la conosceva non può più rientrare.
+- **Esci da tutti i dispositivi**: dal menu del tuo nome, chiude le tue sessioni su tutti i computer e tablet, e nessun dispositivo resta ricordato per la verifica in due passaggi. Utile se hai dimenticato aperto un PC altrove. Le altre postazioni escono al primo rinnovo, entro qualche minuto. Se invece pensi che qualcuno conosca la tua password, **cambia la password**: chiude già le altre sessioni, e chi la conosceva non può più rientrare.
 
 #### Casi particolari
 
@@ -460,7 +532,7 @@ La segreteria organizza lo studio, non legge la cartella clinica.
 - **Stati dell'appuntamento**: puoi segnare *Presente*, ma non portare un appuntamento a *In corso* o *Completato*, e non puoi nemmeno toglierlo da questi stati: lo fa il medico in seduta.
 - **Avanzamento**: vedi il conteggio, per esempio *2/4 eseguite*, ma non lo segni tu.
 
-Nell'ambiente di prova scegliere *Segreteria* cambia l'interfaccia, non i permessi: [Medico, segreteria o amministratore](#lezione-punto-di-vista).
+Nell'ambiente di prova, scegliendo *Segreteria* valgono anche i suoi permessi: niente cartella clinica né radiografie. Lo spiega [Medico, segreteria o amministratore](#lezione-punto-di-vista).
 
 L'**assistente alla poltrona** ha ancora meno: vede solo la seduta in corso, con le prestazioni previste, le allerte e gli esami. Può importare un esame e scattare una foto, che il dentista poi verifica. Le sue regole: [L'assistente alla poltrona](#lezione-assistente-poltrona).
 
@@ -610,6 +682,7 @@ Finché non hai risposto, la cartella clinica resta chiusa. Nella demo e nell'am
 | Professionisti | medici, igienisti, segreteria, con ruolo e dati di fatturazione | [Clinica e professionisti](#lezione-impostazioni-studio) |
 | Assistenti | con quali medici e igienisti lavora ognuna: finché non lo indichi, con la visibilità «per medico» non vede nessuna seduta | [L'assistente alla poltrona](#lezione-assistente-poltrona) |
 | Agenda | orario di lavoro, giorni, durata dello slot, visibilità dei pazienti | [Agenda e visibilità](#lezione-impostazioni-agenda) |
+| Verifica in due passaggi | attiva la tua, poi decidi le regole per il personale | [Verifica in due passaggi](#lezione-verifica-due-passaggi) |
 | Listino | prestazioni, prezzi, durate, effetto sul dente | [Prestazioni e listino](#lezione-prestazioni-listino) |
 | Documenti | validità dei preventivi, IVA, pagamenti, visite di controllo | [Preventivi, fatture, visite di controllo e sistema](#lezione-impostazioni-documenti) |
 | Copilot | modalità (spento, amministrativo, clinico) e istruzioni | [Copilot e AI](#lezione-impostazioni-ai) |
@@ -3448,7 +3521,9 @@ La scheda **Sistema → File e spazio** compare solo al titolare:
 
 #### Sicurezza
 
-La scheda **Sicurezza** compare solo al titolare. Ogni volta che qualcuno apre o modifica dati clinici, il programma lo scrive nel **registro degli accessi**: non si cancella e non si modifica. Qui lo tieni d'occhio:
+La scheda **Sicurezza** compare solo al titolare. In cima c'è la **Verifica in due passaggi**: chi la deve usare, per quanto si ricorda un dispositivo e chi l'ha già attivata, per tutte le sedi ([lezione](#lezione-verifica-due-passaggi)).
+
+Ogni volta che qualcuno apre o modifica dati clinici, il programma lo scrive nel **registro degli accessi**: non si cancella e non si modifica. Qui lo tieni d'occhio:
 
 - **Soglie degli avvisi** — il registro segnala i comportamenti anomali. Le soglie valgono per la sede e ogni modifica viene a sua volta registrata. Sono tre voci:
   - **Pazienti aperti (5-500)** in una **Finestra in minuti (1-240)**;

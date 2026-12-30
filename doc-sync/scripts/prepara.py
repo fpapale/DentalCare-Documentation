@@ -17,6 +17,7 @@ import json
 import os
 import subprocess
 import sys
+import urllib.error
 import urllib.request
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
@@ -75,7 +76,15 @@ def main():
         if SOLO and nome != SOLO:
             continue
         repo, ramo = cfg['repo'], cfg['ramo']
-        testa = api(f'repos/{repo}/commits/{ramo}')
+        try:
+            testa = api(f'repos/{repo}/commits/{ramo}')
+        except urllib.error.HTTPError as e:
+            # Un repo che il token non vede ancora non deve fermare tutti gli altri.
+            if SOLO or e.code not in (403, 404):
+                raise
+            print(f'::warning::{nome}: il token non legge il repo ({e.code}), sottoprogetto saltato. '
+                  'Aggiungilo a DOCS_SYNC_TOKEN (doc-sync/README.md).')
+            continue
         a = testa['sha']
         da = (DA_FORZATO if SOLO else '') or (STATO.get(nome) or {}).get('commit')
         if da == a:

@@ -106,6 +106,36 @@
         "docs/04-Architecture-Handbook/02-Backend.md",
         "docs/04-Architecture-Handbook/09-Deployment.md"
       ]
+    },
+    "dentalcare-oraint": {
+      "repo": "fpapale/dentalcare-oraint",
+      "ramo": "staging",
+      "nome": "OraInt, data warehouse e indicatori di Oravelys",
+      "rilascio": "push su staging: Notifica alla documentazione, .github/workflows/notifica-documentazione.yml (oggi solo ambiente di sviluppo)",
+      "fonti_di_verita": [
+        "README.md",
+        "indicatori/formule.md",
+        "report/01_report.sql",
+        "hop/INSTALLAZIONE.md"
+      ],
+      "manuale_generato": false,
+      "sezioni_consolidate": [
+        "docs/03-Product-Roadmap",
+        "docs/04-Architecture-Handbook/02-Backend.md",
+        "docs/06-Compliance"
+      ]
+    },
+    "dentalcare-lab": {
+      "repo": "fpapale/dentalcare-lab",
+      "ramo": "main",
+      "nome": "Oravelys Lab, applicazione per laboratori odontotecnici (in progettazione)",
+      "rilascio": "push su main: Notifica alla documentazione, .github/workflows/notifica-documentazione.yml (non esiste ancora codice del prodotto)",
+      "fonti_di_verita": [
+        "README.md"
+      ],
+      "riservato": "Progetto non annunciato nei dettagli. Nel repo pubblico vanno solo scopo, stato e principi generali della scheda. Mai strategia, prezzi, concorrenti, requisiti, date, pilota, interviste, contatti con laboratori, mockup, logo, né il contenuto di docs/ e allineamento/, finché il committente non lo chiede.",
+      "manuale_generato": false,
+      "sezioni_consolidate": []
     }
   },
   "grafo_codice": {

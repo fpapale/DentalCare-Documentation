@@ -150,7 +150,9 @@ DentalCare non può. Al termine di Release 1.x, sì.
   Aggiornamenti: creazione della prova in ~30 secondi (#84); il titolare della prova può fare da amministratore
   (#87, DPIA D-20) ma non creare account né cliniche (#117); Giulia nella prova con un limite di prenotazioni e
   spostamenti (5, impostabile), comunicato in Dashboard, nell'e-mail di benvenuto e da Giulia (#109). I manuali
-  utente in `05-Manuale-Utente` si generano dalle lezioni (`tools/genera_manuale.py`).
+  utente in `05-Manuale-Utente` si generano dalle lezioni (`tools/genera_manuale.py`). Nella chat
+  «Chiedi all'Academy» una risposta si apre in una finestra a parte, da leggere mentre si prova
+  l'applicazione — ✅ **in collaudo (#240, 0.24.0)**.
 
 ### Integrità dei documenti
 - **Cifratura dei documenti** per account — ✅ **in collaudo (#78, 0.20.0)**.

@@ -1,10 +1,10 @@
 {
   "_nota": "Ultimo commit documentato per ogni sottoprogetto. Lo aggiorna solo doc-sync, nella stessa PR che documenta il delta.",
   "dentalcare-core": {
-    "commit": "5efd23ae35853e90f54f1a36f0c9beddc2fc42e7",
-    "versione": "0.23.4",
+    "commit": "ffed9c67ac5e57e8720ec8725d3b5745eb6bbfec",
+    "versione": "0.24.0",
     "documentato_il": "2026-12-30",
-    "nota": "0.21.0-0.23.4 (119 commit): confine per medico #181, Andamento dello studio #142, immagini DICOM #228 F, Spring Boot 4.2 #231, Giulia al telefono #235, #234, #236, #237. Manuale rigenerato"
+    "nota": "0.24.0 (13 commit): risposta dell'Academy in una finestra #240, Giulia al telefono #238, #239. Manuale rigenerato"
   },
   "dentalcare-clinical-knowledge": {
     "commit": "48802b3117bff33f97c43deb0d116a72ffb9ee36",

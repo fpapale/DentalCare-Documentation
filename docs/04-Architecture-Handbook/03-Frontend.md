@@ -61,7 +61,11 @@ Componenti condivisi introdotti di recente:
   clinici risolve subito `true`;
 - `features/pazienti/episodi-tab/` (#67): tab «Storico episodi», nascosto alla segreteria;
 - `features/academy/` (#69): home, lezione (markdown renderizzato con `marked` e sanitizzato da
-  Angular, video con ripresa dal punto lasciato) ed editor delle lezioni con anteprima.
+  Angular, video con ripresa dal punto lasciato) ed editor delle lezioni con anteprima. Dalla 0.24.0 (#240,
+  ✅ in collaudo) una risposta di «Chiedi all'Academy» si apre in una finestra senza menu (pagina
+  `/academy/risposta`, con accesso e blocco dello schermo come il resto dell'Academy). I dati stanno nel
+  `sessionStorage` di quella finestra, non in `localStorage`: la domanda è testo libero, e così la copia sparisce
+  chiudendo la finestra; con un altro utente si cancella.
 - `shared/components/patient-notice-prompt/` + `core/services/appointment-notice.service.ts` (#111): finestra
   «Avvisa il paziente», montata una volta nella shell come il prompt degli episodi; la aprono il nuovo appuntamento,
   la scheda paziente (spostamento, cancellazione), i pulsanti nelle risposte del Copilot e l'elenco «Da avvisare»

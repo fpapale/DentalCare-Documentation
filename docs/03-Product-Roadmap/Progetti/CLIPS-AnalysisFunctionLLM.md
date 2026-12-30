@@ -80,6 +80,7 @@ flowchart LR
 
 - Il backend chiama DCK tramite `CkmClient`, con un **utente di servizio** limitato alla fonte **`Guida_DentalCare_Pro`**, in modalità «Caso complesso» e con tono discorsivo. Il token resta nel backend: il browser non lo vede mai.
 - La lezione che l'utente sta leggendo si aggiunge alla domanda come contesto. Non cambia la fonte.
+- Dalla 0.24.0 di Oravelys (#240, ✅ in collaudo) la risposta si può aprire in una finestra a parte, con domanda e lezioni citate, per leggerla mentre si prova l'applicazione. Il servizio non cambia.
 - Il token si tiene in cache per un tempo configurabile; se il servizio lo rifiuta, il client rifà il login una sola volta.
 - L'integrazione è **spenta di default** (`app.ckm.enabled=false`). Si accende negli ambienti di collaudo e di prova. Se il servizio o i suoi modelli non rispondono, l'utente vede un messaggio di servizio non disponibile e l'Academy resta consultabile.
 - Anche il servizio della documentazione può chiamarlo, con il tool MCP `ask_academy`, sulla stessa fonte e con lo stesso utente di servizio. Anche questo è spento di default.

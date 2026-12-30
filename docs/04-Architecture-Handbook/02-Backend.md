@@ -179,6 +179,8 @@ le risposte di errore nel contratto `{ code, message, fieldErrors? }`:
 - **[OraInt](../07-Sottoprogetti/dentalcare-oraint/README.md)** (#142, 0.22.0, ✅ in collaudo con dati di esempio): il backend legge in sola lettura i totali per «Andamento
   dello studio». L'account viene dal contesto del server; escono solo totali, senza pazienti. Se il collegamento non è
   configurato, un account vero non vede la voce; demo e prove ricevono dati inventati, con un'etichetta.
+  In OraInt c'è anche il primo calcolo di previsione (ore di poltrona delle prossime quattro settimane, 🔨 solo
+  sviluppo), in un report riservato al titolare che in Oravelys non si vede ancora.
 - **SSE**: streaming eventi (suggerimenti copilot, analisi documenti,
   eventi agenda) via `SseEmitterRegistry`.
 

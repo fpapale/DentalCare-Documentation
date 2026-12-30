@@ -1,16 +1,16 @@
 {
   "_nota": "Ultimo commit documentato per ogni sottoprogetto. Lo aggiorna solo doc-sync, nella stessa PR che documenta il delta.",
   "dentalcare-core": {
-    "commit": "5efd23ae35853e90f54f1a36f0c9beddc2fc42e7",
-    "versione": "0.23.4",
+    "commit": "ffed9c67ac5e57e8720ec8725d3b5745eb6bbfec",
+    "versione": "0.24.0",
     "documentato_il": "2026-12-30",
-    "nota": "0.21.0-0.23.4 (119 commit): confine per medico #181, Andamento dello studio #142, immagini DICOM #228 F, Spring Boot 4.2 #231, Giulia al telefono #235, #234, #236, #237. Manuale rigenerato"
+    "nota": "0.24.0 (13 commit): risposta dell'Academy in una finestra #240, Giulia al telefono #238, #239. Manuale rigenerato"
   },
   "dentalcare-clinical-knowledge": {
-    "commit": "48802b3117bff33f97c43deb0d116a72ffb9ee36",
+    "commit": "c011835e6208fc4564a9461613e96c9a76abd921",
     "versione": null,
     "documentato_il": "2026-12-30",
-    "nota": "1 commit: lezioni di Guida_DentalCare_Pro allineate a Oravelys 0.23.0, nessuna modifica del servizio"
+    "nota": "1 commit: lezioni di Guida_DentalCare_Pro allineate a Oravelys 0.24.0, nessuna modifica del servizio"
   },
   "dentalcare-theme": {
     "commit": "5aee39b042a4fe0f714c69b348864dce749035bb",
@@ -37,15 +37,15 @@
     "nota": "1 commit: Spring Boot 4.2.1, contratto e calcolo invariati"
   },
   "dentalcare-oraint": {
-    "commit": "2ff4b59606f7316dbe649568d93d9fb8b653edac",
+    "commit": "211548d3081e911a0ab33e217a128a428d89cc7b",
     "versione": null,
     "documentato_il": "2026-12-30",
-    "nota": "punto di partenza: scheda sullo stato attuale"
+    "nota": "3 commit: previsioni delle ore di poltrona (solo sviluppo)"
   },
   "dentalcare-lab": {
-    "commit": "51afcc43403d3bf6400747475404e98da5ab564e",
+    "commit": "c3dd6f63842932970409a84543c5bf338bc4c441",
     "versione": null,
     "documentato_il": "2026-12-30",
-    "nota": "punto di partenza: scheda essenziale, progetto in progettazione"
+    "nota": "6 commit: aggiornati commit e data"
   }
 }

@@ -96,6 +96,7 @@ L'Academy è il **manuale del corso**: ogni lezione spiega una funzione o un cas
 1. Leggi le lezioni di **Primi passi** (questa e le tre successive): bastano dieci minuti.
 2. Scegli il **percorso** del tuo ruolo: [segreteria](#lezione-percorso-segreteria), [medico](#lezione-percorso-medico), [igienista](#lezione-percorso-igienista) o [titolare dello studio](#lezione-percorso-titolare).
 3. Ogni lezione finisce con **Prova ora**, che ti porta nel punto esatto dell'applicazione di cui parla.
+4. Hai un dubbio? Sul computer, a destra di ogni lezione, c'è **Chiedi all'Academy**: cerca nel manuale e cita le lezioni da cui prende la risposta. Sotto la risposta, **Apri in una finestra** la tiene aperta mentre provi.
 
 #### Cosa puoi fare nell'ambiente di prova
 

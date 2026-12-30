@@ -97,7 +97,8 @@ DentalCare non può. Al termine di Release 1.x, sì.
   liberati, applicate solo con conferma umana; spenta per predefinito. Assenze, calcolo notturno, pannello e lista
   d'attesa dopo il go-live.
 - **Andamento dello studio** per il titolare — ✅ **in collaudo (#142, 0.22.0)** con dati di esempio in demo e prova; per gli
-  account veri serve il collegamento a OraInt.
+  account veri serve il collegamento a OraInt. La previsione delle ore di poltrona nelle prossime quattro settimane è
+  🔨 in lavorazione in OraInt (solo sviluppo) e in Oravelys non si vede ancora.
 - **Dashboard «Quadrante»** — ✅ **in collaudo (#219, 0.16.0)**, con la classica selezionabile.
 - **Calendario delle presenze** — ✅ **Fatta (dev, #99)**: fasce orarie e assenze per professionista; fuori presenza
   l'appuntamento è rifiutato con alternative (`422 PROVIDER_NOT_PRESENT`), anche da Copilot e Giulia.
@@ -149,7 +150,9 @@ DentalCare non può. Al termine di Release 1.x, sì.
   Aggiornamenti: creazione della prova in ~30 secondi (#84); il titolare della prova può fare da amministratore
   (#87, DPIA D-20) ma non creare account né cliniche (#117); Giulia nella prova con un limite di prenotazioni e
   spostamenti (5, impostabile), comunicato in Dashboard, nell'e-mail di benvenuto e da Giulia (#109). I manuali
-  utente in `05-Manuale-Utente` si generano dalle lezioni (`tools/genera_manuale.py`).
+  utente in `05-Manuale-Utente` si generano dalle lezioni (`tools/genera_manuale.py`). Nella chat
+  «Chiedi all'Academy» una risposta si apre in una finestra a parte, da leggere mentre si prova
+  l'applicazione — ✅ **in collaudo (#240, 0.24.0)**.
 
 ### Integrità dei documenti
 - **Cifratura dei documenti** per account — ✅ **in collaudo (#78, 0.20.0)**.

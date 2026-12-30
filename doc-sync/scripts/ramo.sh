@@ -12,7 +12,21 @@ if [ "$aperta" != "0" ] && git ls-remote --exit-code --heads origin "$RAMO_PR" >
   git fetch --quiet origin "$RAMO_PR"
   git checkout --quiet -B "$RAMO_PR" FETCH_HEAD
   # Si porta dentro main, se è andato avanti nel frattempo.
-  git merge --quiet --no-edit origin/main || { echo "Conflitto tra la PR aperta e main: risolvilo a mano e rilancia."; exit 1; }
+  if ! git merge --quiet --no-edit origin/main; then
+    # Il manuale è generato dalle lezioni: se il conflitto è solo lì si prende tutta la cartella di main, così testi e
+    # immagini restano della stessa versione. Ogni altro conflitto va risolto da una persona.
+    manuale=docs/05-Manuale-Utente
+    altri=$(git diff --name-only --diff-filter=U -- . ":(exclude)$manuale")
+    if [ -n "$altri" ] || [ -z "$(git diff --name-only --diff-filter=U)" ]; then
+      echo "::error::Conflitto tra la PR aperta e main: risolvilo a mano e rilancia."
+      printf '%s\n' "$altri"
+      exit 1
+    fi
+    git rm -rfq --ignore-unmatch -- "$manuale"
+    git checkout --quiet origin/main -- "$manuale"
+    git commit --quiet --no-edit
+    echo "::warning::Conflitto nel manuale generato: tenuta la versione di main."
+  fi
   echo "Continuo la PR aperta sul ramo $RAMO_PR."
 else
   git checkout --quiet -B "$RAMO_PR" origin/main

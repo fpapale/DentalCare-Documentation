@@ -2,7 +2,7 @@
 
 Benvenuti nella documentazione ufficiale di **Oravelys**, la piattaforma gestionale e clinica *AI-Native* progettata per trasformare gli studi odontoiatrici attraverso l'integrazione di Intelligenza Artificiale, sicurezza informatica avanzata e un'architettura cloud scalabile.
 
-> **Nome.** Fino al 01/12/2026 il prodotto si chiamava «DentalCare Pro». Il vecchio nome resta solo nei nomi tecnici (repository, file, indirizzi, identificatori), nelle citazioni e nel componente DentalCare Clinical Knowledge (DCK).
+> **Nome.** Fino al 01/12/2026 il prodotto si chiamava «DentalCare Pro». Il vecchio nome resta solo nei nomi tecnici (repository, file, indirizzi, identificatori), nelle citazioni e nella sigla DCK: il componente «DentalCare Clinical Knowledge» si chiama **Oravelys Clinical Knowledge** dal 30/12/2026.
 
 ---
 
@@ -82,8 +82,7 @@ Dal 02/12/2026 la documentazione si riallinea da sola: a ogni rilascio in collau
 - [Sintesi con le schermate](docs/05-Manuale-Utente/Manuale-Completo.md) · [Versione Word](docs/05-Manuale-Utente/Manuale_Utente_Oravelys.docx) · [Indice, matrice per ruolo e glossario](docs/05-Manuale-Utente/README.md).
 
 ### 6. Compliance, Privacy & EU AI Act (`docs/06-Compliance/`) — fonte ufficiale
-- 📄 [**Registro delle dichiarazioni DPIA**](docs/06-Compliance/dichiarazioni-dpia.md) — scelte di progetto e rischi residui (D-xx) da portare nella DPIA.
-- 📄 [**Domande per il DPO**](docs/06-Compliance/domande-per-il-dpo.md) — le domande aperte, divise in fase amministrativa e fase clinica e per processo, con il contesto e le voci collegate.
+- 🔒 **Registro delle dichiarazioni DPIA** (voci D-xx), **domande per il DPO** e **addendum DPIA per CLIPS** — dal 30/12/2026 non sono pubblici: stanno nel repo privato `fpapale/dentalcare`, cartella `compliance/`. Qui si cita solo il numero della voce.
 - 📄 [**Inventario dei flussi AI per il DPO**](docs/06-Compliance/inventario-flussi-ai-per-dpo.md) — censimento tecnico per ROPA (art. 30), DPIA (art. 35) e DPA, con i dati art. 9.
 - 📄 [**Conformità EU AI Act**](docs/06-Compliance/AI-Act-Compliance.md) — classificazione dei sistemi, scadenze, disclosure art. 50.
 - 📁 [**Fascicolo di Giulia (Retell)**](docs/06-Compliance/retell/) — REL 1.0 del 28/07/2026, **superata dalla #100** (Giulia centralizzata); il nuovo fascicolo si redige al go-live.
@@ -113,5 +112,4 @@ Dal 02/12/2026 la documentazione si riallinea da sola: a ogni rilascio in collau
 
 - [Progetto, scelte architetturali e roadmap di CLIPS](docs/03-Product-Roadmap/Progetti/2026-11-12-fase-4-clinical-intelligence.md)
 - [Architecture Handbook 17 — DC-CEM, pgvector, FHIR e ML](docs/04-Architecture-Handbook/17-Clinical-Event-Model-and-Predictive-AI.md)
-- [Addendum DPIA per CLIPS](docs/06-Compliance/Fase-4-Clinical-Intelligence-DPIA-Addendum.md)
 - [Clinical Knowledge di CLIPS: AnalysisFunctionLLM](docs/03-Product-Roadmap/Progetti/CLIPS-AnalysisFunctionLLM.md)

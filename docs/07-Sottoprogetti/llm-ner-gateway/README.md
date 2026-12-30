@@ -20,7 +20,7 @@ Versione nel `pom.xml`. Non ha un workflow di rilascio: un rilascio è un push s
 
 ## Dati e privacy
 
-È una misura tecnica di protezione dei dati (art. 25 e 32 GDPR) per i flussi AI di Oravelys: vedi l'[inventario dei flussi AI](../../06-Compliance/inventario-flussi-ai-per-dpo.md) e il [registro DPIA](../../06-Compliance/dichiarazioni-dpia.md).
+È una misura tecnica di protezione dei dati (art. 25 e 32 GDPR) per i flussi AI di Oravelys: vedi l'[inventario dei flussi AI](../../06-Compliance/inventario-flussi-ai-per-dpo.md) e il registro DPIA.
 
 ## Storico
 

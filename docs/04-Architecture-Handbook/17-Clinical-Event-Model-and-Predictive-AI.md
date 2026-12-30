@@ -1,7 +1,7 @@
 # 17 — Clinical Event Model, FHIR e Predictive AI (CLIPS)
 
 **Data:** 11 dicembre 2026 (prima versione: 12 novembre 2026) · **Versione:** 2.0  
-**Stato:** 📋 specifica target, **non implementata**. Fa eccezione la base di conoscenza clinica (DentalCare Clinical Knowledge, DCK), già in uso in collaudo e in prova  
+**Stato:** 📋 specifica target, **non implementata**. Fa eccezione la base di conoscenza clinica (Oravelys Clinical Knowledge, DCK), già in uso in collaudo e in prova  
 **Collocazione:** Fase 3 del prodotto (CLIPS), Release 3.x della [Product Roadmap](../03-Product-Roadmap/Product-Roadmap.md). Non coincide con la visione storica di [Release 3.x](../03-Product-Roadmap/Release-3.x.md) (Digital Twin, AI federata, piattaforma multi-ospedale), che resta fuori da CLIPS  
 **Documenti di progetto:** [CLIPS — Clinical Intelligence Predictive System](../03-Product-Roadmap/Progetti/2026-11-12-fase-4-clinical-intelligence.md) · [DCK, il componente Clinical Knowledge](../03-Product-Roadmap/Progetti/CLIPS-AnalysisFunctionLLM.md) · [#136 — ricerca ibrida e percorsi clinici strutturati](../03-Product-Roadmap/Progetti/2026-11-23-136-dck-ricerca-ibrida-e-percorsi-clinici.md)
 
@@ -75,7 +75,7 @@ flowchart LR
 
 ### 1.2 Dove sta la conoscenza clinica: DCK
 
-**DentalCare Clinical Knowledge** (DCK; repository `AnalysisFunctionLLM`, nel codice ancora «NotebookLLM») è il componente di conoscenza clinica di CLIPS e il repository separato delle linee guida previsto da questo documento: ogni fonte ha provenienza, data, versione, licenza, specialità e stato di validità. È l'unica parte di CLIPS già in funzione ([pagina di progetto](../03-Product-Roadmap/Progetti/CLIPS-AnalysisFunctionLLM.md)).
+**Oravelys Clinical Knowledge** (DCK; repository `AnalysisFunctionLLM`, nel codice ancora «NotebookLLM») è il componente di conoscenza clinica di CLIPS e il repository separato delle linee guida previsto da questo documento: ogni fonte ha provenienza, data, versione, licenza, specialità e stato di validità. È l'unica parte di CLIPS già in funzione ([pagina di progetto](../03-Product-Roadmap/Progetti/CLIPS-AnalysisFunctionLLM.md)).
 
 **Cosa è oggi**
 - Un servizio FastAPI in un contenitore proprio, separato dall'applicazione Oravelys, con rilascio automatico dal suo repository: in collaudo da `staging`; la produzione non è ancora attiva.
@@ -525,7 +525,7 @@ La presenza di informazioni cliniche predittive individualizzate può dare alla 
 - Oggi nessuna fonte di DCK è validata clinicamente, e DCK non è autorizzato all'uso clinico.
 - Lo stato «rivisto» di una relazione o di una raccomandazione richiede revisore, data e citazioni.
 - Una base di raccomandazioni validate e versionate, ognuna con la sua fonte, è più facile da documentare e verificare per il MDR di una ricerca che si ritara da sola (#136 §6).
-- I flussi di DCK verso i fornitori esterni sono nel registro DPIA (D-113…D-118 e D-120); il collegamento CLIPS→DCK richiede una voce nuova prima dell'attivazione. Le voci di CLIPS sono D-105…D-109 ([addendum DPIA](../06-Compliance/Fase-4-Clinical-Intelligence-DPIA-Addendum.md)).
+- I flussi di DCK verso i fornitori esterni sono nel registro DPIA (D-113…D-118 e D-120); il collegamento CLIPS→DCK richiede una voce nuova prima dell'attivazione. Le voci di CLIPS sono D-105…D-109 (addendum DPIA).
 
 **Controlli obbligatori:** segregazione fra account e cliniche; accesso per ruolo e qualifica clinica; audit non modificabile; protezione MinIO; interruzione dei fornitori AI non autorizzati; registri versione modello, versione del percorso e decisione; no PHI nei log; lista chiusa dei campi verso DCK; data retention, export e diritto di accesso; kill switch e rollback. Non convertire il consenso alla prestazione in autorizzazione generica al training.
 
@@ -534,7 +534,7 @@ La presenza di informazioni cliniche predittive individualizzate può dare alla 
 Target da validare: stack Docker su infrastruttura Proxmox esistente, orchestrato con Docker Compose/Portainer, namespace/logica di progetto indipendente.
 
 **Già installato**
-- **DCK** (DentalCare Clinical Knowledge): contenitore proprio, rilascio automatico dal suo repository, in collaudo. La produzione non è ancora attiva: in produzione la chat dell'Academy usa ancora il servizio precedente.
+- **DCK** (Oravelys Clinical Knowledge): contenitore proprio, rilascio automatico dal suo repository, in collaudo. La produzione non è ancora attiva: in produzione la chat dell'Academy usa ancora il servizio precedente.
 
 **Servizi proposti, non ancora installati**
 - clinical-event-projector (worker + outbox consumer);
@@ -628,7 +628,7 @@ I gate M0–M8 e gli stadi sono quelli del [progetto CLIPS](../03-Product-Roadma
 
 ## 14. Riferimenti
 
-[Progetto CLIPS](../03-Product-Roadmap/Progetti/2026-11-12-fase-4-clinical-intelligence.md) · [DCK, il componente Clinical Knowledge](../03-Product-Roadmap/Progetti/CLIPS-AnalysisFunctionLLM.md) · [#136 — ricerca ibrida e percorsi clinici](../03-Product-Roadmap/Progetti/2026-11-23-136-dck-ricerca-ibrida-e-percorsi-clinici.md) · [#126 — piano Freelance](../03-Product-Roadmap/Progetti/2026-11-03-126-piano-freelance.md) · [12 — Clinical Record](12-Clinical-Record-Model.md) · [06 — Multi-tenancy](06-Multitenancy.md) · [13 — Audit](13-Audit-Trail.md) · [14 — LLM Gateway](14-LLM-NER-Gateway.md) · [Addendum DPIA](../06-Compliance/Fase-4-Clinical-Intelligence-DPIA-Addendum.md) · [Registro DPIA](../06-Compliance/dichiarazioni-dpia.md).
+[Progetto CLIPS](../03-Product-Roadmap/Progetti/2026-11-12-fase-4-clinical-intelligence.md) · [DCK, il componente Clinical Knowledge](../03-Product-Roadmap/Progetti/CLIPS-AnalysisFunctionLLM.md) · [#136 — ricerca ibrida e percorsi clinici](../03-Product-Roadmap/Progetti/2026-11-23-136-dck-ricerca-ibrida-e-percorsi-clinici.md) · [#126 — piano Freelance](../03-Product-Roadmap/Progetti/2026-11-03-126-piano-freelance.md) · [12 — Clinical Record](12-Clinical-Record-Model.md) · [06 — Multi-tenancy](06-Multitenancy.md) · [13 — Audit](13-Audit-Trail.md) · [14 — LLM Gateway](14-LLM-NER-Gateway.md) · Addendum DPIA · Registro DPIA.
 
 Documentazione di DCK, nel suo repository (privato): `docs/analisi-funzionale.md` e `docs/progettazione-tecnica.md` (§17, «Come DCK alimenta CLIPS»).
 

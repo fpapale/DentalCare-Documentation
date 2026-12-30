@@ -271,7 +271,7 @@ Ogni parte passa per il revisore Opus, secondo il [metodo](../../04-Architecture
 
 ## 8. Documentazione e privacy
 
-- **Registro DPIA**, nuove voci D-xx in [06-Compliance](../../06-Compliance/dichiarazioni-dpia.md):
+- **Registro DPIA**, nuove voci D-xx (registro nel repo privato):
   - il registro degli accessi stesso, con campi, conservazione e chi lo vede;
   - i valori prima e dopo nelle modifiche;
   - gli avvisi e i loro destinatari;

@@ -9,7 +9,7 @@ Dove va ogni classe di modifica. I percorsi sono relativi alla radice del repo.
 | Architetturale | scheda `docs/07-Sottoprogetti/<nome>/README.md`, § Architettura | `docs/04-Architecture-Handbook/` (vedi tabella sotto); `01-Overview.md` se cambia la mappa dei componenti |
 | Funzionale | scheda, § Funzioni | `docs/03-Product-Roadmap/Release-*.x.md` (stato delle funzioni), `Product-Roadmap.md` § 22 (roadmap dell'anno), `Progetti/` (stato della proposta) |
 | Applicativa | scheda, § Versione e configurazione | di solito solo lo storico; Handbook se cambia un comportamento descritto (errori standard, profili, proprietà) |
-| Compliance | scheda, § Dati e privacy | `docs/06-Compliance/` (registro DPIA, inventario dei flussi AI, AI Act) |
+| Compliance | scheda, § Dati e privacy | `docs/06-Compliance/` (inventario dei flussi AI, AI Act; il registro DPIA è privato, vedi SKILL.md § 4) |
 | Manuale | — | `docs/05-Manuale-Utente/` **solo** rigenerando con `tools/genera_manuale.py` |
 
 Tutte le classi vanno anche nello **storico** (sottoprogetto e consolidato).

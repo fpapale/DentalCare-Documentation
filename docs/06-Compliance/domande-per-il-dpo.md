@@ -116,7 +116,7 @@ Tutto ciò che riguarda la cura: cartella, immagini e strumenti di supporto al m
 
 ### C2. Copilot clinico
 
-**Contesto.** È lo stesso assistente, usato dal medico per consultare anamnesi, odontogramma, diagnosi e piani di cura. È acceso solo in sviluppo e collaudo, con dati fittizi, e spento in produzione. Per accenderlo vanno aggiornati DPIA e accordo con il fornitore.
+**Contesto.** È lo stesso assistente, usato dal medico per consultare anamnesi, odontogramma, diagnosi e piani di cura. In Fase 1 è spento e non tratta dati reali. Prima di accenderlo fuori dallo sviluppo vanno aggiornati la DPIA e l'accordo con il fornitore.
 
 | # | Domanda | Voce |
 |---|---|---|

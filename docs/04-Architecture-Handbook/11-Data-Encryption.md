@@ -61,6 +61,20 @@ identificatori che li ancorano univocamente a una persona: l'impatto del breach
 si riduce da "elenco pazienti completo e collegabile" a "elenco di nomi senza
 CF/nascita".
 
+### 3.1 Documenti e immagini (#78, 0.20.0, ✅ in collaudo)
+
+Dalla 0.20.0 **ogni file scritto nell'archivio dei documenti è cifrato**: radiografie, foto, scansioni,
+referti. La chiave è derivata per account dalla stessa master key, e ogni file ne ha una propria.
+
+- **AES-256-GCM a segmenti**, non sul file intero: i file grandi si leggono e si scrivono a flusso, e un file
+  troncato, riordinato o con pezzi di un altro non si apre.
+- **I file già presenti** si cifrano con un lavoro notturno ripetibile, che verifica ogni file prima di sostituirlo;
+  intanto restano leggibili.
+- I caricamenti a blocchi sono cifrati prima di arrivare nell'archivio, senza copie in chiaro su disco.
+
+Copre M1, M2 e M3 per i documenti. **La master key va conservata anche fuori dal server**: senza, i documenti non si
+recuperano. È il prerequisito del cambio di archivio prima dei dati reali (#226, 📋 confermata).
+
 ## 4. Perché nome e cognome restano in chiaro
 
 Decisione **deliberata**, non una lacuna.
@@ -137,3 +151,4 @@ copre. A e app-level sono complementari, non alternative.
    dipendenze esterne** e **seam Vault**.
 5. Rischio residuo su disco/backup indirizzabile con **TDE** (roadmap), su
    contatti con **Slice 2b**.
+6. Documenti cifrati per account dalla 0.20.0 (#78).

@@ -9,7 +9,7 @@
 
 ## 1. Executive Summary
 
-Release 2.x aggiunge a DentalCare Pro il **modulo di analisi radiologica** come
+Release 2.x aggiunge a Oravelys il **modulo di analisi radiologica** come
 **dispositivo medico marcato CE**: supporto all'identificazione di reperti su
 ortopanoramiche, verificato dall'odontoiatra.
 

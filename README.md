@@ -1,12 +1,14 @@
-# Documentazione Ufficiale DentalCare Pro
+# Documentazione Ufficiale Oravelys
 
-Benvenuti nella documentazione ufficiale di **DentalCare Pro**, la piattaforma gestionale e clinica *AI-Native* progettata per trasformare gli studi odontoiatrici attraverso l'integrazione di Intelligenza Artificiale, sicurezza informatica avanzata e un'architettura cloud scalabile.
+Benvenuti nella documentazione ufficiale di **Oravelys**, la piattaforma gestionale e clinica *AI-Native* progettata per trasformare gli studi odontoiatrici attraverso l'integrazione di Intelligenza Artificiale, sicurezza informatica avanzata e un'architettura cloud scalabile.
+
+> **Nome.** Fino al 01/12/2026 il prodotto si chiamava «DentalCare Pro». Il vecchio nome resta solo nei nomi tecnici (repository, file, indirizzi, identificatori), nelle citazioni e nel componente DentalCare Clinical Knowledge (DCK).
 
 ---
 
 ## 🧭 Come è organizzato e come si aggiorna questo wiki
 
-DentalCare Pro ha **due wiki ufficiali** (decisione del committente, 28/10/2026):
+Oravelys ha **due wiki ufficiali** (decisione del committente, 28/10/2026):
 
 | Wiki | Dove | Cosa contiene |
 |---|---|---|
@@ -55,7 +57,7 @@ Dal 02/12/2026 la documentazione si riallinea da sola: a ogni rilascio in collau
 - [AI Roadmap](docs/03-Product-Roadmap/AI-Roadmap.md) — Evoluzione dei modelli LLM e Computer Vision.
 - [Release 1.x](docs/03-Product-Roadmap/Release-1.x.md) — Gestionale odontoiatrico con AI amministrativa.
 - [Release 2.x](docs/03-Product-Roadmap/Release-2.x.md) — AI radiologica certificata e percorso MDR.
-- [Specifica DentalCare Credits & Reputation Network](docs/03-Product-Roadmap/DentalCare-Credits-and-Reputation-Spec.md) — Sistema di gamification, anonimizzazione DICOM, incentivi SaaS e validazione peer-to-peer (Release 3.x/4.x).
+- [Specifica Oravelys Credits & Reputation Network](docs/03-Product-Roadmap/DentalCare-Credits-and-Reputation-Spec.md) — Sistema di gamification, anonimizzazione DICOM, incentivi SaaS e validazione peer-to-peer (Release 3.x/4.x).
 - 🆕 [**Specifica Assistente Vocale Chairside Agent**](docs/03-Product-Roadmap/Chairside-Voice-Agent-Spec.md) — Architettura della pipeline vocale offline, acquisizione audio PCM, integrazione Vosk STT, Voices TTS, interprete DSL dei comandi clinici e conformità GDPR/AI Act.
 
 ### 4. Manuale Architetturale (`docs/04-Architecture-Handbook/`)
@@ -81,12 +83,13 @@ Dal 02/12/2026 la documentazione si riallinea da sola: a ogni rilascio in collau
 
 ### 6. Compliance, Privacy & EU AI Act (`docs/06-Compliance/`) — fonte ufficiale
 - 📄 [**Registro delle dichiarazioni DPIA**](docs/06-Compliance/dichiarazioni-dpia.md) — scelte di progetto e rischi residui (D-xx) da portare nella DPIA.
+- 📄 [**Domande per il DPO**](docs/06-Compliance/domande-per-il-dpo.md) — le domande aperte, divise in fase amministrativa e fase clinica e per processo, con il contesto e le voci collegate.
 - 📄 [**Inventario dei flussi AI per il DPO**](docs/06-Compliance/inventario-flussi-ai-per-dpo.md) — censimento tecnico per ROPA (art. 30), DPIA (art. 35) e DPA, con i dati art. 9.
 - 📄 [**Conformità EU AI Act**](docs/06-Compliance/AI-Act-Compliance.md) — classificazione dei sistemi, scadenze, disclosure art. 50.
 - 📁 [**Fascicolo di Giulia (Retell)**](docs/06-Compliance/retell/) — REL 1.0 del 28/07/2026, **superata dalla #100** (Giulia centralizzata); il nuovo fascicolo si redige al go-live.
 
 ### 7. Sottoprogetti (`docs/07-Sottoprogetti/`) — aggiornati da doc-sync
-- [Indice dei sottoprogetti](docs/07-Sottoprogetti/README.md) — scheda (stato dell'arte) e storico mensile di dentalcare-core, dentalcare-clinical-knowledge, dentalcare-gaia-chairside, dentalcare-theme, llm-ner-gateway e dentalcare-skedul-ai.
+- [Indice dei sottoprogetti](docs/07-Sottoprogetti/README.md) — scheda (stato dell'arte) e storico mensile di dentalcare-core, dentalcare-clinical-knowledge, dentalcare-gaia-chairside, dentalcare-theme, llm-ner-gateway, dentalcare-skedul-ai, dentalcare-oraint e dentalcare-lab.
 
 ### 8. Storico consolidato (`docs/08-Storico/`) — aggiornato da doc-sync
 - [Storico dei rilasci per mese](docs/08-Storico/README.md) — una voce per rilascio in collaudo, sintesi esecutiva a fine mese.

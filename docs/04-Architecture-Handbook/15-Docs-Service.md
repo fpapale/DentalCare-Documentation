@@ -1,6 +1,6 @@
 # 15 — Servizio del manuale per ChatGPT e Claude (`dentalcare-docs-service`)
 
-Microservizio che rende il **manuale di DentalCare Pro** interrogabile da Claude e da ChatGPT tramite un **connettore MCP**. Codice nel repository applicativo, cartella `dentalcare-docs-service/`; in collaudo dal 28/10/2026.
+Microservizio che rende il **manuale di Oravelys** interrogabile da Claude e da ChatGPT tramite un **connettore MCP**. Codice nel repository applicativo, cartella `dentalcare-docs-service/`; in collaudo dal 28/10/2026.
 
 | | |
 |---|---|

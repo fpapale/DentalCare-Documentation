@@ -32,7 +32,7 @@ CLIPS combina informazioni di natura diversa. Ognuna ha il suo posto, il suo res
 
 ~~~mermaid
 flowchart LR
-  subgraph CORE[DentalCare core]
+  subgraph CORE[Oravelys core]
     F[Frontend Angular] --> B[Spring Boot: RBAC, audit, conferme]
     B --> PG[(PostgreSQL: schema t_* per account)]
     B --> M[(MinIO: immagini e referti)]
@@ -78,11 +78,11 @@ flowchart LR
 **DentalCare Clinical Knowledge** (DCK; repository `AnalysisFunctionLLM`, nel codice ancora «NotebookLLM») è il componente di conoscenza clinica di CLIPS e il repository separato delle linee guida previsto da questo documento: ogni fonte ha provenienza, data, versione, licenza, specialità e stato di validità. È l'unica parte di CLIPS già in funzione ([pagina di progetto](../03-Product-Roadmap/Progetti/CLIPS-AnalysisFunctionLLM.md)).
 
 **Cosa è oggi**
-- Un servizio FastAPI in un contenitore proprio, separato dall'applicazione DentalCare, con rilascio automatico dal suo repository: in collaudo da `staging`; la produzione non è ancora attiva.
+- Un servizio FastAPI in un contenitore proprio, separato dall'applicazione Oravelys, con rilascio automatico dal suo repository: in collaudo da `staging`; la produzione non è ancora attiva.
 - Trasforma le fonti (PDF, Markdown, grafi Graphify) in **bundle CKM** (Canonical Knowledge Model): revisioni immutabili con impronte SHA-256, provenienza di ogni brano e citazioni a file e righe. Una nuova versione di una guida è una nuova revisione, non una sovrascrittura.
 - Risponde **solo** sul contesto estratto, con tre logiche di ricerca per fonte: Classica (parole, regole apprese, struttura del CKM), RAG (significato, vettori di un fornitore esterno) e Automatica. Verifica le citazioni dopo la risposta.
 - Impara come cercare con un ciclo di apprendimento che cambia solo profili dichiarativi versionati, mai i documenti.
-- Serve la chat «Chiedi all'Academy» di DentalCare: il backend lo chiama con un utente di servizio limitato alla guida del prodotto.
+- Serve la chat «Chiedi all'Academy» di Oravelys: il backend lo chiama con un utente di servizio limitato alla guida del prodotto.
 - Ha otto fonti in collaudo, fra cui la guida del prodotto e guide cliniche (EFP per la parodontologia, ESE per l'endodonzia, una raccolta di linee guida odontoiatriche da PDF). **Nessuna è validata clinicamente**, e per molte l'uso commerciale non è ancora verificato.
 
 **Cosa sarà in CLIPS**
@@ -355,11 +355,11 @@ sequenceDiagram
 - **Lista chiusa dei campi.** Verso DCK vanno solo codici controllati: tipo di percorso, fase, codici di diagnosi e procedura, fonti autorizzate. Mai nome, codice fiscale, date, numeri di cartella o testo libero della cartella. Il controllo sta nel client, non nel prompt.
 - **Utente di servizio** distinto da quello dell'Academy, limitato alle fonti cliniche autorizzate. La richiesta di evidenze non salva conversazioni e non alimenta la raccolta dei requisiti (D-116).
 - **Degrado.** Se DCK non risponde, la proposta esce con «evidenze non disponibili» e il resto funziona; l'atto clinico non si blocca mai.
-- **Interruttore.** Il collegamento si spegne dalla configurazione di DentalCare, come oggi la chat dell'Academy.
+- **Interruttore.** Il collegamento si spegne dalla configurazione di Oravelys, come oggi la chat dell'Academy.
 
 ## 5. API applicative e sicurezza
 
-**API di DentalCare: proposte, non endpoint esistenti**
+**API di Oravelys: proposte, non endpoint esistenti**
 
 | Endpoint | Metodo | Output / controllo |
 |---|---|---|
@@ -465,7 +465,7 @@ L'esempio **non** è una migrazione pronta all'uso: definire l'ACL completa, l'i
 | Percorso di riferimento (DCK) | PlanDefinition, ActivityDefinition, profili [HL7 CPG-on-FHIR](https://hl7.org/fhir/uv/cpg/) | Una versione per edizione. Fonti della risorsa in `relatedArtifact`, fonti di ogni passo in `action.documentation`; pagina e righe in `citation` o `label`. Forza e qualità dell'evidenza con le estensioni CPG `cpg-strengthOfRecommendation` e `cpg-qualityOfEvidence` |
 | Care Pathway del paziente | CarePlan con categoria propria e `instantiatesCanonical` nella forma `url|version`, più Condition, Procedure e Observation; da valutare EpisodeOfCare per il raggruppamento nel tempo | Non esiste un mapping universale tabella-risorsa 1:1 |
 
-**HAPI FHIR JPA PoC:** container isolato con PostgreSQL separato, dati **sintetici**, API non pubbliche; sincronizzazione inizialmente monodirezionale da DentalCare. Definire namespace, profili, versioni e validazione. Non introdurre scritture bi-direzionali senza un'autorità chiara e risoluzione dei conflitti. Lo starter HAPI non comprende sicurezza e audit enterprise pronti per uso reale. Le PlanDefinition dei percorsi di riferimento non contengono dati di pazienti e si possono provare nel PoC fin dal primo percorso validato.
+**HAPI FHIR JPA PoC:** container isolato con PostgreSQL separato, dati **sintetici**, API non pubbliche; sincronizzazione inizialmente monodirezionale da Oravelys. Definire namespace, profili, versioni e validazione. Non introdurre scritture bi-direzionali senza un'autorità chiara e risoluzione dei conflitti. Lo starter HAPI non comprende sicurezza e audit enterprise pronti per uso reale. Le PlanDefinition dei percorsi di riferimento non contengono dati di pazienti e si possono provare nel PoC fin dal primo percorso validato.
 
 ## 8. ML: specifica delle stime
 
@@ -584,13 +584,13 @@ I gate M0–M8 e gli stadi sono quelli del [progetto CLIPS](../03-Product-Roadma
 | A4 | Percorso di riferimento come PlanDefinition/ActivityDefinition con le fonti di ogni passo | DCK | Esportazione e validazione | Il primo percorso passa il validatore FHIR con i profili CPG |
 | A5 | DCK pronto al carico: limiti di concorrenza, processi dei modelli limitati, punti di sicurezza aperti (#137) | DCK | Prove di carico e correzioni | Obiettivi di p95 e di errori fissati e rispettati |
 | A6 | DCK in produzione al posto del servizio precedente | DCK | Rilascio di produzione | Chat dell'Academy in produzione su DCK |
-| A7 | Clinical Knowledge Client nel Clinical RAG Service: interfaccia astratta, lista chiusa dei campi, interruttore, timeout e degrado | Core DentalCare | Client e test negativi | Criteri 11 e 14 superati su dati sintetici |
+| A7 | Clinical Knowledge Client nel Clinical RAG Service: interfaccia astratta, lista chiusa dei campi, interruttore, timeout e degrado | Core Oravelys | Client e test negativi | Criteri 11 e 14 superati su dati sintetici |
 | A8 | Voce DPIA del collegamento CLIPS→DCK, compreso l'inoltro dei codici ai fornitori di DCK | DPO | Voce nel registro | Parere del DPO |
 | A9 | Revisioni citate conservate: una revisione del bundle citata da CLIPS non si elimina, e se ne legge un estratto anche quando non è più attiva | DCK | Regola di conservazione ed endpoint | Criterio 13 superato |
 
 ### 12.2 Per gate
 
-| Gate | Core DentalCare | DCK | Clinici, DPO e legale |
+| Gate | Core Oravelys | DCK | Clinici, DPO e legale |
 |---|---|---|---|
 | M0 — Audit | Inventario tabelle, volumi, flussi; eccezioni a `clinic_id`; data dictionary; stato di #126 S1 e #18 Blocco 1 | Inventario delle fonti cliniche: licenza, edizione, data, stato di validazione | Scelta dei primi percorsi e degli endpoint clinici |
 | M1 — CEM | Migrazioni per tenant, `care_pathways` con collegamenti e riferimenti, test di isolamento | Identificativi stabili dei percorsi e regole di versione | — |

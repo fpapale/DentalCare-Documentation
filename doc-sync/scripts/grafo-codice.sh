@@ -9,6 +9,7 @@
 # Struttura del ramo:
 #   sottoprogetti/<nome>/graphify-out/   grafo del codice di ogni sottoprogetto (AST, nessun costo di modello)
 #   consolidato/graphify-out/            unione di tutti i grafi dei sottoprogetti e di quello della documentazione
+# I graph.json grandi si pubblicano compressi (graph.json.gz): GitHub rifiuta i file oltre 100 MB.
 set -euo pipefail
 
 ROOT=$(cd "$(dirname "$0")/../.." && pwd)
@@ -36,8 +37,12 @@ Ramo generato da doc-sync (repo DentalCare-Documentation): non modificare a mano
 
 Per interrogarli: `git worktree add ../dentalcare-grafi graphify`, poi
 `graphify query "<domanda>" --graph ../dentalcare-grafi/consolidato/graphify-out/graph.json`.
+Se trovi `graph.json.gz`, prima decomprimilo con `gunzip -k`.
 EOF
 fi
+
+# Si lavora sempre sui grafi in chiaro; la compressione è solo nel ramo pubblicato.
+find "$LAVORO" -name graph.json.gz -not -path '*/.git/*' -exec gunzip -f {} +
 
 for nome in $1; do
   src="$ROOT/_src/$nome"
@@ -84,6 +89,8 @@ fi
 cd "$LAVORO"
 git config user.name "github-actions[bot]"
 git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+# GitHub avvisa oltre 50 MB e rifiuta oltre 100. Con -n il file compresso cambia solo se cambia il grafo.
+find . -name graph.json -not -path './.git/*' -size +45M -exec gzip -n -9 -f {} +
 git add -A -f .
 if git diff --cached --quiet; then
   echo "Grafi del codice invariati."

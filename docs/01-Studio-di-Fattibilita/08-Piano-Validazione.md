@@ -1,5 +1,5 @@
 # 08 - Piano di Validazione
-## DentalCare Pro
+## Oravelys
 
 **Versione:** 1.0  
 **Data:** Luglio 2026
@@ -8,7 +8,7 @@
 
 # 1. Obiettivo
 
-Il presente Piano di Validazione definisce il processo con cui DentalCare Pro garantirà che ogni funzionalità della piattaforma soddisfi requisiti funzionali, clinici, tecnici, prestazionali e di sicurezza prima del rilascio in produzione.
+Il presente Piano di Validazione definisce il processo con cui Oravelys garantirà che ogni funzionalità della piattaforma soddisfi requisiti funzionali, clinici, tecnici, prestazionali e di sicurezza prima del rilascio in produzione.
 
 La validazione rappresenta un elemento centrale della strategia di sviluppo e costituisce uno dei principali fattori di differenziazione del progetto.
 
@@ -211,7 +211,7 @@ Utilizzo operativo e feedback.
 
 # 13. Conclusioni
 
-La validazione costituisce un processo continuo che accompagna l'intero ciclo di vita di DentalCare Pro.
+La validazione costituisce un processo continuo che accompagna l'intero ciclo di vita di Oravelys.
 
 L'integrazione tra test software, validazione clinica, studi pilota e monitoraggio delle prestazioni dell'Intelligenza Artificiale consentirà di sviluppare una piattaforma affidabile, scientificamente solida e orientata alle reali esigenze del settore odontoiatrico.
 

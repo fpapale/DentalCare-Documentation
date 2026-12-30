@@ -148,12 +148,6 @@ jobs:
           if [ -z "$ANTHROPIC_API_KEY" ]; then echo "::warning::Senza ANTHROPIC_API_KEY il grafo della documentazione non si aggiorna."; exit 0; fi
           bash doc-sync/scripts/grafo-documentazione.sh
 
-      - name: Grafi del codice (privati, nel repo del grafo)
-        if: steps.prep.outputs.sottoprogetti != ''
-        env:
-          SYNC_TOKEN: ${{ secrets.DOCS_SYNC_TOKEN }}
-        run: bash doc-sync/scripts/grafo-codice.sh "${{ steps.prep.outputs.sottoprogetti }}"
-
       - name: PR
         if: steps.prep.outputs.da_fare == 'true'
         env:
@@ -163,3 +157,10 @@ jobs:
         run: |
           export MESE_CHIUSO=$(python3 -c "import json;print(json.load(open('.doc-sync-run/lavoro.json'))['mese'])")
           bash doc-sync/scripts/apri-pr.sh
+
+      # Dopo la PR: se i grafi non si pubblicano il giro risulta fallito, ma la documentazione è già nella PR.
+      - name: Grafi del codice (privati, nel repo del grafo)
+        if: steps.prep.outputs.sottoprogetti != ''
+        env:
+          SYNC_TOKEN: ${{ secrets.DOCS_SYNC_TOKEN }}
+        run: bash doc-sync/scripts/grafo-codice.sh "${{ steps.prep.outputs.sottoprogetti }}"

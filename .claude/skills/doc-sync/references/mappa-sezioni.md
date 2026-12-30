@@ -47,4 +47,6 @@ Un argomento nuovo che non sta in nessun capitolo: nuovo capitolo `NN-Titolo.md`
 | `dentalcare-gaia-chairside` | `Chairside-Voice-Agent-Spec.md`, Handbook 04, Release 2.x/3.x, Compliance (inventario dei flussi AI) |
 | `llm-ner-gateway` | Handbook 14 e 04, Compliance (inventario dei flussi AI, misure art. 32) |
 | `dentalcare-skedul-ai` | Handbook 02 (servizio esterno e suo contratto) e 09 (rilascio), Roadmap (integrazione nell'agenda di Oravelys, fasi 2 e 3) |
+| `dentalcare-oraint` | Handbook 02 (integrazione in sola lettura), Release 1.x («Andamento dello studio», #142), Compliance (indicatori sul personale) |
+| `dentalcare-lab` | solo scheda e storico: è **riservato** (vedi `sottoprogetti.json`) |
 | `dentalcare-theme` | Handbook 03 (tema e componenti grafici); Manuale solo tramite le schermate rigenerate di `dentalcare-core` |

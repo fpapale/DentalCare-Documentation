@@ -1,4 +1,4 @@
-# DentalCare Pro: Presentazione Clinico-Tecnico-Legale per l'Odontoiatria Moderna
+# Oravelys: Presentazione Clinico-Tecnico-Legale per l'Odontoiatria Moderna
 
 **Destinatario:** Direttore Sanitario / Odontoiatra Titolare / Medico Curante  
 **Versione Documento:** 1.0  
@@ -9,9 +9,9 @@
 
 ## Executive Summary
 
-**DentalCare Pro** è la piattaforma gestionale e clinica di nuova generazione progettata per trasformare lo studio odontoiatrico attraverso l'integrazione di Intelligenza Artificiale, sicurezza informatica avanzata e un'architettura cloud scalabile.
+**Oravelys** è la piattaforma gestionale e clinica di nuova generazione progettata per trasformare lo studio odontoiatrico attraverso l'integrazione di Intelligenza Artificiale, sicurezza informatica avanzata e un'architettura cloud scalabile.
 
-A differenza dei software gestionali tradizionali, DentalCare Pro combina tre pilastri inscindibili:
+A differenza dei software gestionali tradizionali, Oravelys combina tre pilastri inscindibili:
 1. **Eccellenza Clinica**: Ottimizzazione del tempo alla poltrona, riduzione degli errori di trascrizione e diagnosi coadiuvata.
 2. **Solidità Tecnica**: Infrastruttura Cloud-Native multi-tenant, microservizi ad alte prestazioni, cifratura avanzata e tracciabilità totale dei dati.
 3. **Tutela Legale e Compliance**: Piena aderenza al **GDPR (Art. 32)**, conformità all'**EU AI Act** (Human-in-the-loop) e percorso di qualificazione per il **Regolamento Europeo Dispositivi Medici (MDR UE 2017/745)**.
@@ -32,7 +32,7 @@ La Release 1.x mette a disposizione del medico e del personale di studio una sui
 *   **Tecnico**: Modello dati clinico con registro degli eventi **Append-Only (Audit Trail)**. Ogni modifica, inserimento o cancellazione logica viene firmata e timestampata in modo immutabile.
 *   **Legale**: Il sistema garantisce inoppugnabilità e valore probatorio in sede medico-legale (ex art. 2236 c.c. e Legge Gelli-Bianco 24/2017), impedendo la manomissione retroattiva del diario clinico.
 
-### 1.3 Copilot AI Amministrativo e Verbalizzazione (DentalCare Voice & Assistant)
+### 1.3 Copilot AI Amministrativo e Verbalizzazione (Oravelys Voice & Assistant)
 *   **Clinico**: Trascrizione ed estrazione automatica dei dati durante il colloquio con il paziente. Trascrizione di note cliniche senza staccare le mani dalla zona sterile.
 *   **Tecnico**: Integrazione con modelli di elaborazione del linguaggio naturale (LLM) su infrastruttura privata e protetta. Isolamento dei dati del tenant e nessuna ri-condivisione dei dati clinici per l'allenamento dei modelli pubblici.
 *   **Legale**: Conformità all'**EU AI Act** per i sistemi AI a basso rischio (assistenza amministrativa). Trasparenza dell'output con validazione obbligatoria da parte dell'odontoiatra (*Human-in-the-loop*).
@@ -50,7 +50,7 @@ La Release 2.x introduce moduli di Intelligenza Artificiale diagnostica radiolog
 
 ```
 +-----------------------------------------------------------------------------------+
-|                        EVOLUZIONE DENTALCARE PRO                                   |
+|                        EVOLUZIONE ORAVELYS                                         |
 +-----------------------------------------------------------------------------------+
 | RELEASE 1.x (Attuale)          | RELEASE 2.x (In Arrivo)                          |
 | - Cartella Clinica & Audit     | - Viewer DICOM / PACS Integrato                   |
@@ -70,7 +70,7 @@ La Release 2.x introduce moduli di Intelligenza Artificiale diagnostica radiolog
 *   **Tecnico**: Algoritmi di Deep Learning addestrati su dataset clinici annotati, con calcolo del livello di confidenza predittiva e supporto all'analisi differenziale.
 *   **Legale**: **Qualificazione come Software as a Medical Device (SaMD)** in accordo al **Regolamento UE 2017/745 (MDR)** in Classe IIa/IIb. Il sistema opererà rigorosamente come strumento di *Second Opinion*, mantenendo l'odontoiatra come unico responsabile finale della diagnosi e dell'impostazione del piano di cura.
 
-### 2.3 Agente Vocale Hands-Free da Poltrona (DentalCare Hands-Free)
+### 2.3 Agente Vocale Hands-Free da Poltrona (Oravelys Hands-Free)
 *   **Clinico**: Possibilità per l'operatore in guanti sterili di dettare misurazioni di sondaggio parodontale, odontogramma e note cliniche a voce tramite microfono direzionale, senza toccare tastiera o mouse.
 *   **Tecnico**: Elaborazione vocale in tempo reale (Speech-to-Text adattato alla terminologia odontoiatrica) con riduzione del rumore ambientale della turbina/aspiratore.
 *   **Legale**: Miglioramento dei protocolli di igiene e prevenzione delle infezioni incrociate nello studio (rispetto delle Linee Guida di Odontoiatria Preventiva e Sicurezza sul Lavoro).
@@ -79,7 +79,7 @@ La Release 2.x introduce moduli di Intelligenza Artificiale diagnostica radiolog
 
 ## 3. Matrice Integrata Clinico-Tecnico-Legale
 
-La seguente tabella sintetizza il valore tripartito delle principali funzionalità di DentalCare Pro:
+La seguente tabella sintetizza il valore tripartito delle principali funzionalità di Oravelys:
 
 | Feature / Modulo | Prospettiva Clinica | Prospettiva Tecnica | Prospettiva Legale & Compliance |
 | :--- | :--- | :--- | :--- |
@@ -91,7 +91,7 @@ La seguente tabella sintetizza il valore tripartito delle principali funzionalit
 
 ---
 
-## 4. Perché Adottare DentalCare Pro: Vantaggi Strategici per lo Studio
+## 4. Perché Adottare Oravelys: Vantaggi Strategici per lo Studio
 
 1. **Riduzione del Rischio Medico-Legale**: Ogni atto clinico e consenso è protetto da cifratura e tracciamento immodificabile.
 2. **Efficienza Operativa**: Fino al **35% di tempo risparmiato** nelle mansioni burocratiche e di digitazione grazie agli assistenti AI.
@@ -100,4 +100,4 @@ La seguente tabella sintetizza il valore tripartito delle principali funzionalit
 
 ---
 
-> **Conclusione**: DentalCare Pro non è un semplice software di gestione, ma una piattaforma clinica integrata progettata per proteggere l'operato del medico, valorizzare la qualità delle cure e garantire la massima compliance legale e tecnologica.
+> **Conclusione**: Oravelys non è un semplice software di gestione, ma una piattaforma clinica integrata progettata per proteggere l'operato del medico, valorizzare la qualità delle cure e garantire la massima compliance legale e tecnologica.

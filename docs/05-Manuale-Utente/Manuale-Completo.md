@@ -1,6 +1,6 @@
 # Oravelys — Sintesi del manuale
 
-> Versione 15 dicembre 2026. Generato dalle lezioni dell'**Academy**, il manuale ufficiale dentro il programma (`tools/genera_manuale.py`): per correggerlo si corregge la lezione e si rigenera. Le schermate vengono dall'ambiente dimostrativo: nomi e dati dei pazienti sono fittizi.
+> Versione 30 dicembre 2026. Generato dalle lezioni dell'**Academy**, il manuale ufficiale dentro il programma (`tools/genera_manuale.py`): per correggerlo si corregge la lezione e si rigenera. Le schermate vengono dall'ambiente dimostrativo: nomi e dati dei pazienti sono fittizi.
 
 Ogni modulo con le sue lezioni in una riga e le schermate principali. Il testo completo è nel [manuale integrale](MANUALE_UTENTE.md).
 
@@ -19,9 +19,9 @@ Ogni modulo con le sue lezioni in una riga e le schermate principali. Il testo c
 
 *La segnalazione di un errore: cosa non è riuscito e perché.*
 
-![La dashboard: «Da avvisare», indicatori, prossimi appuntamenti e scheda dell'appuntamento scelto.](img/academy/02-segreteria-dashboard.png)
+![La dashboard «Quadrante»: la giornata come un orologio, accanto gli indicatori e la legenda, a destra chi è in poltrona e cosa resta da fare.](img/academy/02-segreteria-dashboard.png)
 
-*La dashboard: «Da avvisare», indicatori, prossimi appuntamenti e scheda dell'appuntamento scelto.*
+*La dashboard «Quadrante»: la giornata come un orologio, accanto gli indicatori e la legenda, a destra chi è in poltrona e cosa resta da fare.*
 
 ## 2. Percorsi di lavoro
 
@@ -41,6 +41,7 @@ Ogni modulo con le sue lezioni in una riga e le schermate principali. Il testo c
 - **[Registrare un nuovo paziente](MANUALE_UTENTE.md#lezione-nuovo-paziente)** — I tre passi dell'anagrafica e il codice fiscale.
 - **[La scheda paziente](MANUALE_UTENTE.md#lezione-scheda-paziente)** — Le schede della cartella e gli appuntamenti del paziente.
 - **[L'anamnesi e le allerte](MANUALE_UTENTE.md#lezione-anamnesi)** — Compilare l'anamnesi e far comparire le allerte dove servono.
+- **[Accesso d'urgenza](MANUALE_UTENTE.md#lezione-accesso-urgenza)** — Curare adesso il paziente di un collega assente, con allergie e terapie davanti.
 
 ![L'elenco dei pazienti.](img/academy/04-segreteria-pazienti.png)
 
@@ -55,6 +56,7 @@ Ogni modulo con le sue lezioni in una riga e le schermate principali. Il testo c
 - **[Gestire gli appuntamenti](MANUALE_UTENTE.md#lezione-gestire-appuntamenti)** — Stati, spostamenti, cancellazioni e cosa succede al piano di cura.
 - **[Dal paziente in sala alla visita in corso](MANUALE_UTENTE.md#lezione-inizia-visita)** — Presente, In corso, Inizia visita e la fotografia d'ingresso.
 - **[La scheda di seduta](MANUALE_UTENTE.md#lezione-scheda-seduta)** — Registrare gli esiti e chiudere la seduta.
+- **[L'assistente alla poltrona](MANUALE_UTENTE.md#lezione-assistente-poltrona)** — Quali sedute vede, con chi lavora e come farla entrare in una sostituzione.
 - **[Ottimizzazione dell'agenda](MANUALE_UTENTE.md#lezione-ottimizzazione-agenda)** — Proposte per riempire i posti liberati: chi le accende, come si confermano nel Copilot e cosa non fanno.
 
 ![La vista Giorno: una colonna per poltrona, i pulsanti per scegliere le poltrone mostrate, una riga tratteggiata per ogni slot.](img/academy/03-segreteria-agenda.png)
@@ -73,9 +75,9 @@ Ogni modulo con le sue lezioni in una riga e le schermate principali. Il testo c
 
 *La vista Prossimi con gli appuntamenti già trascorsi oggi.*
 
-![Gli esiti di una seduta prima della registrazione.](img/academy/13-scheda-seduta-esiti.png)
+![Gli esiti di una seduta e, al passo 3, i denti da aggiornare.](img/academy/13-scheda-seduta-esiti.png)
 
-*Gli esiti di una seduta prima della registrazione.*
+*Gli esiti di una seduta e, al passo 3, i denti da aggiornare.*
 
 ![Le impostazioni dell'ottimizzazione e, a destra, la guida «Come funziona l'ottimizzazione».](img/academy/37-impostazioni-ottimizzazione-agenda.png)
 
@@ -108,17 +110,26 @@ Ogni modulo con le sue lezioni in una riga e le schermate principali. Il testo c
 
 *Odontogramma, piani di cura, storico degli episodi, documenti e analisi AI.*
 
-- **[L'odontogramma](MANUALE_UTENTE.md#lezione-odontogramma)** — Superfici, condizioni del dente e legenda.
+- **[L'odontogramma](MANUALE_UTENTE.md#lezione-odontogramma)** — Superfici, condizioni del dente, denti da latte e legenda.
+- **[Registrare patologie e cure su un dente](MANUALE_UTENTE.md#lezione-odontogramma-patologie-cure)** — Inserire, modificare e togliere patologie e cure su ogni dente: sigillatura, denti da latte e cure senza una voce.
 - **[La cartella parodontale](MANUALE_UTENTE.md#lezione-cartella-parodontale)** — Esame parodontale: immissione rapida, griglia, invio al dentista e conferma.
 - **[Dal dente al piano: «Genera piano di cura»](MANUALE_UTENTE.md#lezione-genera-piano)** — Cosa viene proposto, cosa no e perché.
 - **[Il piano di cura](MANUALE_UTENTE.md#lezione-piano-di-cura)** — Stati, prestazioni, Pianifica appuntamento e prestazioni in sospeso.
 - **[Lo storico degli episodi](MANUALE_UTENTE.md#lezione-storico-episodi)** — Com'era il paziente prima di una visita, e cosa è cambiato.
-- **[Diagnosi, prescrizioni e documenti](MANUALE_UTENTE.md#lezione-diagnosi-prescrizioni-documenti)** — Il diario clinico con firma e integrazioni, le terapie in corso e i documenti del paziente.
+- **[Diagnosi, prescrizioni e documenti](MANUALE_UTENTE.md#lezione-diagnosi-prescrizioni-documenti)** — Il diario clinico con firma e integrazioni, le diagnosi e le terapie in corso.
+- **[Documenti, immagini e file 3D](MANUALE_UTENTE.md#lezione-documenti-immagini-3d)** — Caricare e aprire radiografie, foto, scansioni 3D e referti; consultare i file DICOM; annullare e ripristinare un documento.
+- **[Esami e foto durante la visita](MANUALE_UTENTE.md#lezione-esami-in-seduta)** — Il riquadro Esami, importare un esame, scattare una foto, i dati da verificare, che cosa può fare l'assistente.
+- **[Note sulle immagini](MANUALE_UTENTE.md#lezione-note-sulle-immagini)** — Segnare un punto su una foto o su un modello 3D, scrivere una nota, integrarla o annullarla.
+- **[CBCT e file grandi](MANUALE_UTENTE.md#lezione-cbct-file-grandi)** — Caricare una CBCT in uno ZIP, riprendere un caricamento interrotto, scorrere gli strati, leggere la scheda, file doppi.
 - **[Analisi AI delle radiografie](MANUALE_UTENTE.md#lezione-analisi-ai-radiografie)** — Lanciare l'analisi di un'ortopanoramica e rivederla da medico.
 
 ![L'odontogramma nella vista anatomica, con la legenda sopra il disegno.](img/academy/22-odontogramma.png)
 
 *L'odontogramma nella vista anatomica, con la legenda sopra il disegno.*
+
+![Il pannello del dente: più superfici scelte insieme, una voce sola.](img/academy/23-odontogramma-pannello.png)
+
+*Il pannello del dente: più superfici scelte insieme, una voce sola.*
 
 ![Un piano con prestazioni in sospeso.](img/academy/09-piano-cura-in-sospeso.png)
 
@@ -138,6 +149,7 @@ Ogni modulo con le sue lezioni in una riga e le schermate principali. Il testo c
 - **[Il magazzino](MANUALE_UTENTE.md#lezione-magazzino)** — Prodotti, soglie, movimenti e fornitori.
 - **[Prestazioni e listino](MANUALE_UTENTE.md#lezione-prestazioni-listino)** — Prezzi, durate, denti ammessi, effetto sul dente e default per condizione.
 - **[Le tariffe del medico](MANUALE_UTENTE.md#lezione-tariffe-medico)** — Prezzi personali diversi dal listino, quando si fattura a nome del medico.
+- **[Andamento dello studio](MANUALE_UTENTE.md#lezione-andamento-studio)** — Fatturato, appuntamenti annullati e non presentati, confronto fra mesi e sedi: la pagina del titolare.
 
 ![L'avanzamento delle prestazioni di un preventivo.](img/academy/15-preventivo-avanzamento.png)
 
@@ -174,7 +186,7 @@ Ogni modulo con le sue lezioni in una riga e le schermate principali. Il testo c
 - **[Clinica e professionisti](MANUALE_UTENTE.md#lezione-impostazioni-studio)** — Dati della clinica, modalità di fatturazione, aspetto, professionisti, poltrone e catalogo dell'anamnesi.
 - **[Agenda e visibilità](MANUALE_UTENTE.md#lezione-impostazioni-agenda)** — Slot, orario e giorni di lavoro, chi vede quali pazienti.
 - **[Calendario delle presenze](MANUALE_UTENTE.md#lezione-calendario-presenze)** — Orario di ogni professionista, assenze e appuntamenti da spostare.
-- **[Preventivi, fatture, visite di controllo e sistema](MANUALE_UTENTE.md#lezione-impostazioni-documenti)** — Valori predefiniti dei documenti, intervalli delle visite di controllo, preferenze, scheda Sicurezza.
+- **[Preventivi, fatture, visite di controllo e sistema](MANUALE_UTENTE.md#lezione-impostazioni-documenti)** — Valori predefiniti dei documenti, intervalli delle visite di controllo, preferenze, spazio dei file, scheda Sicurezza.
 - **[Copilot e AI](MANUALE_UTENTE.md#lezione-impostazioni-ai)** — Modo del Copilot (spento, amministrativo, clinico) e istruzioni.
 - **[Ambiente di prova e amministrazione dell'account](MANUALE_UTENTE.md#lezione-ambiente-prova-studio)** — Esercitarsi senza toccare i dati veri; sedi, esportazione, chiusura.
 

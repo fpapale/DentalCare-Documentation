@@ -1,6 +1,6 @@
 # #126 — Piano «Freelance»: il professionista senza studio proprio che lavora in più studi
 
-**Stato:** Confermata — 03/11/2026 (decisioni in §15) · aperti: prezzo (D1; periodicità mensile decisa), risposta del DPO (D7, prima del rilascio; condiziona S8) · **Fase:** 1 (nessuna AI) · **Registro:** registro interno delle proposte, #126
+**Stato:** Confermata — 03/11/2026 (decisioni in §15) · aperti: prezzo (D1; periodicità mensile decisa), risposta del DPO (D7, prima del rilascio; condiziona S8) · **S1** (titolare che è anche professionista) ✅ in collaudo con la versione 0.10.0 del 09/12/2026, con la decisione del committente del 09/12 (con *Entra* il titolare entra sempre da titolare) · **S2** (luogo sulla poltrona) ✅ in collaudo con la versione 0.11.0 del 14/12/2026 · prezzo «in arrivo» in pagina (09/12/2026, #195) · **Fase:** 1 (nessuna AI) · **Registro:** registro interno delle proposte, #126
 **Nome del piano:** **Freelance** («Un professionista, più studi»), deciso il 03/11/2026 (§15, D1).
 
 ---
@@ -264,11 +264,11 @@ Regole (dettaglio nella proposta per il DPO, §4.2):
   - scelta per ciascun paziente: restituito oppure passato al professionista;
   - soft delete, poi cancellazione alla scadenza indicata dal DPO (Q6).
 - Il passaggio da A a B, o da B ad A, avviene solo con il documento del paziente (Q7). Ogni cambio scrive una riga in `patient_controller_changes`.
-- Se lo studio ospitante è a sua volta un tenant DentalCare, nessun dato attraversa i tenant: la condivisione resta **fuori dalla Fase 1**.
+- Se lo studio ospitante è a sua volta un tenant Oravelys, nessun dato attraversa i tenant: la condivisione resta **fuori dalla Fase 1**.
 
 ## 13. Fuori dalla Fase 1
 
-- Collegamento con lo studio ospitante come tenant DentalCare (agenda condivisa, cartella condivisa).
+- Collegamento con lo studio ospitante come tenant Oravelys (agenda condivisa, cartella condivisa).
 - Listini diversi per studio ospitante.
 - Fattura B2B allo studio ospitante.
 - Chiusure per singola poltrona (si usano le assenze del professionista).

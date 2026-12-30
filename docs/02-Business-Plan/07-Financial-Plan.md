@@ -2,11 +2,11 @@
 
 ## Obiettivo
 
-Costruire un piano economico 2027-2029 basato su ricavi SaaS ricorrenti, costi controllati e investimento separato per l'eventuale percorso MDR dell'Imaging AI.
+Costruire un piano economico 2027-2030 basato su ricavi SaaS ricorrenti, costi controllati e budget separato per la certificazione come dispositivo medico. Importi, scenari e soglie sono gestiti in un documento riservato e non sono pubblicati qui.
 
 ## Assunzioni di base
 
-- Primo studio pagante: marzo 2027.
+- Uscita di Oravelys e Oravelys-Lab: marzo 2027.
 - Vendita iniziale: Essential e Professional.
 - Clinic dal secondo semestre 2027.
 - Enterprise dal 2028.
@@ -22,15 +22,12 @@ Fonti principali:
 - Copilot amministrativo;
 - portale, firma, conservazione;
 - analytics e API;
-- servizi professionali enterprise.
+- servizi professionali enterprise;
+- piani Oravelys-Lab.
 
 ## Scenari
 
-| Scenario | Fine 2027 | Fine 2028 | Fine 2029 |
-| --- | ---: | ---: | ---: |
-| Prudente | 20 studi | 60 studi | 120 studi |
-| Base | 35 studi | 120 studi | 250 studi |
-| Espansivo | 60 studi | 250 studi | 500 studi |
+Il piano usa tre scenari, prudente, base e ambizioso, aggiornati con i dati reali dei clienti.
 
 ## Driver economici
 
@@ -72,11 +69,10 @@ La priorità 2027 è dimostrare:
 
 ## Separazione budget MDR
 
-Il budget Imaging AI deve essere separato dal core SaaS. Trigger per avviare il percorso:
+Il budget della certificazione è separato dal core SaaS. Il percorso è previsto dal 2028 e richiede:
 
-- 20-30 studi paganti;
-- 8-10 lettere di interesse sull'AI radiologica;
+- domanda reale per l'AI radiologica;
 - partner universitario o clinico;
-- finanziamento dedicato;
+- copertura finanziaria dedicata;
 - Regulatory Affairs ingaggiato;
 - base dati e SOP di annotazione definite.

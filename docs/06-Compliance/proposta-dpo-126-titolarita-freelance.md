@@ -1,6 +1,6 @@
 # Piano «Freelance»: chi è titolare dei dati dei pazienti — proposta per il DPO
 
-**Data:** 03/11/2026 · **Da:** DentalCare Pro (committente e sviluppo) · **Per:** il DPO · **Riferimento interno:** proposta #126
+**Data:** 03/11/2026 · **Da:** Oravelys (committente e sviluppo) · **Per:** il DPO · **Riferimento interno:** proposta #126
 **Cosa chiediamo:** di validare il modello del §4 e di rispondere alle domande del §6 **prima del rilascio** del piano. Oggi nessun dato reale è trattato con questo piano: il lavoro è in progettazione.
 
 Il documento descrive le scelte di progetto e le ipotesi del committente. Le valutazioni giuridiche e le basi di liceità restano al DPO.
@@ -10,8 +10,8 @@ Il documento descrive le scelte di progetto e le ipotesi del committente. Le val
 ## 1. Il piano in breve
 
 - **Freelance** è un abbonamento per l'odontoiatra o l'igienista **senza uno studio proprio**. Il professionista lavora in più studi dentistici di terzi, gli «studi ospitanti», in giorni e orari diversi.
-- Il professionista ha in DentalCare un **proprio spazio dati**, separato da quello di ogni altro cliente: schema di database dedicato; data di nascita e codice fiscale cifrati con una chiave propria del cliente.
-- **Gli studi ospitanti non accedono a questo spazio**, anche quando sono a loro volta clienti DentalCare. Nessun dato passa da un cliente all'altro.
+- Il professionista ha in Oravelys un **proprio spazio dati**, separato da quello di ogni altro cliente: schema di database dedicato; data di nascita e codice fiscale cifrati con una chiave propria del cliente.
+- **Gli studi ospitanti non accedono a questo spazio**, anche quando sono a loro volta clienti Oravelys. Nessun dato passa da un cliente all'altro.
 - Nel suo spazio il professionista tiene:
   - agenda, con una colonna per ogni studio ospitante;
   - anagrafica dei pazienti;
@@ -20,7 +20,7 @@ Il documento descrive le scelte di progetto e le ipotesi del committente. Le val
   - preventivi e fatture.
 - Sono **dati relativi alla salute** (art. 9).
 - **Utenti:** il professionista e, al massimo, **una** persona di segreteria incaricata da lui.
-- **Fornitori:** sono gli stessi di ogni altro cliente DentalCare (hosting, e-mail transazionali, assistente telefonico, assistente AI). Sono descritti nell'inventario dei flussi e nel registro delle dichiarazioni DPIA già condivisi.
+- **Fornitori:** sono gli stessi di ogni altro cliente Oravelys (hosting, e-mail transazionali, assistente telefonico, assistente AI). Sono descritti nell'inventario dei flussi e nel registro delle dichiarazioni DPIA già condivisi.
 
 ## 2. Le situazioni reali
 
@@ -34,11 +34,11 @@ Secondo il committente le situazioni seguenti **coesistono**, anche per lo stess
 
 ## 3. Il punto da chiarire
 
-Per i pazienti **B** il quadro è quello di ogni cliente DentalCare: il professionista è titolare, DentalCare è responsabile (art. 28).
+Per i pazienti **B** il quadro è quello di ogni cliente Oravelys: il professionista è titolare, Oravelys è responsabile (art. 28).
 
 Per i pazienti **A**, chi è titolare del trattamento determina:
 - il ruolo del professionista: titolare, contitolare o responsabile per conto dello studio;
-- il ruolo di DentalCare: responsabile del professionista, oppure sub-responsabile per conto dello studio;
+- il ruolo di Oravelys: responsabile del professionista, oppure sub-responsabile per conto dello studio;
 - quali accordi servono e fra chi;
 - chi informa il paziente;
 - che cosa succede ai dati quando la collaborazione con lo studio finisce.
@@ -49,7 +49,7 @@ Per i pazienti **A**, chi è titolare del trattamento determina:
 
 ### 4.1 Ipotesi sui ruoli (da validare)
 
-| Situazione | Titolare | Ruolo del professionista | Ruolo di DentalCare |
+| Situazione | Titolare | Ruolo del professionista | Ruolo di Oravelys |
 |---|---|---|---|
 | **B** | Professionista | Titolare | Responsabile (art. 28), come per ogni cliente |
 | **A — ipotesi 1** | Studio ospitante | Responsabile per conto dello studio (art. 28), con accordo scritto | Sub-responsabile (art. 28, parr. 2 e 4), autorizzato dallo studio |
@@ -88,11 +88,11 @@ Per i pazienti **A**, chi è titolare del trattamento determina:
    - il programma registra data, documento e chi ha eseguito il passaggio;
    - lo storico delle attribuzioni resta consultabile.
 10. **Registro.** Ogni attribuzione e ogni cambio di titolare restano registrati: chi, quando, da quale titolare a quale.
-11. **Nessuna condivisione fra spazi dati.** Anche se lo studio ospitante usa DentalCare, i dati non passano da uno spazio all'altro. L'esportazione del punto 8 è l'unico canale.
+11. **Nessuna condivisione fra spazi dati.** Anche se lo studio ospitante usa Oravelys, i dati non passano da uno spazio all'altro. L'esportazione del punto 8 è l'unico canale.
 
 ### 4.3 Sub-responsabili
 
-Con l'ipotesi 1, per i pazienti A i fornitori di DentalCare diventano sub-responsabili ulteriori per conto dello studio. Proponiamo:
+Con l'ipotesi 1, per i pazienti A i fornitori di Oravelys diventano sub-responsabili ulteriori per conto dello studio. Proponiamo:
 - un'**autorizzazione generale scritta** nell'accordo tipo fra studio e professionista;
 - l'elenco dei fornitori allegato;
 - l'impegno a comunicare ogni modifica dell'elenco (art. 28, par. 2).
@@ -109,7 +109,7 @@ Con l'ipotesi 1, per i pazienti A i fornitori di DentalCare diventano sub-respon
 | # | Domanda |
 |---|---|
 | Q1 | Pazienti A: quale ipotesi vale (1, 2 o 3)? Cambia secondo il tipo di rapporto fra professionista e studio? |
-| Q2 | Pazienti B: confermate professionista titolare e DentalCare responsabile? |
+| Q2 | Pazienti B: confermate professionista titolare e Oravelys responsabile? |
 | Q3 | Catena dei sub-responsabili (§4.3): basta l'autorizzazione generale nell'accordo tipo? |
 | Q4 | Paziente A senza accordo registrato: basta un avviso, o il programma deve impedire di registrare dati clinici? |
 | Q5 | Richiami e altre comunicazioni ai pazienti A non legate a un appuntamento: sono ammessi? A nome di chi partono? |

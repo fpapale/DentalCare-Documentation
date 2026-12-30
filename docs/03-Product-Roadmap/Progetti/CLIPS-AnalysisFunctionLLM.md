@@ -19,7 +19,7 @@
 
 DentalCare Clinical Knowledge (DCK; repository `AnalysisFunctionLLM`, nel codice ancora «NotebookLLM») è il **componente di conoscenza clinica di CLIPS** e il repository separato delle linee guida previsto dal documento 17 (§1.2): ogni fonte ha provenienza, data, versione, licenza, specialità e stato di validità. È un sistema per la creazione della base di conoscenza clinica, pensato per apprendere i percorsi clinici odontoiatrici a supporto di CLIPS. Oggi serve anche l'accesso alla documentazione del prodotto (chat «Chiedi all'Academy»). È l'unica parte di CLIPS già in funzione; il resto è pianificato, non implementato.
 
-Nell'interfaccia il servizio si chiama **DentalCare Clinical Knowledge**; fino al 21/11/2026 si chiamava «DentalCare Support». È un servizio FastAPI in un contenitore Docker proprio, su un host della rete interna, separato dall'applicazione DentalCare. Si rilascia in automatico dal suo repository: il collaudo si aggiorna a ogni push sul ramo `staging`, fonti comprese. La produzione non è ancora attiva: lì la chat dell'Academy usa ancora il servizio precedente, NotebookLLM.
+Nell'interfaccia il servizio si chiama **DentalCare Clinical Knowledge**; fino al 21/11/2026 si chiamava «DentalCare Support». È un servizio FastAPI in un contenitore Docker proprio, su un host della rete interna, separato dall'applicazione Oravelys. Si rilascia in automatico dal suo repository: il collaudo si aggiorna a ogni push sul ramo `staging`, fonti comprese. La produzione non è ancora attiva: lì la chat dell'Academy usa ancora il servizio precedente, NotebookLLM.
 
 Il servizio risponde a domande in italiano consultando le sue fonti, già trasformate in un formato comune. Non cerca sul web. Ogni risposta riporta le citazioni delle fonti usate, a file e righe, e le citazioni si verificano dopo la risposta. Non deve ricevere dati di pazienti: oggi è un vincolo organizzativo, non un controllo tecnico (§5).
 
@@ -30,7 +30,7 @@ Il componente deriva da NotebookLLM. In più offre l'importazione delle fonti da
 1. **Fonti.** Ogni fonte è una cartella con i documenti originali e, secondo il tipo, il grafo o le pagine Markdown. Tutte stanno nel repository di DCK e il rilascio le porta sul server. In collaudo sono **otto**:
    - la guida del prodotto (`Guida_DentalCare_Pro`, le lezioni dell'Academy);
    - quattro fonti cliniche: le linee guida EFP di parodontologia (in due forme, grafo e Markdown), le linee guida ESE di endodonzia e una raccolta di linee guida odontoiatriche convertite da PDF;
-   - la guida di DCK stessa e due fonti con la documentazione di progetto di DentalCare.
+   - la guida di DCK stessa e due fonti con la documentazione di progetto di Oravelys.
 
    **Nessuna fonte è validata clinicamente**, e per molte l'uso commerciale non è ancora verificato. Una fonte nuova si importa dall'interfaccia, anche da una cartella di PDF.
 2. **Modello canonico (CKM).** Un provider legge una fonte e la traduce in un formato comune, il *Canonical Knowledge Model*. Il testo, il codice originale e la posizione nella guida restano associati. Ogni revisione è immutabile, verificata con SHA-256, e le revisioni precedenti si conservano: una nuova versione di una guida è una nuova revisione, non una sovrascrittura. Le edizioni della stessa opera sono dichiarate. Oggi esistono i provider per i grafi JSON di Graphify e per i documenti Markdown; i PDF si convertono prima in pagine. Il motore di consultazione non conosce il formato originale.
@@ -62,7 +62,7 @@ Il servizio rifiuta una fonte non assegnata all'utente (403) e una sessione altr
 
 ## 3. Oggi: la chat dell'Academy
 
-DentalCare usa il servizio per **«Chiedi all'Academy»**. Il percorso è:
+Oravelys usa il servizio per **«Chiedi all'Academy»**. Il percorso è:
 
 ~~~mermaid
 flowchart LR
@@ -80,12 +80,13 @@ flowchart LR
 
 - Il backend chiama DCK tramite `CkmClient`, con un **utente di servizio** limitato alla fonte **`Guida_DentalCare_Pro`**, in modalità «Caso complesso» e con tono discorsivo. Il token resta nel backend: il browser non lo vede mai.
 - La lezione che l'utente sta leggendo si aggiunge alla domanda come contesto. Non cambia la fonte.
+- Dalla 0.24.0 di Oravelys (#240, ✅ in collaudo) la risposta si può aprire in una finestra a parte, con domanda e lezioni citate, per leggerla mentre si prova l'applicazione. Il servizio non cambia.
 - Il token si tiene in cache per un tempo configurabile; se il servizio lo rifiuta, il client rifà il login una sola volta.
 - L'integrazione è **spenta di default** (`app.ckm.enabled=false`). Si accende negli ambienti di collaudo e di prova. Se il servizio o i suoi modelli non rispondono, l'utente vede un messaggio di servizio non disponibile e l'Academy resta consultabile.
 - Anche il servizio della documentazione può chiamarlo, con il tool MCP `ask_academy`, sulla stessa fonte e con lo stesso utente di servizio. Anche questo è spento di default.
 - Indirizzo, utente e password del servizio sono parametri di configurazione dell'ambiente. Non stanno nel repository.
 
-La chat dell'Academy usa solo la guida del prodotto. DCK però non lavora più solo su quella: le fonti cliniche e di documentazione sono nel catalogo e le consultano, per prova, gli utenti di DCK a cui sono assegnate. Il backend di DentalCare non aggiunge dati di clinica, tenant o pazienti alle domande dell'Academy; il testo che scrive l'utente arriva però a DCK e ai suoi fornitori senza filtri (voce DPIA D-120, §5).
+La chat dell'Academy usa solo la guida del prodotto. DCK però non lavora più solo su quella: le fonti cliniche e di documentazione sono nel catalogo e le consultano, per prova, gli utenti di DCK a cui sono assegnate. Il backend di Oravelys non aggiunge dati di clinica, tenant o pazienti alle domande dell'Academy; il testo che scrive l'utente arriva però a DCK e ai suoi fornitori senza filtri (voce DPIA D-120, §5).
 
 ## 4. Domani: Clinical Knowledge nello Stadio 2 di CLIPS
 
@@ -103,7 +104,7 @@ DCK non riceve richieste dal medico né dall'orchestratore: lo chiama **il Clini
 ~~~mermaid
 flowchart TB
   subgraph OGGI[Oggi]
-    A1[Academy DentalCare] --> N1[CkmClient]
+    A1[Academy Oravelys] --> N1[CkmClient]
     N1 --> S1[DCK]
     S1 --> F1[(Guida del prodotto)]
   end
@@ -141,7 +142,7 @@ flowchart TB
 
 Il lavoro da fare è nel documento 17, [§12 «Cosa deve essere fatto»](../../04-Architecture-Handbook/17-Clinical-Event-Model-and-Predictive-AI.md#12-cosa-deve-essere-fatto): i lavori **A1–A9** che si possono iniziare subito, senza dati di pazienti (§12.1), la tabella per gate **M0–M8** con la parte del core, di DCK e di clinici, DPO e legale (§12.2), e le dipendenze (§12.3). Qui non si ripete.
 
-Di DCK sono A1–A6 e A9; A7, il Clinical Knowledge Client, è del core DentalCare; A8, la voce DPIA del collegamento, è del DPO. I cinque punti della versione 1.1 di questa pagina (corpus governato, contratto stabile, interfaccia astratta, test di non-regressione, registro DPIA) sono confluiti in quei lavori.
+Di DCK sono A1–A6 e A9; A7, il Clinical Knowledge Client, è del core Oravelys; A8, la voce DPIA del collegamento, è del DPO. I cinque punti della versione 1.1 di questa pagina (corpus governato, contratto stabile, interfaccia astratta, test di non-regressione, registro DPIA) sono confluiti in quei lavori.
 
 ## 5. Vincoli
 
@@ -153,8 +154,8 @@ Di DCK sono A1–A6 e A9; A7, il Clinical Knowledge Client, è del core DentalCa
   - Nessun dato reale verso CLIPS o DCK prima di A8 e dei gate normativi: DPIA aggiornata, valutazione MDR e AI Act, conferma del DPO.
 - **Il servizio non decide.** Restituisce evidenze citate. Non calcola rischi, non diagnostica, non propone terapie, non produce probabilità. Le probabilità vengono solo da modelli predittivi validati. Il medico conferma ogni proposta.
 - **Fonte non validata non è evidenza clinica.** Un odontoiatra conferma, corregge o scarta ogni raccomandazione, con nome e data; una raccomandazione non validata non entra in un percorso pubblicato. Oggi nessuna fonte è validata clinicamente, e DCK non è autorizzato all'uso clinico.
-- **Isolamento.** DCK non conosce tenant, cliniche o ruoli. L'isolamento per tenant, clinica e ruolo resta nel core DentalCare, che decide cosa inviare.
-- **Degrado e interruttore.** Se DCK non risponde, la proposta di CLIPS esce con «evidenze non disponibili» e il resto funziona; l'atto clinico non si blocca mai. L'integrazione si spegne con un parametro di configurazione di DentalCare, senza toccare il resto del prodotto.
+- **Isolamento.** DCK non conosce tenant, cliniche o ruoli. L'isolamento per tenant, clinica e ruolo resta nel core Oravelys, che decide cosa inviare.
+- **Degrado e interruttore.** Se DCK non risponde, la proposta di CLIPS esce con «evidenze non disponibili» e il resto funziona; l'atto clinico non si blocca mai. L'integrazione si spegne con un parametro di configurazione di Oravelys, senza toccare il resto del prodotto.
 - **Rete.** Il servizio non va esposto fuori dalla rete interna senza autenticazione e controlli adeguati. Le sue porte non si pubblicano: si entra dal backend autorizzato.
 - **Carico.** Oggi DCK gira con un solo processo e non è pronto per molte richieste insieme. Prima dello Stadio 2 in esercizio servono limiti di concorrenza e la chiusura dei punti di sicurezza aperti (lavoro A5, proposta #137).
 

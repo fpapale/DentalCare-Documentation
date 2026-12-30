@@ -16,14 +16,14 @@ Documentazione architetturale e operativa dei componenti di sicurezza e anonimiz
 
 ## 1. Visione Architetturale e Ruolo nel Sistema
 
-Nelle applicazioni sanitarie multi-tenant come **DentalCare Pro**, l'interazione con modelli di fondazione esterni (es. OpenAI GPT-4.1) introduce un severo rischio regolatorio: l'esportazione non controllata di **dati personali (Art. 4 GDPR)** e **dati particolari sulla salute (Art. 9 GDPR)** verso server di terze parti.
+Nelle applicazioni sanitarie multi-tenant come **Oravelys**, l'interazione con modelli di fondazione esterni (es. OpenAI GPT-4.1) introduce un severo rischio regolatorio: l'esportazione non controllata di **dati personali (Art. 4 GDPR)** e **dati particolari sulla salute (Art. 9 GDPR)** verso server di terze parti.
 
 `llm-ner-gateway` costituisce il **confine di fiducia invalicabile (Trust Boundary)** tra l'ecosistema applicativo (backend Spring Boot, tool del Copilot, gestione errori) e i provider LLM pubblici:
 
 ```mermaid
 flowchart LR
-    subgraph Core["Dominio di Fiducia Interno (DentalCare Pro)"]
-        Backend["DentalCare Backend<br/>(Spring Boot / Java 25)"]
+    subgraph Core["Dominio di Fiducia Interno (Oravelys)"]
+        Backend["Oravelys Backend<br/>(Spring Boot / Java 25)"]
         UI["Copilot UI / Chat"]
         Tools["DentalCareAiTools<br/>(151 Tool Clinici & DTO)"]
     end
@@ -94,7 +94,7 @@ Il gateway applica policy differenziate in base alla tupla `(application, purpos
 
 ## 3. I Modelli di Named Entity Recognition (NER) e Motore Dual-Engine
 
-L'anonimizzazione dei prompt verso i modelli linguistici (LLM) richiede un bilanciamento rigoroso tra **accuratezza clinico-semantica**, **velocità di inferenza** e **continuità di servizio (zero-downtime)**. Nel contesto di DentalCare Pro, la perdita di un identificativo personale (under-redaction) costituisce una violazione del GDPR (Art. 4 e Art. 9), mentre la cancellazione indebita di termini clinici o comandi dell'interfaccia (over-redaction) corrompe l'usabilità del Copilot.
+L'anonimizzazione dei prompt verso i modelli linguistici (LLM) richiede un bilanciamento rigoroso tra **accuratezza clinico-semantica**, **velocità di inferenza** e **continuità di servizio (zero-downtime)**. Nel contesto di Oravelys, la perdita di un identificativo personale (under-redaction) costituisce una violazione del GDPR (Art. 4 e Art. 9), mentre la cancellazione indebita di termini clinici o comandi dell'interfaccia (over-redaction) corrompe l'usabilità del Copilot.
 
 A questo scopo, `llm-ner-gateway` adotta un'architettura **Dual-Engine** ibrida che combina modelli Deep Learning Transformer, pipeline statistiche convoluzionali, euristiche a due passate e validatori algoritmici deterministici.
 
@@ -154,7 +154,7 @@ Il motore neurale primario è un modello Transformer compatto da **300 milioni d
    - **Mappatura Normalizzata sul Gateway (`LABEL_MAP`)**: I tag atomici estratti dal modello vengono mappati nelle macro-categorie gestite dal `TokenVault` Java (`FULLNAME` $\rightarrow$ `PER`, `STREET/CITY/ZIPCODE` $\rightarrow$ `ADDRESS`, ecc.).
 
 3. **Dataset di Addestramento e Specializzazione (`dentalcare_bio_3000.jsonl`)**:
-   Il modello è stato addestrato e validato su un corpus di **3.000 frasi sintetiche ad alta densità informativa** estratte e modellate direttamente sullo schema relazionale di DentalCare Pro (`database/install.sql`):
+   Il modello è stato addestrato e validato su un corpus di **3.000 frasi sintetiche ad alta densità informativa** estratte e modellate direttamente sullo schema relazionale di Oravelys (`database/install.sql`):
    - **Prontuario Farmaceutico Clinico**: Riconoscimento contestuale di antibiotici (*Amoxicillina*, *Augmentin*, *Zitromax*, *Claritromicina*), anticoagulanti e antiaggreganti (*Coumadin*, *Sintrom*, *Pradaxa*, *Eliquis*, *Aspirinetta*), bifosfonati ad alto rischio osteonecrosi (*Alendronato*, *Zometa*, *Aclasta*) e anestetici locali (*Articaina Pierrel*, *Mepivacaina*, *Lidocaina*).
    - **Dispositivi e Materiali Odontoiatrici**: Riconoscimento di brand implantari e chirurgici (*Straumann*, *Nobel Biocare*, *VICRYL*, *Zirconia*, *Bio-Oss*), evitando che nomi propri di aziende o materiali vengano confusi con medici o pazienti.
    - **Nomi Propri Omografi Difficili**: Casi limite italiani in cui il nome proprio coincide con un aggettivo o sostantivo comune (*Rosa Pellegrini*, *Viola Santoro*, *Speranza Gallo*, *Felice Serafini*, *CONTI LUCIA* in MAIUSCOLO).
@@ -197,7 +197,7 @@ Per eliminare i falsi positivi e garantire che nessun comando venga stravolto, `
    - Gli span rilevati nella seconda lettura vengono riallineati scalando indietro gli offset di `len(VARIANT_PREFIX)` tramite `_shift_back`.
 
 3. **Dizionario Anti-Falsi-Positivi (`APP_WORDS`)**:
-   Un set congelato e indicizzato in RAM di **oltre 300 vocaboli specialistici** di DentalCare:
+   Un set congelato e indicizzato in RAM di **oltre 300 vocaboli specialistici** di Oravelys:
    - Sezioni UI (*Agenda*, *Dashboard*, *Fatturazione*, *Magazzino*, *Preventivi*, *Richiami*).
    - Prestazioni odontoiatriche (*Ablazione*, *Detartrasi*, *Devitalizzazione*, *Ortodonzia*, *Parodontologia*).
    - Farmaci e principi attivi (*Amoxicillina*, *Augmentin*, *Brufen*, *Coumadin*, *Oki*, *Paracetamolo*).
@@ -350,9 +350,9 @@ flowchart TD
    - Modalità offline a costo zero: simula risposte coerenti riutilizzando i token per verificare il ripristino.
    - Interruttore di allucinazione: inietta intenzionalmente un token sconosciuto (`PERSONA_99`) per verificare sul campo la scossa di sicurezza `502 UNKNOWN_TOKEN`.
 
-### 5.2 Gli 11 Scenari Preconfigurati di DentalCare
+### 5.2 Gli 11 Scenari Preconfigurati di Oravelys
 
-I test predefiniti nella demo riproducono fedelmente le strutture dati DTO e i flussi del codice di produzione DentalCare:
+I test predefiniti nella demo riproducono fedelmente le strutture dati DTO e i flussi del codice di produzione Oravelys:
 
 1. **Comando Breve e Verbi di Contatto**: Test isolamento nome (*"Chiama Mario Rossi"*).
 2. **Contesto UI + `PatientDetailDto` (2 Passate)**: Verifica della propagazione dei cognomi a 2 passate e rimozione di 13 campi clinici/fiscali non necessari.
@@ -362,7 +362,7 @@ I test predefiniti nella demo riproducono fedelmente le strutture dati DTO e i f
 6. **Fatturazione, P.IVA, SDI e Indirizzi (`getInvoices`)**: Confronto su checksum P.IVA Luhn e categorie catastali/indirizzi.
 7. **Preventivo AI da Odontogramma (`getEstimates`)**: Conservazione dei codici dente (#16, #24, #36) e importi economici.
 8. **Smart Error Sistema TS / SDI (#54)**: Verifica del formato `OPERAZIONE / CODICE / MESSAGGIO` con redazione irreversibile.
-9. **Voci di Menu DentalCare e Nomi Ambigui**: Verifica dell'assenza di falsi positivi su sezioni applicative (*Agenda*, *Fatturazione*, *Magazzino*).
+9. **Voci di Menu Oravelys e Nomi Ambigui**: Verifica dell'assenza di falsi positivi su sezioni applicative (*Agenda*, *Fatturazione*, *Magazzino*).
 10. **Sicurezza Fail-Closed su Tool Call (`502 UNKNOWN_TOKEN`)**: Tentativo di invocazione tool con token allucinato.
 11. **Pratica Legale / Perizia Odontoiatrica (`legal/case-analysis`)**: Scenario giuridico completo con policy estesa.
 
@@ -384,7 +384,7 @@ Tutti i container operano all'interno della rete Docker dedicata `dentalcarepro_
 
 ### 6.2 Relazioni di Rete e Isolamento
 
-- **Rete `dentalcarepro_dentalcarepro`**: Rete bridge condivisa su cui comunicano il backend di DentalCare, la suite demo e i due gateway esposti.
+- **Rete `dentalcarepro_dentalcarepro`**: Rete bridge condivisa su cui comunicano il backend di Oravelys, la suite demo e i due gateway esposti.
 - **Rete `internal`**: Rete isolata non esposta su cui i gateway Java comunicano con i microservizi Python NER su porta interna `8000`.
 - **Nessuna dipendenza legacy**: Tutti i container appartengono allo stack unificato di `llm-ner-gateway` e `llm-gateway-demo`.
 

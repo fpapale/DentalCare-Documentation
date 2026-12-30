@@ -2,7 +2,7 @@
 
 **Versione:** 1.0 · **Data:** 12 novembre 2026  
 **Stato:** 📋 Progettato — **non implementato, non validato clinicamente e non autorizzato all'uso clinico**  
-**Ambito:** DentalCare Pro SaaS multi-tenant; supporto decisionale odontoiatrico, evoluzione clinica e richiami  
+**Ambito:** Oravelys SaaS multi-tenant; supporto decisionale odontoiatrico, evoluzione clinica e richiami  
 **Specifica tecnica:** [17 — Clinical Event Model, FHIR e Predictive AI](../../04-Architecture-Handbook/17-Clinical-Event-Model-and-Predictive-AI.md).
 
 > **Nomenclatura:** il progetto, chiamato in origine «Fase 4 — DentalCare Clinical Intelligence (DC-CI)», dal 18/11/2026 si chiama **CLIPS — Clinical Intelligence Predictive System** ed è la **Fase 3 del prodotto** (Release 3.x). Il nome del file resta quello storico, per non rompere i link. CLIPS viene dopo la **Fase 2 del prodotto** (AI Copilot clinico e OrtopanoramicheAI, analisi delle ortopanoramiche), ne riutilizza gli output e non ne anticipa la messa in uso clinico. Il **modello dati** dentro CLIPS si chiama ancora DC-CEM (Clinical Event Model). **Attenzione ai numeri:** i gruppi di gate interni a CLIPS (1, 2, 3, descritti nella sezione 12) si chiamano **stadi**, per non confonderli con le fasi del prodotto. Una parte di CLIPS è già in uso: la gestione semantica dei documenti ([AnalysisFunctionLLM](CLIPS-AnalysisFunctionLLM.md)), che oggi serve l'accesso alla documentazione dell'Academy. Il resto è pianificato, non implementato.
@@ -189,7 +189,7 @@ Lo scheduler può segnalare follow-up mancanti e predisporre **bozze**; non impo
 
 La mappatura FHIR R4 è **un contratto di scambio**: Patient, Encounter, Condition, Procedure, Observation, CarePlan, ServiceRequest, Appointment, ImagingStudy (quando sono presenti studi DICOM), DiagnosticReport, DocumentReference, BodyStructure e Provenance. Un *Care Pathway* può corrispondere a **più** risorse FHIR, non a una tabella 1:1. Terminologie e profili odontoiatrici richiedono governance e test.
 
-**HAPI FHIR JPA**: sperimentazione isolata con database PostgreSQL dedicato, sincronizzazione unidirezionale iniziale, soltanto dati sintetici. Lo starter non è dotato automaticamente di autenticazione, audit e isolamento pronti per dati clinici: non esporre pubblicamente né alimentare con dati reali senza hardening e verifiche. Il core DentalCare deve continuare a funzionare se HAPI non è raggiungibile.
+**HAPI FHIR JPA**: sperimentazione isolata con database PostgreSQL dedicato, sincronizzazione unidirezionale iniziale, soltanto dati sintetici. Lo starter non è dotato automaticamente di autenticazione, audit e isolamento pronti per dati clinici: non esporre pubblicamente né alimentare con dati reali senza hardening e verifiche. Il core Oravelys deve continuare a funzionare se HAPI non è raggiungibile.
 
 ## 11. Privacy, sicurezza e conformità
 

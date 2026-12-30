@@ -1,7 +1,7 @@
-# AI Roadmap — DentalCare Pro
+# AI Roadmap — Oravelys
 
 **Versione:** 1.1 · **Data:** 22 luglio 2026
-**Principio guida:** l'AI di DentalCare si divide in due mondi separati da un confine
+**Principio guida:** l'AI di Oravelys si divide in due mondi separati da un confine
 regolatorio — **amministrativa** (oggi) e **clinica** (dopo il CE). Confonderli
 riclassifica l'intero prodotto.
 
@@ -9,14 +9,14 @@ riclassifica l'intero prodotto.
 
 ## 1. Executive Summary
 
-DentalCare ha tre sistemi AI in essere e un'estensione pianificata del Copilot:
+Oravelys ha tre sistemi AI in essere e un'estensione pianificata del Copilot:
 
 | Sistema | Cosa fa | Classificazione | Stato |
 |---|---|---|---|
 | **Copilot amministrativo** | assistente conversazionale sui moduli (agenda, pazienti, preventivi…), senza indicazioni cliniche (#88) | AI **non high-risk** | ✅ in Release 1.x |
 | **Copilot clinico** | legge anamnesi, odontogramma e piani di cura per rispondere al medico | da valutare (confine MDSW, §7) | ⏸️ spento in Fase 1 (#114) → Release 2.x |
 | **Giulia, segreteria telefonica** | prenotazioni, spostamenti, cancellazioni; un agente e un numero per tutte le cliniche (#100) | AI con obblighi di **trasparenza** (art. 50) | ✅ in Release 1.x (in collaudo) |
-| **Chairside Agent “Ehi Giulia”** | input/output vocale del Copilot dalla poltrona: consultazione, navigazione e dettatura controllata | segue il perimetro **non high-risk** del Copilot finché non formula valutazioni cliniche | 📋 pianificato in Release 1.x |
+| **Chairside Agent “Ehi Gaia”** (Gaia) | input/output vocale del Copilot dalla poltrona: consultazione, navigazione e dettatura controllata | segue il perimetro **non high-risk** del Copilot finché non formula valutazioni cliniche | 📋 pianificato in Release 1.x |
 | **Analisi radiologica** | reperti su ortopanoramica | probabile **MDSW** + AI Act **high-risk** | 🔒 congelato → Release 2.x |
 
 La roadmap AI è quindi semplice da enunciare e difficile da rispettare: **portare a norma
@@ -105,7 +105,8 @@ informalmente in triage.
 
 Il Chairside Agent non è un secondo agente e non coincide con l'assistente telefonico:
 usa la stessa conversazione, cronologia, contesto paziente e superficie di tool del
-Copilot. L'utente può attivarlo manualmente o con hotword locale **“Ehi Giulia”**; il testo
+Copilot. L'utente può attivarlo manualmente o con hotword locale **“Ehi Gaia”** (l'assistente
+alla poltrona si chiama **Gaia**, #39); il testo
 riconosciuto viene scritto nella chat e la risposta può essere letta tramite sintesi
 vocale configurabile.
 
@@ -142,7 +143,7 @@ riscritte.
 ## 10. AI Knowledge
 
 **Documentazione per i clienti (in preparazione, 28/10/2026).** `dentalcare-docs-service` espone il manuale di
-DentalCare Pro, cioè le lezioni dell'Academy (fonte unica), al ChatGPT o al Claude del cliente, tramite un Custom GPT
+Oravelys, cioè le lezioni dell'Academy (fonte unica), al ChatGPT o al Claude del cliente, tramite un Custom GPT
 con Action e un connettore MCP. Il modello lo paga il cliente con il proprio abbonamento; il servizio fa solo
 ricerca full-text e restituisce testo e link pubblici. Nessun dato di pazienti o di studi. Da decidere: dove
 ospitarlo (oggi Docker sul server di collaudo; ipotesi Cloudflare Workers + D1 con dominio proprio) e la
@@ -164,7 +165,7 @@ autonoma: richiederebbe autorizzazioni per tool e conferme più stringenti, non 
 
 Modelli di visione **proprietari** (ONNX, on-premise: le immagini non lasciano il
 server). LLM di terze parti per il conversazionale, con vincolo contrattuale di
-**no-training** sui dati DentalCare.
+**no-training** sui dati Oravelys.
 
 Nota di responsabilità: usare un modello open source o l'API di un terzo **non** trasferisce
 la responsabilità al fornitore. Chi commercializza il sistema con il proprio marchio è il

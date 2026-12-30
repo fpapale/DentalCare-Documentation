@@ -2,7 +2,7 @@
 
 ## 1. Panoramica
 
-API REST Spring Boot 3.5 su Java 25. Architettura **layered** classica con DTO
+API REST Spring Boot 4.2 su Java 25 (dalla 0.23.1, #231, ✅ in collaudo; prima 3.5). Architettura **layered** classica con DTO
 separati dalle entity. Persistenza prevalentemente via SQL esplicito
 (`NamedParameterJdbcTemplate`), non ORM: scelta deliberata per controllo su
 query multi-tenant e viste. JPA/Hibernate è presente ma limitato a 6 entity.
@@ -124,6 +124,11 @@ Contengono la logica e le transazioni. Pattern ricorrenti:
   Le tabelle globali dello schema `dentalcare` aggiunte da #69 (registro tenant, Academy,
   ruoli di piattaforma) le crea `PlatformSchemaInitializer`, che gira per primo.
 - **DDL transazionale e zero-downtime (#64)**: per prevenire risposte HTTP 500 durante il riavvio del backend, `EstimateSchemaInitializer` esegue l'aggiornamento delle viste (`v_agenda_daily`, `v_patient_dashboard`, etc.) in modalità DDL transazionale atomica (`replaceView()` in singola transazione PostgreSQL), garantendo che i client in volo non vedano mai oggetti mancanti.
+- **Tabelle della cartella parodontale (#141, 0.8.0)**: create in ogni schema tenant **all'avvio** dalla stessa patch idempotente (`EstimateSchemaInitializer`, `PeriodontalSchema`), senza una patch del database a mano; i dati dimostrativi (D10) arrivano al primo avvio in sviluppo.
+
+- **Documenti a flusso (#228, #78)**: i file passano dall'archivio al browser a pezzi, senza stare in memoria. Quelli grandi
+  si caricano **a blocchi con ripresa** (protocollo tus 1.0.0): ogni blocco è cifrato prima di arrivare nell'archivio, senza
+  copie in chiaro su disco. La cifratura è in [11-Data-Encryption](11-Data-Encryption.md).
 
 ## 7. DTO e validazione
 
@@ -159,11 +164,23 @@ le risposte di errore nel contratto `{ code, message, fieldErrors? }`:
 - **n8n / Giulia** (#100): `POST /api/public/voice/identify` (header `X-N8N-Key`) riconosce la clinica e rilascia un
   biglietto firmato; `POST /api/public/service-token` con l'id dell'agente centrale e il biglietto rilascia un JWT
   `voice_agent` (ruolo segreteria) valido solo per quella clinica e limitato agli endpoint di `VoiceAgentScope`.
-- **Posta**: `EmailService` (SMTP di DentalCare, oppure FakeSMTP su file in sviluppo) per fatture, richiami, avvisi
+- **Posta**: `EmailService` (SMTP di Oravelys, oppure FakeSMTP su file in sviluppo) per fatture, richiami, avvisi
   e conferme di Giulia; le risposte vanno all'e-mail della clinica.
 - **WhatsApp** (#111, modalità manuale): solo link `wa.me` aperti dal browser della clinica; nessuna chiamata a Meta.
 - **Servizio AI Python**: chiamate outbound + callback firmati HMAC
-  (`HmacVerifier`) per l'esito delle analisi immagini.
+  (`HmacVerifier`) per l'esito delle analisi immagini. Dalla 0.20.0 l'immagine viaggia nella richiesta.
+- **SkedulAI** (#203, S1 e S2, 0.11.0, ✅ in collaudo): dopo un annullamento o uno spostamento il backend manda
+  all'ottimizzatore una fotografia **pseudonimizzata** dell'agenda della sede, con codici nuovi a ogni chiamata e firma
+  HMAC, e salva le proposte ricevute. Prima di ogni anteprima e di ogni conferma ricontrolla agenda, regole cliniche e
+  impostazioni; se qualcosa è cambiato la proposta è superata. L'applicazione passa dai controlli abituali
+  dell'agenda e da una conferma nel Copilot, mai automatica. Spento per predefinito, si accende per sede. Il servizio è in
+  [dentalcare-skedul-ai](../07-Sottoprogetti/dentalcare-skedul-ai/README.md); privacy in D-127…D-130 del
+  [registro DPIA](../06-Compliance/dichiarazioni-dpia.md).
+- **[OraInt](../07-Sottoprogetti/dentalcare-oraint/README.md)** (#142, 0.22.0, ✅ in collaudo con dati di esempio): il backend legge in sola lettura i totali per «Andamento
+  dello studio». L'account viene dal contesto del server; escono solo totali, senza pazienti. Se il collegamento non è
+  configurato, un account vero non vede la voce; demo e prove ricevono dati inventati, con un'etichetta.
+  In OraInt c'è anche il primo calcolo di previsione (ore di poltrona delle prossime quattro settimane, 🔨 solo
+  sviluppo), in un report riservato al titolare che in Oravelys non si vede ancora.
 - **SSE**: streaming eventi (suggerimenti copilot, analisi documenti,
   eventi agenda) via `SseEmitterRegistry`.
 
@@ -180,6 +197,31 @@ acceso), `app.demo-workspace.public-registration` (prova gratuita, spenta),
 `app.sandbox.enabled` (ambiente di prova degli studi, spento), `app.academy.enabled`,
 `app.academy.editor-emails`, `app.demo-workspace.*` (durata, pulizia, tetti giornalieri,
 destinatario delle richieste di attivazione), `app.rate-limit.*`.
+
+Cartella parodontale (#141, 0.8.0): `app.periodontal.*` — soglie di lettura (`pocket-mm`,
+`deep-pocket-mm`, `mobility-flag`, `change-mm`), età (`min-age-years`, `adolescent-until-years`)
+e `owner-confirm` (se acceso, anche il titolare del tenant conferma un esame, dichiarando albo e
+numero). Ogni esame salva le soglie con cui è nato: cambiarle vale per gli esami nuovi. In
+collaudo e in vetrina `APP_PERIODONTAL_OWNERCONFIRM=true` nei `docker-compose`.
+
+Prezzi dei piani (#195, 0.10.0): tabella `dentalcare.plan_prices`, creata all'avvio da
+`PlatformSchemaInitializer` con i valori iniziali (le modifiche fatte nel database restano), ed
+endpoint pubblico in sola lettura `GET /api/public/plans` (piani e add-on visibili, cache pubblica di
+5 minuti). Landing e registrazione leggono da lì gli importi, IVA esclusa; se la lettura non riesce
+mostrano i valori iniziali. La modifica dei prezzi dall'amministrazione della piattaforma verrà dopo.
+
+Documenti (#228, 0.19.0 e 0.20.0): `app.documents.*` — dimensione dei file e delle parti, limiti di lettura dei DICOM,
+blocchi e giorni per riprendere un caricamento, spazio per account, cifratura dei file già presenti; `app.photos.max-kb`
+per le foto dei profili. Limiti per tipo e scadenza dei caricamenti si cambiano anche da Impostazioni → Sistema → File e
+spazio, entro i tetti dell'installazione.
+
+Odontogramma e dashboard: `app.odontogram.removal-reason-required` (motivo obbligatorio per togliere un segno, 0.14.0),
+`app.odontogram.mixed-under-age-years` (dentatura mista, 0.18.0), `app.periodontal.implant-pocket-mm` e
+`app.periodontal.marker-stale-months` (segno «P», 0.18.0), `app.dashboard.stale-estimate-days` (preventivi fermi, 0.16.0).
+
+Accesso d'urgenza (#181, 0.21.0): `app.emergency-access.min-hours` e `app.emergency-access.max-searches-per-hour`.
+Immagini DICOM (#228 F, 0.23.0): `app.documents.dicom.viewer-enabled`. Gateway AI (0.23.1): `app.llm-gateway.timeout` e
+`app.llm-gateway.retry.*`, che sostituiscono le proprietà dei tentativi di Spring AI.
 
 I segreti reali stanno in file esterni gitignored (`backend/config/` in dev,
 `config/application-prod.properties` montata in prod), che sovrascrivono i default

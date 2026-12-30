@@ -1,4 +1,4 @@
-# Product Roadmap — DentalCare Pro
+# Product Roadmap — Oravelys
 
 **Versione:** 1.2 · **Data:** 28 ottobre 2026 (allineata alle proposte fino a #117) · **Orizzonte:** 2026-2028
 
@@ -9,7 +9,7 @@
 
 ## 1. Executive Summary
 
-DentalCare Pro è una piattaforma gestionale odontoiatrica multi-tenant con moduli di
+Oravelys è una piattaforma gestionale odontoiatrica multi-tenant con moduli di
 intelligenza artificiale. Il prodotto è oggi in **stato dimostrativo**: nessuno studio
 lo usa su pazienti reali.
 
@@ -29,7 +29,7 @@ Dopo la Fase 2 viene la **Fase 3 (Release 3.x), CLIPS**: l'AI clinica predittiva
 **Le tre cose da sapere su questa roadmap:**
 
 1. **La scadenza non è una data, è un evento.** L'AI Act si applica quando un sistema è
-   immesso sul mercato o messo in servizio. Finché DentalCare è una demo con dati
+   immesso sul mercato o messo in servizio. Finché Oravelys è una demo con dati
    fittizi, gli obblighi non scattano. Scattano tutti insieme **il giorno in cui il primo
    paziente reale entra nel sistema**. La Fase 1 è quindi ordinata verso un **gate di
    go-live**, non verso un calendario normativo.
@@ -110,7 +110,7 @@ non conforme dal primo giorno.
 |---|---|---|
 | **Core Platform** — anagrafica, agenda, cartella, fatturazione, magazzino, richiami | ✅ implementato, da completare sul valore probatorio | 1 |
 | **AI Platform (amministrativa)** — Copilot e assistente vocale telefonico | ✅ implementato, da mettere a norma | 1 |
-| **Chairside Agent “Ehi Giulia”** — canale vocale hands-free del Copilot in poltrona | 📋 pianificato, attivabile dopo pilota | 1 |
+| **Chairside Agent “Ehi Gaia”** (Gaia) — canale vocale hands-free del Copilot in poltrona | ⏸️ fuori dal rilascio di marzo 2027, funzione futura (decisione del 09/12/2026); attivabile dopo pilota | 1 |
 | **Clinical Platform** — encounter, consensi, audit, finalizzazione | 🔨 in costruzione | 1 |
 | **AI Platform (clinica)** — radiologia | 🔒 congelata fuori dall'uso clinico | 2 |
 | **Interoperability Platform** — FHIR, DICOMweb, FSE | ⏸️ rimandata | post-1 |
@@ -138,9 +138,9 @@ Il journey commerciale (acquisizione, onboarding, retention) è da definire.
 
 Un solo prodotto, due configurazioni:
 
-- **DentalCare Pro** (Release 1.x): gestionale + AI amministrativa. Modulo radiologico
+- **Oravelys** (Release 1.x): gestionale + AI amministrativa. Modulo radiologico
   disattivato.
-- **DentalCare Pro + Imaging Assistant** (Release 2.x): come sopra, più il modulo
+- **Oravelys + Imaging Assistant** (Release 2.x): come sopra, più il modulo
   radiologico certificato CE, attivabile per tenant.
 
 La separazione non è commerciale ma **regolatoria**: il modulo clinico deve essere

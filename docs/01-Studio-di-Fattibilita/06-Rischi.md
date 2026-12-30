@@ -1,5 +1,5 @@
 # 06 - Analisi dei Rischi
-## DentalCare Pro
+## Oravelys
 
 **Versione:** 1.0  
 **Data:** Luglio 2026
@@ -8,7 +8,7 @@
 
 # 1. Scopo del documento
 
-Questo documento identifica, valuta e classifica i principali rischi associati allo sviluppo, alla commercializzazione e alla crescita di DentalCare Pro.
+Questo documento identifica, valuta e classifica i principali rischi associati allo sviluppo, alla commercializzazione e alla crescita di Oravelys.
 
 L'obiettivo è definire una strategia di **Risk Management** che permetta di ridurre la probabilità di eventi negativi e limitarne l'impatto sul progetto.
 
@@ -262,6 +262,6 @@ Ogni rischio dovrà avere un responsabile, indicatori di controllo e stato di av
 
 # 8. Conclusioni
 
-DentalCare Pro presenta rischi tipici di una startup HealthTech ad alta innovazione, ma dispone anche di importanti leve di mitigazione: architettura moderna, roadmap modulare, validazione clinica, attenzione alla cybersecurity e modello SaaS scalabile.
+Oravelys presenta rischi tipici di una startup HealthTech ad alta innovazione, ma dispone anche di importanti leve di mitigazione: architettura moderna, roadmap modulare, validazione clinica, attenzione alla cybersecurity e modello SaaS scalabile.
 
 La gestione proattiva del rischio dovrà essere considerata parte integrante della governance del progetto, accompagnando ogni fase dello sviluppo e della crescita commerciale.

@@ -22,6 +22,10 @@ Setup iniziale consigliato:
 - Clinic: 1.500-5.000 euro.
 - Enterprise: progetto dedicato.
 
+## Oravelys-Lab
+
+L'accesso di base è gratuito per i laboratori e per gli studi con cui lavorano, anche se usano un altro gestionale. I piani a pagamento per i laboratori saranno pubblicati con il listino definitivo. Contenuti in [Oravelys-Lab](10-Oravelys-Lab.md).
+
 ## Matrice funzionalità
 
 | Funzionalità | Essential | Professional | Clinic | Enterprise |

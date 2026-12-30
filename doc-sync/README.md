@@ -12,8 +12,8 @@ rilascio in collaudo (push su staging)            primo del mese, 05:30 UTC
                               2. delta: per ogni sottoprogetto, stato.json → ultimo commit del ramo
                               3. Claude Code + skill doc-sync: schede, sezioni consolidate, manuale, storico
                               4. Graphify della documentazione (in questo repo, nella PR)
-                              5. Graphify del codice e consolidato (ramo privato `graphify` di fpapale/dentalcare)
-                              6. controllo del repo pubblico, poi PR (o commento sulla PR aperta)
+                              5. controllo del repo pubblico, poi PR (o commento sulla PR aperta)
+                              6. Graphify del codice e consolidato (ramo privato `graphify` di fpapale/dentalcare)
 ```
 
 ## Cosa produce
@@ -43,7 +43,7 @@ I grafi del codice non entrano mai in questo repo: è pubblico, il codice no.
 
 Un *fine-grained personal access token* di `fpapale` ([crealo qui](https://github.com/settings/personal-access-tokens/new)), scadenza a scelta (va rinnovato alla scadenza):
 
-- **Repository access:** `DentalCare-Documentation`, `dentalcare`, `dentalcare-clinical-knowledge`, `dentalcare-gaia-chairside`, `dentalcare-theme`, `llm-ner-gateway`, `dentalcare-skedul-ai` (e ogni nuovo `dentalcare-*`).
+- **Repository access:** `DentalCare-Documentation`, `dentalcare`, `dentalcare-clinical-knowledge`, `dentalcare-gaia-chairside`, `dentalcare-theme`, `llm-ner-gateway`, `dentalcare-skedul-ai`, `dentalcare-oraint`, `dentalcare-lab` (e ogni nuovo `dentalcare-*`).
 - **Permissions → Contents: Read and write.** Serve la scrittura su `DentalCare-Documentation` (per ricevere il segnale `repository_dispatch`) e su `dentalcare` (ramo `graphify`); sugli altri basterebbe la lettura, ma un token fine-grained ha un solo livello per tutti i repo scelti. Per evitare che il token possa scrivere direttamente su `main` di questo repo, proteggi `main` (punto 4).
 
 Salvalo come secret **`DOCS_SYNC_TOKEN`** (Settings → Secrets and variables → Actions) in **tutti** questi repo: qui lo usa doc-sync per leggere i sorgenti e scrivere i grafi, nei sottoprogetti lo usa il passo di notifica.
@@ -79,6 +79,8 @@ Nel workflow di rilascio in collaudo di ogni sottoprogetto c'è un job **«Notif
 | `fpapale/dentalcare-theme` | `notifica-documentazione.yml` (nuovo) | a ogni push su `main` |
 | `fpapale/llm-ner-gateway` | `notifica-documentazione.yml` (nuovo) | a ogni push su `main` |
 | `fpapale/dentalcare-skedul-ai` | `notifica-documentazione.yml` (nuovo) | a ogni push su `staging` (in fase 1 non c'è ancora un deploy in collaudo) |
+| `fpapale/dentalcare-oraint` | `notifica-documentazione.yml` (nuovo) | a ogni push su `staging` (oggi si pubblica solo in sviluppo) |
+| `fpapale/dentalcare-lab` | `notifica-documentazione.yml` (nuovo) | a ogni push su `main`, tranne i messaggi in `allineamento/` |
 
 Senza il secret il job scrive un avviso e non fa fallire il rilascio.
 
@@ -93,13 +95,14 @@ Senza il secret il job scrive un avviso e non fa fallire il rilascio.
 - Documentazione (pubblico): `graphify query "<domanda>"` nella cartella di questo repo.
 - Codice e consolidato (privati): `git -C D:\dentalcare fetch origin graphify` e `git -C D:\dentalcare worktree add ..\dentalcare-grafi graphify`, poi
   `graphify query "<domanda>" --graph ..\dentalcare-grafi\consolidato\graphify-out\graph.json`.
+  I grafi oltre 45 MB sono pubblicati compressi, perché GitHub rifiuta i file oltre 100 MB: se trovi `graph.json.gz`, prima decomprimilo (`gunzip -k`, o 7-Zip su Windows).
   Il consolidato unisce il codice di tutti i sottoprogetti e la documentazione: è il punto di partenza per domande trasversali e per preparare presentazioni, slide e video sul prodotto.
 
 ## Aggiungere un sottoprogetto
 
-1. Una voce in [`sottoprogetti.json`](sottoprogetti.json) (repo, ramo di rilascio, fonti di verità, sezioni consolidate).
+1. Una voce in [`sottoprogetti.json`](sottoprogetti.json) (repo, ramo di rilascio, fonti di verità, sezioni consolidate). Se il progetto non è pubblico nei dettagli, aggiungi il campo `riservato` con ciò che si può scrivere.
 2. Una voce in [`stato.json`](stato.json) con il commit da cui partire (o `null` per documentare lo stato attuale da zero).
-3. Il repo nel token `DOCS_SYNC_TOKEN` e il secret nel nuovo repo.
+3. Il repo nel token `DOCS_SYNC_TOKEN` e il secret nel nuovo repo. Finché il token non lo comprende, doc-sync salta quel sottoprogetto con un avviso e lavora sugli altri.
 4. Il job «Notifica alla documentazione» nel suo workflow di rilascio (copia quello di `dentalcare-theme` e cambia ramo e nome).
 5. Una riga nella tabella di `docs/07-Sottoprogetti/README.md` (la scheda la crea doc-sync al primo giro).
 

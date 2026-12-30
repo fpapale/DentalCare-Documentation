@@ -1,4 +1,4 @@
-# Architecture Handbook — DentalCare Pro
+# Architecture Handbook — Oravelys
 
 Documentazione tecnica dello **stato reale** della piattaforma (branch `master`,
 aggiornata 2026-09-28; #69 e #70 sono sul branch `feat/69-demo-academy`, in attesa di integrazione).
@@ -28,7 +28,7 @@ ancora presente.
 
 ## Sintesi tecnica
 
-DentalCare Pro è una web app full-stack **multi-tenant a schema separato** per
+Oravelys è una web app full-stack **multi-tenant a schema separato** per
 studi dentistici:
 
 - **Frontend** Angular 21 (standalone, signals, Tailwind) → **API** Spring Boot

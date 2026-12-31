@@ -1,6 +1,6 @@
 # dentalcare-clinical-knowledge — Oravelys Clinical Knowledge (DCK/CKM)
 
-**Ultimo allineamento:** 30/12/2026 · in collaudo · commit `aade50b`
+**Ultimo allineamento:** 31/12/2026 · in collaudo · commit `131ec77`
 
 ## Cos'è
 

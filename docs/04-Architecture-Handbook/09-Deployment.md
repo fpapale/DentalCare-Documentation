@@ -89,6 +89,10 @@ Prima del rilascio: orologio del server sincronizzato (NTP), posta in uscita con
 `app.encryption.master-key` fuori dal server (se si perde, tutti devono riattivare la verifica). Tabelle e colonne
 nascono all'avvio. Tornando alla 0.24.0 si entra con la sola password e le quattro tabelle nuove vanno svuotate.
 
+### Correzioni a odontogramma e seduta (#243, 0.25.1)
+Il database non cambia e si può tornare alla 0.25.0. Chi ha un odontogramma o una seduta aperti durante l'aggiornamento
+deve ricaricare la pagina prima di salvare: il programma lo dice.
+
 ## 4. Creazione database
 
 ```bash

@@ -234,6 +234,9 @@ episodi rispondono 404, con gli appuntamenti filtrati dal server.
 I seguiti della revisione finale della 0.6.4 sono stati in parte chiusi nella 0.6.9 (#182, #183, sotto);
 la #181 e la #186 sono chiuse nella 0.21.0.
 
+Dalla 0.25.1 (#243, ✅ in collaudo) l'odontogramma, il riepilogo, lo storico e le diagnosi di un paziente nel cestino non si
+leggono finché non lo si ripristina.
+
 ### Confine «per medico»: prenotazioni, preventivi, urgenza e assistente (#181, #186) — 0.21.0, ✅ in collaudo
 
 Con la visibilità «per medico» il confine vale ora anche fuori dalla cartella:

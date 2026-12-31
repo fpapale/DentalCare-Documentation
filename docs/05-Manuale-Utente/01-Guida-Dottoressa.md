@@ -1,6 +1,6 @@
 # Oravelys — Guida per il medico e l'igienista
 
-> Versione 30 dicembre 2026. Generato dalle lezioni dell'**Academy**, il manuale ufficiale dentro il programma (`tools/genera_manuale.py`): per correggerlo si corregge la lezione e si rigenera. Le schermate vengono dall'ambiente dimostrativo: nomi e dati dei pazienti sono fittizi.
+> Versione 31 dicembre 2026. Generato dalle lezioni dell'**Academy**, il manuale ufficiale dentro il programma (`tools/genera_manuale.py`): per correggerlo si corregge la lezione e si rigenera. Le schermate vengono dall'ambiente dimostrativo: nomi e dati dei pazienti sono fittizi.
 
 Il percorso dice cosa fare e in che ordine; le lezioni che richiama seguono, nell'ordine in cui compaiono. Il resto è nel [manuale integrale](MANUALE_UTENTE.md).
 
@@ -541,12 +541,23 @@ Le righe molto vecchie non hanno data e autore esatti: lo storico mostra **entro
 - L'**endodonzia** resta disegnata anche sotto la corona.
 - Con **Assente (estratto)** e con **Caduto (permuta)** le altre voci del dente si chiudono insieme al dente. La finestra te lo dice **prima** di salvare, per esempio *Con «Assente (estratto)» si chiudono anche: Corona (dal …), Carie distale (dal …). Restano nello storico del dente*, e non chiede un motivo per queste righe.
 - Con le altre cause (nessuna causa, *Agenesia*, *Incluso*), e con **Impianto** o **Ponte (elemento intermedio)**, le voci che il nuovo stato esclude escono dal disegno, con una nota nel pannello, ma al salvataggio ti viene chiesto il motivo di ognuna. Su un dente incluso può restare solo *Da estrarre*.
+- **Hai toccato *Assente* per sbaglio?** Se lo togli prima di salvare, le voci che erano uscite dal disegno tornano da sole: il dente è com'era prima.
+- **Estrazione registrata sul dente sbagliato.** Toglila con il motivo *Errore di registrazione*. Le voci che si erano chiuse con l'estrazione **non tornano da sole**: il pannello te le elenca, con data e autore, e le registri di nuovo; autore e data originali restano nello storico. Se veniva da una seduta, nel piano l'estrazione resta «Eseguita»: scrivi la rettifica nel Diario clinico e avvisa la segreteria. Se invece è stato estratto davvero quel dente, la registrazione è vera: non toglierla, e descrivi l'accaduto nel Diario clinico.
 
 #### Annullare le modifiche
 
 Se hai sbagliato e non hai ancora salvato, puoi tornare indietro. Se hai modifiche non salvate, accanto a **Salva** c'è **Annulla le modifiche**. Il programma chiede *Annullare le modifiche non salvate?*: **Continua a modificare** ti lascia dove sei, **Annulla le modifiche** riporta il disegno all'ultimo salvataggio. Le registrazioni salvate e lo storico non cambiano.
 
-Se invece cambi linguetta o esci dalla scheda senza salvare, le modifiche si perdono.
+Se cambi linguetta o esci dalla scheda senza salvare, il programma chiede *Uscire senza salvare?* e dice su quali denti ci sono modifiche: **Continua a modificare** ti lascia dove sei, **Esci senza salvare** le perde.
+
+#### Se l'odontogramma è cambiato mentre lavoravi
+
+Può succedere quando un collega salva lo stesso paziente, o quando registri una seduta in un'altra scheda. Il programma **non salva** sopra al lavoro degli altri: ricarica l'odontogramma e ti dice quali denti sono cambiati, chi li ha cambiati e quando.
+
+- Le tue modifiche sui denti che nessun altro ha toccato restano lì, ancora da salvare: controllale e premi di nuovo **Salva**.
+- Su un dente cambiato anche da altri resta la voce già salvata, e accanto leggi che cosa volevi scrivere tu. La tua modifica su quel dente non è salvata: guarda il dente e, se serve, rifalla.
+
+Il riquadro resta finché premi **Ho letto**.
 
 #### L'igienista
 
@@ -592,7 +603,7 @@ La **P** viola viene dall'esame parodontale; il solo contorno viola indica un es
 
 Il segno **AI** (puntini ambra e sigla *AI*, in entrambe le viste) indica un reperto proposto dall'intelligenza artificiale che nessun medico ha confermato: **non è una diagnosi**, non ha un colore clinico e non cambia il disegno del dente. Controlla il dente sulla radiografia e alla visita. Se il reperto è sbagliato, toglilo con **Togli il segno** e salva (scegli il motivo): il segno esce dal disegno e resta nello storico come reperto AI. Se è giusto, il pulsante «Conferma» non c'è ancora: toglilo scegliendo **Altro**, con la nota *confermato alla visita* (o *sulla radiografia del …*), e salva; poi registra tu la condizione che hai visto, sul dente e sulle superfici giuste, e salva di nuovo. Non scegliere *Rivalutato*: direbbe che il segno non è confermato. Da quel momento è a tuo nome. Se lo togli e lo rimetti senza salvare in mezzo, resta AI. Un reperto AI non conta come stato del dente: **Genera piano di cura** non lo propone e lo elenca fra le *Non proposte*. L'analisi delle radiografie non scrive nell'odontogramma: i reperti AI che vedi vengono da analisi precedenti o dai vecchi dati d'esempio dell'ambiente di prova. Anche se cancelli la radiografia, il reperto resta AI finché non lo registri tu. In questi reperti una lesione periapicale può comparire come «trattamento endodontico» e la carie è sempre sulla superficie vestibolare: fidati della radiografia e della visita, non della condizione scritta.
 
-In legenda, il dente senza segni è **Nessuna registrazione**: non dice come sta il dente, vuol dire solo che nessuno ha registrato niente. In calce leggi due note: *Dente senza segni: nessun reperto registrato* e *Disegni illustrativi: radici, canali, gengiva e osso non sono quelli del paziente*. Se non c'è nessuna riga compare *Odontogramma non ancora compilato*.
+In legenda, il dente senza segni è **Nessuna registrazione**: non dice come sta il dente, vuol dire solo che nessuno ha registrato niente. In calce leggi due note: *Dente senza segni: nessun reperto registrato* e *Disegni illustrativi: radici, canali, gengiva e osso non sono quelli del paziente*. Se non c'è nessuna riga compare *Odontogramma non ancora compilato*. Se invece il caricamento non riesce, il disegno non compare e leggi *Odontogramma non caricato*: il paziente può avere registrazioni che lì non vedi. Premi **Riprova**.
 
 Il pulsante **Genera Piano di Cura** parte proprio da qui: lo spiega [Dal dente al piano](#lezione-genera-piano).
 
@@ -634,7 +645,7 @@ Come si inserisce una patologia o una cura su un singolo dente, come si modifica
 4. Per le superfici scegline una o più e poi la voce; la voce vale per tutte quelle scelte, ma non conferma un reperto **AI**. Sul dente intero scegli la voce nel suo gruppo: puoi registrarne più d'una.
 5. Ripeti per gli altri denti e premi **Salva**, in alto a destra. Un solo salvataggio vale per tutte le modifiche.
 
-Finché non premi **Salva** niente è registrato: se cambi linguetta o esci dalla scheda, le modifiche si perdono. **Annulla le modifiche** riporta il disegno all'ultimo salvataggio.
+Finché non premi **Salva** niente è registrato: se cambi linguetta o esci dalla scheda il programma te lo chiede, e uscendo le modifiche si perdono. **Annulla le modifiche** riporta il disegno all'ultimo salvataggio.
 
 Se per il paziente non c'è una visita in corso, il programma chiede a quale episodio appartiene la modifica: lo spiega [Lo storico degli episodi](#lezione-storico-episodi).
 
@@ -906,7 +917,8 @@ Le regole sono poche:
 
 - **un gruppo di tre cifre per dente**, uno per ogni sito (la fila dei denti sopra il campo mostra qual è il dente attivo);
 - i gruppi si separano con uno **spazio**, e lo spazio è l'unico modo per passare al dente successivo: due spazi di fila sono un errore, e il programma si ferma lì;
-- **Invio** chiude il tratto e salva.
+- **Invio** chiude il tratto e salva: sotto il campo leggi «16 gruppi per 16 denti: tratto completo»;
+- un clic su una casella più avanti porta il cursore lì. Alla prima cifra che scrivi, i denti saltati diventano «···»: restano vuoti, e il programma te lo dice. Finché c'è un vuoto, il valore scritto dopo resta sul suo dente anche se prima aggiungi, correggi o cancelli un gruppo.
 
 Nel giro del sondaggio:
 
@@ -920,9 +932,21 @@ Nel giro del sondaggio:
 
 Nel sanguinamento: **010** (valori 0, 1 o 2), **0** come 000, **x** dente non valutato. Nella recessione: **210** in mm, **2-13** per 2, -1 e 3 (il «-» sta davanti alla cifra), **x** non misurata. Il numero positivo è la recessione: il margine gengivale sta sotto la giunzione amelo-cementizia, verso la radice. Il «-» serve solo quando il margine sta sopra la giunzione. 0 = margine sulla giunzione, e ogni 0 si scrive sito per sito (000). Il segno «·» è un sito ancora vuoto: lo scrive il programma, non si digita.
 
-Se scrivi «\*» o «m» il dente diventa assente per l'esame e compare l'avviso con il pulsante **Annulla**, che lo rimette com'era.
+Se scrivi «\*» o «m» e poi lo spazio, il dente diventa assente per l'esame e compare l'avviso con il pulsante **Annulla**, che lo rimette com'era.
 
 Il programma controlla mentre scrivi: un gruppo sbagliato diventa rosso con il messaggio che dice cosa non va, e la lettura si ferma lì. Il salvataggio è automatico: in basso leggi *Salvato alle* e l'ora.
+
+#### Se la fila non torna
+
+Un dente saltato mentre si detta sposta di un posto tutti i valori che seguono. Per questo il programma avvisa e non sposta mai niente da solo.
+
+- **Manca un gruppo.** Se cambi tratto con uno o due gruppi in meno dei denti, leggi per esempio «Tratto 2, palatale superiore: 15 gruppi per 16 denti, manca il 18», con l'ultimo gruppo scritto. L'avviso non blocca, ma torna in cima alla conferma. Ricontrolla la fila prima di aggiungere il gruppo in fondo: il dente saltato può essere un altro. Se hai interrotto il tratto prima, trovi solo da dove riprendere.
+- **Un dente segnato male.** Se a metà tratto scopri che un dente c'è, o che manca, cambia il suo stato (oppure scrivi «\*» **davanti** al gruppo: i valori passano ai denti dopo; al posto del gruppo, «\*» lo cancella). Il programma mostra quali valori passerebbero da un dente all'altro e chiede: **Sposta i valori** (**Sposta e segna assente**, se il dente manca), **Lascia i valori dove sono** oppure **Annulla**. Un vuoto lasciato in mezzo alla fila ferma lo spostamento: i denti dopo il vuoto restano come sono.
+- **Sanguinamento, recessione e suppurazione non si spostano** con il sondaggio. Se ce ne sono sui denti spostati il programma li elenca: ricontrollali e premi **Ho ricontrollato**.
+- **«Il 18 ha già misure».** Un dente con misure anche fuori dal tratto aperto, o l'ultimo del tratto, non può diventare assente. Il messaggio dice quali misure sono: se in bocca il dente manca, possono essere di un altro dente. Ricontrolla la fila, poi usa **Svuota i valori del dente…**. Se il dente ha solo «x», basta confermare **Segna assente**.
+- **Impianto su un dente con mobilità, recessione o forcazioni.** Su un impianto non si registrano: **Togli solo questi valori** le toglie e lascia il sondaggio.
+
+Non scrivere «xxx» per chiudere un gruppo che manca: vuol dire «dente presente, non sondato», e i valori spostati resterebbero sui denti sbagliati.
 
 #### La griglia e il riquadro del dente
 
@@ -936,10 +960,10 @@ Un clic sul dente apre il **riquadro del dente**. Qui puoi:
 
 #### Il riepilogo
 
-Nel pannello a destra (sugli schermi stretti, sotto la griglia) il **Riepilogo** è diviso in sezioni. In cima i **Controlli** dicono cosa manca: quelli che bloccano portano la parola *Blocca*. Fra gli avvisi compaiono anche i siti in cui sondaggio più recessione dà un valore negativo, da verificare, e i denti su cui l'odontogramma non coincide. Poi le sezioni:
+Nel pannello a destra (sugli schermi stretti, sotto la griglia) il **Riepilogo** è diviso in sezioni. In cima i **Controlli** dicono cosa manca, su quale dente e da quale lato, per esempio «18 palatale: 3 siti senza sondaggio»: quelli che bloccano portano la parola *Blocca*, e il pulsante accanto ti porta sul sito da scrivere. Fra gli avvisi compaiono anche i siti in cui sondaggio più recessione dà un valore negativo, da verificare, e i denti su cui l'odontogramma non coincide. Poi le sezioni:
 
 - **Esame:** copertura, siti sondati, denti presenti, gli eventuali denti da dichiarare e i giri di misura;
-- **Sanguinamento e placca:** sanguinamento al sondaggio, indice di placca, suppurazione;
+- **Sanguinamento e placca:** sanguinamento al sondaggio, indice di placca, suppurazione. L'indice di sanguinamento riguarda i denti naturali: un sito vuoto su un impianto è segnalato a parte e non lo cambia;
 - **Profondità di sondaggio:** i siti con sondaggio di almeno le due soglie dell'esame (di norma 4 e 6 mm), quanti dei siti della prima soglia sanguinano, il sondaggio massimo;
 - **Attacco, forcazioni e mobilità:** perdita di attacco interdentale massima, forcazione massima, mobilità.
 
@@ -948,6 +972,8 @@ Gli impianti hanno un riquadro a parte, in numeri.
 #### I dati per la classificazione
 
 In fondo alla pagina, il riquadro **Dati per la classificazione**: **fumo** (con le sigarette al giorno), **diabete** con **HbA1c** e la data dell'esame del sangue. Possono scriverli sia l'igienista sia il medico. Sono facoltativi: finché nessuno li scrive restano «non noto». La perdita ossea radiografica e i denti persi per parodontite li scrive solo il dentista.
+
+Se un collega ha cambiato gli stessi dati mentre scrivevi, il programma non salva sopra ai suoi: mostra i suoi valori accanto ai tuoi e scegli quali tenere. Sotto il riquadro, la **cronologia** dice che cosa è cambiato, chi l'ha cambiato e quando.
 
 Sotto **Fumo** e **Diabete** vedi che cosa dice l'anamnesi in vigore: la voce e la data in cui è stata registrata. Se l'anamnesi non ha la voce leggi «In anamnesi nessuna voce sul fumo» (o di diabete): non vuol dire «mai» né «no», perché l'anamnesi non ha una voce per chi non fuma o non è diabetico.
 
@@ -977,7 +1003,7 @@ Un esame **confermato non si modifica**. Se hai trovato un errore di quel giorno
 
 #### Confronto e PDF
 
-Quando l'esame è confermato, il riquadro **Confronto** lo mette accanto a un esame precedente (scegli **Esame con cui confrontare**): vedi le variazioni del sondaggio sui denti e gli indici a confronto. Gli indici si mettono accanto solo a pari copertura. **Scarica il PDF** salva l'esame in un file. Il confronto elenca i siti che cambiano di almeno 2 mm, con il segno: +2 = tasca più profonda, −3 = migliorata; prima i peggioramenti, solo sui siti sondati in tutti e due gli esami. Gli impianti stanno in una sezione a parte. Una bozza esce in PDF con la filigrana «Bozza non confermata».
+Quando l'esame è confermato, il riquadro **Confronto** lo mette accanto a un esame precedente (scegli **Esame con cui confrontare**): vedi le variazioni del sondaggio sui denti e gli indici a confronto. Gli indici si mettono accanto solo a pari copertura. **Scarica il PDF** salva l'esame in un file. Il confronto elenca i siti che cambiano di almeno 2 mm, con il segno: +2 = tasca più profonda, −3 = migliorata; prima i peggioramenti, solo sui siti sondati in tutti e due gli esami. Gli impianti stanno in una sezione a parte. Una bozza esce in PDF con la filigrana «Bozza non confermata»; se ci sono denti da dichiarare con misure, le misure sono stampate con una nota: non contano negli indici.
 
 #### I pazienti giovani
 
@@ -1109,6 +1135,8 @@ Ogni piano ha uno **stato** (bozza, proposto, accettato, in corso, completato, r
 #### Le prestazioni
 
 Nel dettaglio trovi, per ogni prestazione, dente e superfici, stato (*Da pianificare*, *Completato*, *Annullato*…; una prestazione prenotata mostra data e ora della seduta), professionista e note. L'icona **Pianifica appuntamento** (il calendario con la spunta) crea un appuntamento **collegato** alla prestazione: il giorno della visita la ritrovi nella scheda di seduta.
+
+**Un dente per riga.** Nel campo del dente scrivi un solo numero: per 16 e 36 aggiungi due righe. Per un'arcata o un quadrante lascialo vuoto e usa la nota. Una riga vecchia con più denti (*16, 36*) si vede su entrambi i denti, ma la seduta non aggiorna il disegno: fallo dalla linguetta **Odontogramma**.
 
 #### Le prestazioni in sospeso
 
@@ -1259,9 +1287,15 @@ Per ogni prestazione scegli un esito con i tre pulsanti, e una nota se serve:
 
 Nessun esito è preselezionato: una prestazione eseguita è una dichiarazione clinica, la fai tu. Un secondo clic sullo stesso esito lo toglie.
 
+Se una prestazione è già stata eseguita in un'altra seduta, o è stata tolta dal piano, lo leggi sulla riga con data e medico: qui non si segna di nuovo «Eseguita». Se l'hai rifatta, aggiungi al piano una voce nuova. Se è un errore, vedi [Seduta dimenticata o già chiusa](#lezione-seduta-dimenticata).
+
 #### 3 · Odontogramma
 
 Qui compaiono le prestazioni **eseguite su un dente**. Per ognuna vedi lo stato attuale del dente e la **proposta** del listino (per esempio *carie → otturazione*): premi **Applica**, scegli un altro stato, oppure non fare nulla. **Se non fai nulla, il dente resta com'è.** Che cosa scegliere per ogni cura lo dice [Registrare patologie e cure su un dente](#lezione-odontogramma-patologie-cure). A destra della riga leggi cosa succederà: «Diventerà: …» oppure «Resta invariato». Il dente intero ha più livelli (stato, corona, endodonzia, da estrarre, reperti) e la proposta rispetta quello giusto:
+
+Due prestazioni sulla **stessa superficie**, per esempio otturazione e sigillatura sull'occlusale del 36, possono essere vere tutte e due, ma sul dente resta una voce sola: il programma chiede quale. Le due prestazioni restano «Eseguite».
+
+Se intanto qualcuno ha cambiato lo stesso dente dalla linguetta Odontogramma, il programma non registra la seduta e toglie la tua scelta su quel dente: guardalo e scegli di nuovo, poi registra. Se non scegli, il dente resta com'è.
 
 - **Dente naturale** con esito *Corona*: *36 · Corona.* Se c'è un trattamento endodontico, l'avviso dice che resta (*Resta: Trattamento endodontico (dal 02/10/2026)*), e sul disegno si vede sotto la corona.
 - **Impianto**: la proposta è *Corona su impianto*; l'impianto resta (*l'impianto (dal 03/05/2026) resta*).
@@ -1576,7 +1610,18 @@ Una seduta **Completata** non accetta altri esiti: il programma lo dice e spiega
 
 #### Hai registrato sulla seduta sbagliata
 
-Un esito *Eseguita* non si cancella dalla seduta: è una dichiarazione clinica. Registra il lavoro sulla seduta in cui è stato davvero eseguito, cioè nell'appuntamento del giorno in cui è stato fatto: la data della prestazione è quella dell'appuntamento, e se registri dopo la fine il programma te lo dice prima di confermare (*Le prestazioni risulteranno eseguite il … (giorno dell'appuntamento); registrazione di oggi.*) e scrivi una nota nel diario clinico che spieghi l'errore; per correzioni più profonde rivolgiti all'amministratore dello studio.
+Un esito *Eseguita* non si cancella dalla seduta: è una dichiarazione clinica. E la stessa prestazione non si segna «Eseguita» due volte: se risulta già eseguita in un'altra seduta, il programma lo dice, con data e medico, e non registra.
+
+Il medico rimedia così:
+
+1. scrive una **rettifica** nel **Diario clinico**, per esempio *L'otturazione del 36, segnata eseguita il 12/12/2026, è un errore di registrazione: non è stata fatta.* Se la nota è già firmata usa **Aggiungi integrazione**;
+2. corregge il dente dalla linguetta **Odontogramma**, con il motivo *Errore di registrazione*;
+3. avvisa la segreteria, perché la prestazione risulta fatturabile;
+4. se la cura è ancora da fare, o è stata fatta un altro giorno, aggiunge al piano di cura una **voce nuova** e registra quella sulla seduta giusta, cioè nell'appuntamento del giorno in cui è stata fatta.
+
+Se registri dopo la fine dell'appuntamento, la data della prestazione è quella dell'appuntamento: il programma te lo dice prima di confermare (*Le prestazioni risulteranno eseguite il … (giorno dell'appuntamento); registrazione di oggi.*).
+
+**Hai rifatto davvero la stessa cura?** Aggiungi al piano una voce nuova e segna quella «Eseguita». Se invece hai continuato una cura in più sedute, segna **Rinviata** con una nota e **Eseguita** solo alla fine.
 
 #### Seduta di un appuntamento annullato o mancato
 

@@ -145,6 +145,8 @@ le risposte di errore nel contratto `{ code, message, fieldErrors? }`:
 - Errori di integrità e conflitti di business → 409 con codici semantici espliciti:
   - Fatturazione: `INVOICE_ALREADY_CANCELLED`, `TREATMENT_PLAN_HAS_ISSUED_INVOICES`, `ESTIMATE_HAS_ISSUED_INVOICES`, `CANNOT_CANCEL_ISSUED_INVOICE`.
   - Seduta clinica: `SESSION_ALREADY_CLOSED`, `SESSION_CANCELLED`, `SESSION_NO_SHOW`, `SESSION_CHANGED`, `SESSION_ITEM_ALREADY_PERFORMED`.
+  - Odontogramma (#243, 0.25.1): `ODONTOGRAM_CHANGED` (linguetta) e `SESSION_TEETH_CHANGED` (seduta), quando i denti sono cambiati dopo la lettura; la risposta porta i denti, chi li ha cambiati e quando.
+  - Cartella parodontale (#242, 0.25.1): `PERIO_RISK_DATA_CHANGED`, quando un collega ha cambiato i dati per la classificazione; la cronologia si legge con `GET .../{examId}/risk-data/history`.
   - Episodi (#67): `EPISODE_ALREADY_OPEN`, `EPISODE_VISIT_ALREADY_OPEN` (con data e ora dell'altra visita), `EPISODE_VISIT_CLOSES_WITH_SESSION`, `EPISODE_ALREADY_CLOSED`, `EPISODE_AUTHOR_UNKNOWN`.
 - Richiesta ben formata ma non ammessa → 422: `SERVICE_NOT_APPLICABLE` (#66, prestazione non applicabile al dente, con dente e motivo), come `SchedulingConstraintException`.
   - Agenda: `OFF_GRID` (#90), `PROVIDER_NOT_PRESENT` (#99), `PROVIDER_NOT_CLINICAL` (#95), `CHAIR_UNKNOWN` (#115),

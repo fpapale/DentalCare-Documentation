@@ -49,6 +49,10 @@ Componenti condivisi introdotti di recente:
 - **odontogramma, parte B** (#139, dalla 0.14.0 alla 0.18.0): pannello del dente con lo storico, più superfici con una
   voce sola, livelli separati (stato, corona, endodonzia, da estrarre, superfici, reperti) e dentatura mista sotto i 12
   anni. In sola lettura per l'igienista;
+- **correzioni a odontogramma, seduta e cartella parodontale** (#242, #243, 0.25.1, ✅ in collaudo): conflitto con un
+  collega mostrato dente per dente, conferma all'uscita senza salvare, errore con «Riprova» se l'odontogramma non si
+  carica, vista schematica usabile da telefono e tastiera; nell'immissione rapida del parodontale, conferma prima che i
+  valori passino da un dente all'altro;
 - **visualizzatore dei documenti** (#228, 0.19.0): progetto a parte (`oravelys-viewer`), senza dipendenze dal framework,
   copiato nel frontend con le sue licenze; apre foto, PDF e modelli 3D, solo in consultazione. Dalla 0.20.0 mostra i segni
   delle note;

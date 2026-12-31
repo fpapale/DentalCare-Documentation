@@ -55,7 +55,9 @@ Oravelys non può. Al termine di Release 1.x, sì.
   l'odontogramma all'ingresso e all'uscita di ogni episodio; la **storia per singolo dente**, senza
   cancellazioni e con autore e motivo, è ✅ **in collaudo (#139 B1, 0.14.0)**. Resta da fare la certezza
   del reperto. In collaudo anche più voci sullo stesso dente (B2a, 0.15.0), più superfici e denti da latte
-  (B2b, 0.18.0).
+  (B2b, 0.18.0). Con la 0.25.1 ✅ **in collaudo** le correzioni a odontogramma e seduta (#243: nessuna
+  sovrascrittura del lavoro di un collega) e alla cartella parodontale (#242). Il comando «Eseguita per errore»
+  (#244) è da decidere.
 - **Storico degli episodi clinici** — ✅ **Fatta (dev, #67, Fase 1)**: ogni visita e ogni
   contatto fuori visita è un episodio con la situazione del paziente **prima e dopo**
   (anamnesi, diagnosi, terapie, odontogramma, piani di cura) in fotografie **append-only con
@@ -212,7 +214,7 @@ da tastiera), dal numero chiamante con il cognome, o da nome e città, con confe
 un **biglietto firmato** (30 minuti, una chiamata) con cui si ottiene un token di servizio ristretto alla clinica
 (`VoiceAgentScope`); un modello linguistico non può scegliere la clinica. Le e-mail di conferma partono dal server
 di posta di Oravelys (D-26). Stato: in collaudo; go-live con la vera produzione (marzo 2027). Il
-`retell-provisioner` per-tenant è **in dismissione**.
+`retell-provisioner` per-tenant è **in dismissione**. Sviluppi: #105 e #131 🔨 in lavorazione, #241 📋 approvata, da fare.
 
 ### LLM Gateway (`dentalcare-llm-gateway`)
 

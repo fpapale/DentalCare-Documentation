@@ -53,6 +53,10 @@ Componenti condivisi introdotti di recente:
   collega mostrato dente per dente, conferma all'uscita senza salvare, errore con «Riprova» se l'odontogramma non si
   carica, vista schematica usabile da telefono e tastiera; nell'immissione rapida del parodontale, conferma prima che i
   valori passino da un dente all'altro;
+- **«Eseguita per errore»** (#244, 0.26.0, ✅ in collaudo): finestra in due passi, senza scelte già fatte, aperta dalla
+  scheda di seduta (anche chiusa) e dal piano di cura; riquadro «Annullata» in seduta, piano e storico degli episodi;
+  «Da rivedere» in Fatturazione e avvisi in entrambe le dashboard. Componenti in
+  `shared/components/performed-correction/`;
 - **visualizzatore dei documenti** (#228, 0.19.0): progetto a parte (`oravelys-viewer`), senza dipendenze dal framework,
   copiato nel frontend con le sue licenze; apre foto, PDF e modelli 3D, solo in consultazione. Dalla 0.20.0 mostra i segni
   delle note;

@@ -41,7 +41,10 @@ usano status HTTP coerenti (201 + `Location` in creazione, 204 in delete). Nessu
 logica di business. Esempi: `PatientController`, `AppointmentController`,
 `AppointmentSessionController` (scheda di seduta ed esecuzione prestazioni),
 `EstimateController`, `InvoiceController` (fatture, acconti, note di credito),
-`TreatmentPlanController`, `OdontogramController`, `ProductController` (magazzino),
+`TreatmentPlanController`, `TreatmentItemCorrectionController` e `TreatmentItemCorrectionNoticeController` («Eseguita
+per errore», #244: anteprima con `GET` e conferma con `POST` su
+`/api/treatment-plans/{planId}/items/{itemId}/correction`, avvisi su `/api/treatment-item-corrections`),
+`OdontogramController`, `ProductController` (magazzino),
 `RecallController` (richiami), `ErrorExplanationController` (spiegazione AI errori),
 `CopilotController`, `ChatController`, `TenantAdminController`,
 `ClinicSettingsController` (dati della clinica corrente, orari, documenti, modalità di fatturazione, codice e
@@ -146,6 +149,7 @@ le risposte di errore nel contratto `{ code, message, fieldErrors? }`:
   - Fatturazione: `INVOICE_ALREADY_CANCELLED`, `TREATMENT_PLAN_HAS_ISSUED_INVOICES`, `ESTIMATE_HAS_ISSUED_INVOICES`, `CANNOT_CANCEL_ISSUED_INVOICE`.
   - Seduta clinica: `SESSION_ALREADY_CLOSED`, `SESSION_CANCELLED`, `SESSION_NO_SHOW`, `SESSION_CHANGED`, `SESSION_ITEM_ALREADY_PERFORMED`.
   - Odontogramma (#243, 0.25.1): `ODONTOGRAM_CHANGED` (linguetta) e `SESSION_TEETH_CHANGED` (seduta), quando i denti sono cambiati dopo la lettura; la risposta porta i denti, chi li ha cambiati e quando.
+  - «Eseguita per errore» (#244, 0.26.0): `ITEM_NOT_PERFORMED`, `CORRECTION_STALE` (prestazione, dente, piano o documenti cambiati dopo l'anteprima), `PLAN_CLOSED` (serve confermare la riapertura), `TOOTH_NOT_RESTORABLE`; `SESSION_ITEM_CORRECTED` per le operazioni che farebbero sparire una registrazione annullata.
   - Cartella parodontale (#242, 0.25.1): `PERIO_RISK_DATA_CHANGED`, quando un collega ha cambiato i dati per la classificazione; la cronologia si legge con `GET .../{examId}/risk-data/history`.
   - Episodi (#67): `EPISODE_ALREADY_OPEN`, `EPISODE_VISIT_ALREADY_OPEN` (con data e ora dell'altra visita), `EPISODE_VISIT_CLOSES_WITH_SESSION`, `EPISODE_ALREADY_CLOSED`, `EPISODE_AUTHOR_UNKNOWN`.
 - Richiesta ben formata ma non ammessa → 422: `SERVICE_NOT_APPLICABLE` (#66, prestazione non applicabile al dente, con dente e motivo), come `SchedulingConstraintException`.

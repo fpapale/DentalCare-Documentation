@@ -1,10 +1,10 @@
 {
   "_nota": "Ultimo commit documentato per ogni sottoprogetto. Lo aggiorna solo doc-sync, nella stessa PR che documenta il delta.",
   "dentalcare-core": {
-    "commit": "c2a27335a2a9a02df3a2326e97aafa5b6151ecfa",
-    "versione": "0.25.1",
+    "commit": "ead77df730730e4787d45c7c75cfba8865fdea5e",
+    "versione": "0.26.0",
     "documentato_il": "2026-12-31",
-    "nota": "0.25.1 (46 commit): correzioni a cartella parodontale #242 e odontogramma e seduta #243. Manuale rigenerato"
+    "nota": "0.26.0 (30 commit): comando «Eseguita per errore» #244. Manuale rigenerato"
   },
   "dentalcare-clinical-knowledge": {
     "commit": "aade50ba090e05edbb338efd69a4665eafa2af4b",

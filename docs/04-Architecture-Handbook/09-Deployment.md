@@ -93,6 +93,12 @@ nascono all'avvio. Tornando alla 0.24.0 si entra con la sola password e le quatt
 Il database non cambia e si può tornare alla 0.25.0. Chi ha un odontogramma o una seduta aperti durante l'aggiornamento
 deve ricaricare la pagina prima di salvare: il programma lo dice.
 
+### «Eseguita per errore» (#244, 0.26.0)
+Una tabella nuova, cinque colonne sull'odontogramma e un tipo di evento del piano di cura, creati all'avvio e solo in
+aggiunta. Si può tornare alla 0.25.1, che legge le prestazioni corrette come «Non eseguite». La proprietà
+`app.odontogram.restore-days` stabilisce per quanti giorni il dente si può riportare a prima della seduta (di partenza
+solo in giornata).
+
 ## 4. Creazione database
 
 ```bash

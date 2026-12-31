@@ -208,6 +208,15 @@ Compare solo quando c'è qualcosa da fare: i pazienti a cui va comunicata una **
 
 Compare quando un dentista ha aperto in urgenza la cartella di un paziente che non segue. Titolare e medico di riferimento leggono chi, quando e perché; la segreteria legge solo che c'è una visita *da regolarizzare*, con **Registra l'appuntamento**. L'avviso resta finché non premi **Ho visto**: [Accesso d'urgenza](#lezione-accesso-urgenza).
 
+#### Prestazioni corrette
+
+Compare in due casi, e resta finché non premi **Ho visto**:
+
+- un collega ha corretto una **tua** prestazione segnata «Eseguita» per errore: leggi paziente, prestazione, chi l'ha corretta e il motivo;
+- hai corretto tu una prestazione fatta in realtà su un altro dente, o al posto di un'altra: è il promemoria per registrare quella giusta.
+
+Come si corregge: [Seduta dimenticata o già chiusa](MANUALE_UTENTE.md#lezione-seduta-dimenticata).
+
 #### Note da firmare, Da confermare, Restituite, Documenti da verificare
 
 Nel quadrante sono righe di *Da fare* e si chiamano *Note da firmare*, *Atti da confermare*, *Atti restituiti* e *Documenti da verificare*.
@@ -622,6 +631,15 @@ Dal dettaglio di un documento emesso, **Email** invia il PDF all'e-mail del pazi
 #### Correggere un errore: la nota di credito
 
 Dal dettaglio di un documento emesso o già pagato, **Storna con nota di credito**: il programma crea una nota di pari importo con segno opposto, collegata all'originale e con numerazione propria, e porta il documento originale ad *Annullato* conservandolo in archivio. Lo storno è sempre totale, e ogni documento si storna una volta sola. La nota di credito nasce solo così: in *Nuova Fattura* non è fra i tipi.
+
+#### Documenti da rivedere
+
+Se un medico o un igienista corregge una prestazione segnata «Eseguita» per errore e quella prestazione è già in un documento, in cima alla Fatturazione compare **Da rivedere**, con paziente, documento, prestazione e importo. Il motivo clinico non si vede.
+
+- **Bozza**: eliminala, o togli la riga. Finché contiene la prestazione annullata, non si può emettere.
+- **Documento emesso o pagato**: **Storna con nota di credito**. Lo storno è di tutto il documento: poi si rifà con le sole prestazioni giuste.
+
+L'avviso sparisce da solo quando il documento è stornato o eliminato, o se la cura viene poi eseguita. Fino ad allora quella prestazione risulta già fatturata e non si fattura una seconda volta. Rimborsi e invii al Sistema Tessera Sanitaria: senti il commercialista.
 
 #### A chi è intestata la fattura
 

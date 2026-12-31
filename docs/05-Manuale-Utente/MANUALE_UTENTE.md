@@ -224,6 +224,15 @@ Compare solo quando c'è qualcosa da fare: i pazienti a cui va comunicata una **
 
 Compare quando un dentista ha aperto in urgenza la cartella di un paziente che non segue. Titolare e medico di riferimento leggono chi, quando e perché; la segreteria legge solo che c'è una visita *da regolarizzare*, con **Registra l'appuntamento**. L'avviso resta finché non premi **Ho visto**: [Accesso d'urgenza](#lezione-accesso-urgenza).
 
+#### Prestazioni corrette
+
+Compare in due casi, e resta finché non premi **Ho visto**:
+
+- un collega ha corretto una **tua** prestazione segnata «Eseguita» per errore: leggi paziente, prestazione, chi l'ha corretta e il motivo;
+- hai corretto tu una prestazione fatta in realtà su un altro dente, o al posto di un'altra: è il promemoria per registrare quella giusta.
+
+Come si corregge: [Seduta dimenticata o già chiusa](#lezione-seduta-dimenticata).
+
 #### Note da firmare, Da confermare, Restituite, Documenti da verificare
 
 Nel quadrante sono righe di *Da fare* e si chiamano *Note da firmare*, *Atti da confermare*, *Atti restituiti* e *Documenti da verificare*.
@@ -1270,7 +1279,7 @@ Per ogni prestazione scegli un esito con i tre pulsanti, e una nota se serve:
 
 Nessun esito è preselezionato: una prestazione eseguita è una dichiarazione clinica, la fai tu. Un secondo clic sullo stesso esito lo toglie.
 
-Se una prestazione è già stata eseguita in un'altra seduta, o è stata tolta dal piano, lo leggi sulla riga con data e medico: qui non si segna di nuovo «Eseguita». Se l'hai rifatta, aggiungi al piano una voce nuova. Se è un errore, vedi [Seduta dimenticata o già chiusa](#lezione-seduta-dimenticata).
+Se una prestazione è già stata eseguita in un'altra seduta, o è stata tolta dal piano, lo leggi sulla riga con data e medico: qui non si segna di nuovo «Eseguita». Se l'hai rifatta, aggiungi al piano una voce nuova. Se l'hai segnata per sbaglio, premi **Eseguita per errore…** sulla riga: funziona anche a seduta chiusa. Vedi [Seduta dimenticata o già chiusa](#lezione-seduta-dimenticata).
 
 #### 3 · Odontogramma
 
@@ -1693,16 +1702,32 @@ Una seduta **Completata** non accetta altri esiti: il programma lo dice e spiega
 2. riporta lo stato dell'appuntamento a **In corso**;
 3. torna alla scheda di seduta, registra ciò che mancava e chiudi di nuovo.
 
-#### Hai registrato sulla seduta sbagliata
+#### Hai segnato «Eseguita» per errore
 
-Un esito *Eseguita* non si cancella dalla seduta: è una dichiarazione clinica. E la stessa prestazione non si segna «Eseguita» due volte: se risulta già eseguita in un'altra seduta, il programma lo dice, con data e medico, e non registra.
+Una prestazione segnata *Eseguita* non si cancella: si **corregge**, e la registrazione sbagliata resta leggibile, barrata, con chi l'ha corretta, quando e perché.
 
-Il medico rimedia così:
+1. Apri la **scheda di seduta**, anche se è già chiusa, oppure il **piano di cura**, e sulla prestazione premi **Eseguita per errore…**
+2. Scegli **che cosa è successo**: *Non è stata fatta*, *Fatta su un altro dente o un'altra superficie*, *Fatta un'altra prestazione*, *Registrata due volte*, *Seduta o operatore sbagliati*, *Iniziata, non finita*, *Paziente sbagliato* o *Altro*. Per alcuni motivi, e sempre per la prestazione di un collega, serve anche una spiegazione.
+3. Scegli **che cosa cambia**: se la cura **torna da fare** o si **toglie dal piano**, e, se la seduta aveva cambiato il dente, se riportarlo a prima. Niente è già scelto.
+4. Controlla il testo della **rettifica** e premi **Conferma la correzione**. La rettifica diventa una bozza del Diario clinico a tuo nome: **firmala**, la trovi fra le note da firmare.
 
-1. scrive una **rettifica** nel **Diario clinico**, per esempio *L'otturazione del 36, segnata eseguita il 12/12/2026, è un errore di registrazione: non è stata fatta.* Se la nota è già firmata usa **Aggiungi integrazione**;
-2. corregge il dente dalla linguetta **Odontogramma**, con il motivo *Errore di registrazione*;
-3. avvisa la segreteria, perché la prestazione risulta fatturabile;
-4. se la cura è ancora da fare, o è stata fatta un altro giorno, aggiunge al piano di cura una **voce nuova** e registra quella sulla seduta giusta, cioè nell'appuntamento del giorno in cui è stata fatta.
+**Se la cura era su un altro dente o era un'altra**, dopo la correzione registra quella giusta: *Ti resta da fare* te lo ricorda. La seduta prende solo prestazioni già nel piano di cura: se manca, il dentista la aggiunge lì. **Se è già stato curato il dente sbagliato**, non è un errore di registrazione: quella cura resta, registrata sul dente curato. Scrivi l'accaduto nel Diario clinico, informa il paziente e senti subito il consulente legale e l'assicurazione dello studio.
+
+**Quando non usarlo.** Una cura fatta e poi fallita, o da rifare, resta «Eseguita»: aggiungi al piano una voce nuova e scrivi il motivo nel Diario clinico. Una cura **iniziata e non finita**, invece, si corregge con il motivo *Iniziata, non finita*: torna fra quelle da fare.
+
+**Il dente.** Il programma propone di riportarlo a prima della seduta, e ti mostra com'è e come tornerebbe, solo se lo correggi in giornata e se nel frattempo il dente non è cambiato. Altrimenti elenca che cosa aveva scritto la seduta e lo sistemi tu dalla linguetta **Odontogramma**. Se la cura è stata fatta e l'altra registrazione resta, il dente deve continuare a mostrarla. Se è iniziata e non finita, non deve mostrarla come finita.
+
+**Che cosa controllare tu.** La finestra elenca le diagnosi segnate come risolte, le visite di controllo, le prescrizioni e i consensi legati a quella cura: il programma non li cambia.
+
+**Se la cartella è del paziente sbagliato**, può essere sbagliata tutta la seduta: controlla anche Diario, prescrizioni, immagini e consensi, e correggi le prestazioni una per una. Il programma non sposta niente: la cura si registra a mano nella cartella giusta. Non scrivere nel testo il nome dell'altro paziente. Se qualcuno ha ricevuto documenti non suoi, avvisa chi segue la privacy. Se invece è stata curata davvero la persona sbagliata, la prestazione resta «Eseguita» nella sua cartella: fai come per il dente sbagliato.
+
+**La fattura.** Puoi correggere anche se la prestazione è già in una fattura: la segreteria la trova fra i documenti **Da rivedere**. Vedi [Fatture e pagamenti](#lezione-fatturazione).
+
+**Chi può.** Il dentista corregge le proprie prestazioni e quelle di un collega sui pazienti che segue: il collega lo legge nella sua Dashboard. L'igienista corregge solo le proprie. La segreteria e l'assistente no. Se il paziente ha contestato la cura, senti prima il consulente legale dello studio.
+
+#### La stessa prestazione due volte
+
+La stessa prestazione non si segna «Eseguita» due volte: se risulta già eseguita in un'altra seduta, il programma lo dice, con data e medico, e non registra.
 
 Se registri dopo la fine dell'appuntamento, la data della prestazione è quella dell'appuntamento: il programma te lo dice prima di confermare (*Le prestazioni risulteranno eseguite il … (giorno dell'appuntamento); registrazione di oggi.*).
 
@@ -1904,7 +1929,7 @@ Le righe molto vecchie non hanno data e autore esatti: lo storico mostra **entro
 - Con **Assente (estratto)** e con **Caduto (permuta)** le altre voci del dente si chiudono insieme al dente. La finestra te lo dice **prima** di salvare, per esempio *Con «Assente (estratto)» si chiudono anche: Corona (dal …), Carie distale (dal …). Restano nello storico del dente*, e non chiede un motivo per queste righe.
 - Con le altre cause (nessuna causa, *Agenesia*, *Incluso*), e con **Impianto** o **Ponte (elemento intermedio)**, le voci che il nuovo stato esclude escono dal disegno, con una nota nel pannello, ma al salvataggio ti viene chiesto il motivo di ognuna. Su un dente incluso può restare solo *Da estrarre*.
 - **Hai toccato *Assente* per sbaglio?** Se lo togli prima di salvare, le voci che erano uscite dal disegno tornano da sole: il dente è com'era prima.
-- **Estrazione registrata sul dente sbagliato.** Toglila con il motivo *Errore di registrazione*. Le voci che si erano chiuse con l'estrazione **non tornano da sole**: il pannello te le elenca, con data e autore, e le registri di nuovo; autore e data originali restano nello storico. Se veniva da una seduta, nel piano l'estrazione resta «Eseguita»: scrivi la rettifica nel Diario clinico e avvisa la segreteria. Se invece è stato estratto davvero quel dente, la registrazione è vera: non toglierla, e descrivi l'accaduto nel Diario clinico.
+- **Estrazione registrata sul dente sbagliato.** Se veniva da una seduta, **non toglierla dalla linguetta**: correggila dalla seduta o dal piano di cura con **Eseguita per errore…**. In giornata il programma può riportare il dente com'era prima, e nel piano la prestazione non resta «Eseguita». Vedi [Seduta dimenticata o già chiusa](#lezione-seduta-dimenticata). Se l'avevi registrata dalla linguetta, toglila da lì con il motivo *Errore di registrazione*: le voci che si erano chiuse con l'estrazione **non tornano da sole**, il pannello te le elenca con data e autore e le registri di nuovo; autore e data originali restano nello storico. Se invece è stato estratto davvero quel dente, la registrazione è vera: non toglierla, e descrivi l'accaduto nel Diario clinico.
 
 #### Annullare le modifiche
 
@@ -2413,11 +2438,15 @@ Se una seduta viene chiusa senza dare un esito a una prestazione, quella non spa
 - **Riprogramma** — fissi una nuova seduta;
 - **Togli dal piano** — con un **motivo obbligatorio** (il paziente ha rinunciato, non più necessaria, sostituita, inserita per errore, o un motivo tuo).
 
-«Togli dal piano» non cancella nulla: la prestazione resta nel piano come annullata, con motivo, data e nome di chi ha deciso. Anche a distanza di anni si ricostruisce perché un lavoro previsto non è stato fatto.
+«Togli dal piano» non cancella nulla: la prestazione resta nel piano come annullata, con motivo, data e nome di chi ha deciso. Anche a distanza di anni si ricostruisce perché un lavoro previsto non è stato fatto. Una prestazione passata da una seduta già chiusa, o corretta con *Eseguita per errore…*, non si cancella con il cestino: si toglie così.
+
+#### Una prestazione completata per errore
+
+Sulla prestazione **Completata** premi **Eseguita per errore…**: scegli il motivo e se la cura torna da fare o si toglie dal piano. La registrazione sbagliata resta scritta sotto la voce, con motivo, autore e data. Se il piano è già concluso, *Torna da fare* lo riapre. I passi sono in [Seduta dimenticata o già chiusa](#lezione-seduta-dimenticata).
 
 #### Da sapere
 
-Un piano collegato a una fattura emessa non si elimina: si **archivia**. Cancellarlo farebbe sparire il documento fiscale.
+Un piano collegato a una fattura emessa non si elimina: si segna **Completato** o **Rifiutato**. Cancellarlo farebbe sparire il documento fiscale.
 
 #### Prova nel programma
 
@@ -2458,6 +2487,10 @@ All'apertura il programma salva la **situazione d'ingresso** (anamnesi e allerte
 #### La data delle prestazioni
 
 La prestazione eseguita porta il momento reale se la registri durante l'appuntamento; se la registri dopo, porta il **giorno dell'appuntamento**, e il momento della registrazione resta annotato a parte (per esempio *10/12/2026 · registrazione del 14/12/2026*). Per la voce *chiusa con l'estrazione del …* nello Storico del dente vedi [L'odontogramma](#lezione-odontogramma).
+
+#### Una prestazione corretta dopo la visita
+
+Se una prestazione è stata segnata «Eseguita» per errore e poi corretta, nell'episodio la leggi barrata, con la parola **Annullata**, il motivo, chi l'ha corretta e quando. La situazione d'uscita non cambia: sopra, un avviso dice che contiene una prestazione poi annullata. Le visite fatte fra l'errore e la correzione mostrano ancora quella cura nelle loro fotografie.
 
 #### Quando il programma ti chiede di aprire un episodio
 
@@ -2934,6 +2967,15 @@ Dal dettaglio di un documento emesso, **Email** invia il PDF all'e-mail del pazi
 #### Correggere un errore: la nota di credito
 
 Dal dettaglio di un documento emesso o già pagato, **Storna con nota di credito**: il programma crea una nota di pari importo con segno opposto, collegata all'originale e con numerazione propria, e porta il documento originale ad *Annullato* conservandolo in archivio. Lo storno è sempre totale, e ogni documento si storna una volta sola. La nota di credito nasce solo così: in *Nuova Fattura* non è fra i tipi.
+
+#### Documenti da rivedere
+
+Se un medico o un igienista corregge una prestazione segnata «Eseguita» per errore e quella prestazione è già in un documento, in cima alla Fatturazione compare **Da rivedere**, con paziente, documento, prestazione e importo. Il motivo clinico non si vede.
+
+- **Bozza**: eliminala, o togli la riga. Finché contiene la prestazione annullata, non si può emettere.
+- **Documento emesso o pagato**: **Storna con nota di credito**. Lo storno è di tutto il documento: poi si rifà con le sole prestazioni giuste.
+
+L'avviso sparisce da solo quando il documento è stornato o eliminato, o se la cura viene poi eseguita. Fino ad allora quella prestazione risulta già fatturata e non si fattura una seconda volta. Rimborsi e invii al Sistema Tessera Sanitaria: senti il commercialista.
 
 #### A chi è intestata la fattura
 

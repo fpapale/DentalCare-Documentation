@@ -168,6 +168,12 @@ Con l'intervento #62:
 - **Guardie di stato della seduta**: prima di registrare esiti, `SessionService` verifica lo stato dell'appuntamento, rifiutando operazioni su appuntamenti chiusi (`SESSION_ALREADY_CLOSED`), annullati (`SESSION_CANCELLED`) o mancati (`SESSION_NO_SHOW`).
 - **Attribuzione certa dell'autore**: il campo `performed_by_provider_id` viene estratto tassativamente dal token JWT dell'operatore connesso, non dai parametri della richiesta. Se un professionista effettua la seduta per un collega, l'atto è registrato a nome dell'esecutore reale.
 
+Dalla 0.26.0 (#244, ✅ in collaudo) **«Eseguita per errore»** è riservata ai clinici: il dentista corregge le proprie
+prestazioni e, con una spiegazione obbligatoria e un avviso al collega, quelle di un collega sui pazienti che segue;
+l'igienista solo le proprie. La segreteria, l'assistente, il titolare non clinico e chi è entrato con l'accesso d'urgenza
+non possono. La correzione entra nel registro degli accessi (`treatment_plan_item.correct`), e alla segreteria il
+riquadro «Da rivedere» della fatturazione non mostra il motivo clinico.
+
 ### Visibilità del listino per ruolo
 
 Oltre ai matcher di rotta, il **catalogo prestazioni** è filtrabile per ruolo a

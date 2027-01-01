@@ -24,4 +24,4 @@ Versione nel `pom.xml`. Non ha un workflow di rilascio: un rilascio è un push s
 
 ## Storico
 
-- [Dicembre 2026](storico/2026-12.md)
+- [Dicembre 2026](storico/2026-12.md) — mese chiuso, con sintesi

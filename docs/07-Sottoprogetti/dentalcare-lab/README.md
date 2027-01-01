@@ -18,4 +18,4 @@ Si lavora solo con dati inventati. I ruoli privacy fra studio, laboratorio e pia
 
 ## Storico
 
-- [Dicembre 2026](storico/2026-12.md)
+- [Dicembre 2026](storico/2026-12.md) — mese chiuso, con sintesi

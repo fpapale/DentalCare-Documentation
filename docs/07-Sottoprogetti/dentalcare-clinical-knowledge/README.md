@@ -24,4 +24,4 @@ Nessun dato di pazienti verso DCK (vincolo organizzativo). Flussi verso i fornit
 
 ## Storico
 
-- [Dicembre 2026](storico/2026-12.md)
+- [Dicembre 2026](storico/2026-12.md) — mese chiuso, con sintesi

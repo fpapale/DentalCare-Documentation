@@ -55,7 +55,10 @@ Oravelys non può. Al termine di Release 1.x, sì.
   l'odontogramma all'ingresso e all'uscita di ogni episodio; la **storia per singolo dente**, senza
   cancellazioni e con autore e motivo, è ✅ **in collaudo (#139 B1, 0.14.0)**. Resta da fare la certezza
   del reperto. In collaudo anche più voci sullo stesso dente (B2a, 0.15.0), più superfici e denti da latte
-  (B2b, 0.18.0).
+  (B2b, 0.18.0). Con la 0.25.1 ✅ **in collaudo** le correzioni a odontogramma e seduta (#243: nessuna
+  sovrascrittura del lavoro di un collega) e alla cartella parodontale (#242). Con la 0.26.0 ✅ **in collaudo** il comando
+  «Eseguita per errore» (#244): correzione di una prestazione registrata per sbaglio, senza cancellarla, con fatture
+  da rivedere.
 - **Storico degli episodi clinici** — ✅ **Fatta (dev, #67, Fase 1)**: ogni visita e ogni
   contatto fuori visita è un episodio con la situazione del paziente **prima e dopo**
   (anamnesi, diagnosi, terapie, odontogramma, piani di cura) in fotografie **append-only con
@@ -77,7 +80,7 @@ Oravelys non può. Al termine di Release 1.x, sì.
   esistente è atomica.
 
 ### Identità, accessi e usabilità operativa
-- **MFA** per professionisti e amministratori.
+- **MFA** per professionisti e amministratori — ✅ **in collaudo (#73, 0.25.0)**: verifica in due passaggi con un'app di codici, obbligatoria di partenza negli studi veri; per titolare e amministratori sempre. Impronta e volto (Passkey) più avanti.
 - **Segregazione dei ruoli verificata lato server** — ✅ **Fatta (dev, #42, #44, #62)**: `AccessScopeService` per visibilità pazienti e `/api/appointments/*/session/**` protetto da `CLINICAL_WRITE_ROLES` (la segreteria non può firmare atti clinici).
 - **Relazione di cura** come criterio di autorizzazione — ✅ **in collaudo (#24, 0.6.4; collaudata il 03/12/2026)**: con la visibilità «per medico» il confine sui dati clinici (cartella, odontogramma, anamnesi, episodi, diagnosi, prescrizioni, documenti, piani, seduta) è deciso dal server, con 404 per il medico che non è di riferimento e non ha un appuntamento con il paziente; l'igienista vede chi tratta. Il menu «Anteprima ruolo» non cambia l'autore di un atto (#25). La 0.6.9 chiude due seguiti: ogni accesso respinto lascia un solo rifiuto nel registro e i preventivi e i richiami del Copilot vanno all'utente vero (#182); la regola di visibilità è in un punto solo e le bozze su un paziente non più visibile restano firmabili dall'autore (#183). La #181 e la #186 sono chiuse nella 0.21.0 (✅ in collaudo), con l'accesso d'urgenza e l'assistente alla poltrona. Dettaglio in [07-Security](../04-Architecture-Handbook/07-Security.md).
 - **Merge dei duplicati** paziente con approvazione e audit.
@@ -212,7 +215,7 @@ da tastiera), dal numero chiamante con il cognome, o da nome e città, con confe
 un **biglietto firmato** (30 minuti, una chiamata) con cui si ottiene un token di servizio ristretto alla clinica
 (`VoiceAgentScope`); un modello linguistico non può scegliere la clinica. Le e-mail di conferma partono dal server
 di posta di Oravelys (D-26). Stato: in collaudo; go-live con la vera produzione (marzo 2027). Il
-`retell-provisioner` per-tenant è **in dismissione**.
+`retell-provisioner` per-tenant è **in dismissione**. Sviluppi: #105 e #131 🔨 in lavorazione, #241 📋 approvata, da fare.
 
 ### LLM Gateway (`dentalcare-llm-gateway`)
 
@@ -422,7 +425,7 @@ Nessun paziente reale prima che **tutte** le voci siano verdi:
 - [ ] note finalizzabili, immutabili dopo la firma, addendum funzionante
 - [ ] consensi versionati collegati ai piani
 - [ ] segreteria non vede anamnesi/diagnosi/odontogramma/note (**verificato lato server**)
-- [ ] MFA attiva
+- [ ] MFA attiva (funzione ✅ in collaudo, #73, 0.25.0)
 - [ ] DPIA approvata dal DPO
 - [ ] informative aggiornate (privacy + uso AI)
 - [ ] DPA firmati con tutti i fornitori AI

@@ -63,7 +63,7 @@ studi dentistici:
   design in [13-Audit-Trail](13-Audit-Trail.md)), **finalizzazione delle note +
   addendum**, **consensi versionati**, **encounter**: il livello del *valore
   probatorio* della cartella (vedi [12-Clinical-Record-Model](12-Clinical-Record-Model.md));
-- MFA, merge dei duplicati, integrità dei documenti (SHA-256, malware scan),
+- merge dei duplicati, integrità dei documenti (SHA-256, malware scan),
   export paziente art. 15.
 
 **Successive:**

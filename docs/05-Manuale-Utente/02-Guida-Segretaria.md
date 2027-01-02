@@ -1,6 +1,6 @@
 # Oravelys — Guida per la segreteria
 
-> Versione 30 dicembre 2026. Generato dalle lezioni dell'**Academy**, il manuale ufficiale dentro il programma (`tools/genera_manuale.py`): per correggerlo si corregge la lezione e si rigenera. Le schermate vengono dall'ambiente dimostrativo: nomi e dati dei pazienti sono fittizi.
+> Versione 31 dicembre 2026. Generato dalle lezioni dell'**Academy**, il manuale ufficiale dentro il programma (`tools/genera_manuale.py`): per correggerlo si corregge la lezione e si rigenera. Le schermate vengono dall'ambiente dimostrativo: nomi e dati dei pazienti sono fittizi.
 
 Il percorso dice cosa fare e in che ordine; le lezioni che richiama seguono, nell'ordine in cui compaiono. Il resto è nel [manuale integrale](MANUALE_UTENTE.md).
 
@@ -87,7 +87,7 @@ La segreteria organizza lo studio, non legge la cartella clinica.
 - **Stati dell'appuntamento**: puoi segnare *Presente*, ma non portare un appuntamento a *In corso* o *Completato*, e non puoi nemmeno toglierlo da questi stati: lo fa il medico in seduta.
 - **Avanzamento**: vedi il conteggio, per esempio *2/4 eseguite*, ma non lo segni tu.
 
-Nell'ambiente di prova scegliere *Segreteria* cambia l'interfaccia, non i permessi: [Medico, segreteria o amministratore](#lezione-punto-di-vista).
+Nell'ambiente di prova, scegliendo *Segreteria* valgono anche i suoi permessi: niente cartella clinica né radiografie. Lo spiega [Medico, segreteria o amministratore](#lezione-punto-di-vista).
 
 L'**assistente alla poltrona** ha ancora meno: vede solo la seduta in corso, con le prestazioni previste, le allerte e gli esami. Può importare un esame e scattare una foto, che il dentista poi verifica. Le sue regole: [L'assistente alla poltrona](#lezione-assistente-poltrona).
 
@@ -207,6 +207,15 @@ Compare solo quando c'è qualcosa da fare: i pazienti a cui va comunicata una **
 #### Accessi d'urgenza
 
 Compare quando un dentista ha aperto in urgenza la cartella di un paziente che non segue. Titolare e medico di riferimento leggono chi, quando e perché; la segreteria legge solo che c'è una visita *da regolarizzare*, con **Registra l'appuntamento**. L'avviso resta finché non premi **Ho visto**: [Accesso d'urgenza](#lezione-accesso-urgenza).
+
+#### Prestazioni corrette
+
+Compare in due casi, e resta finché non premi **Ho visto**:
+
+- un collega ha corretto una **tua** prestazione segnata «Eseguita» per errore: leggi paziente, prestazione, chi l'ha corretta e il motivo;
+- hai corretto tu una prestazione fatta in realtà su un altro dente, o al posto di un'altra: è il promemoria per registrare quella giusta.
+
+Come si corregge: [Seduta dimenticata o già chiusa](MANUALE_UTENTE.md#lezione-seduta-dimenticata).
 
 #### Note da firmare, Da confermare, Restituite, Documenti da verificare
 
@@ -622,6 +631,15 @@ Dal dettaglio di un documento emesso, **Email** invia il PDF all'e-mail del pazi
 #### Correggere un errore: la nota di credito
 
 Dal dettaglio di un documento emesso o già pagato, **Storna con nota di credito**: il programma crea una nota di pari importo con segno opposto, collegata all'originale e con numerazione propria, e porta il documento originale ad *Annullato* conservandolo in archivio. Lo storno è sempre totale, e ogni documento si storna una volta sola. La nota di credito nasce solo così: in *Nuova Fattura* non è fra i tipi.
+
+#### Documenti da rivedere
+
+Se un medico o un igienista corregge una prestazione segnata «Eseguita» per errore e quella prestazione è già in un documento, in cima alla Fatturazione compare **Da rivedere**, con paziente, documento, prestazione e importo. Il motivo clinico non si vede.
+
+- **Bozza**: eliminala, o togli la riga. Finché contiene la prestazione annullata, non si può emettere.
+- **Documento emesso o pagato**: **Storna con nota di credito**. Lo storno è di tutto il documento: poi si rifà con le sole prestazioni giuste.
+
+L'avviso sparisce da solo quando il documento è stornato o eliminato, o se la cura viene poi eseguita. Fino ad allora quella prestazione risulta già fatturata e non si fattura una seconda volta. Rimborsi e invii al Sistema Tessera Sanitaria: senti il commercialista.
 
 #### A chi è intestata la fattura
 

@@ -68,7 +68,8 @@ TreatmentPlanItem (piano di cura del paziente)
 2. **Confine di ruolo server-side (`CLINICAL_WRITE_ROLES`):** Gli endpoint `/api/appointments/{id}/session/**` sono protetti in `SecurityConfig` e riservati ai ruoli sanitari (`dentist`, `hygienist`, `orthodontist`, `surgeon`) e agli amministratori (`tenant_admin`, più `admin` dell'utenza demo). La segreteria non può firmare l'esecuzione di atti clinici.
 3. **Inviolabilità temporale della seduta:** Il server rifiuta registrazioni su sedute già chiuse, annullate o no-show (`SESSION_ALREADY_CLOSED`, `SESSION_CANCELLED`, `SESSION_NO_SHOW`).
 4. **Tracciamento eventi in sospeso (`treatment_plan_item_events` #61):** Alla chiusura della seduta, ogni prestazione non eseguita non resta in un limbo: viene riprogrammata o stralciata con vincolo di motivazione clinica obbligatoria (`ck_tpie_reason`).
-5. **Il dente non cambia stato da solo (#65):** una prestazione eseguita può aggiornare l'odontogramma solo con un gesto del medico. Il listino dichiara lo stato che la prestazione lascia (`service_tooth_outcomes`, per sede e prestazione); in seduta è una proposta da applicare, cambiare o ignorare, e «lascia com'è» è il default. Gli stati di superficie (otturazione) chiedono le superfici, quelli del dente intero no. Dalla seduta si scrive, non si cancella: niente carie, niente «sano». La riga porta `source='session'`, `recorded_by_provider_id` e `recorded_appointment_id`; il tab Odontogramma resta l'autorità e può correggerla (diventa `manual` e perde l'attribuzione) o cancellarla.
+5. **Il dente non cambia stato da solo (#65):** una prestazione eseguita può aggiornare l'odontogramma solo con un gesto del medico. Il listino dichiara lo stato che la prestazione lascia (`service_tooth_outcomes`, per sede e prestazione); in seduta è una proposta da applicare, cambiare o ignorare, e «lascia com'è» è il default. Gli stati di superficie (otturazione) chiedono le superfici, quelli del dente intero no. Dalla seduta si scrive, non si cancella: niente carie, niente «sano». La riga porta `source='session'`, `recorded_by_provider_id` e `recorded_appointment_id`; il tab Odontogramma resta l'autorità e può correggerla (diventa `manual` e perde l'attribuzione) o cancellarla. Dalla 0.25.1 (#243) la stessa prestazione non si segna «Eseguita» due volte, e se due voci toccano la stessa superficie nella stessa seduta il programma chiede quale resta.
+6. **«Eseguita per errore» è una correzione, non una cancellazione** (0.26.0, #244, ✅ in collaudo): vale anche a seduta chiusa e per una voce segnata eseguita solo nel piano. La registrazione originale passa nel registro `treatment_item_corrections` (autore, data, nota, chi ha corretto, quando, motivo fra otto) e resta leggibile, barrata, in seduta, piano e storico degli episodi. La riga della seduta torna «Non eseguita» (o da registrare, se la seduta è ancora aperta); la voce del piano torna da fare o si toglie dal piano, a scelta di chi corregge, con l'evento `entered_in_error`. Il dente si riporta a prima della seduta solo su richiesta, con un legame certo, se non è cambiato dopo ed entro i giorni di `app.odontogram.restore-days` (di partenza solo in giornata); altrimenti si corregge dalla linguetta. La rettifica proposta diventa una bozza del Diario clinico da firmare. Le fotografie degli episodi (§2.3) non cambiano: un avviso dice che contengono una prestazione poi annullata. Preventivo e fatture non si modificano da soli: il documento che contiene la prestazione risulta **«Da rivedere»** finché non è stornato o eliminato, o la cura non viene eseguita.
 
 ### 2.1.1 Dal reperto al piano di cura (#66)
 
@@ -92,6 +93,9 @@ risultano senza autore. Il disegno dell'odontogramma a una data lo danno ancora 
   con una voce attiva per livello; con l'estrazione si chiudono insieme al dente. La 0.18.0 (B2b) aggiunge il
   livello dei reperti, i denti da latte e la scelta della dentatura per paziente.
 - **Regole uguali** in linguetta, in seduta e sul server. Per l'igienista l'odontogramma è in sola lettura.
+- **Lavoro in due** (0.25.1, #243, ✅ in collaudo): chi salva dichiara le righe attive che ha letto. Le scritture sullo
+  stesso paziente vanno in fila e, se le righe non sono più quelle, il server non salva e dice quali denti sono cambiati,
+  da chi e quando. Dalla linguetta si confrontano tutte le righe del paziente, dalla seduta solo i denti che si scrivono.
 - **Resta da fare** la certezza del reperto (sospetto, confermato); la conferma dei reperti AI è la #187.
 
 Il modello di riferimento tratta ogni reperto come un **fatto clinico datato**:
@@ -198,7 +202,12 @@ periodontal_exam             (per sede, nello schema del tenant)
   l'odontogramma**: nasce una segnalazione per il dentista (il dente non cambia stato da solo,
   come per la seduta #65).
 - **Indici e controlli** (sanguinamento, placca, siti profondi, sondaggio massimo, perdita di
-  attacco) sono calcoli **puri e deterministici**, senza AI. Il vuoto non vale zero.
+  attacco) sono calcoli **puri e deterministici**, senza AI. Il vuoto non vale zero. Dalla 0.25.1 (#242) l'indice di
+  sanguinamento conta solo i denti naturali; si ricalcola a ogni lettura, quindi può cambiare anche negli esami già
+  confermati (fissarlo alla conferma è previsto prima dei dati reali).
+- **Immissione protetta** (0.25.1, #242, ✅ in collaudo): conferma prima che i valori passino da un dente all'altro o che
+  si svuoti un gruppo già salvato, avviso per un gruppo saltato. Sui dati di rischio, se un collega li ha cambiati si
+  scelgono i valori, e la cronologia dice chi ha cambiato che cosa.
 - **Classificazione EFP/AAP 2017** scelta **solo dal dentista**, a mano: nessuna proposta né
   preselezione. La proposta automatica di stadio e grado è una funzione **futura** (rischio
   dispositivo medico, MDR regola 11), fuori da questa versione.

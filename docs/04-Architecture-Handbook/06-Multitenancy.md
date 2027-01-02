@@ -304,6 +304,10 @@ Con `app.academy.enabled=false` le API rispondono 404. Da #70 l'Academy è anche
 clienti: nell'ambiente di prova di uno studio i progressi si registrano sull'**identità reale**
 (schema e provider d'origine portati dal token), non sulla persona d'esempio con cui si entra.
 
+La verifica in due passaggi (#73, 0.25.0) aggiunge nello stesso schema `auth_second_factors`, `auth_recovery_codes`,
+`auth_trusted_devices` e `auth_login_challenges`, con le regole dell'account in colonne di `tenants`: tutto creato
+all'avvio. La cancellazione di un account ne toglie le righe.
+
 ### 8.3 Ambiente di prova di uno studio cliente (#70)
 
 Chi è già cliente ha un ambiente di prova con gli stessi dati d'esempio, separato dai dati veri

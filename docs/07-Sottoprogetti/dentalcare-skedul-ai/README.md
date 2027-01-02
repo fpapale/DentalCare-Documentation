@@ -35,4 +35,4 @@ Al servizio arrivano solo **codici opachi** (clinica, paziente, medico, poltrona
 
 ## Storico
 
-- [Dicembre 2026](storico/2026-12.md)
+- [Dicembre 2026](storico/2026-12.md) — mese chiuso, con sintesi

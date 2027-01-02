@@ -41,7 +41,10 @@ usano status HTTP coerenti (201 + `Location` in creazione, 204 in delete). Nessu
 logica di business. Esempi: `PatientController`, `AppointmentController`,
 `AppointmentSessionController` (scheda di seduta ed esecuzione prestazioni),
 `EstimateController`, `InvoiceController` (fatture, acconti, note di credito),
-`TreatmentPlanController`, `OdontogramController`, `ProductController` (magazzino),
+`TreatmentPlanController`, `TreatmentItemCorrectionController` e `TreatmentItemCorrectionNoticeController` («Eseguita
+per errore», #244: anteprima con `GET` e conferma con `POST` su
+`/api/treatment-plans/{planId}/items/{itemId}/correction`, avvisi su `/api/treatment-item-corrections`),
+`OdontogramController`, `ProductController` (magazzino),
 `RecallController` (richiami), `ErrorExplanationController` (spiegazione AI errori),
 `CopilotController`, `ChatController`, `TenantAdminController`,
 `ClinicSettingsController` (dati della clinica corrente, orari, documenti, modalità di fatturazione, codice e
@@ -145,6 +148,9 @@ le risposte di errore nel contratto `{ code, message, fieldErrors? }`:
 - Errori di integrità e conflitti di business → 409 con codici semantici espliciti:
   - Fatturazione: `INVOICE_ALREADY_CANCELLED`, `TREATMENT_PLAN_HAS_ISSUED_INVOICES`, `ESTIMATE_HAS_ISSUED_INVOICES`, `CANNOT_CANCEL_ISSUED_INVOICE`.
   - Seduta clinica: `SESSION_ALREADY_CLOSED`, `SESSION_CANCELLED`, `SESSION_NO_SHOW`, `SESSION_CHANGED`, `SESSION_ITEM_ALREADY_PERFORMED`.
+  - Odontogramma (#243, 0.25.1): `ODONTOGRAM_CHANGED` (linguetta) e `SESSION_TEETH_CHANGED` (seduta), quando i denti sono cambiati dopo la lettura; la risposta porta i denti, chi li ha cambiati e quando.
+  - «Eseguita per errore» (#244, 0.26.0): `ITEM_NOT_PERFORMED`, `CORRECTION_STALE` (prestazione, dente, piano o documenti cambiati dopo l'anteprima), `PLAN_CLOSED` (serve confermare la riapertura), `TOOTH_NOT_RESTORABLE`; `SESSION_ITEM_CORRECTED` per le operazioni che farebbero sparire una registrazione annullata.
+  - Cartella parodontale (#242, 0.25.1): `PERIO_RISK_DATA_CHANGED`, quando un collega ha cambiato i dati per la classificazione; la cronologia si legge con `GET .../{examId}/risk-data/history`.
   - Episodi (#67): `EPISODE_ALREADY_OPEN`, `EPISODE_VISIT_ALREADY_OPEN` (con data e ora dell'altra visita), `EPISODE_VISIT_CLOSES_WITH_SESSION`, `EPISODE_ALREADY_CLOSED`, `EPISODE_AUTHOR_UNKNOWN`.
 - Richiesta ben formata ma non ammessa → 422: `SERVICE_NOT_APPLICABLE` (#66, prestazione non applicabile al dente, con dente e motivo), come `SchedulingConstraintException`.
   - Agenda: `OFF_GRID` (#90), `PROVIDER_NOT_PRESENT` (#99), `PROVIDER_NOT_CLINICAL` (#95), `CHAIR_UNKNOWN` (#115),
@@ -218,6 +224,10 @@ spazio, entro i tetti dell'installazione.
 Odontogramma e dashboard: `app.odontogram.removal-reason-required` (motivo obbligatorio per togliere un segno, 0.14.0),
 `app.odontogram.mixed-under-age-years` (dentatura mista, 0.18.0), `app.periodontal.implant-pocket-mm` e
 `app.periodontal.marker-stale-months` (segno «P», 0.18.0), `app.dashboard.stale-estimate-days` (preventivi fermi, 0.16.0).
+
+Verifica in due passaggi (#73, 0.25.0): `app.second-factor.*` (interruttore `enabled`, durate, tentativi, avvisi) e il
+limite `app.rate-limit.second-factor-per-5min`. Le regole di ogni account si scelgono in Impostazioni. La logica è nel
+package `service/secondfactor`; vedi [07-Security §1](07-Security.md#1-autenticazione-jwt).
 
 Accesso d'urgenza (#181, 0.21.0): `app.emergency-access.min-hours` e `app.emergency-access.max-searches-per-hour`.
 Immagini DICOM (#228 F, 0.23.0): `app.documents.dicom.viewer-enabled`. Gateway AI (0.23.1): `app.llm-gateway.timeout` e

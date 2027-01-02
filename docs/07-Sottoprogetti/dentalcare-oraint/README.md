@@ -51,4 +51,4 @@ Nel data warehouse il paziente è un codice calcolato: nome, recapiti e identifi
 
 ## Storico
 
-- [Dicembre 2026](storico/2026-12.md)
+- [Dicembre 2026](storico/2026-12.md) — mese chiuso, con sintesi

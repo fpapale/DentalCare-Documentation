@@ -206,7 +206,7 @@ CREATE TABLE <schema>.clinical_audit_log (
     -- attore (T1.5)
     actor_provider_id uuid,
     actor_role        text NOT NULL,        -- ruolo AL MOMENTO, dal JWT
-    auth_level        text,                 -- PASSWORD | MFA
+    auth_level        text,                 -- PASSWORD | MFA (valorizzato dalla 0.25.0, #73)
     session_id        text,
     ip_address        inet,
     -- soggetto

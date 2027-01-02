@@ -49,9 +49,21 @@ Componenti condivisi introdotti di recente:
 - **odontogramma, parte B** (#139, dalla 0.14.0 alla 0.18.0): pannello del dente con lo storico, più superfici con una
   voce sola, livelli separati (stato, corona, endodonzia, da estrarre, superfici, reperti) e dentatura mista sotto i 12
   anni. In sola lettura per l'igienista;
+- **correzioni a odontogramma, seduta e cartella parodontale** (#242, #243, 0.25.1, ✅ in collaudo): conflitto con un
+  collega mostrato dente per dente, conferma all'uscita senza salvare, errore con «Riprova» se l'odontogramma non si
+  carica, vista schematica usabile da telefono e tastiera; nell'immissione rapida del parodontale, conferma prima che i
+  valori passino da un dente all'altro;
+- **«Eseguita per errore»** (#244, 0.26.0, ✅ in collaudo): finestra in due passi, senza scelte già fatte, aperta dalla
+  scheda di seduta (anche chiusa) e dal piano di cura; riquadro «Annullata» in seduta, piano e storico degli episodi;
+  «Da rivedere» in Fatturazione e avvisi in entrambe le dashboard. Componenti in
+  `shared/components/performed-correction/`;
 - **visualizzatore dei documenti** (#228, 0.19.0): progetto a parte (`oravelys-viewer`), senza dipendenze dal framework,
   copiato nel frontend con le sue licenze; apre foto, PDF e modelli 3D, solo in consultazione. Dalla 0.20.0 mostra i segni
   delle note;
+- **verifica in due passaggi** (#73, 0.25.0, ✅ in collaudo): passi nuovi nella pagina di accesso (codice, recupero,
+  attivazione), voce nel menu dell'utente e regole in Impostazioni → Sistema → Sicurezza. Componenti in
+  `shared/components/second-factor/`, logica pura e testata in `shared/second-factor/`. Il codice QR si disegna nel
+  browser con `qrcode-generator` (MIT, copiata in `frontend/vendor/`);
 - `core/uploads/` (#228 C, 0.20.0): coda dei caricamenti a blocchi, con ripresa e pannello nella shell;
 - `features/dashboard/` (#219, 0.16.0): dashboard **«Quadrante»**, predefinita, e **classica**, scelta per account da chi
   amministra in Impostazioni → Clinica → Aspetto;

@@ -4,7 +4,8 @@
 
 - Login **a due step**: `POST /api/public/login` (preflight) → se l'utente ha
   una sola clinica ritorna `direct` con token; se ne ha più di una ritorna
-  `choose` con le opzioni, e si conferma con `POST /api/public/login/confirm`.
+  `choose` con le opzioni, e si conferma con `POST /api/public/login/confirm`. Dalla 0.25.0 può seguire la verifica
+  in due passaggi (#73, sotto): le risposte `second_factor` ed `enroll` non portano alcun token.
 - Il **JWT** (JJWT, HS512) porta nei claim: `sub` (providerId), `clinicId`,
   `schemaName`, `role`, `tenantName` e, solo se presenti, `platformRoles` (§2, ruoli di
   piattaforma). È la fonte del tenant (vedi [06-Multitenancy](06-Multitenancy.md)).
@@ -17,6 +18,29 @@
 - `JwtService` firma/valida; `JwtAuthenticationFilter` popola il contesto.
 - Password con hashing sicuro; cambio obbligatorio al primo accesso
   (`password_temporary`).
+
+### Verifica in due passaggi (#73) — 0.25.0, ✅ in collaudo
+
+- **Come funziona** — dopo la password giusta, chi ha la verifica attiva scrive il codice di 6 cifre di un'app sul
+  telefono (TOTP, RFC 6238). Fino ad allora non c'è nessuna sessione: il server dà solo un passaggio in sospeso, di
+  breve durata e usabile una volta.
+- **Chi la deve usare** — negli studi veri è obbligatoria di partenza, con **7 giorni** per attivarla. Il titolare
+  decide, per tutto l'account, se è obbligatoria o a scelta per medici e igienisti e per segreteria e assistenti, i
+  giorni per attivarla e la durata del dispositivo ricordato; per titolare e amministratori è sempre obbligatoria.
+  Allentare una regola chiede il codice del titolare e resta nel registro. Negli studi di prova è facoltativa; nella
+  demo condivisa e nell'ambiente di prova di uno studio non c'è.
+- **La persona** — la verifica vale per una persona in un account: chi lavora in più sedi la attiva una volta, chi
+  lavora in due account in ognuno.
+- **Protezione dei dati** — segreto dell'app cifrato con la chiave dell'account; codici di recupero e di attivazione
+  salvati solo come impronta; un codice vale una volta; limiti ai tentativi. Il codice QR si disegna nel browser.
+- **Dispositivo ricordato** — cookie `HttpOnly`, `Secure`, `SameSite=Strict` con un valore casuale registrato sul
+  server, quindi revocabile: si toglie tra l'altro al cambio password, con «Esci da tutti i dispositivi»,
+  all'azzeramento e dopo i PIN sbagliati. Il titolare e gli amministratori scrivono il codice a ogni accesso.
+- **Recupero** — 8 codici di recupero, validi una volta; in mancanza, «Azzera verifica» del titolare, che dà un codice di
+  attivazione valido 24 ore. Il titolare rimasto fuori passa dall'assistenza, che ne verifica l'identità.
+- **Avvisi e registro** — la persona riceve un'e-mail quando la verifica si attiva, cambia o si azzera e quando si usa
+  un codice di recupero. Il livello di accesso (`PASSWORD` o `MFA`) entra nel token e nel registro degli accessi.
+- **Accesso con impronta o volto (Passkey)**: 📋 per dopo.
 
 ### Sessioni e blocco dello schermo (#118)
 
@@ -144,6 +168,12 @@ Con l'intervento #62:
 - **Guardie di stato della seduta**: prima di registrare esiti, `SessionService` verifica lo stato dell'appuntamento, rifiutando operazioni su appuntamenti chiusi (`SESSION_ALREADY_CLOSED`), annullati (`SESSION_CANCELLED`) o mancati (`SESSION_NO_SHOW`).
 - **Attribuzione certa dell'autore**: il campo `performed_by_provider_id` viene estratto tassativamente dal token JWT dell'operatore connesso, non dai parametri della richiesta. Se un professionista effettua la seduta per un collega, l'atto è registrato a nome dell'esecutore reale.
 
+Dalla 0.26.0 (#244, ✅ in collaudo) **«Eseguita per errore»** è riservata ai clinici: il dentista corregge le proprie
+prestazioni e, con una spiegazione obbligatoria e un avviso al collega, quelle di un collega sui pazienti che segue;
+l'igienista solo le proprie. La segreteria, l'assistente, il titolare non clinico e chi è entrato con l'accesso d'urgenza
+non possono. La correzione entra nel registro degli accessi (`treatment_plan_item.correct`), e alla segreteria il
+riquadro «Da rivedere» della fatturazione non mostra il motivo clinico.
+
 ### Visibilità del listino per ruolo
 
 Oltre ai matcher di rotta, il **catalogo prestazioni** è filtrabile per ruolo a
@@ -209,6 +239,9 @@ episodi rispondono 404, con gli appuntamenti filtrati dal server.
 
 I seguiti della revisione finale della 0.6.4 sono stati in parte chiusi nella 0.6.9 (#182, #183, sotto);
 la #181 e la #186 sono chiuse nella 0.21.0.
+
+Dalla 0.25.1 (#243, ✅ in collaudo) l'odontogramma, il riepilogo, lo storico e le diagnosi di un paziente nel cestino non si
+leggono finché non lo si ripristina.
 
 ### Confine «per medico»: prenotazioni, preventivi, urgenza e assistente (#181, #186) — 0.21.0, ✅ in collaudo
 
@@ -389,7 +422,7 @@ e osservazione umana) è in [04-AI](04-AI.md).
   Modello probatorio, taglio Tier 1/Tier 2 e decisioni di design aperte in
   [13-Audit-Trail](13-Audit-Trail.md); l'entità nel modello dati in
   [12-Clinical-Record-Model §4](12-Clinical-Record-Model.md#4-audit-trail);
-- **MFA** per professionisti e amministratori;
+- **MFA** per professionisti e amministratori: ✅ in collaudo (#73, 0.25.0), vedi §1;
 - verifica end-to-end della segregazione dei ruoli, con test automatici;
 - **integrità dei documenti**: verifica del tipo reale ✅ in collaudo (#214, 0.19.0), file doppi riconosciuti
   dall'impronta (0.20.0); scansione malware da fare;

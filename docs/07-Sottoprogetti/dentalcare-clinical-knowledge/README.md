@@ -1,6 +1,6 @@
 # dentalcare-clinical-knowledge — Oravelys Clinical Knowledge (DCK/CKM)
 
-**Ultimo allineamento:** 30/12/2026 · in collaudo · commit `c011835`
+**Ultimo allineamento:** 31/12/2026 · in collaudo · commit `131ec77`
 
 ## Cos'è
 
@@ -24,4 +24,4 @@ Nessun dato di pazienti verso DCK (vincolo organizzativo). Flussi verso i fornit
 
 ## Storico
 
-- [Dicembre 2026](storico/2026-12.md)
+- [Dicembre 2026](storico/2026-12.md) — mese chiuso, con sintesi

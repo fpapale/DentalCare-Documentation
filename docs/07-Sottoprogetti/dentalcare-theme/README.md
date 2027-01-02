@@ -20,4 +20,4 @@ Versione del pacchetto nel suo changelog. Non ha un collaudo: un rilascio è un 
 
 ## Storico
 
-- [Dicembre 2026](storico/2026-12.md)
+- [Dicembre 2026](storico/2026-12.md) — mese chiuso, con sintesi

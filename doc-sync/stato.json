@@ -1,16 +1,16 @@
 {
   "_nota": "Ultimo commit documentato per ogni sottoprogetto. Lo aggiorna solo doc-sync, nella stessa PR che documenta il delta.",
   "dentalcare-core": {
-    "commit": "ffed9c67ac5e57e8720ec8725d3b5745eb6bbfec",
-    "versione": "0.24.0",
-    "documentato_il": "2026-12-30",
-    "nota": "0.24.0 (13 commit): risposta dell'Academy in una finestra #240, Giulia al telefono #238, #239. Manuale rigenerato"
+    "commit": "ead77df730730e4787d45c7c75cfba8865fdea5e",
+    "versione": "0.26.0",
+    "documentato_il": "2026-12-31",
+    "nota": "0.26.0 (30 commit): comando «Eseguita per errore» #244. Manuale rigenerato"
   },
   "dentalcare-clinical-knowledge": {
-    "commit": "c011835e6208fc4564a9461613e96c9a76abd921",
+    "commit": "131ec778bfe09792d5b6a976214438622cb3b3c1",
     "versione": null,
-    "documentato_il": "2026-12-30",
-    "nota": "1 commit: lezioni di Guida_DentalCare_Pro allineate a Oravelys 0.24.0, nessuna modifica del servizio"
+    "documentato_il": "2026-12-31",
+    "nota": "1 commit: lezioni di Guida_DentalCare_Pro allineate a Oravelys 0.26.0, nessuna modifica del servizio"
   },
   "dentalcare-theme": {
     "commit": "5aee39b042a4fe0f714c69b348864dce749035bb",
